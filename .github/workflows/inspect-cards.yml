@@ -42,27 +42,27 @@ jobs:
           for obj in UnityPy.load('card_data_1').objects:
               if obj.type.name=='TextAsset': scan(obj.read_typetree())
           if not roots: raise RuntimeError('No embedded card JSON found')
-          shapes={}
-          fields=collections.defaultdict(collections.Counter)
-          def walk(x,path=()):
-              if isinstance(x,dict):
-                  key='/'.join(path)
-                  r=shapes.setdefault(key,{'count':0,'keys':collections.Counter(),'sample':x})
-                  r['count']+=1
-                  r['keys'].update(x.keys())
-                  for k,v in x.items():
-                      fields[key][k+':'+type(v).__name__]+=1
-                      walk(v,path+(k,))
-              elif isinstance(x,list):
-                  for v in x: walk(v,path+('[]',))
-          walk(roots)
-          summary=[{'path':k,'count':v['count'],'fields':dict(v['keys']),'types':dict(fields[k])} for k,v in shapes.items()]
-          summary.sort(key=lambda x:-x['count'])
-          (out/'schema.json').write_text(json.dumps(summary,indent=2))
-          (out/'overview.json').write_text(json.dumps({'roots':[{'type':type(x).__name__,'length':len(x),'keys':list(x)[:30] if isinstance(x,dict) else None} for x in roots],'most_common_shapes':summary[:30]},indent=2))
-          for i,row in enumerate(summary[:30]):
-              (out/f'sample-{i:02d}.json').write_text(json.dumps({'path':row['path'],'record':shapes[row['path']]['sample']},indent=2))
-          print(json.dumps(summary[:12],indent=2)[:16000])
+          if len(roots)!=1 or not isinstance(roots[0],dict):
+              raise RuntimeError('Expected one GUID-keyed card dictionary')
+          records=roots[0]
+          index=json.loads(pathlib.Path('card-guids.json').read_text())['byGuid']
+          dest=out/'by-guid'
+          dest.mkdir(exist_ok=True)
+          matched=[]
+          missing=[]
+          for guid,info in index.items():
+              if guid not in records:
+                  missing.append(guid)
+                  continue
+              (dest/f'{guid}.json').write_text(json.dumps(records[guid],indent=2))
+              matched.append(guid)
+          unmatched=[guid for guid in records if guid not in index]
+          for guid in unmatched:
+              (dest/f'{guid}.json').write_text(json.dumps(records[guid],indent=2))
+          rebuilt={guid:json.loads((dest/f'{guid}.json').read_text()) for guid in records}
+          assert rebuilt==records, 'Card extraction did not preserve original records'
+          (out/'guid-index.json').write_text(json.dumps({'matched':matched,'missing':missing,'unmapped':unmatched,'total':len(records),'lossless_verified':True},indent=2))
+          print('Matched:',len(matched),'Missing:',len(missing),'Unmapped:',len(unmatched),'Total:',len(records))
           PY
       - name: Publish inspection
         run: |
