@@ -1,0 +1,259 @@
+{
+  "data_assets_39": {
+    "signature": "UnityFS",
+    "version": 8,
+    "player": "5.x.x",
+    "engine": "2022.3.68f1",
+    "size": 457624,
+    "declared_size": 457624,
+    "flags": 579,
+    "metadata_codec": 3,
+    "metadata_hash": "00000000000000000000000000000000",
+    "block_count": 43,
+    "block_sizes": {
+      "131072": 42,
+      "113200": 1
+    },
+    "block_flags": {
+      "3": 43
+    },
+    "object_count": 2408,
+    "container_count": 2403,
+    "container_ordered": true,
+    "custom_entries": []
+  },
+  "plant_1": {
+    "signature": "UnityFS",
+    "version": 8,
+    "player": "5.x.x",
+    "engine": "2022.3.68f1",
+    "size": 7093,
+    "declared_size": 7093,
+    "flags": 579,
+    "metadata_codec": 3,
+    "metadata_hash": "00000000000000000000000000000000",
+    "block_count": 1,
+    "block_sizes": {
+      "41212": 1
+    },
+    "block_flags": {
+      "3": 1
+    },
+    "object_count": 45,
+    "random_lists": {
+      "Campaign_Plant_RandomBattles": {
+        "count": 131,
+        "first": [
+          {
+            "NodeId": "Patrol_Node_BrainFreeze_01"
+          },
+          {
+            "NodeId": "Patrol_Node_BrainFreeze_02"
+          },
+          {
+            "NodeId": "Patrol_Node_BrainFreeze_03"
+          }
+        ]
+      },
+      "Campaign_Zombie_RandomBattles": {
+        "count": 131,
+        "first": [
+          {
+            "NodeId": "Patrol_Node_BetaCarrotina_01"
+          },
+          {
+            "NodeId": "Patrol_Node_BetaCarrotina_02"
+          },
+          {
+            "NodeId": "Patrol_Node_Chompzilla_01"
+          }
+        ]
+      }
+    },
+    "container_count": 43,
+    "container_ordered": true,
+    "custom_entries": []
+  },
+  "zombie_config_progression_1": {
+    "signature": "UnityFS",
+    "version": 8,
+    "player": "5.x.x",
+    "engine": "2022.3.68f1",
+    "size": 5587,
+    "declared_size": 5587,
+    "flags": 579,
+    "metadata_codec": 3,
+    "metadata_hash": "00000000000000000000000000000000",
+    "block_count": 1,
+    "block_sizes": {
+      "32644": 1
+    },
+    "block_flags": {
+      "3": 1
+    },
+    "object_count": 42,
+    "container_count": 40,
+    "container_ordered": true,
+    "custom_entries": []
+  },
+  "/tmp/browser-export-0": {
+    "signature": "UnityFS",
+    "version": 8,
+    "player": "5.x.x",
+    "engine": "2022.3.68f1",
+    "size": 588777,
+    "declared_size": 588777,
+    "flags": 67,
+    "metadata_codec": 3,
+    "metadata_hash": "00000000000000000000000000000000",
+    "block_count": 1,
+    "block_sizes": {
+      "8764216": 1
+    },
+    "block_flags": {
+      "67": 1
+    },
+    "object_count": 2411,
+    "container_count": 2404,
+    "container_ordered": false,
+    "custom_entries": [
+      [
+        "assets/ship/dataassets/decks/custom_deck_opponent.json",
+        {
+          "preloadIndex": 2407,
+          "preloadSize": 1,
+          "asset": {
+            "m_FileID": 0,
+            "m_PathID": 9210946848001844578
+          }
+        }
+      ]
+    ]
+  },
+  "/tmp/browser-export-1": {
+    "signature": "UnityFS",
+    "version": 8,
+    "player": "5.x.x",
+    "engine": "2022.3.68f1",
+    "size": 588777,
+    "declared_size": 588777,
+    "flags": 67,
+    "metadata_codec": 3,
+    "metadata_hash": "00000000000000000000000000000000",
+    "block_count": 1,
+    "block_sizes": {
+      "8764216": 1
+    },
+    "block_flags": {
+      "67": 1
+    },
+    "object_count": 2411,
+    "container_count": 2404,
+    "container_ordered": false,
+    "custom_entries": [
+      [
+        "assets/ship/dataassets/decks/custom_deck_opponent.json",
+        {
+          "preloadIndex": 2407,
+          "preloadSize": 1,
+          "asset": {
+            "m_FileID": 0,
+            "m_PathID": 9210946848001844578
+          }
+        }
+      ]
+    ]
+  },
+  "data/browser-export/v4-0-progression.bin": {
+    "signature": "UnityFS",
+    "version": 8,
+    "player": "5.x.x",
+    "engine": "2022.3.68f1",
+    "size": 6572,
+    "declared_size": 6572,
+    "flags": 579,
+    "metadata_codec": 3,
+    "metadata_hash": "00000000000000000000000000000000",
+    "block_count": 1,
+    "block_sizes": {
+      "37480": 1
+    },
+    "block_flags": {
+      "3": 1
+    },
+    "object_count": 45,
+    "random_lists": {
+      "Campaign_Plant_RandomBattles": {
+        "count": 1,
+        "first": [
+          {
+            "NodeId": "CUSTOM_BATTLE_001"
+          }
+        ]
+      },
+      "Campaign_Zombie_RandomBattles": {
+        "count": 131,
+        "first": [
+          {
+            "NodeId": "Patrol_Node_BetaCarrotina_01"
+          },
+          {
+            "NodeId": "Patrol_Node_BetaCarrotina_02"
+          },
+          {
+            "NodeId": "Patrol_Node_Chompzilla_01"
+          }
+        ]
+      }
+    },
+    "container_count": 43,
+    "container_ordered": true,
+    "custom_entries": []
+  },
+  "data/browser-export/v4-1-progression.bin": {
+    "signature": "UnityFS",
+    "version": 8,
+    "player": "5.x.x",
+    "engine": "2022.3.68f1",
+    "size": 6561,
+    "declared_size": 6561,
+    "flags": 579,
+    "metadata_codec": 3,
+    "metadata_hash": "00000000000000000000000000000000",
+    "block_count": 1,
+    "block_sizes": {
+      "37464": 1
+    },
+    "block_flags": {
+      "3": 1
+    },
+    "object_count": 45,
+    "random_lists": {
+      "Campaign_Plant_RandomBattles": {
+        "count": 131,
+        "first": [
+          {
+            "NodeId": "Patrol_Node_BrainFreeze_01"
+          },
+          {
+            "NodeId": "Patrol_Node_BrainFreeze_02"
+          },
+          {
+            "NodeId": "Patrol_Node_BrainFreeze_03"
+          }
+        ]
+      },
+      "Campaign_Zombie_RandomBattles": {
+        "count": 1,
+        "first": [
+          {
+            "NodeId": "CUSTOM_BATTLE_001"
+          }
+        ]
+      }
+    },
+    "container_count": 43,
+    "container_ordered": true,
+    "custom_entries": []
+  }
+}
