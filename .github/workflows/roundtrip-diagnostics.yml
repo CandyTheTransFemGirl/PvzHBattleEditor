@@ -1,0 +1,41 @@
+name: Original bundle roundtrip diagnostics
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/roundtrip-diagnostics.yml
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - run: |
+          python - <<'PY'
+          import UnityPy, pathlib, zipfile, json
+          out=pathlib.Path('diagnostics')
+          out.mkdir(exist_ok=True)
+          for name in ('plant_1','data_assets_39'):
+              original=UnityPy.load(name)
+              result=next(iter(original.files.values())).save(packer='original')
+              decoded=UnityPy.load(result)
+              a={o.path_id:o.get_raw_data() for o in original.objects}
+              b={o.path_id:o.get_raw_data() for o in decoded.objects}
+              assert a==b, name
+              with zipfile.ZipFile(out/(name+'-roundtrip.zip'),'w',zipfile.ZIP_DEFLATED) as z:
+                  z.writestr(name,result)
+              print(name,len(result),'all original object bytes preserved')
+          PY
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add diagnostics
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish isolated original bundle roundtrip tests"
+          git pull --rebase
+          git push
