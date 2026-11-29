@@ -135,3 +135,66 @@ for faction,(progression,old_slot) in SLOTS.items():
         if pid not in modified:
             assert o.get_raw_data()==exported_objects[pid].get_raw_data(),f"Original object changed: {pid}"
     print("Verified only three existing developer assets changed",faction,len(template),offset)
+
+# Dual-faction Inzanity: reuse the same two faction decks in both perspectives.
+env=UnityPy.load(str(ROOT/"data_assets_39"))
+slots={}
+for side in ("Plant","Zombie"):
+    for kind in ("Node","Deck"):
+        name=f"{side} Environment Test {kind}"
+        obj,t=named(env,"TextAsset",name)
+        marker=f"PVZH_DUAL_{side.upper()}_{kind.upper()}:".encode()
+        pad=marker+b" "*(SIZE-len(marker))
+        t["m_Script"]=pad.decode()
+        obj.save_typetree(t)
+        slots[side.lower()+kind]={"slot":name,"marker":marker.decode(),"capacity":SIZE}
+template=save(env)
+for m in slots.values():
+    pad=m["marker"].encode().ljust(SIZE,b" ")
+    assert template.count(pad)==1
+    m["offset"]=template.index(pad)
+prog=UnityPy.load(str(ROOT/"plant_1"))
+for f,(progression,_) in SLOTS.items():
+    obj,t=named(prog,"MonoBehaviour",progression)
+    target=slots[("plant" if f==0 else "zombie")+"Node"]["slot"]
+    t["Nodes"]=[{"NodeId":target} for _ in t["Nodes"]]
+    obj.save_typetree(t)
+p=next(iter(prog.files.values())).save(packer="original")
+for f,(progression,_) in SLOTS.items():
+    _,t=named(UnityPy.load(p),"MonoBehaviour",progression)
+    assert len(t["Nodes"])==131 and all(n["NodeId"]==slots[("plant" if f==0 else "zombie")+"Node"]["slot"] for n in t["Nodes"])
+# Determine the uncompressed UnityFS layout from the actual generated header.
+import struct
+def header(data):
+    pos=data.index(b"\x00")+1
+    version=struct.unpack_from(">I",data,pos)[0]; pos+=4
+    for _ in range(2): pos=data.index(b"\x00",pos)+1
+    size,compressed,raw,flags=struct.unpack_from(">QIII",data,pos)
+    return pos,version,size,compressed,raw,flags
+hp,version,total,compressed,raw,flags=header(template)
+assert flags & 63 == 0 and compressed==raw and not flags&128
+original_header=header((ROOT/"data_assets_39").read_bytes())
+assert original_header[5]&63 in (2,3), "Original bundle metadata is not LZ4; inspect before exporting"
+meta_start=hp+20
+if version>=7: meta_start=(meta_start+15)&~15
+data_start=meta_start+raw
+if flags&512: data_start=(data_start+15)&~15
+info=template[meta_start:meta_start+raw]
+count=struct.unpack_from(">I",info,16)[0]
+blocks=[struct.unpack_from(">IIH",info,20+10*i) for i in range(count)]
+assert all(a==b and c&63==0 for a,b,c in blocks)
+assert sum(a for a,b,c in blocks)==len(template)-data_start
+layout={"header":hp,"metaStart":meta_start,"dataStart":data_start,"flags":flags,"codec":original_header[5]&63,"blocks":[a for a,b,c in blocks]}
+
+(OUT/"v6-dual-battle.bin").write_bytes(template)
+(OUT/"v6-dual-progression.bin").write_bytes(p)
+(OUT/"v6-dual.json").write_text(json.dumps({"slots":slots,"layout":layout}))
+# Verify the template preserves all original object identities and container bytes.
+before={o.path_id:o for o in UnityPy.load(str(ROOT/"data_assets_39")).objects}
+after={o.path_id:o for o in UnityPy.load(template).objects}
+assert before.keys()==after.keys()
+changed={named(env,"TextAsset",m["slot"])[0].path_id for m in slots.values()}
+assert len(changed)==4
+for pid,obj in before.items():
+    if pid not in changed: assert obj.get_raw_data()==after[pid].get_raw_data()
+print("Verified dual template and both progression lists")
