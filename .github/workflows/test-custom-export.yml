@@ -1,0 +1,40 @@
+name: Test custom battle bundle export
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - editor_server.py
+      - .github/workflows/test-custom-export.yml
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Test both faction exports
+        run: |
+          python - <<'PY'
+          import io, json, zipfile, pathlib
+          from editor_server import build, named, SLOTS, ROOT
+          import UnityPy
+          original = json.loads(pathlib.Path('data/unity-battles/0003_TextAsset.embedded.json').read_text())[0]
+          for faction in (0,1):
+              original['PlayerConfig']['Parameters']['Faction']=faction
+              original['OpponentConfig']['Parameters']['Faction']=1-faction
+              name, payload=build('Smoke Test',original)
+              assert name=='Smoke Test.zip'
+              with zipfile.ZipFile(io.BytesIO(payload)) as z:
+                  assert set(z.namelist())=={'plant_1','data_assets_39'}
+                  assert z.testzip() is None
+                  progress=UnityPy.load(z.read('plant_1'))
+                  other=SLOTS[1-faction][0]
+                  _, before=named(UnityPy.load(str(ROOT/'plant_1')),'MonoBehaviour',other)
+                  _, after=named(progress,'MonoBehaviour',other)
+                  assert before==after
+              print('Verified faction',faction)
+          PY
