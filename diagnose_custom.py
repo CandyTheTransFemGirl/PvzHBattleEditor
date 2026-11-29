@@ -3,14 +3,19 @@ from editor_server import named,SLOTS,ROOT
 # Use the exact append/register implementation, without executing the browser template builder.
 source=(ROOT/"prepare_browser_export.py").read_text()
 exec(source[:source.index("for faction,(progression,old_slot) in SLOTS.items():")])
-out=ROOT/"diagnostics"
-out.mkdir(exist_ok=True)
+out=ROOT/"diagnostics"/"retest-v2"
+out.mkdir(parents=True,exist_ok=True)
 def pack(env): return next(iter(env.files.values())).save(packer="original")
 def write(name,files):
+    # Include pristine copies of any unmodified bundles to prevent carryover between tests.
+    complete={k:files.get(k,(ROOT/k).read_bytes()) for k in ("plant_1","data_assets_39","en_14")}
     with zipfile.ZipFile(out/(name+".zip"),"w",zipfile.ZIP_DEFLATED) as z:
-        for k,v in files.items(): z.writestr(k,v)
+        for k,v in complete.items(): z.writestr(k,v)
+    with zipfile.ZipFile(out/(name+".zip")) as z:
+        assert z.testzip() is None
+        assert set(z.namelist())==set(complete)
 for f,(progression,old) in SLOTS.items():
-    side="plant" if f==0 else "zombie"
+    side="PLAY-AS-PLANTS" if f==0 else "PLAY-AS-ZOMBIES"
     # First: change only the progression, using a known vanilla node.
     def redirect(target):
         env=UnityPy.load(str(ROOT/"plant_1"))
@@ -28,9 +33,11 @@ for f,(progression,old) in SLOTS.items():
     slot="Patrol_Node_Custom_01"
     obj,t=duplicate_asset(env,old,slot,regs)
     b=json.loads(t["m_Script"])
+    assert b["PlayerConfig"]["Parameters"]["Faction"]==f
+    assert b["OpponentConfig"]["Parameters"]["Faction"]==1-f
     b["Id"]=slot
     for role in ("PlayerConfig","OpponentConfig"):
-        b[role]["Parameters"]["InitialHealth"]+=1
+        b[role]["Parameters"]["InitialHealth"]=21
     t["m_Script"]=json.dumps(b,separators=(",",":"))
     obj.save_typetree(t)
     for o in env.objects:
@@ -53,13 +60,13 @@ for f,(progression,old) in SLOTS.items():
     obj,t=named(env,"TextAsset",old)
     b=json.loads(t["m_Script"])
     for role in ("PlayerConfig","OpponentConfig"):
-        b[role]["Parameters"]["InitialHealth"]=21
+        b[role]["Parameters"]["InitialHealth"]=25
     t["m_Script"]=json.dumps(b,separators=(",",":"))
     obj.save_typetree(t)
     result=pack(env)
     _,t=named(UnityPy.load(result),"TextAsset",old)
     assert json.loads(t["m_Script"])==b
-    write(side+"-05-existing-node-21hp",{"plant_1":redirect(old),"data_assets_39":result})
+    write(side+"-05-existing-node-25hp",{"plant_1":redirect(old),"data_assets_39":result})
     print("Verified",side)
 
     # Isolate internal ID lookup from Unity asset filename lookup.
