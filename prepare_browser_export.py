@@ -6,44 +6,57 @@ SIZE=1048576
 MARKER=b"PVZH_BROWSER_BATTLE_SLOT_V1:"
 def save(env):
     return next(iter(env.files.values())).save(packer="none")
-def rename_container(env,old_slot,slot):
-    # Rename the corresponding AssetBundle container key, retaining its original PPtr.
-    renamed=0
+def duplicate_asset(env,old_slot,slot):
+    import copy,re
+    old,tree=named(env,"TextAsset",old_slot)
+    sf=old.assets_file
+    new_id=max([0,*sf.objects.keys()])+1
+    new=copy.copy(old)
+    new.path_id=new_id
+    sf.objects[new_id]=new
+    tree["m_Name"]=slot
+    new.save_typetree(tree)
+    added=0
     for bundle in env.objects:
         if bundle.type.name!="AssetBundle": continue
         bt=bundle.read_typetree()
-        for entry in bt["m_Container"]:
+        for entry in list(bt["m_Container"]):
             key=entry[0] if isinstance(entry,(list,tuple)) else entry["first"]
-            if old_slot.lower() in key.lower():
-                import re
-                newkey=re.sub(re.escape(old_slot),slot.lower() if key==key.lower() else slot,key,flags=re.I)
-                if isinstance(entry,(list,tuple)):
-                    idx=bt["m_Container"].index(entry)
-                    bt["m_Container"][idx]=(newkey,entry[1])
-                else: entry["first"]=newkey
-                renamed+=1
+            info=entry[1] if isinstance(entry,(list,tuple)) else entry["second"]
+            if info["asset"]["m_PathID"]!=old.path_id or info["asset"]["m_FileID"]!=0: continue
+            assert old_slot.lower() in key.lower()
+            newkey=re.sub(re.escape(old_slot),slot.lower() if key==key.lower() else slot,key,flags=re.I)
+            ni=copy.deepcopy(info)
+            ni["asset"]["m_PathID"]=new_id
+            start=info["preloadIndex"]
+            refs=copy.deepcopy(bt["m_PreloadTable"][start:start+info["preloadSize"]])
+            for ref in refs:
+                if ref["m_FileID"]==0 and ref["m_PathID"]==old.path_id: ref["m_PathID"]=new_id
+            ni["preloadIndex"]=len(bt["m_PreloadTable"])
+            bt["m_PreloadTable"].extend(refs)
+            bt["m_Container"].append((newkey,ni) if isinstance(entry,(list,tuple)) else {"first":newkey,"second":ni})
+            added+=1
         bundle.save_typetree(bt)
-    assert renamed>0, "No original container key found"
+    assert added>0,"No asset registration copied"
+    return new,tree
 
 for faction,(progression,old_slot) in SLOTS.items():
     slot="CUSTOM_BATTLE_001"
     env=UnityPy.load(str(ROOT/"data_assets_39"))
-    obj,tree=named(env,"TextAsset",old_slot)
+    obj,tree=duplicate_asset(env,old_slot,slot)
     original=json.loads(tree["m_Script"])
     original["Id"]=slot
     tree["m_Name"]=slot
-    rename_container(env,old_slot,slot)
     placeholder=MARKER+b" "*(SIZE-len(MARKER))
     tree["m_Script"]=placeholder.decode("ascii")
     obj.save_typetree(tree)
     deck_slots=[]
     for role,old_deck in (("PLAYER","Deck_NightCap_R2"),("OPPONENT","Deck_Brainfreeze_R2")):
         deck_id=f"CUSTOM_DECK_{role}"
-        dobj,dtree=named(env,"TextAsset",old_deck)
+        dobj,dtree=duplicate_asset(env,old_deck,deck_id)
         deck_original=json.loads(dtree["m_Script"])
         assert "MainDeckCardIds" in deck_original
         dtree["m_Name"]=deck_id
-        rename_container(env,old_deck,deck_id)
         marker=("PVZH_CUSTOM_DECK_"+role+":").encode()
         pad=marker+b" "*(SIZE-len(marker))
         dtree["m_Script"]=pad.decode()
@@ -83,4 +96,13 @@ for faction,(progression,old_slot) in SLOTS.items():
         assert json.loads(dcheck["m_Script"])["MainDeckCardIds"]==[1,2,3]
     _,check=named(UnityPy.load(patched),"TextAsset",slot)
     assert json.loads(check["m_Script"])==original
-    print("Verified browser template",faction,len(template),offset)
+    original_env=UnityPy.load(str(ROOT/"data_assets_39"))
+    exported_env=UnityPy.load(patched)
+    original_objects={o.path_id:o for o in original_env.objects}
+    exported_objects={o.path_id:o for o in exported_env.objects}
+    assert set(original_objects)<=set(exported_objects)
+    assert len(exported_objects)==len(original_objects)+3
+    for pid,o in original_objects.items():
+        if o.type.name!="AssetBundle":
+            assert o.get_raw_data()==exported_objects[pid].get_raw_data(),f"Original object changed: {pid}"
+    print("Verified all original objects preserved; added three assets",faction,len(template),offset)
