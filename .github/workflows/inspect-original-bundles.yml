@@ -1,0 +1,68 @@
+name: Inspect original UnityFS and browser export
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/inspect-original-bundles.yml
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - run: node test-browser-compression.cjs
+        continue-on-error: true
+      - name: Inspect actual binary files
+        run: |
+          python - <<'PY'
+          import pathlib, struct, json, UnityPy, collections, lz4.block
+          report={}
+          for path in ['data_assets_39','plant_1','zombie_config_progression_1','/tmp/browser-export-0','/tmp/browser-export-1','data/browser-export/v4-0-progression.bin','data/browser-export/v4-1-progression.bin']:
+              try:
+                  data=pathlib.Path(path).read_bytes()
+                  pos=0
+                  def string():
+                      global pos
+                      end=data.index(0,pos)
+                      s=data[pos:end].decode()
+                      pos=end+1
+                      return s
+                  sig=string()
+                  version=struct.unpack_from('>I',data,pos)[0];pos+=4
+                  player=string();engine=string()
+                  size,cs,us,flags=struct.unpack_from('>QIII',data,pos);pos+=20
+                  if version>=7:pos=(pos+15)&~15
+                  meta=data[-cs:] if flags&128 else data[pos:pos+cs]
+                  raw=lz4.block.decompress(meta,uncompressed_size=us) if flags&63 in (2,3) else meta
+                  count=struct.unpack_from('>I',raw,16)[0]
+                  blocks=[struct.unpack_from('>IIH',raw,20+10*i) for i in range(count)]
+                  e=UnityPy.load(data)
+                  row={'signature':sig,'version':version,'player':player,'engine':engine,'size':len(data),'declared_size':size,'flags':flags,'metadata_codec':flags&63,'metadata_hash':raw[:16].hex(),'block_count':count,'block_sizes':dict(collections.Counter(x[0] for x in blocks)),'block_flags':dict(collections.Counter(x[2] for x in blocks)),'object_count':len(e.objects)}
+                  for obj in e.objects:
+                      if obj.type.name=='AssetBundle':
+                          t=obj.read_typetree()
+                          row['container_count']=len(t['m_Container'])
+                          row['container_ordered']=all(a[0]<=b[0] for a,b in zip(t['m_Container'],t['m_Container'][1:]))
+                          row['custom_entries']=[x for x in t['m_Container'] if 'custom_' in x[0].lower()]
+                      if obj.type.name=='MonoBehaviour':
+                          t=obj.read_typetree()
+                          if 'RandomBattles' in t.get('m_Name',''):
+                              row.setdefault('random_lists',{})[t['m_Name']]={'count':len(t['Nodes']),'first':t['Nodes'][:3]}
+                  report[path]=row
+              except Exception as e:
+                  report[path]={'error':repr(e)}
+          pathlib.Path('data/original-bundle-inspection.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps(report,indent=2))
+          PY
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/original-bundle-inspection.json
+          git commit -m "Publish original and exported binary inspection" || exit 0
+          git pull --rebase
+          git push
