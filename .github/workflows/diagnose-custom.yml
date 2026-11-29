@@ -1,0 +1,27 @@
+name: Isolate custom battle crash
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - diagnose_custom.py
+      - .github/workflows/diagnose-custom.yml
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - run: python diagnose_custom.py
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add diagnostics
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish isolated custom battle diagnostics"
+          git pull --rebase
+          git push
