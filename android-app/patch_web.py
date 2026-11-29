@@ -2,7 +2,13 @@ from pathlib import Path
 p=Path("android-app/app/src/main/assets/index.html")
 s=p.read_text()
 # Native bridge is only injected into the bundled copy, not the website.
-bridge="""<script>
+bridge="""<style>
+body { padding-bottom: 20px !important; }
+button { min-height: 48px; }
+#inzanity-panel label:has(input[type=checkbox]) { display:flex; align-items:center; gap:12px; margin:12px 0; min-height:48px; }
+#inzanity-panel input[type=checkbox] { flex:0 0 24px; width:24px; height:24px; margin:0; }
+#android-status { overflow-wrap:anywhere; }
+</style><script>
 window.androidInstallResult=message=>{const e=document.getElementById('android-status');if(e)e.textContent=message;};
 let lastNativeZip=null;
 async function nativeZip(blob,name){
@@ -22,6 +28,6 @@ assert '</script>' in s, 'Editor script missing'
 if '</body>' in s:
     s=s.replace('</body>',bridge+'</body>',1)
 else:
-    s=s.rstrip()+'\n'+bridge+'\n'
+    s=s.replace('</html>',bridge+'</html>',1) if '</html>' in s else s.rstrip()+'\n'+bridge+'\n'
 p.write_text(s)
 print('Native bridge injected successfully')
