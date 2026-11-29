@@ -52,11 +52,12 @@ for f,(progression,old) in SLOTS.items():
     env=UnityPy.load(str(ROOT/"data_assets_39"))
     obj,t=named(env,"TextAsset",old)
     b=json.loads(t["m_Script"])
-    b["PlayerConfig"]["Parameters"]["InitialHealth"]=21
+    for role in ("PlayerConfig","OpponentConfig"):
+        b[role]["Parameters"]["InitialHealth"]=21
     t["m_Script"]=json.dumps(b,separators=(",",":"))
     obj.save_typetree(t)
     result=pack(env)
     _,t=named(UnityPy.load(result),"TextAsset",old)
     assert json.loads(t["m_Script"])==b
-    write(side+"-03-existing-node-edit",{"plant_1":redirect(old),"data_assets_39":result})
+    write(side+"-05-existing-node-21hp",{"plant_1":redirect(old),"data_assets_39":result})
     print("Verified",side)
