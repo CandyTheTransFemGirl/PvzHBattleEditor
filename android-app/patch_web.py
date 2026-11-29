@@ -1,0 +1,21 @@
+from pathlib import Path
+p=Path("android-app/app/src/main/assets/index.html")
+s=p.read_text()
+# Native bridge is only injected into the bundled copy, not the website.
+bridge="""<script>
+window.androidInstallResult=message=>{const e=document.getElementById('android-status');if(e)e.textContent=message;};
+let lastNativeZip=null;
+async function nativeZip(blob,name){
+ const reader=new FileReader();reader.onload=()=>{lastNativeZip=reader.result.split(',')[1];AndroidEditor.saveZip(name,lastNativeZip);};reader.readAsDataURL(blob);
+}
+document.addEventListener('DOMContentLoaded',()=>{
+ const panel=document.createElement('section');panel.innerHTML='<h3>Android installation</h3><button id="pick-folder">Select game folder</button> <button id="install-last">Install last generated ZIP</button><p id="android-status">Generate a ZIP first. Select a folder containing both original bundles.</p>';
+ document.body.prepend(panel);
+ document.getElementById('pick-folder').onclick=()=>AndroidEditor.chooseFolder();
+ document.getElementById('install-last').onclick=()=>lastNativeZip?AndroidEditor.installZip(lastNativeZip):window.androidInstallResult('Generate a ZIP first.');
+ const click=HTMLAnchorElement.prototype.click;
+ HTMLAnchorElement.prototype.click=function(){if(this.download&&this.download.endsWith('.zip')&&this.href.startsWith('blob:')){fetch(this.href).then(r=>r.blob()).then(b=>nativeZip(b,this.download)).catch(e=>window.androidInstallResult(String(e)));return;}return click.call(this);};
+});
+</script>"""
+assert '</body>' in s
+p.write_text(s.replace('</body>',bridge+'</body>'))
