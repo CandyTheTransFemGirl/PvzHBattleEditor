@@ -1,0 +1,1 @@
+{"offset": 76711, "capacity": 1048576, "slot": "CUSTOM_BATTLE_001", "marker": "PVZH_BROWSER_BATTLE_SLOT_V1:", "decks": {"player": {"offset": 3555663, "capacity": 1048576, "slot": "CUSTOM_DECK_PLAYER", "marker": "PVZH_CUSTOM_DECK_PLAYER:"}, "opponent": {"offset": 2154991, "capacity": 1048576, "slot": "CUSTOM_DECK_OPPONENT", "marker": "PVZH_CUSTOM_DECK_OPPONENT:"}}}
