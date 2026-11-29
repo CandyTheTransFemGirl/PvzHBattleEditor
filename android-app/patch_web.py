@@ -18,5 +18,10 @@ document.addEventListener('DOMContentLoaded',()=>{
  HTMLAnchorElement.prototype.click=function(){if(this.download&&this.download.endsWith('.zip')&&this.href.startsWith('blob:')){fetch(this.href).then(r=>r.blob()).then(b=>nativeZip(b,this.download)).catch(e=>window.androidInstallResult(String(e)));return;}return click.call(this);};
 });
 </script>"""
-assert '</body>' in s
-p.write_text(s.replace('</body>',bridge+'</body>'))
+assert '</script>' in s, 'Editor script missing'
+if '</body>' in s:
+    s=s.replace('</body>',bridge+'</body>',1)
+else:
+    s=s.rstrip()+'\n'+bridge+'\n'
+p.write_text(s)
+print('Native bridge injected successfully')
