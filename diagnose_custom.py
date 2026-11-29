@@ -113,3 +113,23 @@ for f,(progression,old) in SLOTS.items():
     assert lc["m_Script"]==lt["m_Script"]
     assert lc["m_Script"].startswith(original_script)
     write(side+"-07-localized-custom-23hp",{"plant_1":redirect(slot),"data_assets_39":result,"en_14":localized})
+
+    # Existing developer-test ID: verify it is absent from all supplied progression lists.
+    target="Plant Environment Test Node" if f==0 else "Zombie Environment Test Node"
+    for filename in ("plant_1","zombie_config_progression_1"):
+        for o in UnityPy.load(str(ROOT/filename)).objects:
+            if o.type.name=="MonoBehaviour":
+                assert target not in json.dumps(o.read_typetree()),target
+    env=UnityPy.load(str(ROOT/"data_assets_39"))
+    _,vanilla=named(env,"TextAsset",old)
+    obj,t=named(env,"TextAsset",target)
+    b=json.loads(vanilla["m_Script"])
+    b["Id"]=target
+    for role in ("PlayerConfig","OpponentConfig"):
+        b[role]["Parameters"]["InitialHealth"]=24
+    t["m_Script"]=json.dumps(b,separators=(",",":"))
+    obj.save_typetree(t)
+    result=pack(env)
+    _,check=named(UnityPy.load(result),"TextAsset",target)
+    assert json.loads(check["m_Script"])==b
+    write(side+"-08-unused-test-id-24hp",{"plant_1":redirect(target),"data_assets_39":result})
