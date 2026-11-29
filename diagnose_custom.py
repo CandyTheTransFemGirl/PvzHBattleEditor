@@ -29,6 +29,8 @@ for f,(progression,old) in SLOTS.items():
     obj,t=duplicate_asset(env,old,slot,regs)
     b=json.loads(t["m_Script"])
     b["Id"]=slot
+    for role in ("PlayerConfig","OpponentConfig"):
+        b[role]["Parameters"]["InitialHealth"]+=1
     t["m_Script"]=json.dumps(b,separators=(",",":"))
     obj.save_typetree(t)
     for o in env.objects:
@@ -45,7 +47,7 @@ for f,(progression,old) in SLOTS.items():
             entries=o.read_typetree()["m_Container"]
             assert len(entries)==2404
             assert any(slot.lower() in x[0] for x in entries)
-    write(side+"-02-new-vanilla-clone",{"plant_1":redirect(slot),"data_assets_39":result})
+    write(side+"-04-new-clone-21hp",{"plant_1":redirect(slot),"data_assets_39":result})
     # Third: keep a known ID and change only a tiny numeric value, no registration changes.
     env=UnityPy.load(str(ROOT/"data_assets_39"))
     obj,t=named(env,"TextAsset",old)
