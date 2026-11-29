@@ -1,0 +1,226 @@
+{
+  "name": "What the fuck is happening",
+  "battle": {
+    "Id": "CUSTOM_BATTLE_001",
+    "Name": null,
+    "Status": 0,
+    "MustPlayAllPlayableCards": false,
+    "DisableSurprisePhase": false,
+    "DelayHeroIntros": false,
+    "HideSurpriseVisual": false,
+    "DisableDynamicDifficulty": true,
+    "EloGainMultiplier": 1,
+    "OpponentElo": 2763,
+    "EnableReadySetPlant": false,
+    "SkipHeroSelect": true,
+    "OpponentConfig": {
+      "Parameters": {
+        "Faction": 1,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 4,
+        "InitialCardsToDrawFromSuperpowerPool": 2,
+        "NumCardsToDrawPerTurn": 4,
+        "InitialSunCount": 1300,
+        "ShuffleDeckAtStartOfGame": true,
+        "ShuffleSuperpowerPoolAtStartOfGame": true,
+        "MulliganAtStartOfGame": true,
+        "MaxHandSize": 50,
+        "InitialHealth": 2763,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "HasTimedTurns": false,
+        "CreateAllCardsInDeck": false,
+        "SuperBlockTable": {
+          "TableEntries": [
+            {
+              "RngWeight": 33,
+              "ChargeAmount": 10
+            },
+            {
+              "RngWeight": 34,
+              "ChargeAmount": 20
+            },
+            {
+              "RngWeight": 33,
+              "ChargeAmount": 30
+            }
+          ]
+        },
+        "BlockMeterMax": 80,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "HugeGigantacus",
+      "DeckId": "CUSTOM_DECK_OPPONENT",
+      "SuperblockMultiplier": 0
+    },
+    "PlayerConfig": {
+      "Parameters": {
+        "Faction": 0,
+        "MinimumDeckSize": 0,
+        "InitialCardsToDrawFromDeck": 4,
+        "InitialCardsToDrawFromSuperpowerPool": 2,
+        "NumCardsToDrawPerTurn": 4,
+        "InitialSunCount": 1300,
+        "ShuffleDeckAtStartOfGame": true,
+        "ShuffleSuperpowerPoolAtStartOfGame": true,
+        "MulliganAtStartOfGame": true,
+        "MaxHandSize": 50,
+        "InitialHealth": 2763,
+        "SuperBlockChance": 15,
+        "DiesWhenDrawingOnEmpty": true,
+        "HasTimedTurns": false,
+        "CreateAllCardsInDeck": false,
+        "SuperBlockTable": {
+          "TableEntries": [
+            {
+              "RngWeight": 33,
+              "ChargeAmount": 10
+            },
+            {
+              "RngWeight": 34,
+              "ChargeAmount": 20
+            },
+            {
+              "RngWeight": 33,
+              "ChargeAmount": 30
+            }
+          ]
+        },
+        "BlockMeterMax": 80,
+        "SuperBlockHealthThreshold": 2147483647
+      },
+      "HeroSelection": 0,
+      "HeroId": "BetaCarrotina",
+      "DeckId": "CUSTOM_DECK_PLAYER",
+      "SuperblockMultiplier": 0
+    },
+    "BoardConfig": {
+      "LaneEntries": [
+        {
+          "LaneType": 0,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 1,
+          "Cards": []
+        },
+        {
+          "LaneType": 2,
+          "Cards": []
+        }
+      ],
+      "BoardAbilities": [],
+      "PlantsBoardName": "NightCap",
+      "ZombiesBoardName": "NightCap"
+    },
+    "PreGameConfig": {
+      "Name": "",
+      "Description": "",
+      "Narrative": ""
+    },
+    "PostGameConfig": {
+      "RewardPackId": "",
+      "Narrative": "",
+      "RewardPackIds": []
+    },
+    "RepresentationConfig": {
+      "Type": 3,
+      "Id": "",
+      "Guid": 28
+    },
+    "GameEvents": []
+  },
+  "decks": {
+    "player": {
+      "DeckName": "",
+      "MainDeckCardIds": [
+        82,
+        94,
+        95,
+        110,
+        111,
+        125,
+        126,
+        142,
+        143,
+        156,
+        163,
+        164,
+        165,
+        294,
+        314,
+        421,
+        422,
+        436,
+        440,
+        448,
+        449,
+        463,
+        464,
+        474,
+        477,
+        598,
+        600,
+        605,
+        608,
+        636,
+        648,
+        651,
+        657,
+        662,
+        665
+      ],
+      "SuperpowerOverrideCardIds": []
+    },
+    "opponent": {
+      "DeckName": "",
+      "MainDeckCardIds": [
+        66,
+        181,
+        182,
+        199,
+        201,
+        202,
+        216,
+        218,
+        231,
+        235,
+        252,
+        256,
+        257,
+        327,
+        334,
+        490,
+        491,
+        504,
+        505,
+        515,
+        518,
+        532,
+        533,
+        544,
+        545,
+        617,
+        620,
+        627,
+        631,
+        635,
+        669,
+        674,
+        678,
+        682,
+        687
+      ],
+      "SuperpowerOverrideCardIds": []
+    }
+  }
+}
