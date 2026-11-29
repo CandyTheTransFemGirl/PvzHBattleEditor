@@ -6,7 +6,7 @@ SIZE=1048576
 MARKER=b"PVZH_BROWSER_BATTLE_SLOT_V1:"
 def save(env):
     return next(iter(env.files.values())).save(packer="none")
-def duplicate_asset(env,old_slot,slot):
+def duplicate_asset(env,old_slot,slot,registrations):
     import copy,re
     old,tree=named(env,"TextAsset",old_slot)
     sf=old.assets_file
@@ -19,7 +19,7 @@ def duplicate_asset(env,old_slot,slot):
     added=0
     for bundle in env.objects:
         if bundle.type.name!="AssetBundle": continue
-        bt=bundle.read_typetree()
+        bt=registrations.setdefault(bundle.path_id,bundle.read_typetree())
         for entry in list(bt["m_Container"]):
             key=entry[0] if isinstance(entry,(list,tuple)) else entry["first"]
             info=entry[1] if isinstance(entry,(list,tuple)) else entry["second"]
@@ -36,14 +36,14 @@ def duplicate_asset(env,old_slot,slot):
             bt["m_PreloadTable"].extend(refs)
             bt["m_Container"].append((newkey,ni) if isinstance(entry,(list,tuple)) else {"first":newkey,"second":ni})
             added+=1
-        bundle.save_typetree(bt)
     assert added>0,"No asset registration copied"
     return new,tree
 
 for faction,(progression,old_slot) in SLOTS.items():
     slot="CUSTOM_BATTLE_001"
     env=UnityPy.load(str(ROOT/"data_assets_39"))
-    obj,tree=duplicate_asset(env,old_slot,slot)
+    registrations={}
+    obj,tree=duplicate_asset(env,old_slot,slot,registrations)
     original=json.loads(tree["m_Script"])
     original["Id"]=slot
     tree["m_Name"]=slot
@@ -53,7 +53,7 @@ for faction,(progression,old_slot) in SLOTS.items():
     deck_slots=[]
     for role,old_deck in (("PLAYER","Deck_NightCap_R2"),("OPPONENT","Deck_Brainfreeze_R2")):
         deck_id=f"CUSTOM_DECK_{role}"
-        dobj,dtree=duplicate_asset(env,old_deck,deck_id)
+        dobj,dtree=duplicate_asset(env,old_deck,deck_id,registrations)
         deck_original=json.loads(dtree["m_Script"])
         assert "MainDeckCardIds" in deck_original
         dtree["m_Name"]=deck_id
@@ -62,6 +62,11 @@ for faction,(progression,old_slot) in SLOTS.items():
         dtree["m_Script"]=pad.decode()
         dobj.save_typetree(dtree)
         deck_slots.append((role,deck_id,marker,pad))
+    for bundle in env.objects:
+        if bundle.path_id in registrations:
+            bt=registrations[bundle.path_id]
+            bt["m_Container"].sort(key=lambda x:x[0])
+            bundle.save_typetree(bt)
     template=save(env)
     decks={}
     for role,deck_id,marker,pad in deck_slots:
@@ -71,11 +76,11 @@ for faction,(progression,old_slot) in SLOTS.items():
     offset=template.index(placeholder)
     prog=UnityPy.load(str(ROOT/"plant_1"))
     obj,tree=named(prog,"MonoBehaviour",progression)
-    tree["Nodes"]=[{"NodeId":slot}]
+    tree["Nodes"]=[{"NodeId":slot} for _ in tree["Nodes"]]
     obj.save_typetree(tree)
     p=next(iter(prog.files.values())).save(packer="original")
     _,check=named(UnityPy.load(p),"MonoBehaviour",progression)
-    assert check["Nodes"]==[{"NodeId":slot}]
+    assert len(check["Nodes"])==131 and all(n["NodeId"]==slot for n in check["Nodes"])
     other=SLOTS[1-faction][0]
     _,before=named(UnityPy.load(str(ROOT/"plant_1")),"MonoBehaviour",other)
     _,after=named(UnityPy.load(p),"MonoBehaviour",other)
@@ -118,6 +123,13 @@ for faction,(progression,old_slot) in SLOTS.items():
         assert json.loads(dcheck["m_Script"])["MainDeckCardIds"]==[1,2,3]
     _,check=named(UnityPy.load(patched),"TextAsset",slot)
     assert json.loads(check["m_Script"])==original
+    for obj in UnityPy.load(patched).objects:
+        if obj.type.name=="AssetBundle":
+            entries=obj.read_typetree()["m_Container"]
+            assert len(entries)==2406
+            assert all(a[0]<=b[0] for a,b in zip(entries,entries[1:]))
+            for name in ("custom_battle_001","custom_deck_player","custom_deck_opponent"):
+                assert any(name in e[0].lower() for e in entries),name
     original_env=UnityPy.load(str(ROOT/"data_assets_39"))
     exported_env=UnityPy.load(patched)
     original_objects={o.path_id:o for o in original_env.objects}
