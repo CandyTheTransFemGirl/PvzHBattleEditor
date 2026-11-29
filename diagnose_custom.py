@@ -1,0 +1,60 @@
+import copy,json,pathlib,zipfile,UnityPy
+from editor_server import named,SLOTS,ROOT
+# Use the exact append/register implementation, without executing the browser template builder.
+source=(ROOT/"prepare_browser_export.py").read_text()
+exec(source[:source.index("for faction,(progression,old_slot) in SLOTS.items():")])
+out=ROOT/"diagnostics"
+out.mkdir(exist_ok=True)
+def pack(env): return next(iter(env.files.values())).save(packer="original")
+def write(name,files):
+    with zipfile.ZipFile(out/(name+".zip"),"w",zipfile.ZIP_DEFLATED) as z:
+        for k,v in files.items(): z.writestr(k,v)
+for f,(progression,old) in SLOTS.items():
+    side="plant" if f==0 else "zombie"
+    # First: change only the progression, using a known vanilla node.
+    def redirect(target):
+        env=UnityPy.load(str(ROOT/"plant_1"))
+        obj,t=named(env,"MonoBehaviour",progression)
+        t["Nodes"]=[{"NodeId":target} for _ in t["Nodes"]]
+        obj.save_typetree(t)
+        result=pack(env)
+        _,check=named(UnityPy.load(result),"MonoBehaviour",progression)
+        assert len(check["Nodes"])==131 and all(n["NodeId"]==target for n in check["Nodes"])
+        return result
+    write(side+"-01-vanilla-redirect",{"plant_1":redirect(old)})
+    # Second: append a clone using a native-style identifier. No custom deck or padding.
+    env=UnityPy.load(str(ROOT/"data_assets_39"))
+    regs={}
+    slot="Patrol_Node_Custom_01"
+    obj,t=duplicate_asset(env,old,slot,regs)
+    b=json.loads(t["m_Script"])
+    b["Id"]=slot
+    t["m_Script"]=json.dumps(b,separators=(",",":"))
+    obj.save_typetree(t)
+    for o in env.objects:
+        if o.path_id in regs:
+            reg=regs[o.path_id]
+            reg["m_Container"].sort(key=lambda x:x[0])
+            o.save_typetree(reg)
+    result=pack(env)
+    check=UnityPy.load(result)
+    _,t=named(check,"TextAsset",slot)
+    assert json.loads(t["m_Script"])==b
+    for o in check.objects:
+        if o.type.name=="AssetBundle":
+            entries=o.read_typetree()["m_Container"]
+            assert len(entries)==2404
+            assert any(slot.lower() in x[0] for x in entries)
+    write(side+"-02-new-vanilla-clone",{"plant_1":redirect(slot),"data_assets_39":result})
+    # Third: keep a known ID and change only a tiny numeric value, no registration changes.
+    env=UnityPy.load(str(ROOT/"data_assets_39"))
+    obj,t=named(env,"TextAsset",old)
+    b=json.loads(t["m_Script"])
+    b["PlayerConfig"]["Parameters"]["InitialHealth"]=21
+    t["m_Script"]=json.dumps(b,separators=(",",":"))
+    obj.save_typetree(t)
+    result=pack(env)
+    _,t=named(UnityPy.load(result),"TextAsset",old)
+    assert json.loads(t["m_Script"])==b
+    write(side+"-03-existing-node-edit",{"plant_1":redirect(old),"data_assets_39":result})
+    print("Verified",side)
