@@ -64,11 +64,49 @@ jobs:
           (out/'guid-index.json').write_text(json.dumps({'matched':matched,'missing':missing,'unmapped':unmatched,'total':len(records),'lossless_verified':True},indent=2))
           print('Matched:',len(matched),'Missing:',len(missing),'Unmapped:',len(unmatched),'Total:',len(records))
           PY
+      - name: Build battle dropdown catalogue
+        run: |
+          python - <<'PY'
+          import json, pathlib, collections
+          p=pathlib.Path('data/unity-battles')
+          manifest=json.loads((p/'manifest.json').read_text())
+          choices=collections.defaultdict(set)
+          heroes=collections.defaultdict(set)
+          battles=[]
+          decks=[]
+          for a in manifest:
+              if not a.get('embedded_json_count'): continue
+              f=p/(f"{a['index']:04d}_{a['type']}.embedded.json")
+              for o in json.loads(f.read_text()):
+                  if not isinstance(o,dict): continue
+                  if 'PlayerConfig' in o and 'OpponentConfig' in o:
+                      battles.append(a['name'])
+                      for side in ('PlayerConfig','OpponentConfig'):
+                          c=o[side]
+                          if not isinstance(c,dict): continue
+                          faction=c.get('Parameters',{}).get('Faction')
+                          if c.get('HeroId'): heroes[str(faction)].add(c['HeroId'])
+                          for k in ('HeroSelection','DeckId'):
+                              if k in c: choices[k].add(c[k])
+                      b=o.get('BoardConfig') or {}
+                      for k in ('PlantsBoardName','ZombiesBoardName'):
+                          if k in b: choices[k].add(b[k])
+                      for lane in b.get('LaneEntries',[]): choices['LaneType'].add(lane['LaneType'])
+                      post=o.get('PostGameConfig') or {}
+                      if post.get('RewardPackId'): choices['RewardPackId'].add(post['RewardPackId'])
+                      choices['RewardPackId'].update(post.get('RewardPackIds') or [])
+                  if 'MainDeckCardIds' in o: decks.append(a['name'])
+          d=pathlib.Path('data/unity-decks/manifest.json')
+          decks.extend(a['name'] for a in json.loads(d.read_text()) if a['type']=='MonoBehaviour')
+          choices['DeckId'].update(decks)
+          out={'choices':{k:sorted(v,key=str) for k,v in choices.items()},'heroes':{k:sorted(v) for k,v in heroes.items()},'battles':sorted(set(battles)),'decks':sorted(set(decks))}
+          pathlib.Path('data/editor-options.json').write_text(json.dumps(out,indent=2))
+          PY
       - name: Publish inspection
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/card-inspection
+          git add data/card-inspection data/editor-options.json
           git diff --cached --quiet || git commit -m "Publish decoded card schema and samples"
           for attempt in 1 2 3 4 5; do
             git fetch origin "$GITHUB_REF_NAME"
