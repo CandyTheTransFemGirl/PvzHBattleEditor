@@ -1,0 +1,7 @@
+{
+  "path": "[]/335/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]",
+  "record": {
+    "$type": "PvZCards.Engine.Queries.SelfQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "$data": {}
+  }
+}

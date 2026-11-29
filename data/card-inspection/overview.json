@@ -1,0 +1,622 @@
+{
+  "roots": [
+    {
+      "type": "dict",
+      "length": 650,
+      "keys": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "15",
+        "18",
+        "19",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "35"
+      ]
+    }
+  ],
+  "most_common_shapes": [
+    {
+      "path": "[]/65/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]",
+      "count": 46,
+      "fields": {
+        "$type": 46,
+        "$data": 46
+      },
+      "types": {
+        "$type:str": 46,
+        "$data:dict": 46
+      }
+    },
+    {
+      "path": "[]/65/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]/$data",
+      "count": 46,
+      "fields": {
+        "ComponentType": 13,
+        "queries": 8,
+        "Guid": 2,
+        "Query": 4
+      },
+      "types": {
+        "ComponentType:str": 13,
+        "queries:list": 8,
+        "Guid:int": 2,
+        "Query:dict": 4
+      }
+    },
+    {
+      "path": "[]/630/entity/components/[]/$data/entities/[]/components/[]",
+      "count": 38,
+      "fields": {
+        "$type": 38,
+        "$data": 38
+      },
+      "types": {
+        "$type:str": 38,
+        "$data:dict": 38
+      }
+    },
+    {
+      "path": "[]/630/entity/components/[]/$data/entities/[]/components/[]/$data",
+      "count": 38,
+      "fields": {
+        "AbilityGroupId": 6,
+        "Query": 20,
+        "SelectionType": 6,
+        "NumTargets": 6,
+        "TargetScopeType": 6,
+        "TargetScopeSortValue": 6,
+        "TargetScopeSortMethod": 6,
+        "AdditionalTargetType": 6,
+        "AdditionalTargetQuery": 6,
+        "OnlyApplyEffectsOnAdditionalTargets": 6,
+        "Faction": 4,
+        "ChargeAmount": 4
+      },
+      "types": {
+        "AbilityGroupId:int": 6,
+        "Query:dict": 20,
+        "SelectionType:str": 6,
+        "NumTargets:int": 6,
+        "TargetScopeType:str": 6,
+        "TargetScopeSortValue:str": 6,
+        "TargetScopeSortMethod:str": 6,
+        "AdditionalTargetType:str": 6,
+        "AdditionalTargetQuery:NoneType": 6,
+        "OnlyApplyEffectsOnAdditionalTargets:bool": 6,
+        "Faction:str": 4,
+        "ChargeAmount:int": 4
+      }
+    },
+    {
+      "path": "[]/65/entity/components/[]/$data/entities/[]/components/[]",
+      "count": 31,
+      "fields": {
+        "$type": 31,
+        "$data": 31
+      },
+      "types": {
+        "$type:str": 31,
+        "$data:dict": 31
+      }
+    },
+    {
+      "path": "[]/65/entity/components/[]/$data/entities/[]/components/[]/$data",
+      "count": 31,
+      "fields": {
+        "AbilityGroupId": 5,
+        "Query": 16,
+        "SelectionType": 6,
+        "NumTargets": 6,
+        "TargetScopeType": 6,
+        "TargetScopeSortValue": 6,
+        "TargetScopeSortMethod": 6,
+        "AdditionalTargetType": 6,
+        "AdditionalTargetQuery": 6,
+        "OnlyApplyEffectsOnAdditionalTargets": 6,
+        "AttackAmount": 4,
+        "HealthAmount": 4,
+        "BuffDuration": 4
+      },
+      "types": {
+        "AbilityGroupId:int": 5,
+        "Query:dict": 16,
+        "SelectionType:str": 6,
+        "NumTargets:int": 6,
+        "TargetScopeType:str": 6,
+        "TargetScopeSortValue:str": 6,
+        "TargetScopeSortMethod:str": 6,
+        "AdditionalTargetType:str": 6,
+        "AdditionalTargetQuery:NoneType": 6,
+        "OnlyApplyEffectsOnAdditionalTargets:bool": 6,
+        "AttackAmount:int": 4,
+        "HealthAmount:int": 4,
+        "BuffDuration:str": 4
+      }
+    },
+    {
+      "path": "[]/501/entity/components/[]/$data/entities/[]/components/[]",
+      "count": 24,
+      "fields": {
+        "$type": 24,
+        "$data": 24
+      },
+      "types": {
+        "$type:str": 24,
+        "$data:dict": 24
+      }
+    },
+    {
+      "path": "[]/501/entity/components/[]/$data/entities/[]/components/[]/$data",
+      "count": 24,
+      "fields": {
+        "SelectionType": 5,
+        "NumTargets": 5,
+        "TargetScopeType": 5,
+        "TargetScopeSortValue": 5,
+        "TargetScopeSortMethod": 5,
+        "AdditionalTargetType": 5,
+        "AdditionalTargetQuery": 5,
+        "OnlyApplyEffectsOnAdditionalTargets": 5,
+        "Query": 9,
+        "AbilityGroupId": 5,
+        "SunCostAmount": 3,
+        "BuffDuration": 3,
+        "SubsetQuery": 2,
+        "DrawAmount": 2,
+        "ids": 2
+      },
+      "types": {
+        "SelectionType:str": 5,
+        "NumTargets:int": 5,
+        "TargetScopeType:str": 5,
+        "TargetScopeSortValue:str": 5,
+        "TargetScopeSortMethod:str": 5,
+        "AdditionalTargetType:str": 5,
+        "AdditionalTargetQuery:NoneType": 5,
+        "OnlyApplyEffectsOnAdditionalTargets:bool": 5,
+        "Query:dict": 9,
+        "AbilityGroupId:int": 5,
+        "SunCostAmount:int": 3,
+        "BuffDuration:str": 3,
+        "SubsetQuery:dict": 2,
+        "DrawAmount:int": 2,
+        "ids:list": 2
+      }
+    },
+    {
+      "path": "[]/630/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]",
+      "count": 24,
+      "fields": {
+        "$type": 24,
+        "$data": 24
+      },
+      "types": {
+        "$type:str": 24,
+        "$data:dict": 24
+      }
+    },
+    {
+      "path": "[]/630/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]/$data",
+      "count": 24,
+      "fields": {
+        "queries": 6,
+        "Subtype": 1,
+        "ComponentType": 9,
+        "Query": 1
+      },
+      "types": {
+        "queries:list": 6,
+        "Subtype:int": 1,
+        "ComponentType:str": 9,
+        "Query:dict": 1
+      }
+    },
+    {
+      "path": "[]/667/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]",
+      "count": 24,
+      "fields": {
+        "$type": 24,
+        "$data": 24
+      },
+      "types": {
+        "$type:str": 24,
+        "$data:dict": 24
+      }
+    },
+    {
+      "path": "[]/667/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]/$data",
+      "count": 24,
+      "fields": {
+        "ComponentType": 12,
+        "OriginEntityType": 3
+      },
+      "types": {
+        "ComponentType:str": 12,
+        "OriginEntityType:str": 3
+      }
+    },
+    {
+      "path": "[]/670/entity/components/[]/$data/entities/[]/components/[]",
+      "count": 24,
+      "fields": {
+        "$type": 24,
+        "$data": 24
+      },
+      "types": {
+        "$type:str": 24,
+        "$data:dict": 24
+      }
+    },
+    {
+      "path": "[]/670/entity/components/[]/$data/entities/[]/components/[]/$data",
+      "count": 24,
+      "fields": {
+        "AbilityGroupId": 4,
+        "Query": 12,
+        "SelectionType": 4,
+        "NumTargets": 4,
+        "TargetScopeType": 4,
+        "TargetScopeSortValue": 4,
+        "TargetScopeSortMethod": 4,
+        "AdditionalTargetType": 4,
+        "AdditionalTargetQuery": 4,
+        "OnlyApplyEffectsOnAdditionalTargets": 4,
+        "Amount": 2,
+        "Duration": 2,
+        "ActivationTime": 2,
+        "AttackAmount": 2,
+        "HealthAmount": 2,
+        "BuffDuration": 2
+      },
+      "types": {
+        "AbilityGroupId:int": 4,
+        "Query:dict": 12,
+        "SelectionType:str": 4,
+        "NumTargets:int": 4,
+        "TargetScopeType:str": 4,
+        "TargetScopeSortValue:str": 4,
+        "TargetScopeSortMethod:str": 4,
+        "AdditionalTargetType:str": 4,
+        "AdditionalTargetQuery:NoneType": 4,
+        "OnlyApplyEffectsOnAdditionalTargets:bool": 4,
+        "Amount:int": 2,
+        "Duration:str": 2,
+        "ActivationTime:str": 2,
+        "AttackAmount:int": 2,
+        "HealthAmount:int": 2,
+        "BuffDuration:str": 2
+      }
+    },
+    {
+      "path": "[]/670/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]",
+      "count": 24,
+      "fields": {
+        "$type": 24,
+        "$data": 24
+      },
+      "types": {
+        "$type:str": 24,
+        "$data:dict": 24
+      }
+    },
+    {
+      "path": "[]/670/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]/$data",
+      "count": 24,
+      "fields": {
+        "queries": 4,
+        "Subtype": 2,
+        "Query": 4,
+        "ComponentType": 10
+      },
+      "types": {
+        "queries:list": 4,
+        "Subtype:int": 2,
+        "Query:dict": 4,
+        "ComponentType:str": 10
+      }
+    },
+    {
+      "path": "[]/667/entity/components/[]/$data/entities/[]/components/[]",
+      "count": 23,
+      "fields": {
+        "$type": 23,
+        "$data": 23
+      },
+      "types": {
+        "$type:str": 23,
+        "$data:dict": 23
+      }
+    },
+    {
+      "path": "[]/667/entity/components/[]/$data/entities/[]/components/[]/$data",
+      "count": 23,
+      "fields": {
+        "Query": 11,
+        "SelectionType": 4,
+        "NumTargets": 4,
+        "TargetScopeType": 4,
+        "TargetScopeSortValue": 4,
+        "TargetScopeSortMethod": 4,
+        "AdditionalTargetType": 4,
+        "AdditionalTargetQuery": 4,
+        "OnlyApplyEffectsOnAdditionalTargets": 4,
+        "AbilityGuid": 1,
+        "AbilityValueType": 1,
+        "AbilityValueAmount": 1,
+        "AbilityGroupId": 3,
+        "AttackAmount": 3,
+        "HealthAmount": 3,
+        "BuffDuration": 3
+      },
+      "types": {
+        "Query:dict": 11,
+        "SelectionType:str": 4,
+        "NumTargets:int": 4,
+        "TargetScopeType:str": 4,
+        "TargetScopeSortValue:str": 4,
+        "TargetScopeSortMethod:str": 4,
+        "AdditionalTargetType:str": 4,
+        "AdditionalTargetQuery:NoneType": 4,
+        "OnlyApplyEffectsOnAdditionalTargets:bool": 4,
+        "AbilityGuid:int": 1,
+        "AbilityValueType:str": 1,
+        "AbilityValueAmount:int": 1,
+        "AbilityGroupId:int": 3,
+        "AttackAmount:int": 3,
+        "HealthAmount:int": 3,
+        "BuffDuration:str": 3
+      }
+    },
+    {
+      "path": "[]/335/entity/components/[]/$data/entities/[]/components/[]",
+      "count": 21,
+      "fields": {
+        "$type": 21,
+        "$data": 21
+      },
+      "types": {
+        "$type:str": 21,
+        "$data:dict": 21
+      }
+    },
+    {
+      "path": "[]/335/entity/components/[]/$data/entities/[]/components/[]/$data",
+      "count": 21,
+      "fields": {
+        "AbilityGroupId": 4,
+        "Query": 9,
+        "SelectionType": 4,
+        "NumTargets": 4,
+        "TargetScopeType": 4,
+        "TargetScopeSortValue": 4,
+        "TargetScopeSortMethod": 4,
+        "AdditionalTargetType": 4,
+        "AdditionalTargetQuery": 4,
+        "OnlyApplyEffectsOnAdditionalTargets": 4,
+        "Amount": 1,
+        "Duration": 1,
+        "ActivationTime": 1,
+        "DrawAmount": 1,
+        "HealAmount": 1
+      },
+      "types": {
+        "AbilityGroupId:int": 4,
+        "Query:dict": 9,
+        "SelectionType:str": 4,
+        "NumTargets:int": 4,
+        "TargetScopeType:str": 4,
+        "TargetScopeSortValue:str": 4,
+        "TargetScopeSortMethod:str": 4,
+        "AdditionalTargetType:str": 4,
+        "AdditionalTargetQuery:NoneType": 4,
+        "OnlyApplyEffectsOnAdditionalTargets:bool": 4,
+        "Amount:int": 1,
+        "Duration:str": 1,
+        "ActivationTime:str": 1,
+        "DrawAmount:int": 1,
+        "HealAmount:int": 1
+      }
+    },
+    {
+      "path": "[]/576/entity/components/[]/$data/entities/[]/components/[]",
+      "count": 20,
+      "fields": {
+        "$type": 20,
+        "$data": 20
+      },
+      "types": {
+        "$type:str": 20,
+        "$data:dict": 20
+      }
+    },
+    {
+      "path": "[]/576/entity/components/[]/$data/entities/[]/components/[]/$data",
+      "count": 20,
+      "fields": {
+        "AbilityGroupId": 4,
+        "Query": 8,
+        "SelectionType": 4,
+        "NumTargets": 4,
+        "TargetScopeType": 4,
+        "TargetScopeSortValue": 4,
+        "TargetScopeSortMethod": 4,
+        "AdditionalTargetType": 4,
+        "AdditionalTargetQuery": 4,
+        "OnlyApplyEffectsOnAdditionalTargets": 4,
+        "SubsetQuery": 2,
+        "DrawAmount": 2,
+        "SunCostAmount": 2,
+        "BuffDuration": 2
+      },
+      "types": {
+        "AbilityGroupId:int": 4,
+        "Query:dict": 8,
+        "SelectionType:str": 4,
+        "NumTargets:int": 4,
+        "TargetScopeType:str": 4,
+        "TargetScopeSortValue:str": 4,
+        "TargetScopeSortMethod:str": 4,
+        "AdditionalTargetType:str": 4,
+        "AdditionalTargetQuery:NoneType": 4,
+        "OnlyApplyEffectsOnAdditionalTargets:bool": 4,
+        "SubsetQuery:dict": 2,
+        "DrawAmount:int": 2,
+        "SunCostAmount:int": 2,
+        "BuffDuration:str": 2
+      }
+    },
+    {
+      "path": "[]/630/entity/components/[]/$data/entities/[]/components/[]/$data/Query",
+      "count": 20,
+      "fields": {
+        "$type": 20,
+        "$data": 20
+      },
+      "types": {
+        "$type:str": 20,
+        "$data:dict": 20
+      }
+    },
+    {
+      "path": "[]/630/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data",
+      "count": 20,
+      "fields": {
+        "queries": 11,
+        "ComparisonOperator": 4,
+        "BlockMeterValue": 4
+      },
+      "types": {
+        "queries:list": 11,
+        "ComparisonOperator:str": 4,
+        "BlockMeterValue:int": 4
+      }
+    },
+    {
+      "path": "[]/335/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]",
+      "count": 19,
+      "fields": {
+        "$type": 19,
+        "$data": 19
+      },
+      "types": {
+        "$type:str": 19,
+        "$data:dict": 19
+      }
+    },
+    {
+      "path": "[]/335/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]/$data",
+      "count": 19,
+      "fields": {
+        "ComponentType": 7
+      },
+      "types": {
+        "ComponentType:str": 7
+      }
+    },
+    {
+      "path": "[]/426/entity/components/[]/$data/entities/[]/components/[]",
+      "count": 19,
+      "fields": {
+        "$type": 19,
+        "$data": 19
+      },
+      "types": {
+        "$type:str": 19,
+        "$data:dict": 19
+      }
+    },
+    {
+      "path": "[]/426/entity/components/[]/$data/entities/[]/components/[]/$data",
+      "count": 19,
+      "fields": {
+        "AbilityGroupId": 3,
+        "Query": 10,
+        "SelectionType": 4,
+        "NumTargets": 4,
+        "TargetScopeType": 4,
+        "TargetScopeSortValue": 4,
+        "TargetScopeSortMethod": 4,
+        "AdditionalTargetType": 4,
+        "AdditionalTargetQuery": 4,
+        "OnlyApplyEffectsOnAdditionalTargets": 4
+      },
+      "types": {
+        "AbilityGroupId:int": 3,
+        "Query:dict": 10,
+        "SelectionType:str": 4,
+        "NumTargets:int": 4,
+        "TargetScopeType:str": 4,
+        "TargetScopeSortValue:str": 4,
+        "TargetScopeSortMethod:str": 4,
+        "AdditionalTargetType:str": 4,
+        "AdditionalTargetQuery:NoneType": 4,
+        "OnlyApplyEffectsOnAdditionalTargets:bool": 4
+      }
+    },
+    {
+      "path": "[]/495/entity/components/[]/$data/entities/[]/components/[]",
+      "count": 19,
+      "fields": {
+        "$type": 19,
+        "$data": 19
+      },
+      "types": {
+        "$type:str": 19,
+        "$data:dict": 19
+      }
+    },
+    {
+      "path": "[]/495/entity/components/[]/$data/entities/[]/components/[]/$data",
+      "count": 19,
+      "fields": {
+        "AbilityGroupId": 3,
+        "Query": 10,
+        "SelectionType": 4,
+        "NumTargets": 4,
+        "TargetScopeType": 4,
+        "TargetScopeSortValue": 4,
+        "TargetScopeSortMethod": 4,
+        "AdditionalTargetType": 4,
+        "AdditionalTargetQuery": 4,
+        "OnlyApplyEffectsOnAdditionalTargets": 4,
+        "HealAmount": 2
+      },
+      "types": {
+        "AbilityGroupId:int": 3,
+        "Query:dict": 10,
+        "SelectionType:str": 4,
+        "NumTargets:int": 4,
+        "TargetScopeType:str": 4,
+        "TargetScopeSortValue:str": 4,
+        "TargetScopeSortMethod:str": 4,
+        "AdditionalTargetType:str": 4,
+        "AdditionalTargetQuery:NoneType": 4,
+        "OnlyApplyEffectsOnAdditionalTargets:bool": 4,
+        "HealAmount:int": 2
+      }
+    }
+  ]
+}

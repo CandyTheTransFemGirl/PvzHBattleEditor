@@ -1,0 +1,9 @@
+{
+  "path": "[]/667/entity/components/[]/$data/entities/[]/components/[]/$data/Query/$data/queries/[]",
+  "record": {
+    "$type": "PvZCards.Engine.Queries.HasComponentQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "$data": {
+      "ComponentType": "PvZCards.Engine.Components.Environment, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+    }
+  }
+}

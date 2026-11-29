@@ -1,0 +1,17 @@
+{
+  "path": "[]/501/entity/components/[]/$data/entities/[]/components/[]/$data",
+  "record": {
+    "SelectionType": "All",
+    "NumTargets": 0,
+    "TargetScopeType": "All",
+    "TargetScopeSortValue": "None",
+    "TargetScopeSortMethod": "None",
+    "AdditionalTargetType": "None",
+    "AdditionalTargetQuery": null,
+    "OnlyApplyEffectsOnAdditionalTargets": false,
+    "Query": {
+      "$type": "PvZCards.Engine.Queries.AlwaysMatchesQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "$data": {}
+    }
+  }
+}

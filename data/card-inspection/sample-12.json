@@ -1,0 +1,9 @@
+{
+  "path": "[]/670/entity/components/[]/$data/entities/[]/components/[]",
+  "record": {
+    "$type": "PvZCards.Engine.Components.EffectEntityGrouping, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "$data": {
+      "AbilityGroupId": 0
+    }
+  }
+}

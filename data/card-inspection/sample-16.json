@@ -1,0 +1,31 @@
+{
+  "path": "[]/667/entity/components/[]/$data/entities/[]/components/[]",
+  "record": {
+    "$type": "PvZCards.Engine.Components.SelfEntityFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "$data": {
+      "Query": {
+        "$type": "PvZCards.Engine.Queries.CompositeAllQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "queries": [
+            {
+              "$type": "PvZCards.Engine.Queries.HasComponentQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+              "$data": {
+                "ComponentType": "PvZCards.Engine.Components.Environment, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+              }
+            },
+            {
+              "$type": "PvZCards.Engine.Queries.LacksComponentQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+              "$data": {
+                "ComponentType": "PvZCards.Engine.Components.MarkedForDeath, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+              }
+            },
+            {
+              "$type": "PvZCards.Engine.Queries.WillTriggerEffectsQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+              "$data": {}
+            }
+          ]
+        }
+      }
+    }
+  }
+}
