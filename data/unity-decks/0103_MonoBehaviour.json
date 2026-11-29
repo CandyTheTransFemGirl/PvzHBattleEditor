@@ -1,0 +1,111 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_WallKnight_RDinosaur",
+  "Faction": 0,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 594,
+        "Guid": "Primal Potato Mine",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 417,
+        "Guid": "Gravitational Pull",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 588,
+        "Guid": "Forget-Me-Nuts",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 598,
+        "Guid": "Tricarrotops",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 664,
+        "Guid": "Eyespore",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 645,
+        "Guid": "Pumpkin Shell",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 470,
+        "Guid": "Cosmic Flower",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 79,
+        "Guid": "9dd40a2b-0bf0-46a9-86af-ecdbcbd80e0d",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 610,
+        "Guid": "Elderberry",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 595,
+        "Guid": "Master Grave Blaster",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 11,
+        "Guid": "097a247f-676a-41fa-9bd2-1f7fbdd315ba",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 474,
+        "Guid": "Astrocado",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 419,
+        "Guid": "Gravitree",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

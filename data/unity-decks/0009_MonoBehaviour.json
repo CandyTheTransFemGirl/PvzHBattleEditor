@@ -1,0 +1,160 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_Rose_R3",
+  "Faction": 0,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 46,
+        "Guid": "51e8baca-57d5-440b-a5d8-a4f1b20bf1e9",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 477,
+        "Guid": "Astrovera",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 111,
+        "Guid": "3543764d-7f3b-4d90-aefb-1f32f22fd477",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 457,
+        "Guid": "Cosmic Bean",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 464,
+        "Guid": "Deep Space Dragonfruit",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 159,
+        "Guid": "5af23a1d-74ab-4d72-881c-3f4dddc403a3",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 410,
+        "Guid": "Mayflower",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 465,
+        "Guid": "Melonpult",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 661,
+        "Guid": "Shrinking Ultraviolet",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 124,
+        "Guid": "61bddb85-301a-4841-bf11-458f6f0d5212",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 148,
+        "Guid": "dd680222-dee2-40d9-949f-bbe0c8782de1",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 476,
+        "Guid": "Zen Garden",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 466,
+        "Guid": "Spyris",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 11,
+        "Guid": "097a247f-676a-41fa-9bd2-1f7fbdd315ba",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 478,
+        "Guid": "Tactical Cuke",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 314,
+        "Guid": "fbe3242b-d21b-4f57-b8cc-7e8bc462fc03",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 480,
+        "Guid": "Toadstool",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 300,
+        "Guid": "db04b985-de6c-49cd-842d-0fadf7f3a07b",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 346,
+        "Guid": "e515e49a-69b0-48de-9e6c-d975b274d2dd",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 468,
+        "Guid": "Wing Nut",
+        "NumCopies": 4,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

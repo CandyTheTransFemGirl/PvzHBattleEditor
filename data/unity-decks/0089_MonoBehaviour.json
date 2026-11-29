@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Test_Against_Recipe_Deck",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": []
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_Rustbolt_RDinosaur",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 334,
+        "Guid": "Teleport",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 508,
+        "Guid": "Leprechaun Imp",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 168,
+        "Guid": "2046244f-4138-4f18-99b4-b53d55795579",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 506,
+        "Guid": "Zombology Teacher",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 406,
+        "Guid": "Healthy Treat",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 486,
+        "Guid": "Zombuff",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 189,
+        "Guid": "c4e36e6b-abef-496b-9eb7-cdbc3fead0ba",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 496,
+        "Guid": "CryoBrain",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 51,
+        "Guid": "e6683b72-15af-4e30-8003-394e8c35e32f",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 53,
+        "Guid": "3f1c789c-9e33-4f6a-bc30-104acc53d837",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 530,
+        "Guid": "Going Viral",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 677,
+        "Guid": "Hand of Devastation",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 507,
+        "Guid": "Brain in a Jar",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 627,
+        "Guid": "Stegosaurus Rider",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 181,
+        "Guid": "5aad6be7-3a48-4c49-b82b-2b244bb0128a",
+        "NumCopies": 4,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

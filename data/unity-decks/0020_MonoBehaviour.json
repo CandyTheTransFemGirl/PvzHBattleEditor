@@ -1,0 +1,118 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_Citron_R1",
+  "Faction": 0,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 421,
+        "Guid": "Body Gourd",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 462,
+        "Guid": "Bouncy Toy",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 142,
+        "Guid": "c1fa45e8-0d29-4f3a-9e6d-be40e1e82443",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 282,
+        "Guid": "97c4f341-d028-45ba-97cc-e51fc2db3a4b",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 409,
+        "Guid": "Jolly Holly",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 454,
+        "Guid": "Laser Cattail",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 458,
+        "Guid": "Mars Flytrap",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 410,
+        "Guid": "Mayflower",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 8,
+        "Guid": "353d7ec7-66b8-49b3-abd0-25c990b85948",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 647,
+        "Guid": "Gilly Bean",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 417,
+        "Guid": "Gravitational Pull",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 452,
+        "Guid": "Snake Grass",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 466,
+        "Guid": "Spyris",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 314,
+        "Guid": "fbe3242b-d21b-4f57-b8cc-7e8bc462fc03",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_ElectricBoogaloo_RDinosaur",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 4,
+        "Guid": "6d77251a-5596-4d56-83eb-4e775c0bc56c",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 557,
+        "Guid": "Mystery Egg",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 623,
+        "Guid": "Four-Armed Bandit",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 675,
+        "Guid": "Disco Dance Floor",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 666,
+        "Guid": "Killer Whale",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 676,
+        "Guid": "Zombie's Best Friend",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 515,
+        "Guid": "Space Mentor",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 616,
+        "Guid": "Wilting Away",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 484,
+        "Guid": "Zomboss Lab",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 585,
+        "Guid": "Hover-Goat 3000",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 622,
+        "Guid": "Lizard Zombie",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 635,
+        "Guid": "Ankylosaurus Rider",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 613,
+        "Guid": "1000-Year Cheesemonger",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 66,
+        "Guid": "235d9d98-deb4-4187-b78d-7cd54fd49b17",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

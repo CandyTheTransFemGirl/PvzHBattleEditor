@@ -1,0 +1,104 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_ZMech_G1",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 327,
+        "Guid": "Barrel_of_Deadbeards",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 12,
+        "Guid": "025093e5-62a5-4085-a854-569fab0e4839",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 526,
+        "Guid": "Cone Zone",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 230,
+        "Guid": "37e7c15b-f476-4167-8dba-38acb11e8f82",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 521,
+        "Guid": "Gargantuar Throwing Imp",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 536,
+        "Guid": "Gargologist",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 519,
+        "Guid": "Gas Giant",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 535,
+        "Guid": "Regenerating Zombie",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 556,
+        "Guid": "Hippity Hop Gargantuar",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 221,
+        "Guid": "c9feb4d6-7296-40a8-9304-344410531126",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 515,
+        "Guid": "Space Mentor",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 203,
+        "Guid": "673954f8-7e13-4d1d-aa3a-faf3193cff7d",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

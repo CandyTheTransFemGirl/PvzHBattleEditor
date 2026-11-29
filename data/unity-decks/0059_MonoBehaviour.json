@@ -1,0 +1,125 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_SuperBrainz_R1",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 240,
+        "Guid": "f1e17568-3117-429a-b394-66eca8b80bda",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 2,
+        "Guid": "52827e9d-5e5a-49fa-85f5-07d2dd72ae67",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 550,
+        "Guid": "Fire Rooster",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 401,
+        "Guid": "LaserBaseAlpha",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 508,
+        "Guid": "Leprechaun Imp",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 249,
+        "Guid": "35837e1b-5c9b-4cde-ad59-c0a0a1c077e4",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 177,
+        "Guid": "f407b1b9-69ac-478e-9e53-def5aaf4d5d3",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 250,
+        "Guid": "fa6e4890-36d0-44fa-8b51-6315b2f0a75d",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 252,
+        "Guid": "5c69080b-37fa-4a74-8d5b-584c3a46d1b8",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 248,
+        "Guid": "e8291675-bae3-4c68-a153-b098b8613409",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 321,
+        "Guid": "c0f45f78-f2ca-42ba-9380-41a71a61e518",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 544,
+        "Guid": "Space Cowboy",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 543,
+        "Guid": "Space Pirate",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 247,
+        "Guid": "0dcdd716-1200-4b1c-823b-5e757617620a",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 71,
+        "Guid": "69cd560b-ad31-46b7-98f0-c54ad5a39b98",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

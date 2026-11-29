@@ -1,0 +1,111 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_Neptuna_R2",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 6,
+        "Guid": "13460c21-ad49-4b22-95f5-d1c95086c660",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 186,
+        "Guid": "c5355f21-cee7-4c06-9104-48c50f082e42",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 531,
+        "Guid": "Gravity Well",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 527,
+        "Guid": "Cosmic Sports Star",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 534,
+        "Guid": "Defensive End",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 532,
+        "Guid": "Intergalactic Warlord",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 248,
+        "Guid": "e8291675-bae3-4c68-a153-b098b8613409",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 187,
+        "Guid": "6a10c22c-b7a3-4756-bdfa-b5f608a58c6c",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 200,
+        "Guid": "1ce967f1-eb5b-44e7-9323-c965bf421ff0",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 247,
+        "Guid": "0dcdd716-1200-4b1c-823b-5e757617620a",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 682,
+        "Guid": "Glamorous Gladiator",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 190,
+        "Guid": "48e5e486-e3e9-4d79-8f7d-60f754bd1a29",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 547,
+        "Guid": "Zombie High Diver",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

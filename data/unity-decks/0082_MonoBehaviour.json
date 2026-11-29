@@ -1,0 +1,125 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_WallKnight_R2",
+  "Faction": 0,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 416,
+        "Guid": "Cosmic Nut",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 315,
+        "Guid": "4153a62b-b665-41cc-9173-1df58d5ada8b",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 423,
+        "Guid": "Health Nut",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 80,
+        "Guid": "09f699a1-6cea-439a-bf77-2d428df13fab",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 316,
+        "Guid": "ded7367d-009f-4c3c-aa75-edeaf6e2da99",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 422,
+        "Guid": "Pecanolith",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 417,
+        "Guid": "Gravitational Pull",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 81,
+        "Guid": "fb0b76aa-ee92-4fd8-9847-7475127ea599",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 476,
+        "Guid": "Zen Garden",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 588,
+        "Guid": "Forget-Me-Nuts",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 95,
+        "Guid": "d1f9eaca-3a91-44cf-9cb2-dc2506cbec73",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 646,
+        "Guid": "Primal Wall-Nut",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 468,
+        "Guid": "Wing Nut",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 597,
+        "Guid": "Three-Nut",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 648,
+        "Guid": "King Coconut",
+        "NumCopies": 4,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

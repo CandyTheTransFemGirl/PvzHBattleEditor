@@ -1,0 +1,118 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_ProfBrainstorm_R3",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 327,
+        "Guid": "Barrel_of_Deadbeards",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 285,
+        "Guid": "bf85df83-ad0e-4fbb-9c9f-389363c71ac6",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 12,
+        "Guid": "025093e5-62a5-4085-a854-569fab0e4839",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 496,
+        "Guid": "CryoBrain",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 230,
+        "Guid": "37e7c15b-f476-4167-8dba-38acb11e8f82",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 51,
+        "Guid": "e6683b72-15af-4e30-8003-394e8c35e32f",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 177,
+        "Guid": "f407b1b9-69ac-478e-9e53-def5aaf4d5d3",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 515,
+        "Guid": "Space Mentor",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 171,
+        "Guid": "60c7f3aa-9e56-469d-a1df-924591098273",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 182,
+        "Guid": "6f7bc43a-c755-438d-93e8-40a040b0a3c9",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 334,
+        "Guid": "Teleport",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 504,
+        "Guid": "Teleportation Zombie",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 24,
+        "Guid": "31e2da4d-8773-4896-9870-838dddc08f60",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 181,
+        "Guid": "5aad6be7-3a48-4c49-b82b-2b244bb0128a",
+        "NumCopies": 4,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

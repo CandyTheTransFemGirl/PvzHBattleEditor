@@ -1,0 +1,125 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_Immorticia_R1",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 285,
+        "Guid": "bf85df83-ad0e-4fbb-9c9f-389363c71ac6",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 528,
+        "Guid": "Interplanetary Gardener",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 496,
+        "Guid": "CryoBrain",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 65,
+        "Guid": "993fec89-2d80-47be-a9e4-ac5b8856a0fa",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 490,
+        "Guid": "Galactic Bounty Hunter",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 177,
+        "Guid": "f407b1b9-69ac-478e-9e53-def5aaf4d5d3",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 64,
+        "Guid": "3e290224-8f40-4cd9-8c02-49eb16c574ab",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 216,
+        "Guid": "669a6dbb-4cc2-4211-9829-6f9a73062afc",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 171,
+        "Guid": "60c7f3aa-9e56-469d-a1df-924591098273",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 207,
+        "Guid": "2a6a346b-bb24-4d25-98b2-a242c5ffd1be",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 491,
+        "Guid": "Supernova Gargantaur",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 334,
+        "Guid": "Teleport",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 489,
+        "Guid": "Stinky Mist",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 178,
+        "Guid": "13d7b729-74ad-4606-95de-f8b2e68011f1",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 66,
+        "Guid": "235d9d98-deb4-4187-b78d-7cd54fd49b17",
+        "NumCopies": 2,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

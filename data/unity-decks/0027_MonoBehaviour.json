@@ -1,0 +1,111 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_Rose_R1",
+  "Faction": 0,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 163,
+        "Guid": "028be0b0-bf87-417a-8346-3e5bdcf247f9",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 111,
+        "Guid": "3543764d-7f3b-4d90-aefb-1f32f22fd477",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 470,
+        "Guid": "Cosmic Flower",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 464,
+        "Guid": "Deep Space Dragonfruit",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 410,
+        "Guid": "Mayflower",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 154,
+        "Guid": "4444f545-7ee5-45e3-8e14-4114e108046b",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 124,
+        "Guid": "61bddb85-301a-4841-bf11-458f6f0d5212",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 151,
+        "Guid": "47eb7229-0e75-4f28-b176-e03c63cd617e",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 145,
+        "Guid": "aee670d7-eb0d-4c36-9a36-78ec2e5dc64d",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 476,
+        "Guid": "Zen Garden",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 466,
+        "Guid": "Spyris",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 346,
+        "Guid": "e515e49a-69b0-48de-9e6c-d975b274d2dd",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 157,
+        "Guid": "4b41ff4a-c917-4286-b746-009827183014",
+        "NumCopies": 2,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_TheSmash_R2",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 484,
+        "Guid": "Zomboss Lab",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 186,
+        "Guid": "c5355f21-cee7-4c06-9104-48c50f082e42",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 528,
+        "Guid": "Interplanetary Gardener",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 531,
+        "Guid": "Gravity Well",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 486,
+        "Guid": "Zombuff",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 490,
+        "Guid": "Galactic Bounty Hunter",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 60,
+        "Guid": "4216e32d-6537-4705-ba6a-cfe373a82f01",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 495,
+        "Guid": "Overstuffed Zombie",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 187,
+        "Guid": "6a10c22c-b7a3-4756-bdfa-b5f608a58c6c",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 491,
+        "Guid": "Supernova Gargantaur",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 57,
+        "Guid": "6a0c866a-6d4f-4e3e-a034-473ad1987be7",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 201,
+        "Guid": "f2de08df-a483-4cad-b64c-c6efb337d4ec",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 255,
+        "Guid": "00848e55-e990-459f-8927-beefa06f815e",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 59,
+        "Guid": "db202cfa-68ff-4a36-9c7a-87a6228a5f02",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 197,
+        "Guid": "945925cf-e1af-40c1-b954-b2cc5b81cede",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 533,
+        "Guid": "Zombot Battlecruiser",
+        "NumCopies": 2,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

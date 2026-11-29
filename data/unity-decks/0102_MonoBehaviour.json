@@ -1,0 +1,118 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_Brainfreeze_R3",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 629,
+        "Guid": "Blowgun Imp",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 550,
+        "Guid": "Fire Rooster",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 241,
+        "Guid": "1f60d02d-bd76-4f25-8c54-1d66808bd28a",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 548,
+        "Guid": "Imposter",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 490,
+        "Guid": "Galactic Bounty Hunter",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 60,
+        "Guid": "4216e32d-6537-4705-ba6a-cfe373a82f01",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 306,
+        "Guid": "347af810-3555-4823-a0f4-100fe2a8c6b6",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 252,
+        "Guid": "5c69080b-37fa-4a74-8d5b-584c3a46d1b8",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 64,
+        "Guid": "3e290224-8f40-4cd9-8c02-49eb16c574ab",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 248,
+        "Guid": "e8291675-bae3-4c68-a153-b098b8613409",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 239,
+        "Guid": "d49ce1c8-b66a-400a-84e6-4eb2acc1bd96",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 489,
+        "Guid": "Stinky Mist",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 247,
+        "Guid": "0dcdd716-1200-4b1c-823b-5e757617620a",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 257,
+        "Guid": "ff5915de-9512-442f-98d7-ee6e90b49201",
+        "NumCopies": 3,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

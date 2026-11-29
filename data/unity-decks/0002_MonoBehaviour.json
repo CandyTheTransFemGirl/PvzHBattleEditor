@@ -1,0 +1,125 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_SuperBrainz_R2",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 323,
+        "Guid": "6fd1b860-33b0-4863-bf90-d5c9beb815e1",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 321,
+        "Guid": "c0f45f78-f2ca-42ba-9380-41a71a61e518",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 684,
+        "Guid": "Buried Treasure",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 685,
+        "Guid": "Monkey Trainer",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 177,
+        "Guid": "f407b1b9-69ac-478e-9e53-def5aaf4d5d3",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 242,
+        "Guid": "6e352c10-d949-411d-b018-a41eb709b033",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 240,
+        "Guid": "f1e17568-3117-429a-b394-66eca8b80bda",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 241,
+        "Guid": "1f60d02d-bd76-4f25-8c54-1d66808bd28a",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 171,
+        "Guid": "60c7f3aa-9e56-469d-a1df-924591098273",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 543,
+        "Guid": "Space Pirate",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 328,
+        "Guid": "Captain_Deadbeard",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 686,
+        "Guid": "Frozen Viking",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 182,
+        "Guid": "6f7bc43a-c755-438d-93e8-40a040b0a3c9",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 631,
+        "Guid": "Zombot Aerostatic Gondola",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 257,
+        "Guid": "ff5915de-9512-442f-98d7-ee6e90b49201",
+        "NumCopies": 2,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

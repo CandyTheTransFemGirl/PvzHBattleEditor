@@ -1,0 +1,111 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_Chompzilla_R3",
+  "Faction": 0,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 467,
+        "Guid": "Apple Saucer",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 474,
+        "Guid": "Astrocado",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 126,
+        "Guid": "2191604d-1bc0-4579-824a-5d41f8ebed2d",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 122,
+        "Guid": "20c29686-5b91-4541-9a4e-0f7125bb5ab2",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 31,
+        "Guid": "195a7fc7-718f-413a-9109-a5825600db7a",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 470,
+        "Guid": "Cosmic Flower",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 20,
+        "Guid": "057cfef7-26b0-4701-84e5-5c8e0707d3b3",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 403,
+        "Guid": "Jack O' Lantern",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 158,
+        "Guid": "48097dc6-7a51-42ad-8381-38ccbf7e90dc",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 451,
+        "Guid": "Lily of the Valley",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 118,
+        "Guid": "002f2d4b-7b58-4c32-86f1-0bd414848d4b",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 119,
+        "Guid": "40132ca9-caec-42c0-b51d-c92b0c45d352",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 443,
+        "Guid": "Peapod Planet",
+        "NumCopies": 3,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

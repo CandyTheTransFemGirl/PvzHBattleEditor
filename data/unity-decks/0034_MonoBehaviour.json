@@ -1,0 +1,153 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_GreenShadow_R1",
+  "Faction": 0,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 126,
+        "Guid": "2191604d-1bc0-4579-824a-5d41f8ebed2d",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 122,
+        "Guid": "20c29686-5b91-4541-9a4e-0f7125bb5ab2",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 142,
+        "Guid": "c1fa45e8-0d29-4f3a-9e6d-be40e1e82443",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 444,
+        "Guid": "Cosmic Pea",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 41,
+        "Guid": "b527676a-df7a-4e75-8b93-f93a92c0fd4d",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 40,
+        "Guid": "3fbd38c3-b5ab-4988-8e60-64791b88d931",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 20,
+        "Guid": "057cfef7-26b0-4701-84e5-5c8e0707d3b3",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 448,
+        "Guid": "Onion Rings",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 116,
+        "Guid": "75ef5193-d566-488e-8af4-7670da55b58e",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 453,
+        "Guid": "Pod Fighter",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 113,
+        "Guid": "e3e91f0b-767f-4f69-b325-47c7573e29c8",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 43,
+        "Guid": "045dd030-f276-4f53-92e0-ca1363474b60",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 137,
+        "Guid": "177fd8b4-532b-4d34-9ea9-a134ff807b1e",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 441,
+        "Guid": "Sweet Pea",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 296,
+        "Guid": "e1ec49b6-5c00-4c82-954d-0ddc17705d7c",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 133,
+        "Guid": "1a68871b-6f3e-414c-8b5b-3d93583592e1",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 114,
+        "Guid": "2e4ae395-c3e2-4447-a28c-6d67c18c4f61",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 605,
+        "Guid": "Gatling Pea",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 39,
+        "Guid": "a0b225ce-0617-4197-bd44-3234168231e9",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

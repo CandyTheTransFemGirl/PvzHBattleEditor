@@ -1,0 +1,111 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_GrassKnuckles_R2",
+  "Faction": 0,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 445,
+        "Guid": "Banana Peel",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 126,
+        "Guid": "2191604d-1bc0-4579-824a-5d41f8ebed2d",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 31,
+        "Guid": "195a7fc7-718f-413a-9109-a5825600db7a",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 125,
+        "Guid": "bff2831b-adbe-464d-a19c-021b1730a01d",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 41,
+        "Guid": "b527676a-df7a-4e75-8b93-f93a92c0fd4d",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 87,
+        "Guid": "55e039d0-cee7-4cf7-be45-7a6e1cf96495",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 80,
+        "Guid": "09f699a1-6cea-439a-bf77-2d428df13fab",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 448,
+        "Guid": "Onion Rings",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 117,
+        "Guid": "979c3287-7555-42d5-a733-8a524815493c",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 424,
+        "Guid": "Pear Cub",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 417,
+        "Guid": "Gravitational Pull",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 118,
+        "Guid": "002f2d4b-7b58-4c32-86f1-0bd414848d4b",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 120,
+        "Guid": "9fd8f05f-d64c-4d7d-ab74-f483a650ce7a",
+        "NumCopies": 4,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

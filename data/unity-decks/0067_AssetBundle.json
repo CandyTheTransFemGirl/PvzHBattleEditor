@@ -1,0 +1,2055 @@
+{
+  "m_Name": "deck_recipes/recipe_decks",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4321131974038349310
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7202408114962978300
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6329969635025051033
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4695113168266363471
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5044728308276284106
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4657939903093414246
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4745495916862354490
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1387111384301152331
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2808292161418940413
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8903905785539790171
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1807414401329229554
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6289342643921443182
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4513801328152722572
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1000693446981943120
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3422948197627058061
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1221154170666636532
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7209560569478187750
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3757869705457949863
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7101744228988665588
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4889179683707026372
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3900231333714127373
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6988246811319551404
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8076150097545670218
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5434318324647542427
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3440790448695791623
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3104056707139447506
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 993806340660758096
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3818825183974915951
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1054959271387373744
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4322261372831670543
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3434387758967681730
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6808006771028109028
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1851920126434300707
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7716086758212739648
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5086097240260768632
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7117365171897487362
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1742385587592294092
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1726688531144148656
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5447878104118738189
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 202522218013616373
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8690487606856713442
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6529623952562455212
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7102296057578438726
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1004888091110761481
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7483020928951843356
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2365279418006792004
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5387469697827258434
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7271814528943156870
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3904152144523798029
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5493970882799599111
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5250893158824124991
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4648944067951950928
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7072836272092727553
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2482052334785657948
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1865732341098114557
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6905091814672764590
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5232133813235140990
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -65758856769057931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1048033520387883513
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5545400830451885458
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9119968040183156529
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4624569407027043622
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7426557647230826988
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8056151147717089143
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5990024268064108288
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6674146056007318505
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2478211382922740620
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2705345885018259774
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5677636431695552768
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 264137877268336611
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2013266775468100272
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5112502050853315383
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 610711635014388340
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4812014424108452359
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3456357313966443399
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4347910537907497768
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8499589429096696349
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9077435220050720403
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -642290757005945711
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1485341904817282042
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -235952870372112738
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7173077886027950703
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1599778577015750311
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3069709116580459774
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5173807939620724798
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6492422745829159073
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1909776072537534560
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8062290151073833270
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5145217377821364075
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5678293198897765071
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1845056236948332568
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3574709551570472600
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5878003167907421379
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1765509769102038988
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6475802578026967541
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5335488961788776048
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 820287028035838502
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5309493828612627464
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4646388101062969287
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1419920972638768624
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8293297567719360827
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6248936409096313676
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6615358948917958705
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5661494221427436412
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6280592245660801512
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5100805669916621759
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6772281982074487557
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7190961916729645371
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/dataassets/decks/botd_week15_d1 modified rustbolt 3.asset",
+      {
+        "preloadIndex": 90,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2365279418006792004
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/botd_week18_day5 nightcap.asset",
+      {
+        "preloadIndex": 158,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1485341904817282042
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_brainfreeze_g1.asset",
+      {
+        "preloadIndex": 16,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2808292161418940413
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_brainfreeze_r1.asset",
+      {
+        "preloadIndex": 52,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 993806340660758096
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_brainfreeze_r2.asset",
+      {
+        "preloadIndex": 18,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8903905785539790171
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_brainfreeze_r3.asset",
+      {
+        "preloadIndex": 42,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6988246811319551404
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_brainfreeze_rdinosaur.asset",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6329969635025051033
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_chompzilla_g1.asset",
+      {
+        "preloadIndex": 64,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1851920126434300707
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_chompzilla_r1.asset",
+      {
+        "preloadIndex": 60,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3434387758967681730
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_chompzilla_r2.asset",
+      {
+        "preloadIndex": 164,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1599778577015750311
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_chompzilla_r3.asset",
+      {
+        "preloadIndex": 14,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1387111384301152331
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_chompzilla_rdinosaur.asset",
+      {
+        "preloadIndex": 24,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4513801328152722572
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_citron_g1.asset",
+      {
+        "preloadIndex": 182,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3574709551570472600
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_citron_r1.asset",
+      {
+        "preloadIndex": 202,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6248936409096313676
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_citron_r2.asset",
+      {
+        "preloadIndex": 144,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 610711635014388340
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_citron_r3.asset",
+      {
+        "preloadIndex": 30,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1221154170666636532
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_citron_rdinosaur.asset",
+      {
+        "preloadIndex": 26,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1000693446981943120
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_electricboogaloo_g1.asset",
+      {
+        "preloadIndex": 36,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7101744228988665588
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_electricboogaloo_r1.asset",
+      {
+        "preloadIndex": 70,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7117365171897487362
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_electricboogaloo_r2.asset",
+      {
+        "preloadIndex": 98,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5493970882799599111
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_electricboogaloo_r3.asset",
+      {
+        "preloadIndex": 108,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1865732341098114557
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_electricboogaloo_rdinosaur.asset",
+      {
+        "preloadIndex": 148,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3456357313966443399
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_grassknuckles_g1.asset",
+      {
+        "preloadIndex": 196,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4646388101062969287
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_grassknuckles_r1.asset",
+      {
+        "preloadIndex": 174,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8062290151073833270
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_grassknuckles_r2.asset",
+      {
+        "preloadIndex": 32,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7209560569478187750
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_grassknuckles_r3.asset",
+      {
+        "preloadIndex": 212,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6772281982074487557
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_grassknuckles_rdinosaur.asset",
+      {
+        "preloadIndex": 22,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6289342643921443182
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_greenshadow_g1.asset",
+      {
+        "preloadIndex": 162,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7173077886027950703
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_greenshadow_r1.asset",
+      {
+        "preloadIndex": 176,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5145217377821364075
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_greenshadow_r2.asset",
+      {
+        "preloadIndex": 130,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6674146056007318505
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_greenshadow_r3.asset",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7202408114962978300
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_greenshadow_rdinosaur.asset",
+      {
+        "preloadIndex": 178,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 5678293198897765071
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_hugegigantacus_g1.asset",
+      {
+        "preloadIndex": 194,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5309493828612627464
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_hugegigantacus_rdinosaur.asset",
+      {
+        "preloadIndex": 12,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4745495916862354490
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_immorticia_g1.asset",
+      {
+        "preloadIndex": 172,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1909776072537534560
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_immorticia_r1.asset",
+      {
+        "preloadIndex": 58,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4322261372831670543
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_immorticia_r2 kitchen.asset",
+      {
+        "preloadIndex": 138,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 264137877268336611
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_immorticia_r2.asset",
+      {
+        "preloadIndex": 92,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5387469697827258434
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_immorticia_r3.asset",
+      {
+        "preloadIndex": 38,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4889179683707026372
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_immorticia_rdinosaur.asset",
+      {
+        "preloadIndex": 20,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1807414401329229554
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_impfinity_g1.asset",
+      {
+        "preloadIndex": 150,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4347910537907497768
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_impfinity_r1.asset",
+      {
+        "preloadIndex": 82,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6529623952562455212
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_impfinity_r2.asset",
+      {
+        "preloadIndex": 192,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 820287028035838502
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_impfinity_r3.asset",
+      {
+        "preloadIndex": 166,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3069709116580459774
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_impfinity_rdinosaur.asset",
+      {
+        "preloadIndex": 188,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6475802578026967541
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_neptuna_g1.asset",
+      {
+        "preloadIndex": 102,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4648944067951950928
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_neptuna_r1.asset",
+      {
+        "preloadIndex": 160,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -235952870372112738
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_neptuna_r2.asset",
+      {
+        "preloadIndex": 186,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1765509769102038988
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_neptuna_r3.asset",
+      {
+        "preloadIndex": 118,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5545400830451885458
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_neptuna_rdinosaur.asset",
+      {
+        "preloadIndex": 140,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2013266775468100272
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_nightcap_g1.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4321131974038349310
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_nightcap_r1.asset",
+      {
+        "preloadIndex": 210,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 5100805669916621759
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_nightcap_r2.asset",
+      {
+        "preloadIndex": 6,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4695113168266363471
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_nightcap_r3.asset",
+      {
+        "preloadIndex": 34,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3757869705457949863
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_nightcap_rdinosaur.asset",
+      {
+        "preloadIndex": 68,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5086097240260768632
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_profbrainstorm_g1.asset",
+      {
+        "preloadIndex": 142,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 5112502050853315383
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_profbrainstorm_r1.asset",
+      {
+        "preloadIndex": 190,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5335488961788776048
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_profbrainstorm_r2.asset",
+      {
+        "preloadIndex": 84,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7102296057578438726
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_profbrainstorm_r3.asset",
+      {
+        "preloadIndex": 66,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7716086758212739648
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_profbrainstorm_rdinosaur.asset",
+      {
+        "preloadIndex": 122,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4624569407027043622
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_rose_g1.asset",
+      {
+        "preloadIndex": 116,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1048033520387883513
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_rose_r1.asset",
+      {
+        "preloadIndex": 46,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5434318324647542427
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_rose_r2.asset",
+      {
+        "preloadIndex": 180,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1845056236948332568
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_rose_r3.asset",
+      {
+        "preloadIndex": 124,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7426557647230826988
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_rose_rdinosaur.asset",
+      {
+        "preloadIndex": 96,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3904152144523798029
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_rustbolt_g1.asset",
+      {
+        "preloadIndex": 56,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1054959271387373744
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_rustbolt_r1.asset",
+      {
+        "preloadIndex": 168,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5173807939620724798
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_rustbolt_r2.asset",
+      {
+        "preloadIndex": 10,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4657939903093414246
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_rustbolt_r3.asset",
+      {
+        "preloadIndex": 88,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7483020928951843356
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_rustbolt_rdinosaur.asset",
+      {
+        "preloadIndex": 40,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3900231333714127373
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_scorchwood_g1.asset",
+      {
+        "preloadIndex": 110,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6905091814672764590
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_scorchwood_r1.asset",
+      {
+        "preloadIndex": 74,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1726688531144148656
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_scorchwood_r2.asset",
+      {
+        "preloadIndex": 128,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5990024268064108288
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_scorchwood_r3.asset",
+      {
+        "preloadIndex": 126,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8056151147717089143
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_scorchwood_rdinosaur.asset",
+      {
+        "preloadIndex": 44,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8076150097545670218
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_solarflare_g1.asset",
+      {
+        "preloadIndex": 204,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6615358948917958705
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_solarflare_r1.asset",
+      {
+        "preloadIndex": 94,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7271814528943156870
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_solarflare_r2.asset",
+      {
+        "preloadIndex": 200,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 8293297567719360827
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_solarflare_r3.asset",
+      {
+        "preloadIndex": 86,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1004888091110761481
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_solarflare_rdinosaur.asset",
+      {
+        "preloadIndex": 132,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2478211382922740620
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_spudow w18d1.asset",
+      {
+        "preloadIndex": 208,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6280592245660801512
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_spudow_g1.asset",
+      {
+        "preloadIndex": 206,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 5661494221427436412
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_spudow_r1.asset",
+      {
+        "preloadIndex": 120,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 9119968040183156529
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_spudow_r2.asset",
+      {
+        "preloadIndex": 136,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5677636431695552768
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_spudow_r3.asset",
+      {
+        "preloadIndex": 100,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5250893158824124991
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_spudow_rdinosaur.asset",
+      {
+        "preloadIndex": 62,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6808006771028109028
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_superbrainz_g1.asset",
+      {
+        "preloadIndex": 184,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5878003167907421379
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_superbrainz_r1.asset",
+      {
+        "preloadIndex": 198,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1419920972638768624
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_superbrainz_r2.asset",
+      {
+        "preloadIndex": 80,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8690487606856713442
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_superbrainz_r3.asset",
+      {
+        "preloadIndex": 114,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -65758856769057931
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_superbrainz_rdinosaur.asset",
+      {
+        "preloadIndex": 152,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8499589429096696349
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_thesmash_g1.asset",
+      {
+        "preloadIndex": 72,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1742385587592294092
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_thesmash_r1.asset",
+      {
+        "preloadIndex": 112,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5232133813235140990
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_thesmash_r2.asset",
+      {
+        "preloadIndex": 134,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2705345885018259774
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_thesmash_r3.asset",
+      {
+        "preloadIndex": 170,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6492422745829159073
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_thesmash_rdinosaur.asset",
+      {
+        "preloadIndex": 154,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -9077435220050720403
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_wallknight_g1.asset",
+      {
+        "preloadIndex": 8,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 5044728308276284106
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_wallknight_r1.asset",
+      {
+        "preloadIndex": 78,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 202522218013616373
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_wallknight_r2.asset",
+      {
+        "preloadIndex": 48,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3440790448695791623
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_wallknight_r3.asset",
+      {
+        "preloadIndex": 54,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3818825183974915951
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_wallknight_rdinosaur.asset",
+      {
+        "preloadIndex": 104,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7072836272092727553
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_zmech_g1.asset",
+      {
+        "preloadIndex": 76,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5447878104118738189
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_zmech_r1.asset",
+      {
+        "preloadIndex": 106,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2482052334785657948
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_zmech_r2.asset",
+      {
+        "preloadIndex": 28,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3422948197627058061
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_zmech_r3.asset",
+      {
+        "preloadIndex": 50,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3104056707139447506
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/deck_zmech_rdinosaur.asset",
+      {
+        "preloadIndex": 156,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -642290757005945711
+        }
+      }
+    ],
+    [
+      "assets/dataassets/decks/test_against_recipe_deck.asset",
+      {
+        "preloadIndex": 146,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4812014424108452359
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "deck_recipes/recipe_decks",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

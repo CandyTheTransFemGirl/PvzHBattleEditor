@@ -1,0 +1,16 @@
+[
+  {
+    "index": 0,
+    "path_id": -79917718294181953,
+    "type": "TextAsset",
+    "name": "cards",
+    "embedded_json_count": 1
+  },
+  {
+    "index": 1,
+    "path_id": 1,
+    "type": "AssetBundle",
+    "name": "cards/card_data",
+    "embedded_json_count": 0
+  }
+]
