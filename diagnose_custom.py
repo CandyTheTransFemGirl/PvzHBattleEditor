@@ -79,3 +79,37 @@ for f,(progression,old) in SLOTS.items():
     # Second control: custom asset path, but original internal ID; do not change progression.
     # Retain the original object; compare whether the appended alias is ever discovered.
     # No replacement is used in the eventual editor; test 06 isolates ID lookup only.
+
+    # New ID with matching English localization, preserving the original rows.
+    env=UnityPy.load(str(ROOT/"data_assets_39"))
+    regs={}
+    obj,t=duplicate_asset(env,old,slot,regs)
+    b=json.loads(t["m_Script"])
+    b["Id"]=slot
+    for role in ("PlayerConfig","OpponentConfig"):
+        b[role]["Parameters"]["InitialHealth"]=23
+    prefix="Node_"+slot
+    b["PreGameConfig"]["Name"]=prefix+":Name"
+    b["PreGameConfig"]["Description"]=prefix+":Description"
+    t["m_Script"]=json.dumps(b,separators=(",",":"))
+    obj.save_typetree(t)
+    for o in env.objects:
+        if o.path_id in regs:
+            reg=regs[o.path_id]
+            reg["m_Container"].sort(key=lambda x:x[0])
+            o.save_typetree(reg)
+    result=pack(env)
+    _,check=named(UnityPy.load(result),"TextAsset",slot)
+    assert json.loads(check["m_Script"])==b
+    loc=UnityPy.load(str(ROOT/"en_14"))
+    lo,lt=named(loc,"TextAsset","LocalizedStrings")
+    original_script=lt["m_Script"]
+    assert prefix+":Name," not in original_script
+    sep="\r\n" if "\r\n" in original_script else "\n"
+    lt["m_Script"]=original_script+("" if original_script.endswith("\n") else sep)+prefix+":Name,Custom Battle 23 HP"+sep+prefix+":Description,Custom battle test"+sep
+    lo.save_typetree(lt)
+    localized=pack(loc)
+    _,lc=named(UnityPy.load(localized),"TextAsset","LocalizedStrings")
+    assert lc["m_Script"]==lt["m_Script"]
+    assert lc["m_Script"].startswith(original_script)
+    write(side+"-07-localized-custom-23hp",{"plant_1":redirect(slot),"data_assets_39":result,"en_14":localized})
