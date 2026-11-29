@@ -1,0 +1,25 @@
+{
+  "m_Name": "ProgressionAsset",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 132,
+    "bytes[1]": 144,
+    "bytes[2]": 154,
+    "bytes[3]": 87,
+    "bytes[4]": 90,
+    "bytes[5]": 251,
+    "bytes[6]": 128,
+    "bytes[7]": 173,
+    "bytes[8]": 180,
+    "bytes[9]": 183,
+    "bytes[10]": 124,
+    "bytes[11]": 188,
+    "bytes[12]": 34,
+    "bytes[13]": 138,
+    "bytes[14]": 159,
+    "bytes[15]": 201
+  },
+  "m_ClassName": "ProgressionAsset",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

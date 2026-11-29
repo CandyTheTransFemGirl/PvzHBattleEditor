@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_036",
+  "TitleKey": "CAMPAIGN_ZOMBIE_036_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_176"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_177"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_178"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_179"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_180"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -8831192998670109772
+  },
+  "Id": 148,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_Greenhouse"
+}

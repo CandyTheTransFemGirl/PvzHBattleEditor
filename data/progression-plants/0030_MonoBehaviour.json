@@ -1,0 +1,31 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "FTUE",
+  "TitleKey": "FTUE_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "FTUE_Node_1_Slim"
+    },
+    {
+      "NodeId": "FTUE_Node_2_Soft2_Superblock"
+    },
+    {
+      "NodeId": "FTUE_Node_3_Soft2_Lanes"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -8164013504412517535
+  },
+  "Id": 0,
+  "MapPrefabName": ""
+}

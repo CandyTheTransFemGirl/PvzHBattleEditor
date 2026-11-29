@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_032",
+  "TitleKey": "CAMPAIGN_ZOMBIE_032_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_156"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_157"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_158"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_159"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_160"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -7220013939375458233
+  },
+  "Id": 144,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_GolfCourse"
+}

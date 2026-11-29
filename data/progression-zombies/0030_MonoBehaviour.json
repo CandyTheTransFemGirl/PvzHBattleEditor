@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_004",
+  "TitleKey": "CAMPAIGN_ZOMBIE_004_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_016"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_017"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_018"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_019"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_020"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": 4446073434650171658
+  },
+  "Id": 24,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_Citron"
+}

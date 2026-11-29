@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_014",
+  "TitleKey": "CAMPAIGN_ZOMBIE_014_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_066"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_067"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_068"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_069"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_070"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": 7951300702081546062
+  },
+  "Id": 34,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_GrassKnuckles"
+}

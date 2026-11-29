@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Plant_009",
+  "TitleKey": "CAMPAIGN_PLANT_009_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Plant_041"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_042"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_043"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_044"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_045"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -8417517120505994862
+  },
+  "Id": 9,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_BackyardBrawl"
+}

@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_016",
+  "TitleKey": "CAMPAIGN_ZOMBIE_016_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_076"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_077"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_078"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_079"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_080"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -1389013018905747635
+  },
+  "Id": 36,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_PotatoMine"
+}

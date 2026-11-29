@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Plant_021",
+  "TitleKey": "CAMPAIGN_PLANT_021_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Plant_101"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_102"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_103"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_104"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_105"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": 8412804440348580391
+  },
+  "Id": 128,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_ImpfinitysWildRide"
+}

@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_019",
+  "TitleKey": "CAMPAIGN_ZOMBIE_019_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_091"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_092"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_093"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_094"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_095"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": 8736079068094243485
+  },
+  "Id": 39,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_Arcade"
+}

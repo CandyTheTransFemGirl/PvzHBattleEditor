@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_008",
+  "TitleKey": "CAMPAIGN_ZOMBIE_008_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_036"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_037"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_038"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_039"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_040"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": 3697066803171836522
+  },
+  "Id": 28,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_Captain"
+}

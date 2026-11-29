@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_013",
+  "TitleKey": "CAMPAIGN_ZOMBIE_013_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_061"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_062"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_063"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_064"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_065"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -2421884921246395934
+  },
+  "Id": 33,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_NightCap"
+}

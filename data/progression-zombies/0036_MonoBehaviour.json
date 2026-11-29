@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_007",
+  "TitleKey": "CAMPAIGN_ZOMBIE_007_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_031"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_032"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_033"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_034"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_035"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": 1208764959119229813
+  },
+  "Id": 27,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_Rose"
+}

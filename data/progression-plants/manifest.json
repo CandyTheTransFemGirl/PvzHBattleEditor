@@ -1,0 +1,317 @@
+[
+  {
+    "index": 0,
+    "path_id": -8417517120505994862,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_010",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 1,
+    "path_id": -8375825814258632775,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_028",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 2,
+    "path_id": -8164013504412517535,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_001",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 3,
+    "path_id": -8050368490852096442,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_002",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 4,
+    "path_id": -7953587775484837371,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_012",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 5,
+    "path_id": -6608127718005213087,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_006",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 6,
+    "path_id": -6475765933585546893,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_032",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 7,
+    "path_id": -5924326389168927315,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_035",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 8,
+    "path_id": -5794449458033378812,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_008",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 9,
+    "path_id": -5523961081309371354,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_011",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 10,
+    "path_id": -4783801238395689573,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_023",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 11,
+    "path_id": -4300813716382453642,
+    "type": "MonoScript",
+    "name": "ProgressionAsset",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 12,
+    "path_id": -4093027291540645688,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_040",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 13,
+    "path_id": -4028548892113657743,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_019",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 14,
+    "path_id": -3615905882716286346,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_003",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 15,
+    "path_id": -3539317037996690516,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_030",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 16,
+    "path_id": -3157462368445165337,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_029",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 17,
+    "path_id": -2922710756623540088,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_031",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 18,
+    "path_id": -2606034550175036748,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_RandomBattles",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 19,
+    "path_id": -2552796069222560487,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_016",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 20,
+    "path_id": -1979847542908686140,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_015",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 21,
+    "path_id": -1770291802227692309,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_004",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 22,
+    "path_id": -1638572261318021494,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_038",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 23,
+    "path_id": -1167050748169830745,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_017",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 24,
+    "path_id": -855855708082778390,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_039",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 25,
+    "path_id": -531548802887695194,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_005",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 26,
+    "path_id": -445884297843815237,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_036",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 27,
+    "path_id": 1,
+    "type": "AssetBundle",
+    "name": "config/progression/plant",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 28,
+    "path_id": 1921795339652903372,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_033",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 29,
+    "path_id": 2157390264502850812,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_009",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 30,
+    "path_id": 2664251201458334300,
+    "type": "MonoBehaviour",
+    "name": "FTUE",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 31,
+    "path_id": 2696792374236695205,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_007",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 32,
+    "path_id": 2736930077035841773,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_024",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 33,
+    "path_id": 3433916652366713249,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_021",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 34,
+    "path_id": 4212690942685924787,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_026",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 35,
+    "path_id": 4505669604052812364,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_020",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 36,
+    "path_id": 4765037282795965195,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_027",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 37,
+    "path_id": 4937524600405140237,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_RandomBattles",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 38,
+    "path_id": 6206189634104394776,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_034",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 39,
+    "path_id": 6930529139060004855,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_018",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 40,
+    "path_id": 6935500210106376201,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_037",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 41,
+    "path_id": 7155429842576150932,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_014",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 42,
+    "path_id": 7280015347482595928,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_013",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 43,
+    "path_id": 8335549063494134317,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_025",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 44,
+    "path_id": 8412804440348580391,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Plant_022",
+    "embedded_json_count": 0
+  }
+]

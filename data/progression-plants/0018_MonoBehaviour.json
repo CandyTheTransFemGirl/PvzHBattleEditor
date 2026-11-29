@@ -1,0 +1,415 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Plant_RandomBattles",
+  "TitleKey": "N/A",
+  "Nodes": [
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_01"
+    },
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_02"
+    },
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_03"
+    },
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_04"
+    },
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_05"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_01"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_02"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_03"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_04"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_05"
+    },
+    {
+      "NodeId": "Patrol_Node_HugeGiganticus_01"
+    },
+    {
+      "NodeId": "Patrol_Node_HugeGiganticus_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_01"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_01"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_01"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_01"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_01"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_05"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_01"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_02"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_03"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_04"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_05"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_01"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_02"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_03"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_04"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_05"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_01"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_02"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_03"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_04"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_05"
+    },
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_03"
+    },
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_04"
+    },
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_05"
+    },
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_06"
+    },
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_07"
+    },
+    {
+      "NodeId": "Patrol_Node_BrainFreeze_08"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_03"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_04"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_05"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_06"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_07"
+    },
+    {
+      "NodeId": "Patrol_Node_ElectricBoogaloo_08"
+    },
+    {
+      "NodeId": "Patrol_Node_HugeGiganticus_06"
+    },
+    {
+      "NodeId": "Patrol_Node_HugeGiganticus_07"
+    },
+    {
+      "NodeId": "Patrol_Node_HugeGiganticus_08"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_06"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_07"
+    },
+    {
+      "NodeId": "Patrol_Node_Immorticia_08"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_06"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_07"
+    },
+    {
+      "NodeId": "Patrol_Node_Impfinity_08"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_06"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_07"
+    },
+    {
+      "NodeId": "Patrol_Node_Neptuna_08"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_06"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_07"
+    },
+    {
+      "NodeId": "Patrol_Node_Professor_08"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_06"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_07"
+    },
+    {
+      "NodeId": "Patrol_Node_Rustbolt_08"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_03"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_04"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_05"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_06"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_07"
+    },
+    {
+      "NodeId": "Patrol_Node_SuperBrainz_08"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_03"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_04"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_05"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_06"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_07"
+    },
+    {
+      "NodeId": "Patrol_Node_TheSmash_08"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_03"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_04"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_05"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_06"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_07"
+    },
+    {
+      "NodeId": "Patrol_Node_ZMech_08"
+    },
+    {
+      "NodeId": "botd_week35_day6"
+    },
+    {
+      "NodeId": "botd_week35_day6"
+    },
+    {
+      "NodeId": "botd_week35_day6"
+    },
+    {
+      "NodeId": "botd_week35_day6"
+    },
+    {
+      "NodeId": "botd_week41_day6"
+    },
+    {
+      "NodeId": "botd_week41_day6"
+    },
+    {
+      "NodeId": "botd_week41_day6"
+    },
+    {
+      "NodeId": "botd_week41_day6"
+    },
+    {
+      "NodeId": "botd_week47_day6"
+    },
+    {
+      "NodeId": "botd_week47_day6"
+    },
+    {
+      "NodeId": "botd_week47_day6"
+    },
+    {
+      "NodeId": "botd_week47_day6"
+    },
+    {
+      "NodeId": "botd_week50_day6"
+    },
+    {
+      "NodeId": "botd_week50_day6"
+    },
+    {
+      "NodeId": "botd_week50_day6"
+    },
+    {
+      "NodeId": "botd_week50_day6"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Id": 1000,
+  "MapPrefabName": ""
+}

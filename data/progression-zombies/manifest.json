@@ -1,0 +1,296 @@
+[
+  {
+    "index": 0,
+    "path_id": -9022820824294370727,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_034",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 1,
+    "path_id": -8886208683728797701,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_039",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 2,
+    "path_id": -8831192998670109772,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_037",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 3,
+    "path_id": -8001751491772991847,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_030",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 4,
+    "path_id": -7776377189637510189,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_022",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 5,
+    "path_id": -7220013939375458233,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_033",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 6,
+    "path_id": -7169033774074402209,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_006",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 7,
+    "path_id": -6828645826521711854,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_040",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 8,
+    "path_id": -6825971187737041796,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_011",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 9,
+    "path_id": -4584566047836040928,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_027",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 10,
+    "path_id": -4300813716382453642,
+    "type": "MonoScript",
+    "name": "ProgressionAsset",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 11,
+    "path_id": -4080656770924210729,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_001",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 12,
+    "path_id": -3696702023367061922,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_010",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 13,
+    "path_id": -2686244933091974248,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_029",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 14,
+    "path_id": -2622414502392332135,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_031",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 15,
+    "path_id": -2557035028190682900,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_019",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 16,
+    "path_id": -2421884921246395934,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_014",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 17,
+    "path_id": -1389013018905747635,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_017",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 18,
+    "path_id": -1306132199570953126,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_016",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 19,
+    "path_id": -1233591450199570069,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_036",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 20,
+    "path_id": -871547349565072058,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_003",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 21,
+    "path_id": -714097979934026967,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_021",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 22,
+    "path_id": -159346015398006565,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_035",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 23,
+    "path_id": 1,
+    "type": "AssetBundle",
+    "name": "config/progression/zombie_config_progression",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 24,
+    "path_id": 50407557224757039,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_018",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 25,
+    "path_id": 152186419177008936,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_025",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 26,
+    "path_id": 227480287073324785,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_012",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 27,
+    "path_id": 1208764959119229813,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_008",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 28,
+    "path_id": 1828702202732843356,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_002",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 29,
+    "path_id": 2194870218336379518,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_026",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 30,
+    "path_id": 2455635927913974833,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_004",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 31,
+    "path_id": 3697066803171836522,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_009",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 32,
+    "path_id": 4446073434650171658,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_005",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 33,
+    "path_id": 4469107845049918885,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_032",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 34,
+    "path_id": 6115701020568096328,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_024",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 35,
+    "path_id": 6367027276853488274,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_013",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 36,
+    "path_id": 7059956910876516059,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_007",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 37,
+    "path_id": 7568305261122685128,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_038",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 38,
+    "path_id": 7798727830690804306,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_023",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 39,
+    "path_id": 7951300702081546062,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_015",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 40,
+    "path_id": 8657466313330983223,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_028",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 41,
+    "path_id": 8736079068094243485,
+    "type": "MonoBehaviour",
+    "name": "Campaign_Zombie_020",
+    "embedded_json_count": 0
+  }
+]

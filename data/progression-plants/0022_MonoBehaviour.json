@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Plant_038",
+  "TitleKey": "CAMPAIGN_PLANT_038_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Plant_186"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_187"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_188"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_189"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_190"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -855855708082778390
+  },
+  "Id": 131,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/ZombieProgressionBackground_HauntedMansion"
+}

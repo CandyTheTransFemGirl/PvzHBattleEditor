@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_001",
+  "TitleKey": "CAMPAIGN_ZOMBIE_001_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "FTUE_Zombie_1"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_002"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_003"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_004"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Zombie_005"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": 1828702202732843356
+  },
+  "Id": 21,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/ZombieProgressionBackground_ShadowFalls"
+}

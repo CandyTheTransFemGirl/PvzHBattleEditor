@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Plant_037",
+  "TitleKey": "CAMPAIGN_PLANT_037_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Plant_181"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_182"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_183"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_184"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_185"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -1638572261318021494
+  },
+  "Id": 130,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_BrainFreeze"
+}
