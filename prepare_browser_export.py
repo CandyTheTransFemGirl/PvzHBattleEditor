@@ -40,20 +40,19 @@ def duplicate_asset(env,old_slot,slot,registrations):
     return new,tree
 
 for faction,(progression,old_slot) in SLOTS.items():
-    slot="CUSTOM_BATTLE_001"
+    slot=("Plant" if faction==0 else "Zombie")+" Environment Test Node"
     env=UnityPy.load(str(ROOT/"data_assets_39"))
-    registrations={}
-    obj,tree=duplicate_asset(env,old_slot,slot,registrations)
-    original=json.loads(tree["m_Script"])
+    obj,tree=named(env,"TextAsset",slot)
+    original=json.loads(named(env,"TextAsset",old_slot)[1]["m_Script"])
     original["Id"]=slot
     tree["m_Name"]=slot
     placeholder=MARKER+b" "*(SIZE-len(MARKER))
     tree["m_Script"]=placeholder.decode("ascii")
     obj.save_typetree(tree)
     deck_slots=[]
-    for role,old_deck in (("PLAYER","Deck_NightCap_R2"),("OPPONENT","Deck_Brainfreeze_R2")):
-        deck_id=f"CUSTOM_DECK_{role}"
-        dobj,dtree=duplicate_asset(env,old_deck,deck_id,registrations)
+    for role,side in (("PLAYER",faction),("OPPONENT",1-faction)):
+        deck_id=("Plant" if side==0 else "Zombie")+" Environment Test Deck"
+        dobj,dtree=named(env,"TextAsset",deck_id)
         deck_original=json.loads(dtree["m_Script"])
         assert "MainDeckCardIds" in deck_original
         dtree["m_Name"]=deck_id
@@ -61,17 +60,12 @@ for faction,(progression,old_slot) in SLOTS.items():
         pad=marker+b" "*(SIZE-len(marker))
         dtree["m_Script"]=pad.decode()
         dobj.save_typetree(dtree)
-        deck_slots.append((role,deck_id,marker,pad))
-    for bundle in env.objects:
-        if bundle.path_id in registrations:
-            bt=registrations[bundle.path_id]
-            bt["m_Container"].sort(key=lambda x:x[0])
-            bundle.save_typetree(bt)
+        deck_slots.append((role,deck_id,marker,pad,deck_original))
     template=save(env)
     decks={}
-    for role,deck_id,marker,pad in deck_slots:
+    for role,deck_id,marker,pad,deck_original in deck_slots:
         assert template.count(pad)==1
-        decks[role.lower()]={"offset":template.index(pad),"capacity":SIZE,"slot":deck_id,"marker":marker.decode()}
+        decks[role.lower()]={"offset":template.index(pad),"capacity":SIZE,"slot":deck_id,"marker":marker.decode(),"original":deck_original}
     assert template.count(placeholder)==1, "Expected unique uncompressed slot"
     offset=template.index(placeholder)
     prog=UnityPy.load(str(ROOT/"plant_1"))
@@ -107,36 +101,37 @@ for faction,(progression,old_slot) in SLOTS.items():
     assert all(a==b and c&63==0 for a,b,c in blocks)
     assert sum(a for a,b,c in blocks)==len(template)-data_start
     layout={"header":hp,"metaStart":meta_start,"dataStart":data_start,"flags":flags,"codec":original_header[5]&63,"blocks":[a for a,b,c in blocks]}
-    (OUT/f"v4-{faction}-battle.bin").write_bytes(template)
-    (OUT/f"v4-{faction}-progression.bin").write_bytes(p)
-    (OUT/f"v4-{faction}.json").write_text(json.dumps({"offset":offset,"capacity":SIZE,"slot":slot,"marker":MARKER.decode(),"decks":decks,"layout":layout}))
+    (OUT/f"v5-{faction}-battle.bin").write_bytes(template)
+    (OUT/f"v5-{faction}-progression.bin").write_bytes(p)
+    (OUT/f"v5-{faction}.json").write_text(json.dumps({"offset":offset,"capacity":SIZE,"slot":slot,"marker":MARKER.decode(),"decks":decks,"layout":layout}))
     # Simulate browser replacement: UTF-8 JSON plus ASCII whitespace.
     original["PlayerConfig"]["Parameters"]["InitialHealth"]=37
     payload=json.dumps(original,ensure_ascii=False,separators=(",",":")).encode()
     patched=template[:offset]+payload.ljust(SIZE,b" ")+template[offset+SIZE:]
     for role,meta in decks.items():
-        d={"DeckName":"","MainDeckCardIds":[1,2,3],"SuperpowerOverrideCardIds":[]}
+        d=meta["original"]
         start=meta["offset"]
         patched=patched[:start]+json.dumps(d).encode().ljust(SIZE,b" ")+patched[start+SIZE:]
     for role,meta in decks.items():
         _,dcheck=named(UnityPy.load(patched),"TextAsset",meta["slot"])
-        assert json.loads(dcheck["m_Script"])["MainDeckCardIds"]==[1,2,3]
+        assert json.loads(dcheck["m_Script"])==meta["original"]
     _,check=named(UnityPy.load(patched),"TextAsset",slot)
     assert json.loads(check["m_Script"])==original
     for obj in UnityPy.load(patched).objects:
         if obj.type.name=="AssetBundle":
             entries=obj.read_typetree()["m_Container"]
-            assert len(entries)==2406
+            assert len(entries)==2403
             assert all(a[0]<=b[0] for a,b in zip(entries,entries[1:]))
-            for name in ("custom_battle_001","custom_deck_player","custom_deck_opponent"):
+            for name in (slot.lower(),*(m["slot"].lower() for m in decks.values())):
                 assert any(name in e[0].lower() for e in entries),name
     original_env=UnityPy.load(str(ROOT/"data_assets_39"))
     exported_env=UnityPy.load(patched)
     original_objects={o.path_id:o for o in original_env.objects}
     exported_objects={o.path_id:o for o in exported_env.objects}
     assert set(original_objects)<=set(exported_objects)
-    assert len(exported_objects)==len(original_objects)+3
+    assert len(exported_objects)==len(original_objects)
+    modified={named(original_env,"TextAsset",name)[0].path_id for name in (slot,*(m["slot"] for m in decks.values()))}
     for pid,o in original_objects.items():
-        if o.type.name!="AssetBundle":
+        if pid not in modified:
             assert o.get_raw_data()==exported_objects[pid].get_raw_data(),f"Original object changed: {pid}"
-    print("Verified all original objects preserved; added three assets",faction,len(template),offset)
+    print("Verified only three existing developer assets changed",faction,len(template),offset)
