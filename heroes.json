@@ -1,0 +1,591 @@
+{
+  "source": "https://plantsvszombies.wiki.gg/wiki/Plants_vs._Zombies_Heroes",
+  "classes": [
+    {
+      "name": "Guardian",
+      "faction": "Plant",
+      "icon": "PvZH_Guardian_Icon.webp"
+    },
+    {
+      "name": "Kabloom",
+      "faction": "Plant",
+      "icon": "PvZH_Kabloom_Icon.png"
+    },
+    {
+      "name": "Mega-Grow",
+      "faction": "Plant",
+      "icon": "PvZH_Mega-Grow_Icon.webp"
+    },
+    {
+      "name": "Smarty",
+      "faction": "Plant",
+      "icon": "PvZH_Smarty_Icon.webp"
+    },
+    {
+      "name": "Solar",
+      "faction": "Plant",
+      "icon": "PvZH_Solar_Icon.png"
+    },
+    {
+      "name": "Beastly",
+      "faction": "Zombie",
+      "icon": "PvZH_Beastly_Icon.png"
+    },
+    {
+      "name": "Brainy",
+      "faction": "Zombie",
+      "icon": "PvZH_Brainy_Icon.webp"
+    },
+    {
+      "name": "Crazy",
+      "faction": "Zombie",
+      "icon": "PvZH_Crazy_Icon.png"
+    },
+    {
+      "name": "Hearty",
+      "faction": "Zombie",
+      "icon": "PvZH_Hearty_Icon.png"
+    },
+    {
+      "name": "Sneaky",
+      "faction": "Zombie",
+      "icon": "PvZH_Sneaky_Icon.webp"
+    }
+  ],
+  "heroes": [
+    {
+      "id": "green_shadow",
+      "name": "Green Shadow",
+      "faction": "Plant",
+      "classes": [
+        "Mega-Grow",
+        "Smarty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "Green_ShadowH.webp",
+      "available": true
+    },
+    {
+      "id": "solar_flare",
+      "name": "Solar Flare",
+      "faction": "Plant",
+      "classes": [
+        "Kabloom",
+        "Solar"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "Solar_FlareH.png",
+      "available": true
+    },
+    {
+      "id": "wall_knight",
+      "name": "Wall-Knight",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Solar"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "Wall-KnightH.png",
+      "available": true
+    },
+    {
+      "id": "chompzilla",
+      "name": "Chompzilla",
+      "faction": "Plant",
+      "classes": [
+        "Mega-Grow",
+        "Solar"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "ChompzillaH.png",
+      "available": true
+    },
+    {
+      "id": "spudow",
+      "name": "Spudow",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Kabloom"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "SpudowH.png",
+      "available": true
+    },
+    {
+      "id": "citron",
+      "name": "Citron",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Smarty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "CitronH.png",
+      "available": true
+    },
+    {
+      "id": "grass_knuckles",
+      "name": "Grass Knuckles",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Mega-Grow"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "Grass_KnucklesH.png",
+      "available": true
+    },
+    {
+      "id": "nightcap",
+      "name": "Nightcap",
+      "faction": "Plant",
+      "classes": [
+        "Kabloom",
+        "Smarty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "NightcapH.png",
+      "available": true
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "faction": "Plant",
+      "classes": [
+        "Smarty",
+        "Solar"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "RoseH.png",
+      "available": true
+    },
+    {
+      "id": "captain_combustible",
+      "name": "Captain Combustible",
+      "faction": "Plant",
+      "classes": [
+        "Kabloom",
+        "Mega-Grow"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "Captain_CombustibleH.png",
+      "available": true
+    },
+    {
+      "id": "beta_carrotina",
+      "name": "Beta-Carrotina",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Smarty"
+      ],
+      "introduced": "Galactic Gardens",
+      "availableInSet1": false,
+      "art": "Beta-CarrotinaH.png",
+      "available": true,
+      "rarity": "Limited Hero"
+    },
+    {
+      "id": "super_brainz",
+      "name": "Super Brainz",
+      "faction": "Zombie",
+      "classes": [
+        "Brainy",
+        "Sneaky"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "Super_BrainzH.png",
+      "available": true
+    },
+    {
+      "id": "the_smash",
+      "name": "The Smash",
+      "faction": "Zombie",
+      "classes": [
+        "Beastly",
+        "Hearty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "The_SmashH.png",
+      "available": true
+    },
+    {
+      "id": "impfinity",
+      "name": "Impfinity",
+      "faction": "Zombie",
+      "classes": [
+        "Crazy",
+        "Sneaky"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "ImpfinityH.png",
+      "available": true
+    },
+    {
+      "id": "rustbolt",
+      "name": "Rustbolt",
+      "faction": "Zombie",
+      "classes": [
+        "Brainy",
+        "Hearty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "RustboltH.png",
+      "available": true
+    },
+    {
+      "id": "electric_boogaloo",
+      "name": "Electric Boogaloo",
+      "faction": "Zombie",
+      "classes": [
+        "Beastly",
+        "Crazy"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "Electric_BoogalooH.png",
+      "available": true
+    },
+    {
+      "id": "brain_freeze",
+      "name": "Brain Freeze",
+      "faction": "Zombie",
+      "classes": [
+        "Beastly",
+        "Sneaky"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "Brain_FreezeH.png",
+      "available": true
+    },
+    {
+      "id": "professor_brainstorm",
+      "name": "Professor Brainstorm",
+      "faction": "Zombie",
+      "classes": [
+        "Brainy",
+        "Crazy"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "Professor_BrainstormH.png",
+      "available": true
+    },
+    {
+      "id": "immorticia",
+      "name": "Immorticia",
+      "faction": "Zombie",
+      "classes": [
+        "Beastly",
+        "Brainy"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "ImmorticiaH.png",
+      "available": true
+    },
+    {
+      "id": "z_mech",
+      "name": "Z-Mech",
+      "faction": "Zombie",
+      "classes": [
+        "Crazy",
+        "Hearty"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "Z-MechH.png",
+      "available": true
+    },
+    {
+      "id": "neptuna",
+      "name": "Neptuna",
+      "faction": "Zombie",
+      "classes": [
+        "Hearty",
+        "Sneaky"
+      ],
+      "introduced": "Premium",
+      "availableInSet1": true,
+      "art": "NeptunaH.png",
+      "available": true
+    },
+    {
+      "id": "huge_gigantacus",
+      "name": "Huge-Gigantacus",
+      "faction": "Zombie",
+      "classes": [
+        "Brainy",
+        "Sneaky"
+      ],
+      "introduced": "Galactic Gardens",
+      "availableInSet1": false,
+      "art": "Huge-GigantacusH.webp",
+      "available": true,
+      "rarity": "Limited Hero"
+    },
+    {
+      "id": "the_berserker",
+      "name": "The Berserker",
+      "faction": "Zombie",
+      "classes": [
+        "Hearty",
+        "Crazy",
+        "Sneaky"
+      ],
+      "introduced": "Event",
+      "rarity": "Event Hero",
+      "availableInSet1": false,
+      "available": true,
+      "custom": true,
+      "art": "BlitzerGW2.webp",
+      "superpowers": [
+        {
+          "id": "ultra_tackle",
+          "name": "Ultra Tackle",
+          "cost": 1,
+          "type": "Signature Power",
+          "description": "Deal 4 damage to all Plants and Stun them for 3 turns.",
+          "effects": {
+            "damage": 4,
+            "target": "all_plants",
+            "status": "Stunned",
+            "durationTurns": 3
+          }
+        },
+        {
+          "id": "all_star_enrole",
+          "name": "All-star Enrole",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Hearty",
+          "description": "A Zombie gains the All-star trait, Frenzy and +3/+3. Whenever it destroys a Plant, heal your Hero for the damage it dealt."
+        },
+        {
+          "id": "brute_strength",
+          "name": "Brute Strength",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Crazy",
+          "description": "A Zombie gets +3 Strength."
+        },
+        {
+          "id": "super_stench",
+          "name": "Super Stench",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Sneaky",
+          "description": "All Zombies gain Deadly. Draw a card."
+        }
+      ],
+      "fullArt": "Blitz.png"
+    },
+    {
+      "id": "mo",
+      "name": "Mo",
+      "faction": "Plant",
+      "classes": [
+        "Kabloom",
+        "Solar",
+        "Mega-Grow"
+      ],
+      "introduced": "Custom",
+      "available": true,
+      "availableInSet1": false,
+      "custom": true,
+      "art": "Mo_Task_Icon.png",
+      "superpowers": [
+        {
+          "id": "mulch_maker",
+          "name": "Mulch Maker",
+          "cost": 1,
+          "type": "Signature Power",
+          "description": "Choose a Zombie. Destroy it and reuse its stats to buff a Plant."
+        },
+        {
+          "id": "healing_hose",
+          "name": "Healing Hose",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Solar",
+          "description": "Heal a Plant to full health."
+        },
+        {
+          "id": "rally_the_dinos",
+          "name": "Rally the Dinos",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Mega-Grow",
+          "description": "Activate every Plant Dino-Roar. Draw one card for each Dinosaur activated by this ability."
+        },
+        {
+          "id": "flamethrower",
+          "name": "Flamethrower",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Kabloom",
+          "description": "Give a Zombie Solar Burnt: generates Sun based on HP, takes 1 damage each turn plus 1 per Sun producer, and when destroyed heals the Plant Hero by the total Sun generated."
+        },
+        {
+          "id": "nullify",
+          "name": "Nullify",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Kabloom",
+          "description": "Choose a Zombie. Randomly remove one of its traits, excluding Gravestone."
+        },
+        {
+          "id": "smart_planting",
+          "name": "Smart Planting",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Mega-Grow",
+          "description": "Choose a lane. Conjure the closest Plant counterparts to the Zombies there; they cost 3 Sun less (minimum 0). If no Zombies are there, conjure two cards useful against the opposing Hero and deck."
+        }
+      ],
+      "superpowerSelection": "pending",
+      "alternateArtwork": [
+        "MoFullbody.webp"
+      ],
+      "fullArt": "1280px-HD_Happy_Mo_with_upgrades.webp",
+      "rarity": "Regular Hero"
+    },
+    {
+      "id": "bitter_dill",
+      "name": "Bitter Dill",
+      "origin": "Battle for Neighborville",
+      "faction": "Plant",
+      "classes": [
+        "Guardian",
+        "Kabloom",
+        "Smarty"
+      ],
+      "introduced": "Event",
+      "rarity": "Event Hero",
+      "available": false,
+      "availableInSet1": false,
+      "custom": true,
+      "art": "Bitter_DillBfN.webp",
+      "superpowers": [
+        {
+          "id": "bitterness",
+          "name": "Bitterness",
+          "cost": 1,
+          "type": "Signature Power",
+          "description": "Create a toxic goop environment. Zombies occupying it take 1 damage each turn and have -4 Strength while there."
+        },
+        {
+          "id": "mint_drop",
+          "name": "Mint Drop",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Smarty",
+          "description": "Give a Plant a mint and move it to a chosen lane. Mega-Grow: +4/+4 and Double Strike. Solar: +3 Strength and Strikethrough. Kabloom: +2 Strength and Multi-Shot. Smarty: Amphibious and +3/+3 while in water. Guardian: Armored 3 and +5 Health."
+        },
+        {
+          "id": "call_for_backup",
+          "name": "Call for Backup",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Kabloom",
+          "description": "Conjure any Legendary Plant card regardless of class. It costs 2 less."
+        },
+        {
+          "id": "snack_break",
+          "name": "Snack Break",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Guardian",
+          "description": "Heal your Hero for 10. Shield the damaged Plant with the lowest remaining Health from damage until Bitter Dill takes damage. If no damaged Plant exists, only heal the Hero."
+        }
+      ]
+    },
+    {
+      "id": "baron_von_bats",
+      "name": "Baron von Bats",
+      "origin": "Garden Warfare",
+      "faction": "Zombie",
+      "classes": [
+        "Beastly",
+        "Sneaky",
+        "Hearty"
+      ],
+      "introduced": "Event",
+      "rarity": "Event Hero",
+      "available": true,
+      "availableInSet1": false,
+      "custom": true,
+      "art": "600px-Baron_von_BatsGW2.webp",
+      "availability": {
+        "endsAt": "2026-11-30T23:59:59Z",
+        "returnsAt": "2027-10-31T00:00:00Z"
+      },
+      "superpowers": [
+        {
+          "id": "bat_banish",
+          "name": "Bat Banish",
+          "cost": 1,
+          "type": "Signature Power",
+          "description": "All Plants are covered in bats and are destroyed after 3 turns unless they receive a buff or heal."
+        },
+        {
+          "id": "vampire_call",
+          "name": "Vampire Call",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Sneaky",
+          "description": "Summon one Vimpire in a lane of your choice."
+        },
+        {
+          "id": "vampire_bite",
+          "name": "Vampire Bite",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Beastly",
+          "description": "Deal 6 damage to a selected Plant. Heal your Hero for damage dealt."
+        },
+        {
+          "id": "bat_warp",
+          "name": "Bat Warp",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Sneaky",
+          "description": "Warp away and return with a random Zombie card."
+        },
+        {
+          "id": "vampire_power",
+          "name": "Vampire Power",
+          "cost": 1,
+          "type": "Superpower",
+          "class": "Hearty",
+          "description": "After defeating at least 10 Plants, deal damage to the Plant Hero equal to the combined HP of those defeated Plants."
+        }
+      ],
+      "passives": [
+        {
+          "id": "hunter",
+          "name": "Hunter",
+          "description": "Every Zombie Baron von Bats plays gains Frenzy. All friendly Zombies on the field heal whenever they defeat a Plant."
+        }
+      ],
+      "superpowerSelection": "pending"
+    }
+  ]
+}
