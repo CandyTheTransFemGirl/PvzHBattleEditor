@@ -1,0 +1,167 @@
+{
+  "file": "materials_1",
+  "count": 22,
+  "types": {
+    "Texture2D": 3,
+    "Material": 16,
+    "Sprite": 2,
+    "AssetBundle": 1
+  },
+  "objects": [
+    {
+      "index": 0,
+      "path_id": "-8342937762865657926",
+      "type": "Texture2D",
+      "name": "CircleCutout"
+    },
+    {
+      "index": 1,
+      "path_id": "-7556528075280895818",
+      "type": "Material",
+      "name": "PackArt2DMat"
+    },
+    {
+      "index": 2,
+      "path_id": "-6703668336805917411",
+      "type": "Material",
+      "name": "Sprite-stencil"
+    },
+    {
+      "index": 3,
+      "path_id": "-6143257417975624645",
+      "type": "Material",
+      "name": "Lane2Mask"
+    },
+    {
+      "index": 4,
+      "path_id": "-5450413834798846080",
+      "type": "Material",
+      "name": "UI-Default-LocalMat-Desaturation"
+    },
+    {
+      "index": 5,
+      "path_id": "-5188740873510614143",
+      "type": "Texture2D",
+      "name": "white_1x1"
+    },
+    {
+      "index": 6,
+      "path_id": "-4288311086860241598",
+      "type": "Sprite",
+      "name": "SquareCutout"
+    },
+    {
+      "index": 7,
+      "path_id": "-1876363890660471650",
+      "type": "Material",
+      "name": "Lane1Mask"
+    },
+    {
+      "index": 8,
+      "path_id": "-1819920480324351361",
+      "type": "Material",
+      "name": "ColorizedSprite"
+    },
+    {
+      "index": 9,
+      "path_id": "-194036502451498674",
+      "type": "Material",
+      "name": "CutoutMaterial"
+    },
+    {
+      "index": 10,
+      "path_id": "1",
+      "type": "AssetBundle",
+      "name": "materials",
+      "container_paths": [
+        "assets/ship/bootstrap/materials/anglegradient.mat",
+        "assets/ship/bootstrap/materials/circlecutout.png",
+        "assets/ship/bootstrap/materials/circlecutout.png",
+        "assets/ship/bootstrap/materials/colorizedsprite.mat",
+        "assets/ship/bootstrap/materials/cutoutmaterial.mat",
+        "assets/ship/bootstrap/materials/cutoutmaterialsquare.mat",
+        "assets/ship/bootstrap/materials/lane1.mat",
+        "assets/ship/bootstrap/materials/lane1mask.mat",
+        "assets/ship/bootstrap/materials/lane2.mat",
+        "assets/ship/bootstrap/materials/lane2mask.mat",
+        "assets/ship/bootstrap/materials/packart2dmat.mat",
+        "assets/ship/bootstrap/materials/sprite-stencil.mat",
+        "assets/ship/bootstrap/materials/squarecutout.png",
+        "assets/ship/bootstrap/materials/squarecutout.png",
+        "assets/ship/bootstrap/materials/ui-default-clipper.mat",
+        "assets/ship/bootstrap/materials/ui-default-localmat-80pctdesaturation.mat",
+        "assets/ship/bootstrap/materials/ui-default-localmat-desaturation-gold.mat",
+        "assets/ship/bootstrap/materials/ui-default-localmat-desaturation.mat",
+        "assets/ship/bootstrap/materials/ui-default-localmat-partialdesaturation.mat",
+        "assets/ship/bootstrap/materials/ui-default-localmat.mat"
+      ]
+    },
+    {
+      "index": 11,
+      "path_id": "1174890463495131650",
+      "type": "Material",
+      "name": "AngleGradient"
+    },
+    {
+      "index": 12,
+      "path_id": "3364371267164773202",
+      "type": "Material",
+      "name": "CutoutMaterialSquare"
+    },
+    {
+      "index": 13,
+      "path_id": "5908335235700135268",
+      "type": "Material",
+      "name": "Lane1"
+    },
+    {
+      "index": 14,
+      "path_id": "6335437512357284104",
+      "type": "Material",
+      "name": "Lane2"
+    },
+    {
+      "index": 15,
+      "path_id": "6857035667283389737",
+      "type": "Material",
+      "name": "UI-Default-Clipper"
+    },
+    {
+      "index": 16,
+      "path_id": "7014881563163516142",
+      "type": "Material",
+      "name": "UI-Default-LocalMat-80PctDesaturation"
+    },
+    {
+      "index": 17,
+      "path_id": "7259203310517955122",
+      "type": "Material",
+      "name": "UI-Default-LocalMat-PartialDesaturation"
+    },
+    {
+      "index": 18,
+      "path_id": "7616637118929471032",
+      "type": "Material",
+      "name": "UI-Default-LocalMat-Desaturation-Gold"
+    },
+    {
+      "index": 19,
+      "path_id": "7962154346106981913",
+      "type": "Texture2D",
+      "name": "SquareCutout"
+    },
+    {
+      "index": 20,
+      "path_id": "8277419297834606713",
+      "type": "Sprite",
+      "name": "CircleCutout"
+    },
+    {
+      "index": 21,
+      "path_id": "8956508964552500281",
+      "type": "Material",
+      "name": "UI-Default-LocalMat"
+    }
+  ],
+  "matches": []
+}

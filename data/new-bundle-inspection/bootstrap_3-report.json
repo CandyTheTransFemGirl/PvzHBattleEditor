@@ -1,0 +1,8625 @@
+{
+  "file": "bootstrap_3",
+  "count": 1428,
+  "types": {
+    "RectTransform": 156,
+    "MonoBehaviour": 489,
+    "GameObject": 296,
+    "Sprite": 8,
+    "Canvas": 20,
+    "CanvasRenderer": 122,
+    "Transform": 140,
+    "MonoScript": 75,
+    "SpriteRenderer": 63,
+    "Animator": 19,
+    "MeshFilter": 11,
+    "AnimationClip": 4,
+    "Material": 1,
+    "Texture2D": 8,
+    "MeshRenderer": 10,
+    "BoxCollider2D": 1,
+    "AssetBundle": 1,
+    "Shader": 1,
+    "AnimatorOverrideController": 1,
+    "BoxCollider": 1,
+    "AnimatorController": 1
+  },
+  "objects": [
+    {
+      "index": 0,
+      "path_id": "-9199516415220266589",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1,
+      "path_id": "-9194736035515008447",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 2,
+      "path_id": "-9194302110693182532",
+      "type": "GameObject",
+      "name": "Dave_ring_back"
+    },
+    {
+      "index": 3,
+      "path_id": "-9171958904280639078",
+      "type": "Sprite",
+      "name": "inapp_loading_rotate"
+    },
+    {
+      "index": 4,
+      "path_id": "-9156614952538265470",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 5,
+      "path_id": "-9141480760704424680",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 6,
+      "path_id": "-9131726710934567680",
+      "type": "GameObject",
+      "name": "Dave_R_pupil"
+    },
+    {
+      "index": 7,
+      "path_id": "-9106469290678510631",
+      "type": "GameObject",
+      "name": "Spacer"
+    },
+    {
+      "index": 8,
+      "path_id": "-9097815590416592834",
+      "type": "GameObject",
+      "name": "RetryText"
+    },
+    {
+      "index": 9,
+      "path_id": "-9087099834812357912",
+      "type": "Sprite",
+      "name": "heroselect_bg"
+    },
+    {
+      "index": 10,
+      "path_id": "-9076260260223419864",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 11,
+      "path_id": "-9071752357362782569",
+      "type": "GameObject",
+      "name": "Dave_R_pupil_anim"
+    },
+    {
+      "index": 12,
+      "path_id": "-9063687536919668157",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 13,
+      "path_id": "-9060178510078046311",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 14,
+      "path_id": "-9050599196445745851",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 15,
+      "path_id": "-8996465487265154853",
+      "type": "GameObject",
+      "name": "MessagText"
+    },
+    {
+      "index": 16,
+      "path_id": "-8995017502678345477",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 17,
+      "path_id": "-8993928904960706528",
+      "type": "GameObject",
+      "name": "IconText"
+    },
+    {
+      "index": 18,
+      "path_id": "-8980227559996669071",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 19,
+      "path_id": "-8923324347414605024",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 20,
+      "path_id": "-8915232538358467636",
+      "type": "GameObject",
+      "name": "Label"
+    },
+    {
+      "index": 21,
+      "path_id": "-8910749689281178461",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 22,
+      "path_id": "-8907464373185900729",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 23,
+      "path_id": "-8892317472098255394",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 24,
+      "path_id": "-8864818179960309524",
+      "type": "GameObject",
+      "name": "NoButton"
+    },
+    {
+      "index": 25,
+      "path_id": "-8861221565932664938",
+      "type": "MonoScript",
+      "name": "ScreenSpaceScrimViewMediator"
+    },
+    {
+      "index": 26,
+      "path_id": "-8851821761701216911",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 27,
+      "path_id": "-8836849857669514507",
+      "type": "GameObject",
+      "name": "Dave_R_arm"
+    },
+    {
+      "index": 28,
+      "path_id": "-8828074324064394663",
+      "type": "GameObject",
+      "name": "Background"
+    },
+    {
+      "index": 29,
+      "path_id": "-8826248144273319766",
+      "type": "MonoScript",
+      "name": "ScrollRect"
+    },
+    {
+      "index": 30,
+      "path_id": "-8823428710310370890",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 31,
+      "path_id": "-8816774655906176311",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 32,
+      "path_id": "-8811354473451358153",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 33,
+      "path_id": "-8797238614672040712",
+      "type": "MonoScript",
+      "name": "CanvasScaler"
+    },
+    {
+      "index": 34,
+      "path_id": "-8773888397601756221",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 35,
+      "path_id": "-8756176764904921683",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 36,
+      "path_id": "-8729390536803303257",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 37,
+      "path_id": "-8719368867646358709",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 38,
+      "path_id": "-8711437277940746076",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 39,
+      "path_id": "-8710426501794310794",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 40,
+      "path_id": "-8683296727692259420",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 41,
+      "path_id": "-8676024297855984542",
+      "type": "MonoScript",
+      "name": "InputNotifierComponent"
+    },
+    {
+      "index": 42,
+      "path_id": "-8658767905963712122",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 43,
+      "path_id": "-8650950349060666087",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 44,
+      "path_id": "-8632376157902762953",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 45,
+      "path_id": "-8621476604902544769",
+      "type": "GameObject",
+      "name": "Label"
+    },
+    {
+      "index": 46,
+      "path_id": "-8614846024513622644",
+      "type": "GameObject",
+      "name": "Button"
+    },
+    {
+      "index": 47,
+      "path_id": "-8600344016724986788",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 48,
+      "path_id": "-8596142260590397177",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 49,
+      "path_id": "-8568964268731445910",
+      "type": "MonoScript",
+      "name": "PresenceLog"
+    },
+    {
+      "index": 50,
+      "path_id": "-8557150775376282705",
+      "type": "GameObject",
+      "name": "Debug"
+    },
+    {
+      "index": 51,
+      "path_id": "-8541093468732856229",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 52,
+      "path_id": "-8527249951260059881",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 53,
+      "path_id": "-8518400094534532701",
+      "type": "MonoScript",
+      "name": "CarrotMultiLogSystem"
+    },
+    {
+      "index": 54,
+      "path_id": "-8492808545413131956",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 55,
+      "path_id": "-8481206315797844088",
+      "type": "GameObject",
+      "name": "Rewards (1)"
+    },
+    {
+      "index": 56,
+      "path_id": "-8474632424032661214",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 57,
+      "path_id": "-8426600629547536130",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 58,
+      "path_id": "-8393796402326754606",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 59,
+      "path_id": "-8391440485479161153",
+      "type": "GameObject",
+      "name": "LoadingText"
+    },
+    {
+      "index": 60,
+      "path_id": "-8379474328574024435",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 61,
+      "path_id": "-8345716392199340754",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 62,
+      "path_id": "-8343954517634702754",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 63,
+      "path_id": "-8336952056472723017",
+      "type": "GameObject",
+      "name": "GenericErrorMessageBox"
+    },
+    {
+      "index": 64,
+      "path_id": "-8331533658325724844",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 65,
+      "path_id": "-8311826814525630961",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 66,
+      "path_id": "-8294027611089189556",
+      "type": "GameObject",
+      "name": "Dimmer"
+    },
+    {
+      "index": 67,
+      "path_id": "-8284337738146114277",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 68,
+      "path_id": "-8250427788975339143",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 69,
+      "path_id": "-8249938357162623351",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 70,
+      "path_id": "-8240277752391650743",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 71,
+      "path_id": "-8216939273690186074",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 72,
+      "path_id": "-8195866797230415672",
+      "type": "GameObject",
+      "name": "NumberBlock"
+    },
+    {
+      "index": 73,
+      "path_id": "-8193313174947100291",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 74,
+      "path_id": "-8192750993402129646",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 75,
+      "path_id": "-8160973083648851317",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 76,
+      "path_id": "-8155106197726957214",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 77,
+      "path_id": "-8141370912446564188",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 78,
+      "path_id": "-8139801708937848747",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 79,
+      "path_id": "-8137637113582592234",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 80,
+      "path_id": "-8133155406139728259",
+      "type": "GameObject",
+      "name": "BlackBox"
+    },
+    {
+      "index": 81,
+      "path_id": "-8124255749579788735",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 82,
+      "path_id": "-8122836035388621487",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 83,
+      "path_id": "-8115088923945685960",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 84,
+      "path_id": "-8100112779766389406",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 85,
+      "path_id": "-8091456346061954500",
+      "type": "MonoScript",
+      "name": "HorizontalLayoutGroup"
+    },
+    {
+      "index": 86,
+      "path_id": "-8086454858813181046",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 87,
+      "path_id": "-8036942684176442507",
+      "type": "GameObject",
+      "name": "Dave_L_arm"
+    },
+    {
+      "index": 88,
+      "path_id": "-8029967841605817323",
+      "type": "GameObject",
+      "name": "Dave_mouth_anim"
+    },
+    {
+      "index": 89,
+      "path_id": "-8019665598721176072",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 90,
+      "path_id": "-8015758487162786115",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 91,
+      "path_id": "-8002773206772830683",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 92,
+      "path_id": "-7999783980498802581",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 93,
+      "path_id": "-7978266203517415465",
+      "type": "MonoScript",
+      "name": "Text"
+    },
+    {
+      "index": 94,
+      "path_id": "-7960682098246147526",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 95,
+      "path_id": "-7921413177746911236",
+      "type": "GameObject",
+      "name": "Frame"
+    },
+    {
+      "index": 96,
+      "path_id": "-7906803280228993456",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 97,
+      "path_id": "-7906422064151998143",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 98,
+      "path_id": "-7898929271425385737",
+      "type": "GameObject",
+      "name": "Dave_L_hand"
+    },
+    {
+      "index": 99,
+      "path_id": "-7891056902524561913",
+      "type": "GameObject",
+      "name": "ReturningPlayerButton"
+    },
+    {
+      "index": 100,
+      "path_id": "-7887601392155703954",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 101,
+      "path_id": "-7875151422836270057",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 102,
+      "path_id": "-7872962393448886232",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 103,
+      "path_id": "-7834000277972348770",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 104,
+      "path_id": "-7827377442073521416",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 105,
+      "path_id": "-7826017142669579962",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 106,
+      "path_id": "-7793874790595447624",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 107,
+      "path_id": "-7792613960004054889",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 108,
+      "path_id": "-7761393811401906494",
+      "type": "GameObject",
+      "name": "NumberBlock"
+    },
+    {
+      "index": 109,
+      "path_id": "-7753238316988383467",
+      "type": "GameObject",
+      "name": "Dave_R_index_finger"
+    },
+    {
+      "index": 110,
+      "path_id": "-7744317370526969795",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 111,
+      "path_id": "-7733562260759635739",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 112,
+      "path_id": "-7732664797213486302",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 113,
+      "path_id": "-7727872251737404071",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 114,
+      "path_id": "-7726981408836643395",
+      "type": "MonoScript",
+      "name": "AADLoadingView"
+    },
+    {
+      "index": 115,
+      "path_id": "-7726214790846360608",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 116,
+      "path_id": "-7721603852619373097",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 117,
+      "path_id": "-7667097539708405948",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 118,
+      "path_id": "-7666136137573778380",
+      "type": "GameObject",
+      "name": "Frame"
+    },
+    {
+      "index": 119,
+      "path_id": "-7659675394640506787",
+      "type": "GameObject",
+      "name": "CloseButton"
+    },
+    {
+      "index": 120,
+      "path_id": "-7650761244902881214",
+      "type": "GameObject",
+      "name": "Dave_R_hand"
+    },
+    {
+      "index": 121,
+      "path_id": "-7648541733357078195",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 122,
+      "path_id": "-7598698866212117275",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 123,
+      "path_id": "-7580651799122180290",
+      "type": "GameObject",
+      "name": "Dialog"
+    },
+    {
+      "index": 124,
+      "path_id": "-7571095860472172985",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 125,
+      "path_id": "-7569384840913503991",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 126,
+      "path_id": "-7542276662182028629",
+      "type": "GameObject",
+      "name": "Dave_body"
+    },
+    {
+      "index": 127,
+      "path_id": "-7540826396509246300",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 128,
+      "path_id": "-7536822387467081481",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 129,
+      "path_id": "-7533486728338705662",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 130,
+      "path_id": "-7526368899626822866",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 131,
+      "path_id": "-7521161948969886967",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 132,
+      "path_id": "-7510535097823973885",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 133,
+      "path_id": "-7505225013043826640",
+      "type": "MonoScript",
+      "name": "CarrotDataCore"
+    },
+    {
+      "index": 134,
+      "path_id": "-7495107209664447192",
+      "type": "GameObject",
+      "name": "GenericYesNoMessageBox"
+    },
+    {
+      "index": 135,
+      "path_id": "-7469621556209420012",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 136,
+      "path_id": "-7445538857421790981",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 137,
+      "path_id": "-7436878459305655065",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 138,
+      "path_id": "-7416303562522096034",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 139,
+      "path_id": "-7414049773685478885",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 140,
+      "path_id": "-7405763628187824054",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 141,
+      "path_id": "-7397642892436803422",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 142,
+      "path_id": "-7372450376097680764",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 143,
+      "path_id": "-7362947503966178729",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 144,
+      "path_id": "-7361915596898803414",
+      "type": "AnimationClip",
+      "name": "DefaultTransitionIntro"
+    },
+    {
+      "index": 145,
+      "path_id": "-7357143536001588603",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 146,
+      "path_id": "-7353189162947825441",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 147,
+      "path_id": "-7347453736863958139",
+      "type": "MonoScript",
+      "name": "SoundManager"
+    },
+    {
+      "index": 148,
+      "path_id": "-7343576236133281692",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 149,
+      "path_id": "-7333629602377869509",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 150,
+      "path_id": "-7330745794764924884",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 151,
+      "path_id": "-7327336266172238281",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 152,
+      "path_id": "-7322256231275453619",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 153,
+      "path_id": "-7307071798349584217",
+      "type": "GameObject",
+      "name": "Dave_L_hand_anim"
+    },
+    {
+      "index": 154,
+      "path_id": "-7303399666691493009",
+      "type": "GameObject",
+      "name": "Dave_beard"
+    },
+    {
+      "index": 155,
+      "path_id": "-7283763069954892762",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 156,
+      "path_id": "-7274324329885165553",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 157,
+      "path_id": "-7242087610646933030",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 158,
+      "path_id": "-7231288268903971678",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 159,
+      "path_id": "-7223225587628814648",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 160,
+      "path_id": "-7202029977695992446",
+      "type": "GameObject",
+      "name": "AntFarmInterface"
+    },
+    {
+      "index": 161,
+      "path_id": "-7193668084955039969",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 162,
+      "path_id": "-7186993118490235749",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 163,
+      "path_id": "-7159959090066064707",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 164,
+      "path_id": "-7158912350190668673",
+      "type": "GameObject",
+      "name": "ErrorMessage"
+    },
+    {
+      "index": 165,
+      "path_id": "-7155364301338667254",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 166,
+      "path_id": "-7153083767409346632",
+      "type": "GameObject",
+      "name": "Dave_R_fingers"
+    },
+    {
+      "index": 167,
+      "path_id": "-7112819405802516368",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 168,
+      "path_id": "-7084928522212231460",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 169,
+      "path_id": "-7063643343857253963",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 170,
+      "path_id": "-7041863533839716702",
+      "type": "GameObject",
+      "name": "DownloadsFailedCountText"
+    },
+    {
+      "index": 171,
+      "path_id": "-7032694303580128380",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 172,
+      "path_id": "-7030229213176759517",
+      "type": "MonoScript",
+      "name": "Image"
+    },
+    {
+      "index": 173,
+      "path_id": "-7021792939059370007",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 174,
+      "path_id": "-7003445742304664002",
+      "type": "GameObject",
+      "name": "CancelButton"
+    },
+    {
+      "index": 175,
+      "path_id": "-7000160504607887860",
+      "type": "GameObject",
+      "name": "CoolButton"
+    },
+    {
+      "index": 176,
+      "path_id": "-6961641885818525501",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 177,
+      "path_id": "-6942619228500477681",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 178,
+      "path_id": "-6941682570114235772",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 179,
+      "path_id": "-6931738501560766907",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 180,
+      "path_id": "-6918525934497701439",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 181,
+      "path_id": "-6911496257255576712",
+      "type": "GameObject",
+      "name": "OnlineRequiredForIdentity"
+    },
+    {
+      "index": 182,
+      "path_id": "-6891375030052833842",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 183,
+      "path_id": "-6871618356021761614",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 184,
+      "path_id": "-6865708752492756052",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 185,
+      "path_id": "-6859068746924866247",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 186,
+      "path_id": "-6823944078825683876",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 187,
+      "path_id": "-6820040898245019913",
+      "type": "GameObject",
+      "name": "Dave_L_pupil_anim"
+    },
+    {
+      "index": 188,
+      "path_id": "-6791379139607664596",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 189,
+      "path_id": "-6779673193754861854",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 190,
+      "path_id": "-6777389089470665481",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 191,
+      "path_id": "-6775248903635551372",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 192,
+      "path_id": "-6771655260224352172",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 193,
+      "path_id": "-6758421368100739535",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 194,
+      "path_id": "-6757225994030931534",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 195,
+      "path_id": "-6752970590473153632",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 196,
+      "path_id": "-6727210584297136922",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 197,
+      "path_id": "-6724874354362668591",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 198,
+      "path_id": "-6716961406932762164",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 199,
+      "path_id": "-6714158722526557358",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 200,
+      "path_id": "-6706414624625399747",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 201,
+      "path_id": "-6704332996314775138",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 202,
+      "path_id": "-6698565300092140473",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 203,
+      "path_id": "-6682345867192445542",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 204,
+      "path_id": "-6662735962618645092",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 205,
+      "path_id": "-6661984998239343561",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 206,
+      "path_id": "-6622398490184589041",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 207,
+      "path_id": "-6608822732428980317",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 208,
+      "path_id": "-6596041388088329561",
+      "type": "MonoScript",
+      "name": "GenericMessageBoxView"
+    },
+    {
+      "index": 209,
+      "path_id": "-6586780905066929632",
+      "type": "GameObject",
+      "name": "Root"
+    },
+    {
+      "index": 210,
+      "path_id": "-6568201970098402611",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 211,
+      "path_id": "-6568101325036163279",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 212,
+      "path_id": "-6562632805628259368",
+      "type": "Material",
+      "name": "Sprites-Default"
+    },
+    {
+      "index": 213,
+      "path_id": "-6561951801742067210",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 214,
+      "path_id": "-6549835973143039782",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 215,
+      "path_id": "-6521307257851617589",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 216,
+      "path_id": "-6511687190302271861",
+      "type": "Texture2D",
+      "name": "heroselect_bg"
+    },
+    {
+      "index": 217,
+      "path_id": "-6506574675567426393",
+      "type": "GameObject",
+      "name": "Label"
+    },
+    {
+      "index": 218,
+      "path_id": "-6494215302803981268",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 219,
+      "path_id": "-6483101414734555221",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 220,
+      "path_id": "-6473971681269284544",
+      "type": "MonoScript",
+      "name": "HeroesAntFarmInterface"
+    },
+    {
+      "index": 221,
+      "path_id": "-6467226539690186884",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 222,
+      "path_id": "-6461245821782441160",
+      "type": "GameObject",
+      "name": "Dave_R_hand"
+    },
+    {
+      "index": 223,
+      "path_id": "-6458379197272116208",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 224,
+      "path_id": "-6449259990898891853",
+      "type": "MonoScript",
+      "name": "InputField"
+    },
+    {
+      "index": 225,
+      "path_id": "-6448430273732608356",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 226,
+      "path_id": "-6430075820429314900",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 227,
+      "path_id": "-6428265723798596575",
+      "type": "GameObject",
+      "name": "Label"
+    },
+    {
+      "index": 228,
+      "path_id": "-6420667255012977141",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 229,
+      "path_id": "-6418926087444128482",
+      "type": "GameObject",
+      "name": "Dave_head"
+    },
+    {
+      "index": 230,
+      "path_id": "-6409658462155602674",
+      "type": "GameObject",
+      "name": "Dave_L_eyebrow_anim"
+    },
+    {
+      "index": 231,
+      "path_id": "-6374975876227672467",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 232,
+      "path_id": "-6344880710275866765",
+      "type": "MeshRenderer",
+      "name": ""
+    },
+    {
+      "index": 233,
+      "path_id": "-6341858599599385707",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 234,
+      "path_id": "-6331729770877330217",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 235,
+      "path_id": "-6320749046715690738",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 236,
+      "path_id": "-6289704812110572607",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 237,
+      "path_id": "-6285817753739295909",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 238,
+      "path_id": "-6256814791400125888",
+      "type": "GameObject",
+      "name": "Dave_beard_anim"
+    },
+    {
+      "index": 239,
+      "path_id": "-6241900530084473695",
+      "type": "GameObject",
+      "name": "Dave_R_eyelid_anim"
+    },
+    {
+      "index": 240,
+      "path_id": "-6191445975945806348",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 241,
+      "path_id": "-6190809053012936130",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 242,
+      "path_id": "-6181293562929946395",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 243,
+      "path_id": "-6176743259090699888",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 244,
+      "path_id": "-6142996455485084852",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 245,
+      "path_id": "-6123940934644874449",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 246,
+      "path_id": "-6109327604376158180",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 247,
+      "path_id": "-6098391195204656932",
+      "type": "GameObject",
+      "name": "RetryText"
+    },
+    {
+      "index": 248,
+      "path_id": "-6091230641199421728",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 249,
+      "path_id": "-6065388999076033664",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 250,
+      "path_id": "-6061931480006250736",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 251,
+      "path_id": "-6041287068493209382",
+      "type": "GameObject",
+      "name": "Dave_L_bicep"
+    },
+    {
+      "index": 252,
+      "path_id": "-6035108297033729372",
+      "type": "GameObject",
+      "name": "DownloadsSucceededCountText"
+    },
+    {
+      "index": 253,
+      "path_id": "-6024136376125676046",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 254,
+      "path_id": "-6016122041034490886",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 255,
+      "path_id": "-5990829489700765576",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 256,
+      "path_id": "-5956877439972525046",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 257,
+      "path_id": "-5951212805614118080",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 258,
+      "path_id": "-5948863907307940982",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 259,
+      "path_id": "-5913108482809639390",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 260,
+      "path_id": "-5908214513440091751",
+      "type": "GameObject",
+      "name": "TapToPlayButton"
+    },
+    {
+      "index": 261,
+      "path_id": "-5892932228782719943",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 262,
+      "path_id": "-5892301783534343624",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 263,
+      "path_id": "-5863191670306322293",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 264,
+      "path_id": "-5836248640595078808",
+      "type": "GameObject",
+      "name": "ErrorMessage"
+    },
+    {
+      "index": 265,
+      "path_id": "-5834505438521406786",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 266,
+      "path_id": "-5833851536764280836",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 267,
+      "path_id": "-5833432564703014089",
+      "type": "GameObject",
+      "name": "HeaderImage"
+    },
+    {
+      "index": 268,
+      "path_id": "-5828533411968494698",
+      "type": "GameObject",
+      "name": "SpeechBubble"
+    },
+    {
+      "index": 269,
+      "path_id": "-5825217685499518087",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 270,
+      "path_id": "-5823924545672366932",
+      "type": "GameObject",
+      "name": "CutoutShape"
+    },
+    {
+      "index": 271,
+      "path_id": "-5798267662622675202",
+      "type": "GameObject",
+      "name": "Dave_L_arm_anim"
+    },
+    {
+      "index": 272,
+      "path_id": "-5776754457561503998",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 273,
+      "path_id": "-5757885639484841536",
+      "type": "Texture2D",
+      "name": "title_screen_set_2"
+    },
+    {
+      "index": 274,
+      "path_id": "-5756731282031539842",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 275,
+      "path_id": "-5751936973396974285",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 276,
+      "path_id": "-5751601325511987209",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 277,
+      "path_id": "-5748789421487408353",
+      "type": "MonoScript",
+      "name": "AssetBundlesDownloadProgressView"
+    },
+    {
+      "index": 278,
+      "path_id": "-5743079364313602377",
+      "type": "MonoScript",
+      "name": "AnimatedScreenTransitionView"
+    },
+    {
+      "index": 279,
+      "path_id": "-5729819664021737299",
+      "type": "GameObject",
+      "name": "Dimmer"
+    },
+    {
+      "index": 280,
+      "path_id": "-5708254080640245808",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 281,
+      "path_id": "-5707733852239494215",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 282,
+      "path_id": "-5697980239737082840",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 283,
+      "path_id": "-5689913758362367575",
+      "type": "GameObject",
+      "name": "Dave_beard_anim"
+    },
+    {
+      "index": 284,
+      "path_id": "-5687449727711518090",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 285,
+      "path_id": "-5682262498208470657",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 286,
+      "path_id": "-5677328517956860772",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 287,
+      "path_id": "-5674391327114231201",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 288,
+      "path_id": "-5660658293252296748",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 289,
+      "path_id": "-5656649693686171419",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 290,
+      "path_id": "-5648511383829625752",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 291,
+      "path_id": "-5644514111549547194",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 292,
+      "path_id": "-5643628942756048763",
+      "type": "Sprite",
+      "name": "Dave_L_pupil"
+    },
+    {
+      "index": 293,
+      "path_id": "-5640317391713981472",
+      "type": "GameObject",
+      "name": "Dave_ring_back (1)"
+    },
+    {
+      "index": 294,
+      "path_id": "-5608907632836116816",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 295,
+      "path_id": "-5599993952591309676",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 296,
+      "path_id": "-5591555081716601978",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 297,
+      "path_id": "-5584197748673741554",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 298,
+      "path_id": "-5576956386352584067",
+      "type": "MonoScript",
+      "name": "AudioIntensityCapture"
+    },
+    {
+      "index": 299,
+      "path_id": "-5562386674708516651",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 300,
+      "path_id": "-5545902160219817004",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 301,
+      "path_id": "-5534531387655000536",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 302,
+      "path_id": "-5528134960373298914",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 303,
+      "path_id": "-5501517276800199453",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 304,
+      "path_id": "-5484245863732857933",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 305,
+      "path_id": "-5473810184578008686",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 306,
+      "path_id": "-5466562675452178367",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 307,
+      "path_id": "-5460451239578587882",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 308,
+      "path_id": "-5444891140284633323",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 309,
+      "path_id": "-5437866799976963960",
+      "type": "GameObject",
+      "name": "PressedGlow"
+    },
+    {
+      "index": 310,
+      "path_id": "-5410574906233642455",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 311,
+      "path_id": "-5408668076523437003",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 312,
+      "path_id": "-5392852106782294089",
+      "type": "MonoScript",
+      "name": "ContentSizeFitter"
+    },
+    {
+      "index": 313,
+      "path_id": "-5383083081800030915",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 314,
+      "path_id": "-5382010094324562707",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 315,
+      "path_id": "-5370749720155322573",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 316,
+      "path_id": "-5319616007299487216",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 317,
+      "path_id": "-5316283715085919331",
+      "type": "MonoScript",
+      "name": "LocalizedTextSetterMediator"
+    },
+    {
+      "index": 318,
+      "path_id": "-5300513328805036228",
+      "type": "MonoScript",
+      "name": "CrazyDaveView"
+    },
+    {
+      "index": 319,
+      "path_id": "-5291939531830902669",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 320,
+      "path_id": "-5289334663662356991",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 321,
+      "path_id": "-5278897960272631732",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 322,
+      "path_id": "-5260072532251817661",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 323,
+      "path_id": "-5257523619239448156",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 324,
+      "path_id": "-5254805231902824456",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 325,
+      "path_id": "-5244617939293699230",
+      "type": "MonoScript",
+      "name": "MusicManager"
+    },
+    {
+      "index": 326,
+      "path_id": "-5230085961784432836",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 327,
+      "path_id": "-5216872323540483092",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 328,
+      "path_id": "-5136560394288935492",
+      "type": "GameObject",
+      "name": "Dave_L_arm_anim"
+    },
+    {
+      "index": 329,
+      "path_id": "-5098656142512692189",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 330,
+      "path_id": "-5094584015413780386",
+      "type": "GameObject",
+      "name": "Frame"
+    },
+    {
+      "index": 331,
+      "path_id": "-5093592045561255180",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 332,
+      "path_id": "-5083406416615945792",
+      "type": "MonoScript",
+      "name": "OnlineRequiredForIdentityView"
+    },
+    {
+      "index": 333,
+      "path_id": "-5079654840112282330",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 334,
+      "path_id": "-5072817004573454591",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 335,
+      "path_id": "-5068741804418546815",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 336,
+      "path_id": "-5041657362320547303",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 337,
+      "path_id": "-5023820022560499980",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 338,
+      "path_id": "-5015979179103378462",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 339,
+      "path_id": "-5011678663438201974",
+      "type": "GameObject",
+      "name": "BlackBackground"
+    },
+    {
+      "index": 340,
+      "path_id": "-4989121253375192670",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 341,
+      "path_id": "-4977532160207740794",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 342,
+      "path_id": "-4964995076320756520",
+      "type": "Texture2D",
+      "name": "UISprite"
+    },
+    {
+      "index": 343,
+      "path_id": "-4961036171832027552",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 344,
+      "path_id": "-4957175802793698963",
+      "type": "MonoScript",
+      "name": "AudioEventOnAnimationFrame"
+    },
+    {
+      "index": 345,
+      "path_id": "-4945016618444654428",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 346,
+      "path_id": "-4932265547757497642",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 347,
+      "path_id": "-4922855888363721255",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 348,
+      "path_id": "-4921407084022384476",
+      "type": "GameObject",
+      "name": "StepsBlock (1)"
+    },
+    {
+      "index": 349,
+      "path_id": "-4916684764146041981",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 350,
+      "path_id": "-4914940191749345585",
+      "type": "MonoScript",
+      "name": "CarrotDebugResponse"
+    },
+    {
+      "index": 351,
+      "path_id": "-4914904998084902957",
+      "type": "MonoScript",
+      "name": "ImageAlphaSplitTextureSetter"
+    },
+    {
+      "index": 352,
+      "path_id": "-4912864829325584258",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 353,
+      "path_id": "-4902695513098170110",
+      "type": "Texture2D",
+      "name": "white_pixel"
+    },
+    {
+      "index": 354,
+      "path_id": "-4887044856752162961",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 355,
+      "path_id": "-4882464787823933779",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 356,
+      "path_id": "-4880911997166261560",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 357,
+      "path_id": "-4807575436152125415",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 358,
+      "path_id": "-4781886204606177190",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 359,
+      "path_id": "-4765906696281724181",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 360,
+      "path_id": "-4754737986155494721",
+      "type": "GameObject",
+      "name": "Dave_L_eyelid_anim"
+    },
+    {
+      "index": 361,
+      "path_id": "-4716754420956486213",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 362,
+      "path_id": "-4715110565105547728",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 363,
+      "path_id": "-4692098422114838000",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 364,
+      "path_id": "-4690894794114037987",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 365,
+      "path_id": "-4681981026485147208",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 366,
+      "path_id": "-4662865587253287033",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 367,
+      "path_id": "-4625857930164784864",
+      "type": "GameObject",
+      "name": "Number"
+    },
+    {
+      "index": 368,
+      "path_id": "-4622005515261113184",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 369,
+      "path_id": "-4600465663380935493",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 370,
+      "path_id": "-4599309640100120740",
+      "type": "GameObject",
+      "name": "Dave_L_fingers"
+    },
+    {
+      "index": 371,
+      "path_id": "-4590341573340380240",
+      "type": "GameObject",
+      "name": "TextMeshPro Text"
+    },
+    {
+      "index": 372,
+      "path_id": "-4584779770030722043",
+      "type": "GameObject",
+      "name": "Dave_L_pupil"
+    },
+    {
+      "index": 373,
+      "path_id": "-4576601138056481429",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 374,
+      "path_id": "-4570493945863279829",
+      "type": "Sprite",
+      "name": "white_pixel"
+    },
+    {
+      "index": 375,
+      "path_id": "-4563027795503630242",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 376,
+      "path_id": "-4545652109245493326",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 377,
+      "path_id": "-4542398634407125721",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 378,
+      "path_id": "-4521090128214612805",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 379,
+      "path_id": "-4509734419669816987",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 380,
+      "path_id": "-4492596720689652369",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 381,
+      "path_id": "-4455109751738837545",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 382,
+      "path_id": "-4419009210606322828",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 383,
+      "path_id": "-4416620611489184127",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 384,
+      "path_id": "-4409587079731848869",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 385,
+      "path_id": "-4403528103518016691",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 386,
+      "path_id": "-4396046965980877558",
+      "type": "GameObject",
+      "name": "arrow"
+    },
+    {
+      "index": 387,
+      "path_id": "-4385669035683634425",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 388,
+      "path_id": "-4383555959766899167",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 389,
+      "path_id": "-4378091956654857576",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 390,
+      "path_id": "-4377615353358994426",
+      "type": "GameObject",
+      "name": "Core"
+    },
+    {
+      "index": 391,
+      "path_id": "-4375935003604487249",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 392,
+      "path_id": "-4375078517676826918",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 393,
+      "path_id": "-4344112989918376814",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 394,
+      "path_id": "-4332555223660321576",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 395,
+      "path_id": "-4322326122611343134",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 396,
+      "path_id": "-4311348473956058194",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 397,
+      "path_id": "-4307513859381344069",
+      "type": "MonoScript",
+      "name": "LocalizedTextSetter"
+    },
+    {
+      "index": 398,
+      "path_id": "-4302646858949177850",
+      "type": "GameObject",
+      "name": "DebugBackground"
+    },
+    {
+      "index": 399,
+      "path_id": "-4302621699342297531",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 400,
+      "path_id": "-4295041141496241319",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 401,
+      "path_id": "-4288135902240027926",
+      "type": "GameObject",
+      "name": "BackgroundText"
+    },
+    {
+      "index": 402,
+      "path_id": "-4280634279199501792",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 403,
+      "path_id": "-4260244487712917961",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 404,
+      "path_id": "-4245726364954226216",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 405,
+      "path_id": "-4242395269488117890",
+      "type": "MonoScript",
+      "name": "SoundBankManager"
+    },
+    {
+      "index": 406,
+      "path_id": "-4235863416668094461",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 407,
+      "path_id": "-4233687742557728151",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 408,
+      "path_id": "-4228615108313372315",
+      "type": "GameObject",
+      "name": "Canvas"
+    },
+    {
+      "index": 409,
+      "path_id": "-4228012564372783839",
+      "type": "GameObject",
+      "name": "Dave_L_eye"
+    },
+    {
+      "index": 410,
+      "path_id": "-4227365600932881898",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 411,
+      "path_id": "-4225333159787234877",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 412,
+      "path_id": "-4195731545683341770",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 413,
+      "path_id": "-4188611001646403779",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 414,
+      "path_id": "-4188382292702302131",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 415,
+      "path_id": "-4181461404096050439",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 416,
+      "path_id": "-4167650880807291623",
+      "type": "GameObject",
+      "name": "Background"
+    },
+    {
+      "index": 417,
+      "path_id": "-4167211797408138019",
+      "type": "GameObject",
+      "name": "CrazyDave"
+    },
+    {
+      "index": 418,
+      "path_id": "-4159578721202659763",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 419,
+      "path_id": "-4137178764258500292",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 420,
+      "path_id": "-4110092826571492614",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 421,
+      "path_id": "-4091122306581845359",
+      "type": "GameObject",
+      "name": "StepsBlock (2)"
+    },
+    {
+      "index": 422,
+      "path_id": "-4073615744576903769",
+      "type": "MonoScript",
+      "name": "AADFailureView"
+    },
+    {
+      "index": 423,
+      "path_id": "-4046344853060099879",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 424,
+      "path_id": "-4046097280651121130",
+      "type": "GameObject",
+      "name": "OkButton"
+    },
+    {
+      "index": 425,
+      "path_id": "-4027409447072307509",
+      "type": "GameObject",
+      "name": "Dave_L_hand"
+    },
+    {
+      "index": 426,
+      "path_id": "-4023167126085690559",
+      "type": "GameObject",
+      "name": "Dave_R_eye"
+    },
+    {
+      "index": 427,
+      "path_id": "-3985291281101096024",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 428,
+      "path_id": "-3952847194441373409",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 429,
+      "path_id": "-3936948944883178790",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 430,
+      "path_id": "-3933600839599576698",
+      "type": "MonoScript",
+      "name": "InitialLoginPromptView"
+    },
+    {
+      "index": 431,
+      "path_id": "-3918462955831629393",
+      "type": "GameObject",
+      "name": "Dave_L_eye"
+    },
+    {
+      "index": 432,
+      "path_id": "-3914439315290031641",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 433,
+      "path_id": "-3911111064390428009",
+      "type": "GameObject",
+      "name": "Dave_R_eyebrow_anim"
+    },
+    {
+      "index": 434,
+      "path_id": "-3864078055860174683",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 435,
+      "path_id": "-3838464623991230596",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 436,
+      "path_id": "-3828238860959141590",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 437,
+      "path_id": "-3822027383392654338",
+      "type": "GameObject",
+      "name": "Fill"
+    },
+    {
+      "index": 438,
+      "path_id": "-3809724235489309502",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 439,
+      "path_id": "-3805045077074381839",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 440,
+      "path_id": "-3784349715986073981",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 441,
+      "path_id": "-3782005932906312349",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 442,
+      "path_id": "-3779264234145585456",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 443,
+      "path_id": "-3778533786347413940",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 444,
+      "path_id": "-3773310293750378942",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 445,
+      "path_id": "-3744302356961760318",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 446,
+      "path_id": "-3742121188214993384",
+      "type": "GameObject",
+      "name": "Dave_R_arm_anim"
+    },
+    {
+      "index": 447,
+      "path_id": "-3716433026494055064",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 448,
+      "path_id": "-3692617585119833759",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 449,
+      "path_id": "-3643076266077011939",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 450,
+      "path_id": "-3608119042033429042",
+      "type": "GameObject",
+      "name": "ProgressBar"
+    },
+    {
+      "index": 451,
+      "path_id": "-3602075619369941643",
+      "type": "GameObject",
+      "name": "Dave_L_arm"
+    },
+    {
+      "index": 452,
+      "path_id": "-3589736190255609269",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 453,
+      "path_id": "-3583271745617919438",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 454,
+      "path_id": "-3570280525284984326",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 455,
+      "path_id": "-3546264250305635291",
+      "type": "GameObject",
+      "name": "StepsBlock"
+    },
+    {
+      "index": 456,
+      "path_id": "-3543298132283216045",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 457,
+      "path_id": "-3536134154637975832",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 458,
+      "path_id": "-3534956203228590632",
+      "type": "GameObject",
+      "name": "PopupMenus"
+    },
+    {
+      "index": 459,
+      "path_id": "-3511556529502430310",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 460,
+      "path_id": "-3500041172968184973",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 461,
+      "path_id": "-3487638676081025703",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 462,
+      "path_id": "-3478379385063869315",
+      "type": "MonoScript",
+      "name": "LocalizedFontSetter"
+    },
+    {
+      "index": 463,
+      "path_id": "-3461690829435384405",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 464,
+      "path_id": "-3441305437050090138",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 465,
+      "path_id": "-3420776054533450617",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 466,
+      "path_id": "-3385096306615114163",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 467,
+      "path_id": "-3370207273356859671",
+      "type": "MonoScript",
+      "name": "SafeAreaContainer"
+    },
+    {
+      "index": 468,
+      "path_id": "-3368946174423981822",
+      "type": "GameObject",
+      "name": "Fill"
+    },
+    {
+      "index": 469,
+      "path_id": "-3363906110605088170",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 470,
+      "path_id": "-3329614411313125127",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 471,
+      "path_id": "-3324594294826851543",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 472,
+      "path_id": "-3310488691603767233",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 473,
+      "path_id": "-3303314603686704811",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 474,
+      "path_id": "-3301651953971721851",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 475,
+      "path_id": "-3294426283717338242",
+      "type": "GameObject",
+      "name": "Dave_L_index_finger_anim"
+    },
+    {
+      "index": 476,
+      "path_id": "-3287988175663968315",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 477,
+      "path_id": "-3282015762270481361",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 478,
+      "path_id": "-3281936663251177700",
+      "type": "GameObject",
+      "name": "Number"
+    },
+    {
+      "index": 479,
+      "path_id": "-3276276450402307579",
+      "type": "GameObject",
+      "name": "Dave_R_arm_low_anim"
+    },
+    {
+      "index": 480,
+      "path_id": "-3270153631287371001",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 481,
+      "path_id": "-3264297658282050559",
+      "type": "GameObject",
+      "name": "Dialog"
+    },
+    {
+      "index": 482,
+      "path_id": "-3244793248295852289",
+      "type": "GameObject",
+      "name": "RetryVisuals"
+    },
+    {
+      "index": 483,
+      "path_id": "-3244498415171024503",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 484,
+      "path_id": "-3232519766912308665",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 485,
+      "path_id": "-3218619531714171546",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 486,
+      "path_id": "-3216130141962403550",
+      "type": "GameObject",
+      "name": "Marigold"
+    },
+    {
+      "index": 487,
+      "path_id": "-3204431150308639650",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 488,
+      "path_id": "-3198067344558680121",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 489,
+      "path_id": "-3186689446717398772",
+      "type": "GameObject",
+      "name": "Rewards"
+    },
+    {
+      "index": 490,
+      "path_id": "-3180832566711998016",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 491,
+      "path_id": "-3164375278447990899",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 492,
+      "path_id": "-3161693142274753812",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 493,
+      "path_id": "-3161455980677098829",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 494,
+      "path_id": "-3138512644441357824",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 495,
+      "path_id": "-3130927003878208789",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 496,
+      "path_id": "-3128187714608621232",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 497,
+      "path_id": "-3102243934681979733",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 498,
+      "path_id": "-3101453695118497329",
+      "type": "MeshRenderer",
+      "name": ""
+    },
+    {
+      "index": 499,
+      "path_id": "-3097743067026713493",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 500,
+      "path_id": "-3086286181152186069",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 501,
+      "path_id": "-3046865209129233498",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 502,
+      "path_id": "-3037807665123790512",
+      "type": "GameObject",
+      "name": "CrazyDave_root"
+    },
+    {
+      "index": 503,
+      "path_id": "-3037596389849198274",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 504,
+      "path_id": "-3032805671898565459",
+      "type": "MonoScript",
+      "name": "StateMachineBehaviourListener"
+    },
+    {
+      "index": 505,
+      "path_id": "-3027226483564505051",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 506,
+      "path_id": "-3020472282112740789",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 507,
+      "path_id": "-3012302210044826584",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 508,
+      "path_id": "-3009552187781477480",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 509,
+      "path_id": "-2991482282086924582",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 510,
+      "path_id": "-2988003522969616728",
+      "type": "MeshRenderer",
+      "name": ""
+    },
+    {
+      "index": 511,
+      "path_id": "-2971386602217064943",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 512,
+      "path_id": "-2948967094241336645",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 513,
+      "path_id": "-2910005758239775327",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 514,
+      "path_id": "-2860546017941690196",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 515,
+      "path_id": "-2859276593100147069",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 516,
+      "path_id": "-2852216782420551229",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 517,
+      "path_id": "-2843095782833512543",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 518,
+      "path_id": "-2841204777076636459",
+      "type": "MonoScript",
+      "name": "MessageList"
+    },
+    {
+      "index": 519,
+      "path_id": "-2838714835860876446",
+      "type": "GameObject",
+      "name": "Dave_R_index_finger_anim"
+    },
+    {
+      "index": 520,
+      "path_id": "-2802304563177416139",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 521,
+      "path_id": "-2802118092928253914",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 522,
+      "path_id": "-2790899270005020186",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 523,
+      "path_id": "-2779287478468473282",
+      "type": "GameObject",
+      "name": "Dave_R_eye"
+    },
+    {
+      "index": 524,
+      "path_id": "-2759148827877797015",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 525,
+      "path_id": "-2758288505055626214",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 526,
+      "path_id": "-2734090481351188786",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 527,
+      "path_id": "-2723056750899216695",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 528,
+      "path_id": "-2722195508341138892",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 529,
+      "path_id": "-2718432547347185427",
+      "type": "GameObject",
+      "name": "DismissButton"
+    },
+    {
+      "index": 530,
+      "path_id": "-2701580467949098420",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 531,
+      "path_id": "-2697343347809603445",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 532,
+      "path_id": "-2687716568505998379",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 533,
+      "path_id": "-2685699542634820191",
+      "type": "AnimationClip",
+      "name": "DefaultTransitionIdle"
+    },
+    {
+      "index": 534,
+      "path_id": "-2677267661795171450",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 535,
+      "path_id": "-2662162704904700377",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 536,
+      "path_id": "-2659356195006637190",
+      "type": "GameObject",
+      "name": "Dave_L_pupil_anim"
+    },
+    {
+      "index": 537,
+      "path_id": "-2644604120470795207",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 538,
+      "path_id": "-2639925175319075494",
+      "type": "GameObject",
+      "name": "AssetBundleDownloadProgress"
+    },
+    {
+      "index": 539,
+      "path_id": "-2634225680476514302",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 540,
+      "path_id": "-2615230247914348515",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 541,
+      "path_id": "-2597092594153732696",
+      "type": "GameObject",
+      "name": "BackgroundText"
+    },
+    {
+      "index": 542,
+      "path_id": "-2581688005040018788",
+      "type": "GameObject",
+      "name": "Dave_R_eyelid_anim"
+    },
+    {
+      "index": 543,
+      "path_id": "-2576377966594661574",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 544,
+      "path_id": "-2550656548445384203",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 545,
+      "path_id": "-2548701902387295834",
+      "type": "GameObject",
+      "name": "Dave_L_eyelid_anim"
+    },
+    {
+      "index": 546,
+      "path_id": "-2543507096444438495",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 547,
+      "path_id": "-2538402187336022660",
+      "type": "GameObject",
+      "name": "ExceptionHandlerMessage"
+    },
+    {
+      "index": 548,
+      "path_id": "-2533952253620595842",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 549,
+      "path_id": "-2496575397816260391",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 550,
+      "path_id": "-2491899220981836586",
+      "type": "MeshRenderer",
+      "name": ""
+    },
+    {
+      "index": 551,
+      "path_id": "-2487019717229096938",
+      "type": "Texture2D",
+      "name": "Title_Screen_main"
+    },
+    {
+      "index": 552,
+      "path_id": "-2458338877698160234",
+      "type": "GameObject",
+      "name": "DownloadsFailedCountText"
+    },
+    {
+      "index": 553,
+      "path_id": "-2451873413049385051",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 554,
+      "path_id": "-2451522217241694501",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 555,
+      "path_id": "-2442579209258701825",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 556,
+      "path_id": "-2433743448478425202",
+      "type": "GameObject",
+      "name": "Dave_L_index_finger_anim"
+    },
+    {
+      "index": 557,
+      "path_id": "-2412732293905673766",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 558,
+      "path_id": "-2387540187135987544",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 559,
+      "path_id": "-2367732070093520501",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 560,
+      "path_id": "-2363088681415959532",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 561,
+      "path_id": "-2343553790163279765",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 562,
+      "path_id": "-2334830788097894429",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 563,
+      "path_id": "-2316017447414444067",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 564,
+      "path_id": "-2308654757485478167",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 565,
+      "path_id": "-2307147483002923746",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 566,
+      "path_id": "-2304922075665101374",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 567,
+      "path_id": "-2301689950032763550",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 568,
+      "path_id": "-2268938660918338910",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 569,
+      "path_id": "-2266651966255129634",
+      "type": "MonoScript",
+      "name": "AkGameObj"
+    },
+    {
+      "index": 570,
+      "path_id": "-2253533590131318441",
+      "type": "GameObject",
+      "name": "Background"
+    },
+    {
+      "index": 571,
+      "path_id": "-2252782430415081737",
+      "type": "MonoScript",
+      "name": "AutomationFindable"
+    },
+    {
+      "index": 572,
+      "path_id": "-2243010279528121027",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 573,
+      "path_id": "-2186624133055300857",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 574,
+      "path_id": "-2166761240443728504",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 575,
+      "path_id": "-2159699429583230002",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 576,
+      "path_id": "-2157767093462799334",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 577,
+      "path_id": "-2156626952301726360",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 578,
+      "path_id": "-2155643614149785270",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 579,
+      "path_id": "-2151159716614613293",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 580,
+      "path_id": "-2109000638028587890",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 581,
+      "path_id": "-2103992480216696138",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 582,
+      "path_id": "-2097482095106331675",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 583,
+      "path_id": "-2084070591793175964",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 584,
+      "path_id": "-2060122489849105995",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 585,
+      "path_id": "-2051523339187773941",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 586,
+      "path_id": "-2032921570553715303",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 587,
+      "path_id": "-2022214660863804188",
+      "type": "Sprite",
+      "name": "InputFieldBackground"
+    },
+    {
+      "index": 588,
+      "path_id": "-1948867693287718747",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 589,
+      "path_id": "-1907461529026411185",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 590,
+      "path_id": "-1903580914079292467",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 591,
+      "path_id": "-1844098220485421832",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 592,
+      "path_id": "-1819297319781704103",
+      "type": "GameObject",
+      "name": "AntViewHeroesMenus"
+    },
+    {
+      "index": 593,
+      "path_id": "-1791373843517845602",
+      "type": "GameObject",
+      "name": "Label"
+    },
+    {
+      "index": 594,
+      "path_id": "-1790970462738171117",
+      "type": "GameObject",
+      "name": "Dimmer"
+    },
+    {
+      "index": 595,
+      "path_id": "-1776399650863530117",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 596,
+      "path_id": "-1767256685677169013",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 597,
+      "path_id": "-1757544855923790654",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 598,
+      "path_id": "-1746490079662038213",
+      "type": "MonoScript",
+      "name": "HeroesImage"
+    },
+    {
+      "index": 599,
+      "path_id": "-1737205200065952436",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 600,
+      "path_id": "-1728531074052487275",
+      "type": "GameObject",
+      "name": "ConfirmationButton"
+    },
+    {
+      "index": 601,
+      "path_id": "-1725817939853272149",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 602,
+      "path_id": "-1725764202618740792",
+      "type": "GameObject",
+      "name": "RootMenus"
+    },
+    {
+      "index": 603,
+      "path_id": "-1725152377325493138",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 604,
+      "path_id": "-1690068704996735884",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 605,
+      "path_id": "-1686771739553405838",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 606,
+      "path_id": "-1678398752132762266",
+      "type": "MonoScript",
+      "name": "AppOutOfDateView"
+    },
+    {
+      "index": 607,
+      "path_id": "-1667086448449755273",
+      "type": "GameObject",
+      "name": "CrazyDaveAADSuccess"
+    },
+    {
+      "index": 608,
+      "path_id": "-1635728876514444591",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 609,
+      "path_id": "-1599380604104614323",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 610,
+      "path_id": "-1557048627577689367",
+      "type": "GameObject",
+      "name": "Dave_R_arm_anim"
+    },
+    {
+      "index": 611,
+      "path_id": "-1550973087310933443",
+      "type": "MonoScript",
+      "name": "HeroesButton"
+    },
+    {
+      "index": 612,
+      "path_id": "-1532190692297471693",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 613,
+      "path_id": "-1529345772762907167",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 614,
+      "path_id": "-1527400082098393726",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 615,
+      "path_id": "-1497030521530440841",
+      "type": "MeshRenderer",
+      "name": ""
+    },
+    {
+      "index": 616,
+      "path_id": "-1494989750073741601",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 617,
+      "path_id": "-1487683461895681384",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 618,
+      "path_id": "-1467736419775507445",
+      "type": "GameObject",
+      "name": "Scrim"
+    },
+    {
+      "index": 619,
+      "path_id": "-1451582110245420306",
+      "type": "GameObject",
+      "name": "arrow"
+    },
+    {
+      "index": 620,
+      "path_id": "-1441124576073002065",
+      "type": "MonoScript",
+      "name": "GenericYesNoMessageBoxView"
+    },
+    {
+      "index": 621,
+      "path_id": "-1412074286087187707",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 622,
+      "path_id": "-1410235698919236623",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 623,
+      "path_id": "-1384934987532509116",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 624,
+      "path_id": "-1331290257944263742",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 625,
+      "path_id": "-1318097770117719679",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 626,
+      "path_id": "-1310633250914792572",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 627,
+      "path_id": "-1309122501008806967",
+      "type": "GameObject",
+      "name": "InitialLoginPrompt"
+    },
+    {
+      "index": 628,
+      "path_id": "-1295748783269571298",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 629,
+      "path_id": "-1277135235672419165",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 630,
+      "path_id": "-1256044198259029439",
+      "type": "GameObject",
+      "name": "BlankScrim"
+    },
+    {
+      "index": 631,
+      "path_id": "-1247783888821930959",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 632,
+      "path_id": "-1241127807308917526",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 633,
+      "path_id": "-1238311004090755002",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 634,
+      "path_id": "-1220191309696523985",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 635,
+      "path_id": "-1213288352636535070",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 636,
+      "path_id": "-1209102393495382414",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 637,
+      "path_id": "-1208334380826437671",
+      "type": "GameObject",
+      "name": "CrazyDave_root"
+    },
+    {
+      "index": 638,
+      "path_id": "-1205613465257827259",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 639,
+      "path_id": "-1184944762068161634",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 640,
+      "path_id": "-1169693630916864960",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 641,
+      "path_id": "-1144140144590507528",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 642,
+      "path_id": "-1143595048675641148",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 643,
+      "path_id": "-1133789888850609884",
+      "type": "GameObject",
+      "name": "Rewards (2)"
+    },
+    {
+      "index": 644,
+      "path_id": "-1127925639796325974",
+      "type": "GameObject",
+      "name": "AADFailureScreen"
+    },
+    {
+      "index": 645,
+      "path_id": "-1122406329852155703",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 646,
+      "path_id": "-1102190292087992963",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 647,
+      "path_id": "-1098994826577569662",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 648,
+      "path_id": "-1096918590153164706",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 649,
+      "path_id": "-1072873718851536942",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 650,
+      "path_id": "-1063136477486810829",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 651,
+      "path_id": "-1058673260209962513",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 652,
+      "path_id": "-1053051147590063050",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 653,
+      "path_id": "-1028585691950688208",
+      "type": "GameObject",
+      "name": "DebugBackground"
+    },
+    {
+      "index": 654,
+      "path_id": "-1008244197024978830",
+      "type": "MonoScript",
+      "name": "TextContainer"
+    },
+    {
+      "index": 655,
+      "path_id": "-1002171138398776900",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 656,
+      "path_id": "-995632632291176047",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 657,
+      "path_id": "-994761291941087035",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 658,
+      "path_id": "-989247492454368951",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 659,
+      "path_id": "-985993715355289801",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 660,
+      "path_id": "-984013376664688330",
+      "type": "MonoScript",
+      "name": "TextMeshPro"
+    },
+    {
+      "index": 661,
+      "path_id": "-977576072596471141",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 662,
+      "path_id": "-968934173916167846",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 663,
+      "path_id": "-957970666848642029",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 664,
+      "path_id": "-942862375942915167",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 665,
+      "path_id": "-921416840763171333",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 666,
+      "path_id": "-920021433045919131",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 667,
+      "path_id": "-912705913016497318",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 668,
+      "path_id": "-906849603181154065",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 669,
+      "path_id": "-894482613948378532",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 670,
+      "path_id": "-883047512547854662",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 671,
+      "path_id": "-865686649285333790",
+      "type": "GameObject",
+      "name": "Dave_L_eyelid"
+    },
+    {
+      "index": 672,
+      "path_id": "-863094677228875343",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 673,
+      "path_id": "-830623528133982931",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 674,
+      "path_id": "-787143586316466668",
+      "type": "MonoScript",
+      "name": "Button"
+    },
+    {
+      "index": 675,
+      "path_id": "-740650321855765573",
+      "type": "GameObject",
+      "name": "Dave_mouth_anim"
+    },
+    {
+      "index": 676,
+      "path_id": "-723354802997033544",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 677,
+      "path_id": "-715874907263585881",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 678,
+      "path_id": "-704484226620750608",
+      "type": "GameObject",
+      "name": "Frame"
+    },
+    {
+      "index": 679,
+      "path_id": "-695080812587615823",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 680,
+      "path_id": "-666900319355136769",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 681,
+      "path_id": "-623492208374516206",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 682,
+      "path_id": "-605718283705925082",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 683,
+      "path_id": "-601641345985812298",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 684,
+      "path_id": "-580824536335824502",
+      "type": "GameObject",
+      "name": "Dave_R_arm_low_anim"
+    },
+    {
+      "index": 685,
+      "path_id": "-549107897071543583",
+      "type": "Texture2D",
+      "name": "inapp_loading_rotate"
+    },
+    {
+      "index": 686,
+      "path_id": "-512849356456538226",
+      "type": "GameObject",
+      "name": "AppOutOfDate"
+    },
+    {
+      "index": 687,
+      "path_id": "-502152711518314813",
+      "type": "GameObject",
+      "name": "Image"
+    },
+    {
+      "index": 688,
+      "path_id": "-488408267301043319",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 689,
+      "path_id": "-481447622241302782",
+      "type": "Texture2D",
+      "name": "InputFieldBackground"
+    },
+    {
+      "index": 690,
+      "path_id": "-456552496107515488",
+      "type": "GameObject",
+      "name": "AADConfirmationScreen"
+    },
+    {
+      "index": 691,
+      "path_id": "-442848416375102036",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 692,
+      "path_id": "-439602000527182496",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 693,
+      "path_id": "-433876557912302521",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 694,
+      "path_id": "-418218369461862719",
+      "type": "GameObject",
+      "name": "Label"
+    },
+    {
+      "index": 695,
+      "path_id": "-400798181557960809",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 696,
+      "path_id": "-373124883525981987",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 697,
+      "path_id": "-371221923143947201",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 698,
+      "path_id": "-354209480420100358",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 699,
+      "path_id": "-339080309021655876",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 700,
+      "path_id": "-328830091795054732",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 701,
+      "path_id": "-319208940785764738",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 702,
+      "path_id": "-282327816952590927",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 703,
+      "path_id": "-269196005141910496",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 704,
+      "path_id": "-254024771203232721",
+      "type": "GameObject",
+      "name": "Dave_head_anim"
+    },
+    {
+      "index": 705,
+      "path_id": "-219021560143931458",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 706,
+      "path_id": "-214024941165683304",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 707,
+      "path_id": "-177633709052150722",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 708,
+      "path_id": "-171014788826920925",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 709,
+      "path_id": "-166155676504707436",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 710,
+      "path_id": "-147626705013378615",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 711,
+      "path_id": "-143578561055001165",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 712,
+      "path_id": "-138379779643492051",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 713,
+      "path_id": "-131238892436014742",
+      "type": "GameObject",
+      "name": "NumberBlock"
+    },
+    {
+      "index": 714,
+      "path_id": "-109233937304344022",
+      "type": "GameObject",
+      "name": "DownloadDetails"
+    },
+    {
+      "index": 715,
+      "path_id": "-109207641497591548",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 716,
+      "path_id": "-107041780582983751",
+      "type": "GameObject",
+      "name": "Canvas"
+    },
+    {
+      "index": 717,
+      "path_id": "-100750444397089424",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 718,
+      "path_id": "-92917582269282089",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 719,
+      "path_id": "-64078556700864190",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 720,
+      "path_id": "-54606049826508612",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 721,
+      "path_id": "-47901660551843266",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 722,
+      "path_id": "-45635492608858323",
+      "type": "GameObject",
+      "name": "Panel"
+    },
+    {
+      "index": 723,
+      "path_id": "-20384855693178966",
+      "type": "BoxCollider2D",
+      "name": ""
+    },
+    {
+      "index": 724,
+      "path_id": "-18017890507123997",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 725,
+      "path_id": "1",
+      "type": "AssetBundle",
+      "name": "bootstrap",
+      "container_paths": [
+        "assets/ship/bootstrap/aadconfirmationscreen.prefab",
+        "assets/ship/bootstrap/aadfailurescreen.prefab",
+        "assets/ship/bootstrap/aadloadingview.prefab",
+        "assets/ship/bootstrap/aadsuccessview.prefab",
+        "assets/ship/bootstrap/appoutofdate.prefab",
+        "assets/ship/bootstrap/assetbundledownloadprogress.prefab",
+        "assets/ship/bootstrap/crazydave_carnival_aad.prefab",
+        "assets/ship/bootstrap/crazydaveaadsuccess.prefab",
+        "assets/ship/bootstrap/defaultscreentransition.prefab",
+        "assets/ship/bootstrap/devicenotsupportedmessage.prefab",
+        "assets/ship/bootstrap/ealinkupsellscreen.prefab",
+        "assets/ship/bootstrap/exceptionhandlermessageui.prefab",
+        "assets/ship/bootstrap/genericmessagebox.prefab",
+        "assets/ship/bootstrap/genericyesnomessagebox.prefab",
+        "assets/ship/bootstrap/networkspinnerscreentransition.prefab",
+        "assets/ship/bootstrap/onlinerequiredforidentity.prefab",
+        "assets/ship/bootstrap/reusabledownloadscreen.prefab",
+        "assets/ship/bootstrap/screentransitionwithloader.prefab",
+        "assets/ship/bootstrap/soundengine.prefab",
+        "assets/ship/prefabs/ui/genericerrormessagebox.prefab",
+        "assets/ship/prefabs/ui/initialloginprompt.prefab",
+        "assets/ship/prefabs/ui/inputfield.prefab",
+        "assets/ship/social/prefabs/antfarminterface.prefab",
+        "assets/ship/social/prefabs/antviewheroes.prefab",
+        "assets/ship/social/prefabs/antviewheroesmenus.prefab"
+      ]
+    },
+    {
+      "index": 726,
+      "path_id": "3686648461318904",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 727,
+      "path_id": "34238469978397776",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 728,
+      "path_id": "38861690050489314",
+      "type": "Sprite",
+      "name": "UISprite"
+    },
+    {
+      "index": 729,
+      "path_id": "41822729357674977",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 730,
+      "path_id": "54038510031481951",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 731,
+      "path_id": "79124306154358001",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 732,
+      "path_id": "125827086274880650",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 733,
+      "path_id": "150229472788307635",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 734,
+      "path_id": "152804725400360792",
+      "type": "MonoScript",
+      "name": "DownloadRetryButtonListener"
+    },
+    {
+      "index": 735,
+      "path_id": "153181504761631078",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 736,
+      "path_id": "154558733420893511",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 737,
+      "path_id": "189896792207086886",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 738,
+      "path_id": "190132526611688209",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 739,
+      "path_id": "209620264204497824",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 740,
+      "path_id": "212286228751263282",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 741,
+      "path_id": "231962199791652875",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 742,
+      "path_id": "238039476529803876",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 743,
+      "path_id": "238823368163837963",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 744,
+      "path_id": "267617810772249543",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 745,
+      "path_id": "305126494094600747",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 746,
+      "path_id": "305570743279977015",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 747,
+      "path_id": "305734304150791629",
+      "type": "GameObject",
+      "name": "Dave_Pot"
+    },
+    {
+      "index": 748,
+      "path_id": "326688617630622582",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 749,
+      "path_id": "327150158352936080",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 750,
+      "path_id": "342395923157421050",
+      "type": "GameObject",
+      "name": "ButtonHolder"
+    },
+    {
+      "index": 751,
+      "path_id": "348253180598357110",
+      "type": "MonoScript",
+      "name": "VerticalLayoutGroup"
+    },
+    {
+      "index": 752,
+      "path_id": "350689369724280363",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 753,
+      "path_id": "363055240669601306",
+      "type": "GameObject",
+      "name": "RetryButton"
+    },
+    {
+      "index": 754,
+      "path_id": "380973934679775647",
+      "type": "GameObject",
+      "name": "DownloadsRemainingText"
+    },
+    {
+      "index": 755,
+      "path_id": "406871573760670551",
+      "type": "MonoScript",
+      "name": "AntFarmLog"
+    },
+    {
+      "index": 756,
+      "path_id": "425168875757824589",
+      "type": "MonoScript",
+      "name": "LayoutElement"
+    },
+    {
+      "index": 757,
+      "path_id": "446237328884423879",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 758,
+      "path_id": "447904992696516915",
+      "type": "GameObject",
+      "name": "Root"
+    },
+    {
+      "index": 759,
+      "path_id": "464955980011425359",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 760,
+      "path_id": "471067077193145999",
+      "type": "GameObject",
+      "name": "CheatMenu"
+    },
+    {
+      "index": 761,
+      "path_id": "485292230505592133",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 762,
+      "path_id": "507553810562476817",
+      "type": "GameObject",
+      "name": "UI"
+    },
+    {
+      "index": 763,
+      "path_id": "528011321646255486",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 764,
+      "path_id": "540356538521515913",
+      "type": "GameObject",
+      "name": "Canvas"
+    },
+    {
+      "index": 765,
+      "path_id": "550010364980101947",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 766,
+      "path_id": "567303476948169691",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 767,
+      "path_id": "578051683568378146",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 768,
+      "path_id": "584437172046186081",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 769,
+      "path_id": "603179058336297365",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 770,
+      "path_id": "608791677659920438",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 771,
+      "path_id": "633141929281130995",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 772,
+      "path_id": "691540011849002282",
+      "type": "GameObject",
+      "name": "CloseButton"
+    },
+    {
+      "index": 773,
+      "path_id": "693314203233393768",
+      "type": "GameObject",
+      "name": "BackgroundInside (1)"
+    },
+    {
+      "index": 774,
+      "path_id": "697482843125116971",
+      "type": "GameObject",
+      "name": "DownloadsSucceededCountText"
+    },
+    {
+      "index": 775,
+      "path_id": "701105767176794441",
+      "type": "GameObject",
+      "name": "CoolButton"
+    },
+    {
+      "index": 776,
+      "path_id": "705914139610097021",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 777,
+      "path_id": "724022159255818087",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 778,
+      "path_id": "729055347531697730",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 779,
+      "path_id": "729357011042189343",
+      "type": "GameObject",
+      "name": "ScreenTransitionWithLoader"
+    },
+    {
+      "index": 780,
+      "path_id": "748594789155389399",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 781,
+      "path_id": "750875378597271822",
+      "type": "GameObject",
+      "name": "Dave_mouth_art"
+    },
+    {
+      "index": 782,
+      "path_id": "755502067197781374",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 783,
+      "path_id": "791864997523928225",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 784,
+      "path_id": "830553313825978564",
+      "type": "GameObject",
+      "name": "Dave_ring"
+    },
+    {
+      "index": 785,
+      "path_id": "850431483147643664",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 786,
+      "path_id": "863671362243994536",
+      "type": "GameObject",
+      "name": "BackgroundInside"
+    },
+    {
+      "index": 787,
+      "path_id": "872735615419478210",
+      "type": "GameObject",
+      "name": "Canvas"
+    },
+    {
+      "index": 788,
+      "path_id": "885109826178601201",
+      "type": "GameObject",
+      "name": "GenericMessageBox"
+    },
+    {
+      "index": 789,
+      "path_id": "891393306109173267",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 790,
+      "path_id": "928530589058572268",
+      "type": "GameObject",
+      "name": "Overlay"
+    },
+    {
+      "index": 791,
+      "path_id": "930532380532864395",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 792,
+      "path_id": "938656192180352302",
+      "type": "MonoScript",
+      "name": "TextMeshProUGUI"
+    },
+    {
+      "index": 793,
+      "path_id": "946030543723253498",
+      "type": "GameObject",
+      "name": "Dave_head"
+    },
+    {
+      "index": 794,
+      "path_id": "950141727594046851",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 795,
+      "path_id": "952711712739935429",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 796,
+      "path_id": "972740548034451698",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 797,
+      "path_id": "975692637258641133",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 798,
+      "path_id": "979720171136874993",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 799,
+      "path_id": "997857863804900864",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 800,
+      "path_id": "1007159852809866350",
+      "type": "Sprite",
+      "name": "Title_Screen_main"
+    },
+    {
+      "index": 801,
+      "path_id": "1017068783983252593",
+      "type": "GameObject",
+      "name": "Number"
+    },
+    {
+      "index": 802,
+      "path_id": "1024937242920511580",
+      "type": "AnimationClip",
+      "name": "NetworkRequestSpinner"
+    },
+    {
+      "index": 803,
+      "path_id": "1027052164024666919",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 804,
+      "path_id": "1039613394335291751",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 805,
+      "path_id": "1041275942279643839",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 806,
+      "path_id": "1045272376239466066",
+      "type": "GameObject",
+      "name": "Background"
+    },
+    {
+      "index": 807,
+      "path_id": "1047740035000129235",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 808,
+      "path_id": "1068081359313558047",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 809,
+      "path_id": "1073969585481894780",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 810,
+      "path_id": "1110728215927367502",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 811,
+      "path_id": "1114695021336613974",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 812,
+      "path_id": "1123204033754978719",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 813,
+      "path_id": "1139287936888498652",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 814,
+      "path_id": "1152085032550416008",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 815,
+      "path_id": "1237447112608966492",
+      "type": "GameObject",
+      "name": "Button"
+    },
+    {
+      "index": 816,
+      "path_id": "1250381229189075807",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 817,
+      "path_id": "1252820557546823179",
+      "type": "GameObject",
+      "name": "Dave_L_fingers_anim"
+    },
+    {
+      "index": 818,
+      "path_id": "1256866872387282113",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 819,
+      "path_id": "1276942044160518986",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 820,
+      "path_id": "1278969925327005682",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 821,
+      "path_id": "1286697160143820761",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 822,
+      "path_id": "1289285364013749800",
+      "type": "GameObject",
+      "name": "SplashImage"
+    },
+    {
+      "index": 823,
+      "path_id": "1329032149067817367",
+      "type": "GameObject",
+      "name": "Dave_ring_back"
+    },
+    {
+      "index": 824,
+      "path_id": "1346631738601029570",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 825,
+      "path_id": "1350209588642886123",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 826,
+      "path_id": "1360424491942800321",
+      "type": "GameObject",
+      "name": "DeleteButton"
+    },
+    {
+      "index": 827,
+      "path_id": "1369639245393271662",
+      "type": "GameObject",
+      "name": "Canvas"
+    },
+    {
+      "index": 828,
+      "path_id": "1378159651010770988",
+      "type": "GameObject",
+      "name": "HeaderText"
+    },
+    {
+      "index": 829,
+      "path_id": "1386784570176297426",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 830,
+      "path_id": "1387621080406439849",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 831,
+      "path_id": "1392234791391038192",
+      "type": "GameObject",
+      "name": "EALinkUpsellScreen"
+    },
+    {
+      "index": 832,
+      "path_id": "1402515581199936836",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 833,
+      "path_id": "1417848816632444651",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 834,
+      "path_id": "1422403621802594623",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 835,
+      "path_id": "1456557755791947697",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 836,
+      "path_id": "1456999687617022825",
+      "type": "GameObject",
+      "name": "ButtonLabel"
+    },
+    {
+      "index": 837,
+      "path_id": "1469545293915795402",
+      "type": "GameObject",
+      "name": "Dave_L_pupil"
+    },
+    {
+      "index": 838,
+      "path_id": "1513052641871549169",
+      "type": "GameObject",
+      "name": "Dave_R_hand_anim"
+    },
+    {
+      "index": 839,
+      "path_id": "1513389204565840228",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 840,
+      "path_id": "1518942457206398091",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 841,
+      "path_id": "1522952466571933324",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 842,
+      "path_id": "1533980074814670610",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 843,
+      "path_id": "1548091462906527476",
+      "type": "GameObject",
+      "name": "Dave_R_bicep"
+    },
+    {
+      "index": 844,
+      "path_id": "1570464181412213951",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 845,
+      "path_id": "1588421701476212764",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 846,
+      "path_id": "1596659156973567543",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 847,
+      "path_id": "1606781635055929427",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 848,
+      "path_id": "1611445531782175579",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 849,
+      "path_id": "1615727728851692708",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 850,
+      "path_id": "1631832981696436734",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 851,
+      "path_id": "1679378845136290894",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 852,
+      "path_id": "1680769542634878261",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 853,
+      "path_id": "1689620489998087316",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 854,
+      "path_id": "1691293888777680203",
+      "type": "GameObject",
+      "name": "Visuals"
+    },
+    {
+      "index": 855,
+      "path_id": "1726786968028606577",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 856,
+      "path_id": "1734721672118795948",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 857,
+      "path_id": "1746300080914080070",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 858,
+      "path_id": "1763379472247103654",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 859,
+      "path_id": "1799980382233831300",
+      "type": "GameObject",
+      "name": "Dave_L_eyebrow"
+    },
+    {
+      "index": 860,
+      "path_id": "1846192632719568902",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 861,
+      "path_id": "1849671858587536006",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 862,
+      "path_id": "1854874291502017417",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 863,
+      "path_id": "1859338785852669343",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 864,
+      "path_id": "1874150558800932152",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 865,
+      "path_id": "1905010114349631447",
+      "type": "GameObject",
+      "name": "Dave_body"
+    },
+    {
+      "index": 866,
+      "path_id": "1907263713823339724",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 867,
+      "path_id": "1908364471018153199",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 868,
+      "path_id": "1913703949822457336",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 869,
+      "path_id": "1914530549397254284",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 870,
+      "path_id": "1916405369704699224",
+      "type": "GameObject",
+      "name": "Debug"
+    },
+    {
+      "index": 871,
+      "path_id": "1939284979385638906",
+      "type": "GameObject",
+      "name": "Dave_Pot_anim"
+    },
+    {
+      "index": 872,
+      "path_id": "1977376313050511407",
+      "type": "GameObject",
+      "name": "Background"
+    },
+    {
+      "index": 873,
+      "path_id": "1977678232263324899",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 874,
+      "path_id": "1984277112156365731",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 875,
+      "path_id": "1985277538902317333",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 876,
+      "path_id": "1988925916098406221",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 877,
+      "path_id": "1991918329588740320",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 878,
+      "path_id": "1993368644491834314",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 879,
+      "path_id": "2000420256188098536",
+      "type": "MonoScript",
+      "name": "CarrotCheatManager"
+    },
+    {
+      "index": 880,
+      "path_id": "2007497048415372613",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 881,
+      "path_id": "2013791618303868933",
+      "type": "GameObject",
+      "name": "Dave_R_eyelid"
+    },
+    {
+      "index": 882,
+      "path_id": "2013929010976748833",
+      "type": "GameObject",
+      "name": "BlackBackground"
+    },
+    {
+      "index": 883,
+      "path_id": "2016636591704780058",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 884,
+      "path_id": "2023886777905465364",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 885,
+      "path_id": "2061123877472011300",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 886,
+      "path_id": "2065838533237871972",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 887,
+      "path_id": "2088503166399648520",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 888,
+      "path_id": "2094829986963532097",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 889,
+      "path_id": "2103861444400366458",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 890,
+      "path_id": "2109269146871942520",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 891,
+      "path_id": "2117068669092376500",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 892,
+      "path_id": "2143398589705679495",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 893,
+      "path_id": "2169513694145552574",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 894,
+      "path_id": "2179355946512068913",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 895,
+      "path_id": "2189594861975010739",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 896,
+      "path_id": "2196067110108258316",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 897,
+      "path_id": "2214757592738506154",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 898,
+      "path_id": "2251870535740923126",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 899,
+      "path_id": "2262128623836987142",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 900,
+      "path_id": "2284811262001912584",
+      "type": "MonoScript",
+      "name": "CanvasResizer"
+    },
+    {
+      "index": 901,
+      "path_id": "2286692112661329620",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 902,
+      "path_id": "2287244974214478195",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 903,
+      "path_id": "2290752022536726192",
+      "type": "GameObject",
+      "name": "Dave_hat_anim"
+    },
+    {
+      "index": 904,
+      "path_id": "2295285666624414241",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 905,
+      "path_id": "2302164911337024117",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 906,
+      "path_id": "2303174397539859236",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 907,
+      "path_id": "2337371964758408692",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 908,
+      "path_id": "2337608984515454654",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 909,
+      "path_id": "2340508453737238310",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 910,
+      "path_id": "2343351052513458293",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 911,
+      "path_id": "2377784705494198988",
+      "type": "GameObject",
+      "name": "Message"
+    },
+    {
+      "index": 912,
+      "path_id": "2419811830849330424",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 913,
+      "path_id": "2427822638571414811",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 914,
+      "path_id": "2443212957070538854",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 915,
+      "path_id": "2452346420095215786",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 916,
+      "path_id": "2461962365400095793",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 917,
+      "path_id": "2496986676926940244",
+      "type": "GameObject",
+      "name": "Dave_L_fingers"
+    },
+    {
+      "index": 918,
+      "path_id": "2508815972721252249",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 919,
+      "path_id": "2524690962273735016",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 920,
+      "path_id": "2536321523997682927",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 921,
+      "path_id": "2544870198976384065",
+      "type": "GameObject",
+      "name": "Dave_L_eyebrow_anim"
+    },
+    {
+      "index": 922,
+      "path_id": "2552010402781806338",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 923,
+      "path_id": "2570321429230527540",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 924,
+      "path_id": "2609444464853405268",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 925,
+      "path_id": "2612177842086955507",
+      "type": "MonoScript",
+      "name": "AkAudioListener"
+    },
+    {
+      "index": 926,
+      "path_id": "2615336871546515860",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 927,
+      "path_id": "2621133338075289795",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 928,
+      "path_id": "2639380039851992282",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 929,
+      "path_id": "2645735500013154434",
+      "type": "MonoScript",
+      "name": "LinkClickHandler"
+    },
+    {
+      "index": 930,
+      "path_id": "2662537650777523836",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 931,
+      "path_id": "2668553388148819223",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 932,
+      "path_id": "2696755851169033008",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 933,
+      "path_id": "2703744369866922981",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 934,
+      "path_id": "2734479417907291029",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 935,
+      "path_id": "2764469735180691876",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 936,
+      "path_id": "2764886827400452152",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 937,
+      "path_id": "2768571676922515799",
+      "type": "GameObject",
+      "name": "Dave_R_pupil"
+    },
+    {
+      "index": 938,
+      "path_id": "2775845489243141785",
+      "type": "GameObject",
+      "name": "Dave_R_eyebrow"
+    },
+    {
+      "index": 939,
+      "path_id": "2778362865677862769",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 940,
+      "path_id": "2803784239464409099",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 941,
+      "path_id": "2827104884438922429",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 942,
+      "path_id": "2851334714375230324",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 943,
+      "path_id": "2883519201624598990",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 944,
+      "path_id": "2899446913186990730",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 945,
+      "path_id": "2908896541027407428",
+      "type": "MonoScript",
+      "name": "AADSuccessView"
+    },
+    {
+      "index": 946,
+      "path_id": "2913185605712797005",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 947,
+      "path_id": "2915571763113231096",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 948,
+      "path_id": "2916601284327257400",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 949,
+      "path_id": "2935362145210718675",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 950,
+      "path_id": "2968842633212320671",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 951,
+      "path_id": "3006600818492615396",
+      "type": "GameObject",
+      "name": "NetworkSpinnerScreenTransition"
+    },
+    {
+      "index": 952,
+      "path_id": "3028432534253213763",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 953,
+      "path_id": "3056446583784121230",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 954,
+      "path_id": "3061546399146753893",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 955,
+      "path_id": "3067132730859537875",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 956,
+      "path_id": "3078307817707859157",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 957,
+      "path_id": "3093949213728968351",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 958,
+      "path_id": "3102632622254161647",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 959,
+      "path_id": "3120261224836415542",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 960,
+      "path_id": "3126536223202436908",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 961,
+      "path_id": "3127585317289737472",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 962,
+      "path_id": "3146367022598315228",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 963,
+      "path_id": "3161710507989904620",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 964,
+      "path_id": "3162348010828345738",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 965,
+      "path_id": "3172707720595690219",
+      "type": "MeshRenderer",
+      "name": ""
+    },
+    {
+      "index": 966,
+      "path_id": "3229174850713108004",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 967,
+      "path_id": "3229648041845650993",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 968,
+      "path_id": "3232701984209920794",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 969,
+      "path_id": "3234991796072867807",
+      "type": "AnimationClip",
+      "name": "DefaultTransitionOuttro"
+    },
+    {
+      "index": 970,
+      "path_id": "3259119454650172358",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 971,
+      "path_id": "3268530674676346606",
+      "type": "GameObject",
+      "name": "Dave_beard"
+    },
+    {
+      "index": 972,
+      "path_id": "3285455876119337423",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 973,
+      "path_id": "3286051634008663300",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 974,
+      "path_id": "3308722403621674652",
+      "type": "GameObject",
+      "name": "Dave_head_anim"
+    },
+    {
+      "index": 975,
+      "path_id": "3312481715348709219",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 976,
+      "path_id": "3322239970154704870",
+      "type": "GameObject",
+      "name": "icon_transfer"
+    },
+    {
+      "index": 977,
+      "path_id": "3343858207478136592",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 978,
+      "path_id": "3347213535481477700",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 979,
+      "path_id": "3373961699616864870",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 980,
+      "path_id": "3384491046608348811",
+      "type": "GameObject",
+      "name": "Placeholder"
+    },
+    {
+      "index": 981,
+      "path_id": "3409413882812044535",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 982,
+      "path_id": "3417850035912036437",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 983,
+      "path_id": "3420398908203909386",
+      "type": "GameObject",
+      "name": "Dave_chest_anim"
+    },
+    {
+      "index": 984,
+      "path_id": "3429442018825411466",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 985,
+      "path_id": "3430225847394899809",
+      "type": "GameObject",
+      "name": "PressedGlow"
+    },
+    {
+      "index": 986,
+      "path_id": "3463880702533166376",
+      "type": "MonoScript",
+      "name": "AspectRatioFitter"
+    },
+    {
+      "index": 987,
+      "path_id": "3470818055069027247",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 988,
+      "path_id": "3533521795413295921",
+      "type": "MonoScript",
+      "name": "AudioPrefabSpecificSoundBanks"
+    },
+    {
+      "index": 989,
+      "path_id": "3539096451472917797",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 990,
+      "path_id": "3551276455999096291",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 991,
+      "path_id": "3561441076597070017",
+      "type": "GameObject",
+      "name": "Dave_R_eyebrow_anim"
+    },
+    {
+      "index": 992,
+      "path_id": "3572714341108464351",
+      "type": "GameObject",
+      "name": "Dave_L_index_finger"
+    },
+    {
+      "index": 993,
+      "path_id": "3574244942479588178",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 994,
+      "path_id": "3581148015105766979",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 995,
+      "path_id": "3613369248995476875",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 996,
+      "path_id": "3617807665485446016",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 997,
+      "path_id": "3620068460396455899",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 998,
+      "path_id": "3633948315151647331",
+      "type": "GameObject",
+      "name": "Background"
+    },
+    {
+      "index": 999,
+      "path_id": "3641013283144934891",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1000,
+      "path_id": "3648385113765741149",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1001,
+      "path_id": "3650887872591174084",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1002,
+      "path_id": "3654859826406828998",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1003,
+      "path_id": "3698399159287860444",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 1004,
+      "path_id": "3700290823235967971",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1005,
+      "path_id": "3705890290941804598",
+      "type": "MonoScript",
+      "name": "LocalizedTextStyleOverwritter"
+    },
+    {
+      "index": 1006,
+      "path_id": "3717310148162723150",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1007,
+      "path_id": "3731060520528914670",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 1008,
+      "path_id": "3735544831085231599",
+      "type": "MonoScript",
+      "name": "GenericErrorMessageBoxView"
+    },
+    {
+      "index": 1009,
+      "path_id": "3748921519990326004",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1010,
+      "path_id": "3754405448978235779",
+      "type": "Texture2D",
+      "name": "Dave_L_pupil"
+    },
+    {
+      "index": 1011,
+      "path_id": "3759245834445290815",
+      "type": "GameObject",
+      "name": "Dave_L_hand_anim"
+    },
+    {
+      "index": 1012,
+      "path_id": "3765810352988756105",
+      "type": "GameObject",
+      "name": "UI"
+    },
+    {
+      "index": 1013,
+      "path_id": "3775159698769593103",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1014,
+      "path_id": "3779299328646347795",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1015,
+      "path_id": "3788674515288190203",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1016,
+      "path_id": "3800897382467732654",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1017,
+      "path_id": "3806143583351409484",
+      "type": "GameObject",
+      "name": "Dave_R_bicep"
+    },
+    {
+      "index": 1018,
+      "path_id": "3814859481536103831",
+      "type": "GameObject",
+      "name": "Dave_R_eyebrow"
+    },
+    {
+      "index": 1019,
+      "path_id": "3849277057060029984",
+      "type": "GameObject",
+      "name": "Label"
+    },
+    {
+      "index": 1020,
+      "path_id": "3860268542010093620",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1021,
+      "path_id": "3870812473751891371",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 1022,
+      "path_id": "3875190026826706985",
+      "type": "GameObject",
+      "name": "Dave_R_index_finger_anim"
+    },
+    {
+      "index": 1023,
+      "path_id": "3881491659485535733",
+      "type": "GameObject",
+      "name": "Image"
+    },
+    {
+      "index": 1024,
+      "path_id": "3884519826814019362",
+      "type": "GameObject",
+      "name": "Dave_L_arm_low_anim"
+    },
+    {
+      "index": 1025,
+      "path_id": "3884825358275072404",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1026,
+      "path_id": "3897377352736098147",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1027,
+      "path_id": "3909124777839867921",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1028,
+      "path_id": "3913298734730130700",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 1029,
+      "path_id": "3923411492303115930",
+      "type": "GameObject",
+      "name": "Dave_L_arm_low_anim"
+    },
+    {
+      "index": 1030,
+      "path_id": "3938022167838039773",
+      "type": "GameObject",
+      "name": "DefaultScreenTransition"
+    },
+    {
+      "index": 1031,
+      "path_id": "3940489395219414244",
+      "type": "GameObject",
+      "name": "Header"
+    },
+    {
+      "index": 1032,
+      "path_id": "3986050059782963622",
+      "type": "GameObject",
+      "name": "DeviceNotSupportedMessage"
+    },
+    {
+      "index": 1033,
+      "path_id": "3992725150052868535",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1034,
+      "path_id": "4000227045094178457",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1035,
+      "path_id": "4043791713045999129",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1036,
+      "path_id": "4046811898576953416",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1037,
+      "path_id": "4081095827194813181",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1038,
+      "path_id": "4108025267128581855",
+      "type": "GameObject",
+      "name": "MessageBox"
+    },
+    {
+      "index": 1039,
+      "path_id": "4142911736068345369",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 1040,
+      "path_id": "4145830443949463227",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1041,
+      "path_id": "4156407402991555259",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1042,
+      "path_id": "4164205216427623112",
+      "type": "MonoScript",
+      "name": "CanvasCameraSetter"
+    },
+    {
+      "index": 1043,
+      "path_id": "4192014356160666073",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1044,
+      "path_id": "4209569157701247039",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1045,
+      "path_id": "4220569660837159243",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1046,
+      "path_id": "4224197706213450738",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1047,
+      "path_id": "4232548758752848485",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1048,
+      "path_id": "4240837748053164059",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1049,
+      "path_id": "4264168511933010872",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1050,
+      "path_id": "4274856406074143320",
+      "type": "GameObject",
+      "name": "DownloadDetails"
+    },
+    {
+      "index": 1051,
+      "path_id": "4298289955597059873",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1052,
+      "path_id": "4322913194861870789",
+      "type": "GameObject",
+      "name": "AADLoadingView"
+    },
+    {
+      "index": 1053,
+      "path_id": "4334613902704208365",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1054,
+      "path_id": "4335681252371315548",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1055,
+      "path_id": "4342514107209474436",
+      "type": "GameObject",
+      "name": "StepsBlock (3)"
+    },
+    {
+      "index": 1056,
+      "path_id": "4353665582300156910",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1057,
+      "path_id": "4369839881438475382",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1058,
+      "path_id": "4385943458185849056",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 1059,
+      "path_id": "4397178501123522153",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1060,
+      "path_id": "4406650972873471458",
+      "type": "Shader",
+      "name": ""
+    },
+    {
+      "index": 1061,
+      "path_id": "4430065105504995237",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1062,
+      "path_id": "4433990970531580057",
+      "type": "GameObject",
+      "name": "Dave_R_fingers_anim"
+    },
+    {
+      "index": 1063,
+      "path_id": "4436050638385960865",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1064,
+      "path_id": "4455956840322953651",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1065,
+      "path_id": "4473667224077434444",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1066,
+      "path_id": "4476984292628013513",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1067,
+      "path_id": "4486799909061891474",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1068,
+      "path_id": "4496548079589011100",
+      "type": "GameObject",
+      "name": "Overview"
+    },
+    {
+      "index": 1069,
+      "path_id": "4503855063999949546",
+      "type": "GameObject",
+      "name": "Number"
+    },
+    {
+      "index": 1070,
+      "path_id": "4525611445398445573",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1071,
+      "path_id": "4548650060313762592",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1072,
+      "path_id": "4583243398267049874",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1073,
+      "path_id": "4599623765549217997",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1074,
+      "path_id": "4615373174947017416",
+      "type": "GameObject",
+      "name": "Canvas"
+    },
+    {
+      "index": 1075,
+      "path_id": "4621786926272668558",
+      "type": "GameObject",
+      "name": "Dave_L_eyelid"
+    },
+    {
+      "index": 1076,
+      "path_id": "4622408971951499131",
+      "type": "GameObject",
+      "name": "MessageBoxFrame"
+    },
+    {
+      "index": 1077,
+      "path_id": "4638138614914944780",
+      "type": "MeshRenderer",
+      "name": ""
+    },
+    {
+      "index": 1078,
+      "path_id": "4664839010417222874",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1079,
+      "path_id": "4675571885080040380",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1080,
+      "path_id": "4681111924098409952",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1081,
+      "path_id": "4689666855739122177",
+      "type": "GameObject",
+      "name": "Dave_bowtie_art"
+    },
+    {
+      "index": 1082,
+      "path_id": "4722665977924726585",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1083,
+      "path_id": "4722955984991654576",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1084,
+      "path_id": "4727488483465098210",
+      "type": "GameObject",
+      "name": "Panel"
+    },
+    {
+      "index": 1085,
+      "path_id": "4740111351930676398",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1086,
+      "path_id": "4766100813054517034",
+      "type": "GameObject",
+      "name": "Dave_Pot"
+    },
+    {
+      "index": 1087,
+      "path_id": "4772997847196535646",
+      "type": "MonoScript",
+      "name": "CheatMenuSpawner"
+    },
+    {
+      "index": 1088,
+      "path_id": "4776898412452543674",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1089,
+      "path_id": "4795529148600789304",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1090,
+      "path_id": "4799648586655976711",
+      "type": "GameObject",
+      "name": "UpdateCheckText"
+    },
+    {
+      "index": 1091,
+      "path_id": "4815480524112455035",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1092,
+      "path_id": "4818277042295012857",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1093,
+      "path_id": "4837273060903583395",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1094,
+      "path_id": "4839145441954109478",
+      "type": "GameObject",
+      "name": "Dave_ring_bottom"
+    },
+    {
+      "index": 1095,
+      "path_id": "4841596027916107211",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1096,
+      "path_id": "4878322820975782307",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1097,
+      "path_id": "4890377972400527176",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 1098,
+      "path_id": "4897245773495563998",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1099,
+      "path_id": "4906570868912569948",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1100,
+      "path_id": "4921201973791820238",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1101,
+      "path_id": "4948152580437635066",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1102,
+      "path_id": "4978218732295479494",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1103,
+      "path_id": "4981771181948970573",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 1104,
+      "path_id": "4993044033283697773",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1105,
+      "path_id": "5012872762449636084",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1106,
+      "path_id": "5021709691370611868",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1107,
+      "path_id": "5033489810604225286",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1108,
+      "path_id": "5040359901750605699",
+      "type": "GameObject",
+      "name": "UpdateCheckText"
+    },
+    {
+      "index": 1109,
+      "path_id": "5048778392769367665",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1110,
+      "path_id": "5084512669439451561",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1111,
+      "path_id": "5085984800853797047",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1112,
+      "path_id": "5122777874932348670",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1113,
+      "path_id": "5132110683082928338",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1114,
+      "path_id": "5135293407516355421",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1115,
+      "path_id": "5141978130117207722",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1116,
+      "path_id": "5163043447094544989",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1117,
+      "path_id": "5164285950546768346",
+      "type": "GameObject",
+      "name": "Dave_mouth_art"
+    },
+    {
+      "index": 1118,
+      "path_id": "5169522496602205131",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1119,
+      "path_id": "5173540728627353431",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1120,
+      "path_id": "5181152692300304926",
+      "type": "GameObject",
+      "name": "RetryButton"
+    },
+    {
+      "index": 1121,
+      "path_id": "5183726416317755152",
+      "type": "MonoScript",
+      "name": "AudioPluginManager"
+    },
+    {
+      "index": 1122,
+      "path_id": "5205736688638965288",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1123,
+      "path_id": "5209835671827669178",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1124,
+      "path_id": "5213770092948512450",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1125,
+      "path_id": "5219589325519752795",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1126,
+      "path_id": "5220000018549899869",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1127,
+      "path_id": "5221536068671937981",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1128,
+      "path_id": "5223125040914148477",
+      "type": "GameObject",
+      "name": "Button"
+    },
+    {
+      "index": 1129,
+      "path_id": "5238224248530973568",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 1130,
+      "path_id": "5245260057011998579",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1131,
+      "path_id": "5260251782457654017",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1132,
+      "path_id": "5263654040924799063",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1133,
+      "path_id": "5266282632831967704",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1134,
+      "path_id": "5266453872045794957",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1135,
+      "path_id": "5278709237683101007",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1136,
+      "path_id": "5290386870221763660",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1137,
+      "path_id": "5315407609138855888",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1138,
+      "path_id": "5348447750364296467",
+      "type": "GameObject",
+      "name": "Dave_chest_anim"
+    },
+    {
+      "index": 1139,
+      "path_id": "5355216457615183345",
+      "type": "GameObject",
+      "name": "TextMeshPro Text"
+    },
+    {
+      "index": 1140,
+      "path_id": "5358441217588461813",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1141,
+      "path_id": "5363003499765827699",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1142,
+      "path_id": "5366471508005840857",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1143,
+      "path_id": "5406686523600904031",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1144,
+      "path_id": "5454206218862178047",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1145,
+      "path_id": "5460921458128364394",
+      "type": "GameObject",
+      "name": "SpeechBubble"
+    },
+    {
+      "index": 1146,
+      "path_id": "5488633143067053997",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1147,
+      "path_id": "5502091056690876944",
+      "type": "GameObject",
+      "name": "SpeechBubble"
+    },
+    {
+      "index": 1148,
+      "path_id": "5505023598226573666",
+      "type": "GameObject",
+      "name": "ProgressBar"
+    },
+    {
+      "index": 1149,
+      "path_id": "5521101159272069588",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1150,
+      "path_id": "5525301441615409176",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1151,
+      "path_id": "5563049403751089609",
+      "type": "GameObject",
+      "name": "Dave_Pot_anim"
+    },
+    {
+      "index": 1152,
+      "path_id": "5623407783133561900",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1153,
+      "path_id": "5642231288216248412",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1154,
+      "path_id": "5647382072370699881",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1155,
+      "path_id": "5659958681366989985",
+      "type": "GameObject",
+      "name": "ExceptionHandlerMessageUI"
+    },
+    {
+      "index": 1156,
+      "path_id": "5660727418433523086",
+      "type": "MonoScript",
+      "name": "UIIphoneXOffset"
+    },
+    {
+      "index": 1157,
+      "path_id": "5666127501900951985",
+      "type": "MonoScript",
+      "name": "CarrotDebugLog"
+    },
+    {
+      "index": 1158,
+      "path_id": "5675110232787549939",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1159,
+      "path_id": "5681904853080391350",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1160,
+      "path_id": "5725918110157116843",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 1161,
+      "path_id": "5730223183638944302",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 1162,
+      "path_id": "5751536546333048244",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 1163,
+      "path_id": "5766966901272341439",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1164,
+      "path_id": "5784137747014321832",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1165,
+      "path_id": "5787713663887219907",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1166,
+      "path_id": "5806666591537340013",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1167,
+      "path_id": "5822235217693263281",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1168,
+      "path_id": "5837324698201619081",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1169,
+      "path_id": "5841328166256630570",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1170,
+      "path_id": "5859968359622532163",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1171,
+      "path_id": "5860255899064962011",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1172,
+      "path_id": "5867649228073343747",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1173,
+      "path_id": "5870909175933152628",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1174,
+      "path_id": "5883501221966534821",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1175,
+      "path_id": "5929922051963268154",
+      "type": "GameObject",
+      "name": "Canvas"
+    },
+    {
+      "index": 1176,
+      "path_id": "6007543921882617983",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1177,
+      "path_id": "6015984414570459885",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1178,
+      "path_id": "6022798797272124843",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1179,
+      "path_id": "6040629689342743416",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1180,
+      "path_id": "6046875148736251183",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1181,
+      "path_id": "6056733432346106263",
+      "type": "MonoScript",
+      "name": "DebugGlobalExceptionHandlerView"
+    },
+    {
+      "index": 1182,
+      "path_id": "6101472235505628912",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1183,
+      "path_id": "6127294270538353129",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1184,
+      "path_id": "6127982436646076755",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1185,
+      "path_id": "6129306112169817029",
+      "type": "GameObject",
+      "name": "Dave_ring (1)"
+    },
+    {
+      "index": 1186,
+      "path_id": "6149468154888917902",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1187,
+      "path_id": "6151277773402046085",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1188,
+      "path_id": "6194411122819749614",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1189,
+      "path_id": "6196781093332998257",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1190,
+      "path_id": "6197861490798266224",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1191,
+      "path_id": "6220847045428494497",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1192,
+      "path_id": "6228126618443601525",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 1193,
+      "path_id": "6229741394755715156",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1194,
+      "path_id": "6231941172685843352",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1195,
+      "path_id": "6235007134097135856",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1196,
+      "path_id": "6246969616311021777",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1197,
+      "path_id": "6247527021455244695",
+      "type": "GameObject",
+      "name": "Container"
+    },
+    {
+      "index": 1198,
+      "path_id": "6255366678816581589",
+      "type": "GameObject",
+      "name": "Message"
+    },
+    {
+      "index": 1199,
+      "path_id": "6265500785125079402",
+      "type": "GameObject",
+      "name": "Visuals"
+    },
+    {
+      "index": 1200,
+      "path_id": "6268913112897526834",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1201,
+      "path_id": "6271816905868548903",
+      "type": "GameObject",
+      "name": "Dave_R_index_finger"
+    },
+    {
+      "index": 1202,
+      "path_id": "6288940392293537894",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1203,
+      "path_id": "6293101534314676823",
+      "type": "GameObject",
+      "name": "Dave_R_fingers"
+    },
+    {
+      "index": 1204,
+      "path_id": "6297294319296389276",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1205,
+      "path_id": "6333924854854651869",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1206,
+      "path_id": "6339434737546516000",
+      "type": "MonoScript",
+      "name": "ScreenSpaceScrimView"
+    },
+    {
+      "index": 1207,
+      "path_id": "6346467389465433849",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1208,
+      "path_id": "6350765627504854681",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1209,
+      "path_id": "6355759120312093986",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1210,
+      "path_id": "6362784221774226154",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1211,
+      "path_id": "6363215067156033943",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1212,
+      "path_id": "6368340939381212046",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1213,
+      "path_id": "6384767058649518947",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1214,
+      "path_id": "6393400823319203073",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 1215,
+      "path_id": "6401568837447518572",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1216,
+      "path_id": "6407218313369687524",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 1217,
+      "path_id": "6425462254164197905",
+      "type": "MonoScript",
+      "name": "AADConfirmationView"
+    },
+    {
+      "index": 1218,
+      "path_id": "6431862323618506269",
+      "type": "GameObject",
+      "name": "Dialog"
+    },
+    {
+      "index": 1219,
+      "path_id": "6435317463260685480",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1220,
+      "path_id": "6443040977943321219",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1221,
+      "path_id": "6454258520500668368",
+      "type": "GameObject",
+      "name": "Dave_L_eyebrow"
+    },
+    {
+      "index": 1222,
+      "path_id": "6459304617045299544",
+      "type": "GameObject",
+      "name": "CloseButton"
+    },
+    {
+      "index": 1223,
+      "path_id": "6475253924228622275",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1224,
+      "path_id": "6499858662192033169",
+      "type": "MonoScript",
+      "name": "EaLinkUpsellScreenView"
+    },
+    {
+      "index": 1225,
+      "path_id": "6510468250431023827",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1226,
+      "path_id": "6546120748859167704",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1227,
+      "path_id": "6556387768767214542",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1228,
+      "path_id": "6574833053484864483",
+      "type": "Sprite",
+      "name": "title_screen_set_2"
+    },
+    {
+      "index": 1229,
+      "path_id": "6576480003818391799",
+      "type": "GameObject",
+      "name": "ReusableDownloadScreen"
+    },
+    {
+      "index": 1230,
+      "path_id": "6623927791378135977",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1231,
+      "path_id": "6633901321876746235",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1232,
+      "path_id": "6637728486870308536",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1233,
+      "path_id": "6638157881087406394",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1234,
+      "path_id": "6648007513058723707",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1235,
+      "path_id": "6648236835053233955",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1236,
+      "path_id": "6660269936693764297",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1237,
+      "path_id": "6679222807426108751",
+      "type": "GameObject",
+      "name": "Dave_ring"
+    },
+    {
+      "index": 1238,
+      "path_id": "6681017093772507418",
+      "type": "GameObject",
+      "name": "Dave_bowtie_anim"
+    },
+    {
+      "index": 1239,
+      "path_id": "6731601398040192257",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1240,
+      "path_id": "6731924816048616175",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1241,
+      "path_id": "6738152251874067787",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1242,
+      "path_id": "6755468711491829119",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1243,
+      "path_id": "6764210312058831808",
+      "type": "GameObject",
+      "name": "AADSuccessView"
+    },
+    {
+      "index": 1244,
+      "path_id": "6794210676389414843",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1245,
+      "path_id": "6833158858231352804",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1246,
+      "path_id": "6833383202174830830",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1247,
+      "path_id": "6841658015922812238",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 1248,
+      "path_id": "6850305774529774279",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1249,
+      "path_id": "6859028153404362079",
+      "type": "MonoScript",
+      "name": "TutorialView"
+    },
+    {
+      "index": 1250,
+      "path_id": "6859952611151080735",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1251,
+      "path_id": "6876449913386564061",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1252,
+      "path_id": "6879094489811277517",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1253,
+      "path_id": "6925773864481590145",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1254,
+      "path_id": "6934612149409588194",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1255,
+      "path_id": "6936182310253495297",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1256,
+      "path_id": "6953802478448864048",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1257,
+      "path_id": "6957877413904969671",
+      "type": "GameObject",
+      "name": "Dave_cane"
+    },
+    {
+      "index": 1258,
+      "path_id": "6973797317337421650",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1259,
+      "path_id": "6999721609049077311",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1260,
+      "path_id": "7001662535831763608",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1261,
+      "path_id": "7024114084247723267",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 1262,
+      "path_id": "7035034994536997282",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1263,
+      "path_id": "7039128563860775519",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1264,
+      "path_id": "7050798744263889992",
+      "type": "GameObject",
+      "name": "Dave_R_fingers_anim"
+    },
+    {
+      "index": 1265,
+      "path_id": "7059642330013940723",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1266,
+      "path_id": "7062026025385130505",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1267,
+      "path_id": "7078807242386330859",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1268,
+      "path_id": "7099111193352136187",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1269,
+      "path_id": "7112560739262403800",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1270,
+      "path_id": "7144061944215543343",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1271,
+      "path_id": "7146638596656489172",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1272,
+      "path_id": "7154162711446441171",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1273,
+      "path_id": "7158957652300125308",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1274,
+      "path_id": "7163466482914854325",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1275,
+      "path_id": "7170937045622790413",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1276,
+      "path_id": "7173422642908069201",
+      "type": "AnimatorOverrideController",
+      "name": "TransitionWithLoader"
+    },
+    {
+      "index": 1277,
+      "path_id": "7175129142054370632",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1278,
+      "path_id": "7188384578443978798",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1279,
+      "path_id": "7191471350740748371",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1280,
+      "path_id": "7203173102512904354",
+      "type": "MonoScript",
+      "name": "AssetBundleShaderHack"
+    },
+    {
+      "index": 1281,
+      "path_id": "7205541470060302707",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1282,
+      "path_id": "7210052335548707184",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1283,
+      "path_id": "7211718438615225770",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1284,
+      "path_id": "7212691385817303181",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1285,
+      "path_id": "7215438809296366249",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1286,
+      "path_id": "7233662782680470779",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1287,
+      "path_id": "7258649743580266516",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1288,
+      "path_id": "7290959763127310484",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1289,
+      "path_id": "7291224497625029971",
+      "type": "BoxCollider",
+      "name": ""
+    },
+    {
+      "index": 1290,
+      "path_id": "7294172924102519719",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1291,
+      "path_id": "7301483564095125011",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1292,
+      "path_id": "7318970497260199263",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1293,
+      "path_id": "7320927773712559274",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1294,
+      "path_id": "7360233010510351127",
+      "type": "AnimatorController",
+      "name": "NetworkRequestSpinner"
+    },
+    {
+      "index": 1295,
+      "path_id": "7366253067009057410",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1296,
+      "path_id": "7374203571625127395",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1297,
+      "path_id": "7401232510974327456",
+      "type": "GameObject",
+      "name": "Canvas"
+    },
+    {
+      "index": 1298,
+      "path_id": "7416389828879632836",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 1299,
+      "path_id": "7463398202760431900",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1300,
+      "path_id": "7482313906434715693",
+      "type": "GameObject",
+      "name": "Dave_L_bicep"
+    },
+    {
+      "index": 1301,
+      "path_id": "7502917268401450589",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1302,
+      "path_id": "7516384571106226080",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1303,
+      "path_id": "7517013811223839344",
+      "type": "GameObject",
+      "name": "Panel"
+    },
+    {
+      "index": 1304,
+      "path_id": "7519351761014302781",
+      "type": "MeshRenderer",
+      "name": ""
+    },
+    {
+      "index": 1305,
+      "path_id": "7520615345324178392",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1306,
+      "path_id": "7542277279186372262",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1307,
+      "path_id": "7573408873150858098",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1308,
+      "path_id": "7574141490116687429",
+      "type": "GameObject",
+      "name": "AntViewHeroes"
+    },
+    {
+      "index": 1309,
+      "path_id": "7584476603653871403",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1310,
+      "path_id": "7585948827198299239",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1311,
+      "path_id": "7594675242999076087",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1312,
+      "path_id": "7598428232564502788",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1313,
+      "path_id": "7603155341054333797",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1314,
+      "path_id": "7615792144914342949",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1315,
+      "path_id": "7623883659141390659",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1316,
+      "path_id": "7641702518198670761",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1317,
+      "path_id": "7656688158562702459",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1318,
+      "path_id": "7677250430291447725",
+      "type": "GameObject",
+      "name": "UI"
+    },
+    {
+      "index": 1319,
+      "path_id": "7685996942390882202",
+      "type": "GameObject",
+      "name": "Dave_R_pupil_anim"
+    },
+    {
+      "index": 1320,
+      "path_id": "7689426050093577402",
+      "type": "GameObject",
+      "name": "Dave_L_fingers_anim"
+    },
+    {
+      "index": 1321,
+      "path_id": "7704349619290543321",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 1322,
+      "path_id": "7706360255007470023",
+      "type": "GameObject",
+      "name": "CheatSupport"
+    },
+    {
+      "index": 1323,
+      "path_id": "7713597522392682608",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1324,
+      "path_id": "7722672153293347476",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1325,
+      "path_id": "7740438964703051633",
+      "type": "GameObject",
+      "name": "Spinner"
+    },
+    {
+      "index": 1326,
+      "path_id": "7760945864491245681",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1327,
+      "path_id": "7782541012357399821",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 1328,
+      "path_id": "7787578405396559014",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1329,
+      "path_id": "7788569831508815203",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1330,
+      "path_id": "7846753759106825806",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1331,
+      "path_id": "7886232680650708192",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1332,
+      "path_id": "7896317601976496711",
+      "type": "GameObject",
+      "name": "Rewards (3)"
+    },
+    {
+      "index": 1333,
+      "path_id": "7902588572668491277",
+      "type": "GameObject",
+      "name": "Dave_R_hand_anim"
+    },
+    {
+      "index": 1334,
+      "path_id": "7914848199449864099",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1335,
+      "path_id": "7935206081595256115",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1336,
+      "path_id": "7946069308913348844",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1337,
+      "path_id": "7961561188116863305",
+      "type": "GameObject",
+      "name": "LoadingText"
+    },
+    {
+      "index": 1338,
+      "path_id": "7976347835502755086",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1339,
+      "path_id": "7992710548510578173",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1340,
+      "path_id": "8013626521773313729",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1341,
+      "path_id": "8022551234596317731",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1342,
+      "path_id": "8039692150336057632",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1343,
+      "path_id": "8085871283357134149",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1344,
+      "path_id": "8095112641676644699",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1345,
+      "path_id": "8100465812973770357",
+      "type": "GameObject",
+      "name": "NumberBlock"
+    },
+    {
+      "index": 1346,
+      "path_id": "8104819413622435404",
+      "type": "MonoScript",
+      "name": "StrangeLog"
+    },
+    {
+      "index": 1347,
+      "path_id": "8129118416245409058",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1348,
+      "path_id": "8158456908588226293",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1349,
+      "path_id": "8163304655615761868",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1350,
+      "path_id": "8164553772021230674",
+      "type": "GameObject",
+      "name": "YesButton"
+    },
+    {
+      "index": 1351,
+      "path_id": "8189822367155954326",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1352,
+      "path_id": "8209711012377964581",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1353,
+      "path_id": "8218443495367630683",
+      "type": "GameObject",
+      "name": "RetryVisuals"
+    },
+    {
+      "index": 1354,
+      "path_id": "8265137391408386587",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1355,
+      "path_id": "8278941980169351485",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1356,
+      "path_id": "8295099334486631004",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1357,
+      "path_id": "8305379912583192223",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1358,
+      "path_id": "8315019413669462791",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1359,
+      "path_id": "8315968017911492668",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1360,
+      "path_id": "8328270177205355766",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1361,
+      "path_id": "8338446890677354887",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1362,
+      "path_id": "8343559071566450301",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1363,
+      "path_id": "8354205324622853769",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1364,
+      "path_id": "8363049496003169485",
+      "type": "GameObject",
+      "name": "SoundEngine"
+    },
+    {
+      "index": 1365,
+      "path_id": "8368648426748676021",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1366,
+      "path_id": "8390977652835490180",
+      "type": "MonoScript",
+      "name": "GraphicRaycaster"
+    },
+    {
+      "index": 1367,
+      "path_id": "8394054892793981764",
+      "type": "MonoScript",
+      "name": "ScalePropertyAnimator"
+    },
+    {
+      "index": 1368,
+      "path_id": "8404071163245649026",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1369,
+      "path_id": "8404110218855635347",
+      "type": "GameObject",
+      "name": "ButtonLabel"
+    },
+    {
+      "index": 1370,
+      "path_id": "8406630306784329078",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1371,
+      "path_id": "8414438554041489765",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1372,
+      "path_id": "8430242900724518631",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1373,
+      "path_id": "8448979979280987258",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1374,
+      "path_id": "8488447573452612867",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1375,
+      "path_id": "8494919083819571156",
+      "type": "GameObject",
+      "name": "DownloadsRemainingText"
+    },
+    {
+      "index": 1376,
+      "path_id": "8503968613073099494",
+      "type": "MeshFilter",
+      "name": ""
+    },
+    {
+      "index": 1377,
+      "path_id": "8519936719444794599",
+      "type": "MonoScript",
+      "name": "MixManager"
+    },
+    {
+      "index": 1378,
+      "path_id": "8531971003169708721",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1379,
+      "path_id": "8551022444099581885",
+      "type": "GameObject",
+      "name": "Dave_L_index_finger"
+    },
+    {
+      "index": 1380,
+      "path_id": "8554813556485934493",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1381,
+      "path_id": "8574733569469598168",
+      "type": "MonoScript",
+      "name": "AudioQualityManager"
+    },
+    {
+      "index": 1382,
+      "path_id": "8576763397317017339",
+      "type": "GameObject",
+      "name": "CrazyDave_carnival_AAD"
+    },
+    {
+      "index": 1383,
+      "path_id": "8579863049337568986",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1384,
+      "path_id": "8584808274035128753",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1385,
+      "path_id": "8590056368700187154",
+      "type": "GameObject",
+      "name": "Canvas"
+    },
+    {
+      "index": 1386,
+      "path_id": "8594574963017422391",
+      "type": "Canvas",
+      "name": ""
+    },
+    {
+      "index": 1387,
+      "path_id": "8598007651195579865",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1388,
+      "path_id": "8598070567886613044",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1389,
+      "path_id": "8644292564187709099",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1390,
+      "path_id": "8680012490873196578",
+      "type": "GameObject",
+      "name": "Dave_ring_bottom"
+    },
+    {
+      "index": 1391,
+      "path_id": "8680775366232187837",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1392,
+      "path_id": "8689540344999573757",
+      "type": "MeshRenderer",
+      "name": ""
+    },
+    {
+      "index": 1393,
+      "path_id": "8708845777202604361",
+      "type": "GameObject",
+      "name": "Dave_R_arm"
+    },
+    {
+      "index": 1394,
+      "path_id": "8718763509173840521",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1395,
+      "path_id": "8771772669633371827",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1396,
+      "path_id": "8773188356476162366",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1397,
+      "path_id": "8778612595039229969",
+      "type": "MonoScript",
+      "name": "DownloaderBackgroundColorPulseBehavior"
+    },
+    {
+      "index": 1398,
+      "path_id": "8792393816300987440",
+      "type": "GameObject",
+      "name": "Text"
+    },
+    {
+      "index": 1399,
+      "path_id": "8793381853896278305",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1400,
+      "path_id": "8800353711223483572",
+      "type": "GameObject",
+      "name": "Dave_hat_art"
+    },
+    {
+      "index": 1401,
+      "path_id": "8858010366311502876",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1402,
+      "path_id": "8871790776842530513",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1403,
+      "path_id": "8913101043644156104",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1404,
+      "path_id": "8915336492515093492",
+      "type": "GameObject",
+      "name": "Dave_R_eyelid"
+    },
+    {
+      "index": 1405,
+      "path_id": "8951650752427798407",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1406,
+      "path_id": "8963860801794547249",
+      "type": "GameObject",
+      "name": "Fade"
+    },
+    {
+      "index": 1407,
+      "path_id": "8976480534758251465",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1408,
+      "path_id": "8988966687257182758",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1409,
+      "path_id": "9014432421104761743",
+      "type": "Transform",
+      "name": ""
+    },
+    {
+      "index": 1410,
+      "path_id": "9015530728275812402",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1411,
+      "path_id": "9035394440626582098",
+      "type": "RectTransform",
+      "name": ""
+    },
+    {
+      "index": 1412,
+      "path_id": "9062679866276100451",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1413,
+      "path_id": "9063359791537621707",
+      "type": "SpriteRenderer",
+      "name": ""
+    },
+    {
+      "index": 1414,
+      "path_id": "9065781310511866682",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1415,
+      "path_id": "9080349497706134200",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1416,
+      "path_id": "9083264700173772314",
+      "type": "MeshRenderer",
+      "name": ""
+    },
+    {
+      "index": 1417,
+      "path_id": "9095419180801022696",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1418,
+      "path_id": "9101516826603682187",
+      "type": "GameObject",
+      "name": "InputField"
+    },
+    {
+      "index": 1419,
+      "path_id": "9115860366960841511",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1420,
+      "path_id": "9123254561006250415",
+      "type": "Animator",
+      "name": ""
+    },
+    {
+      "index": 1421,
+      "path_id": "9137981671037772642",
+      "type": "GameObject",
+      "name": "Root (1)"
+    },
+    {
+      "index": 1422,
+      "path_id": "9161457080132055165",
+      "type": "MonoScript",
+      "name": "AndroidBackButtonHandler"
+    },
+    {
+      "index": 1423,
+      "path_id": "9174722923339001979",
+      "type": "GameObject",
+      "name": "Background"
+    },
+    {
+      "index": 1424,
+      "path_id": "9174960044212905365",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1425,
+      "path_id": "9212925198277522332",
+      "type": "MonoBehaviour",
+      "name": ""
+    },
+    {
+      "index": 1426,
+      "path_id": "9214386399778343471",
+      "type": "CanvasRenderer",
+      "name": ""
+    },
+    {
+      "index": 1427,
+      "path_id": "9222974485942216007",
+      "type": "Transform",
+      "name": ""
+    }
+  ],
+  "matches": []
+}

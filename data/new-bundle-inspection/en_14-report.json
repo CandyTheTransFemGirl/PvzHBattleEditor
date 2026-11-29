@@ -1,0 +1,48 @@
+{
+  "file": "en_14",
+  "count": 2,
+  "types": {
+    "AssetBundle": 1,
+    "TextAsset": 1
+  },
+  "objects": [
+    {
+      "index": 0,
+      "path_id": "1",
+      "type": "AssetBundle",
+      "name": "loc/en",
+      "container_paths": [
+        "assets/ship/dataassets/locale/en/localizedstrings.csv"
+      ]
+    },
+    {
+      "index": 1,
+      "path_id": "4618124338103959975",
+      "type": "TextAsset",
+      "name": "LocalizedStrings"
+    }
+  ],
+  "matches": [
+    {
+      "index": 1,
+      "path_id": "4618124338103959975",
+      "type": "TextAsset",
+      "name": "LocalizedStrings",
+      "count": 346,
+      "samples": [
+        "e_botd_week23_day5:Description,Which one first?\\nNode_botd_week23_day5:Name,botd Week 1 Day 2\\nNode_Patrol_Node_SuperBrainz_01:Name,Soft Plant 029\\nNode_Patrol_Node_SuperBrainz_01:Description,\\nNode_Patrol_Node_SuperBrainz_02:Name,Soft Plant 029\\nNode_Patrol_Node_SuperBra",
+        "_botd_week23_day5:Name,botd Week 1 Day 2\\nNode_Patrol_Node_SuperBrainz_01:Name,Soft Plant 029\\nNode_Patrol_Node_SuperBrainz_01:Description,\\nNode_Patrol_Node_SuperBrainz_02:Name,Soft Plant 029\\nNode_Patrol_Node_SuperBrainz_02:Description,\\nNode_Patrol_Node_HugeGiganticus_",
+        "_Patrol_Node_SuperBrainz_01:Name,Soft Plant 029\\nNode_Patrol_Node_SuperBrainz_01:Description,\\nNode_Patrol_Node_SuperBrainz_02:Name,Soft Plant 029\\nNode_Patrol_Node_SuperBrainz_02:Description,\\nNode_Patrol_Node_HugeGiganticus_01:Name,Soft Plant 029\\nNode_Patrol_Node_HugeG",
+        "_Patrol_Node_SuperBrainz_01:Description,\\nNode_Patrol_Node_SuperBrainz_02:Name,Soft Plant 029\\nNode_Patrol_Node_SuperBrainz_02:Description,\\nNode_Patrol_Node_HugeGiganticus_01:Name,Soft Plant 029\\nNode_Patrol_Node_HugeGiganticus_01:Description,\\nNode_Patrol_Node_HugeGigan",
+        "_Patrol_Node_SuperBrainz_02:Name,Soft Plant 029\\nNode_Patrol_Node_SuperBrainz_02:Description,\\nNode_Patrol_Node_HugeGiganticus_01:Name,Soft Plant 029\\nNode_Patrol_Node_HugeGiganticus_01:Description,\\nNode_Patrol_Node_HugeGiganticus_02:Name,Soft Plant 029\\nNode_Patrol_Node",
+        "trol_Node_SuperBrainz_02:Description,\\nNode_Patrol_Node_HugeGiganticus_01:Name,Soft Plant 029\\nNode_Patrol_Node_HugeGiganticus_01:Description,\\nNode_Patrol_Node_HugeGiganticus_02:Name,Soft Plant 029\\nNode_Patrol_Node_HugeGiganticus_02:Description,\\nNode_Patrol_Node_TheSma",
+        "l_Node_HugeGiganticus_01:Name,Soft Plant 029\\nNode_Patrol_Node_HugeGiganticus_01:Description,\\nNode_Patrol_Node_HugeGiganticus_02:Name,Soft Plant 029\\nNode_Patrol_Node_HugeGiganticus_02:Description,\\nNode_Patrol_Node_TheSmash_01:Description,\\nNode_Patrol_Node_TheSmash_01:",
+        "l_Node_HugeGiganticus_01:Description,\\nNode_Patrol_Node_HugeGiganticus_02:Name,Soft Plant 029\\nNode_Patrol_Node_HugeGiganticus_02:Description,\\nNode_Patrol_Node_TheSmash_01:Description,\\nNode_Patrol_Node_TheSmash_01:Name,Soft Plant 029\\nNode_Patrol_Node_TheSmash_02:Name,S",
+        "l_Node_HugeGiganticus_02:Name,Soft Plant 029\\nNode_Patrol_Node_HugeGiganticus_02:Description,\\nNode_Patrol_Node_TheSmash_01:Description,\\nNode_Patrol_Node_TheSmash_01:Name,Soft Plant 029\\nNode_Patrol_Node_TheSmash_02:Name,Soft Plant 029\\nNode_Patrol_Node_TheSmash_02:Descr",
+        "9\\nNode_Patrol_Node_HugeGiganticus_02:Description,\\nNode_Patrol_Node_TheSmash_01:Description,\\nNode_Patrol_Node_TheSmash_01:Name,Soft Plant 029\\nNode_Patrol_Node_TheSmash_02:Name,Soft Plant 029\\nNode_Patrol_Node_TheSmash_02:Description,\\nNode_Patrol_Node_Impfinity_01:Desc",
+        "\\nNode_Patrol_Node_TheSmash_01:Description,\\nNode_Patrol_Node_TheSmash_01:Name,Soft Plant 029\\nNode_Patrol_Node_TheSmash_02:Name,Soft Plant 029\\nNode_Patrol_Node_TheSmash_02:Description,\\nNode_Patrol_Node_Impfinity_01:Description,\\nNode_Patrol_Node_Impfinity_01:Name,Soft ",
+        "Patrol_Node_TheSmash_01:Name,Soft Plant 029\\nNode_Patrol_Node_TheSmash_02:Name,Soft Plant 029\\nNode_Patrol_Node_TheSmash_02:Description,\\nNode_Patrol_Node_Impfinity_01:Description,\\nNode_Patrol_Node_Impfinity_01:Name,Soft Plant 029\\nNode_Patrol_Node_Impfinity_02:Descripti"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "file": "achievement_mapping_1",
+  "count": 3,
+  "types": {
+    "MonoScript": 1,
+    "MonoBehaviour": 1,
+    "AssetBundle": 1
+  },
+  "objects": [
+    {
+      "index": 0,
+      "path_id": "-5098049661146758220",
+      "type": "MonoScript",
+      "name": "QuestAchievementMappingList"
+    },
+    {
+      "index": 1,
+      "path_id": "-2336535837775926752",
+      "type": "MonoBehaviour",
+      "name": "QuestAchievementMappingList"
+    },
+    {
+      "index": 2,
+      "path_id": "1",
+      "type": "AssetBundle",
+      "name": "achievement_mapping",
+      "container_paths": [
+        "assets/config/questachievementmappinglist.asset"
+      ]
+    }
+  ],
+  "matches": []
+}
