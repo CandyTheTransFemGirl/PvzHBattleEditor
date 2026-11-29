@@ -3,17 +3,17 @@
 <header><h1>PvZH Battle Editor <small>1.0</small></h1><small>Offline battle configuration workshop · original game data</small></header><main>
 <section><div class="toolbar"><button id="init">Load game catalogue</button><button id="local">Import JSON</button><input id="file" type="file" accept=".json" hidden><button id="export" disabled>Export battle JSON</button><button id="reset" disabled>Reset battle</button></div><div id="status" role="status">Load the catalogue or import an extracted battle JSON file.</div><div class="fields"><label>Search assets<input id="search" placeholder="PVE, FTUE, daily challenge…"></label><label>Category<select id="category"><option value="battle">Battle candidates</option><option value="all">All extracted assets</option><option value="deck">Decks</option></select></label></div><label>Asset<select id="assets" size="6"></select></label><button id="load" disabled>Open selected asset</button></section>
 <section id="workspace" hidden><h2 id="name"></h2><div class="toolbar"><button id="raw">Raw JSON</button><button id="visual">Visual editor</button></div><div id="editor"></div><div id="rawpanel" hidden><textarea id="rawtext" rows="22"></textarea><button id="apply">Apply JSON</button></div></section>
-<section><small>Source: <a style="color:#d8bbff" href="https://github.com/CandyTheTransFemGirl/PvZHeroesPlus">PvZHeroesPlus extracted TextAssets and card GUID index</a>. Exports are edited JSON, not repacked Unity bundles. Keep backups and use offline game modes. Unverified fields retain their original numeric IDs.</small></section>
+<section><small>Source: <a style="color:#d8bbff" href="https://github.com/CandyTheTransFemGirl/PvZHeroesPlus">Local UnityPy extracted TextAssets and card GUID index</a>. Exports are edited JSON, not repacked Unity bundles. Keep backups and use offline game modes. Unverified fields retain their original numeric IDs.</small></section>
 </main><datalist id="cardids"></datalist><script>
 'use strict';
-const BASE='https://raw.githubusercontent.com/CandyTheTransFemGirl/PvZHeroesPlus/main/data/';
+const BASE='./data/';
 const $=id=>document.getElementById(id);
 let manifest=[],cards={},heroIds=[],data=null,original=null,filename='battle.json',selectedDeck=null,loadToken=0,dirty=false;
 const clone=x=>JSON.parse(JSON.stringify(x));
 const say=s=>$('status').textContent=s;
 function el(tag,text,cls){const e=document.createElement(tag);if(text!==undefined)e.textContent=text;if(cls)e.className=cls;return e}
 function button(parent,text,fn){let b=el('button',text);b.onclick=fn;parent.append(b);return b}
-async function get(path){const r=await fetch(BASE+path);if(!r.ok)throw Error(path+': HTTP '+r.status);return r.json()}
+async function get(path){const r=await fetch(path==='card-guids.json'?'./card-guids.json':BASE+path);if(!r.ok)throw Error(path+': HTTP '+r.status);return r.json()}
 function assetPath(a){return 'unity-battles/'+String(a.index).padStart(4,'0')+'_TextAsset.embedded.json'}
 function isDeck(a){return /deck/i.test(a.name)}
 function candidate(a){return /node|^botd|battle|^ftue/i.test(a.name)&&!isDeck(a)}
