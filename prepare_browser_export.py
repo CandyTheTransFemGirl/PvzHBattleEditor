@@ -73,16 +73,38 @@ for faction,(progression,old_slot) in SLOTS.items():
     obj,tree=named(prog,"MonoBehaviour",progression)
     tree["Nodes"]=[{"NodeId":slot}]
     obj.save_typetree(tree)
-    p=save(prog)
+    p=next(iter(prog.files.values())).save(packer="original")
     _,check=named(UnityPy.load(p),"MonoBehaviour",progression)
     assert check["Nodes"]==[{"NodeId":slot}]
     other=SLOTS[1-faction][0]
     _,before=named(UnityPy.load(str(ROOT/"plant_1")),"MonoBehaviour",other)
     _,after=named(UnityPy.load(p),"MonoBehaviour",other)
     assert before==after
-    (OUT/f"v3-{faction}-battle.bin").write_bytes(template)
-    (OUT/f"v3-{faction}-progression.bin").write_bytes(p)
-    (OUT/f"v3-{faction}.json").write_text(json.dumps({"offset":offset,"capacity":SIZE,"slot":slot,"marker":MARKER.decode(),"decks":decks}))
+    # Determine the uncompressed UnityFS layout from the actual generated header.
+    import struct
+    def header(data):
+        pos=data.index(b"\x00")+1
+        version=struct.unpack_from(">I",data,pos)[0]; pos+=4
+        for _ in range(2): pos=data.index(b"\x00",pos)+1
+        size,compressed,raw,flags=struct.unpack_from(">QIII",data,pos)
+        return pos,version,size,compressed,raw,flags
+    hp,version,total,compressed,raw,flags=header(template)
+    assert flags & 63 == 0 and compressed==raw and not flags&128
+    original_header=header((ROOT/"data_assets_39").read_bytes())
+    assert original_header[5]&63 in (2,3), "Original bundle metadata is not LZ4; inspect before exporting"
+    meta_start=hp+20
+    if version>=7: meta_start=(meta_start+15)&~15
+    data_start=meta_start+raw
+    if flags&512: data_start=(data_start+15)&~15
+    info=template[meta_start:meta_start+raw]
+    count=struct.unpack_from(">I",info,16)[0]
+    blocks=[struct.unpack_from(">IIH",info,20+10*i) for i in range(count)]
+    assert all(a==b and c&63==0 for a,b,c in blocks)
+    assert sum(a for a,b,c in blocks)==len(template)-data_start
+    layout={"header":hp,"metaStart":meta_start,"dataStart":data_start,"flags":flags,"codec":original_header[5]&63,"blocks":[a for a,b,c in blocks]}
+    (OUT/f"v4-{faction}-battle.bin").write_bytes(template)
+    (OUT/f"v4-{faction}-progression.bin").write_bytes(p)
+    (OUT/f"v4-{faction}.json").write_text(json.dumps({"offset":offset,"capacity":SIZE,"slot":slot,"marker":MARKER.decode(),"decks":decks,"layout":layout}))
     # Simulate browser replacement: UTF-8 JSON plus ASCII whitespace.
     original["PlayerConfig"]["Parameters"]["InitialHealth"]=37
     payload=json.dumps(original,ensure_ascii=False,separators=(",",":")).encode()
