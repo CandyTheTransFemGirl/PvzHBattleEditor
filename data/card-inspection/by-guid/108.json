@@ -1,0 +1,203 @@
+{
+  "entity": {
+    "components": [
+      {
+        "$type": "PvZCards.Engine.Components.Card, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Guid": 108
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Attack, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "AttackValue": {
+            "BaseValue": 6
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Health, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "MaxHealth": {
+            "BaseValue": 6
+          },
+          "CurrentDamage": 0
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.SunCost, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "SunCostValue": {
+            "BaseValue": 7
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Plants, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Rarity, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Value": "R3"
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Subtypes, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "subtypes": [
+            1
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Tags, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "tags": [
+            "damage",
+            "anyplantfighter",
+            "fatty",
+            "notpineclone",
+            "randomplantcard"
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.EffectEntitiesDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "entities": [
+            {
+              "components": [
+                {
+                  "$type": "PvZCards.Engine.Components.EffectEntityGrouping, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "AbilityGroupId": 0
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.DiscardFromPlayTrigger, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {}
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.TriggerTargetFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "Query": {
+                      "$type": "PvZCards.Engine.Queries.CompositeAllQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {
+                        "queries": [
+                          {
+                            "$type": "PvZCards.Engine.Queries.SelfQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {}
+                          },
+                          {
+                            "$type": "PvZCards.Engine.Queries.WillTriggerOnDeathEffectsQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {}
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.PrimaryTargetFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "SelectionType": "All",
+                    "NumTargets": 0,
+                    "TargetScopeType": "All",
+                    "TargetScopeSortValue": "None",
+                    "TargetScopeSortMethod": "None",
+                    "AdditionalTargetType": "None",
+                    "AdditionalTargetQuery": null,
+                    "OnlyApplyEffectsOnAdditionalTargets": false,
+                    "Query": {
+                      "$type": "PvZCards.Engine.Queries.CompositeAllQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {
+                        "queries": [
+                          {
+                            "$type": "PvZCards.Engine.Queries.HasComponentQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {
+                              "ComponentType": "PvZCards.Engine.Components.Zombies, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                            }
+                          },
+                          {
+                            "$type": "PvZCards.Engine.Queries.HasComponentQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {
+                              "ComponentType": "PvZCards.Engine.Components.Player, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.DamageEffectDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "DamageAmount": 6
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.ShowTriggeredIcon, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "abilities": [
+            13
+          ]
+        }
+      }
+    ]
+  },
+  "prefabName": "28d5dfae-7e2f-4f1d-9694-3e933922d56e",
+  "baseId": "Base",
+  "color": "Kabloom",
+  "set": "Gold",
+  "rarity": 2,
+  "setAndRarityKey": "Bloom_SuperRare",
+  "craftingBuy": 1000,
+  "craftingSell": 250,
+  "displayHealth": 6,
+  "displayAttack": 6,
+  "displaySunCost": 7,
+  "faction": "Plants",
+  "ignoreDeckLimit": false,
+  "isPower": false,
+  "isPrimaryPower": false,
+  "isFighter": true,
+  "isEnv": false,
+  "isAquatic": false,
+  "isTeamup": false,
+  "subtypes": [
+    "Berry"
+  ],
+  "tags": [
+    "damage",
+    "anyplantfighter",
+    "fatty",
+    "notpineclone",
+    "randomplantcard"
+  ],
+  "subtype_affinities": [
+    "Berry"
+  ],
+  "subtype_affinity_weights": [
+    1
+  ],
+  "tag_affinities": [],
+  "tag_affinity_weights": [],
+  "card_affinities": [
+    109,
+    438
+  ],
+  "card_affinity_weights": [
+    1.3,
+    1.3
+  ],
+  "usable": true,
+  "special_abilities": [
+    "Unique"
+  ]
+}

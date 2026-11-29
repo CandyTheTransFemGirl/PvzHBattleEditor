@@ -1,0 +1,134 @@
+{
+  "entity": {
+    "components": [
+      {
+        "$type": "PvZCards.Engine.Components.Card, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Guid": 25
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Burst, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Superpower, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.PrimarySuperpower, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.SunCost, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "SunCostValue": {
+            "BaseValue": 1
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Plants, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Rarity, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Value": "R4"
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Subtypes, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "subtypes": [
+            0
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.EffectEntitiesDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "entities": [
+            {
+              "components": [
+                {
+                  "$type": "PvZCards.Engine.Components.EffectEntityGrouping, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "AbilityGroupId": 0
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.PlayTrigger, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {}
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.TriggerTargetFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "Query": {
+                      "$type": "PvZCards.Engine.Queries.SelfQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {}
+                    }
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.PrimaryTargetFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "SelectionType": "Manual",
+                    "NumTargets": 0,
+                    "TargetScopeType": "All",
+                    "TargetScopeSortValue": "None",
+                    "TargetScopeSortMethod": "None",
+                    "AdditionalTargetType": "None",
+                    "AdditionalTargetQuery": null,
+                    "OnlyApplyEffectsOnAdditionalTargets": false,
+                    "Query": {
+                      "$type": "PvZCards.Engine.Queries.LaneOfIndexQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {
+                        "LaneIndex": 2
+                      }
+                    }
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.AttackInLaneEffectDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "DamageAmount": 5
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "prefabName": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+  "baseId": "BasePlantOneTimeEffect",
+  "color": "MegaGro, Smarty",
+  "set": "Hero",
+  "rarity": 3,
+  "setAndRarityKey": "Bloom_Legendary",
+  "displayHealth": 0,
+  "displayAttack": 0,
+  "displaySunCost": 1,
+  "faction": "Plants",
+  "ignoreDeckLimit": false,
+  "isPower": true,
+  "isPrimaryPower": true,
+  "isFighter": false,
+  "isEnv": false,
+  "isAquatic": false,
+  "isTeamup": false,
+  "subtypes": [
+    "Peashooter"
+  ],
+  "tags": [],
+  "subtype_affinities": [],
+  "subtype_affinity_weights": [],
+  "tag_affinities": [],
+  "tag_affinity_weights": [],
+  "card_affinities": [],
+  "card_affinity_weights": [],
+  "usable": true,
+  "special_abilities": []
+}
