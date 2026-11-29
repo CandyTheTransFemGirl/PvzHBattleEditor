@@ -1,0 +1,54 @@
+name: Investigate newly supplied game bundles
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/inspect-new-bundles.yml
+permissions:
+  contents: write
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - run: |
+          python - <<'PY'
+          import UnityPy,json,pathlib,re,collections
+          out=pathlib.Path('data/new-bundle-inspection')
+          out.mkdir(parents=True,exist_ok=True)
+          pattern=re.compile(r'Patrol_Node_|RandomBattles|data_assets_39|assets/ship/dataassets/nodes/|assetcatalog|assetmanifest',re.I)
+          for name in ['bootstrap_3','en_14','achievement_mapping_1','materials_1']:
+              env=UnityPy.load(name)
+              rows=[];matches=[]
+              for i,obj in enumerate(env.objects):
+                  row={'index':i,'path_id':str(obj.path_id),'type':obj.type.name}
+                  try:
+                      t=obj.read_typetree()
+                      row['name']=t.get('m_Name','')
+                      s=json.dumps(t,ensure_ascii=True,default=str)
+                      hits=list(pattern.finditer(s))
+                      if hits:
+                          matches.append({**row,'count':len(hits),'samples':[s[max(0,h.start()-100):h.end()+160] for h in hits[:12]]})
+                          if len(s)<4000000:
+                              (out/f'{name}-{i}.json').write_text(json.dumps(t,indent=2,default=str))
+                      if obj.type.name=='AssetBundle':
+                          row['container_paths']=[e[0] for e in t.get('m_Container',[])]
+                  except Exception as e:
+                      row['error']=str(e)[:200]
+                  rows.append(row)
+              report={'file':name,'count':len(rows),'types':dict(collections.Counter(r['type'] for r in rows)),'objects':rows,'matches':matches}
+              (out/f'{name}-report.json').write_text(json.dumps(report,indent=2))
+              print(name,report['types'],'matching objects:',[(r.get('name'),r['count']) for r in matches])
+          PY
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/new-bundle-inspection
+          git diff --cached --quiet && exit 0
+          git commit -m "Inspect newly provided original game bundles for battle registrations"
+          git pull --rebase
+          git push
