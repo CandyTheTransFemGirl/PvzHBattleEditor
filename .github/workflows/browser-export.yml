@@ -1,0 +1,40 @@
+name: Build browser export templates
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - prepare_browser_export.py
+      - editor_server.py
+      - data_assets_39
+      - plant_1
+      - .github/workflows/browser-export.yml
+permissions:
+  contents: write
+concurrency:
+  group: browser-export
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - run: python prepare_browser_export.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/browser-export
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish verified browser repacking templates"
+          for attempt in 1 2 3 4 5; do
+            git fetch origin main
+            git rebase origin/main || { git rebase --abort; exit 1; }
+            git push origin HEAD:main && exit 0
+            sleep 2
+          done
+          exit 1
