@@ -61,3 +61,21 @@ for f,(progression,old) in SLOTS.items():
     assert json.loads(t["m_Script"])==b
     write(side+"-05-existing-node-21hp",{"plant_1":redirect(old),"data_assets_39":result})
     print("Verified",side)
+
+    # Isolate internal ID lookup from Unity asset filename lookup.
+    # This is a diagnostic only: existing node path is deliberately retained.
+    env=UnityPy.load(str(ROOT/"data_assets_39"))
+    obj,t=named(env,"TextAsset",old)
+    b=json.loads(t["m_Script"])
+    b["Id"]=slot
+    for role in ("PlayerConfig","OpponentConfig"):
+        b[role]["Parameters"]["InitialHealth"]=22
+    t["m_Script"]=json.dumps(b,separators=(",",":"))
+    obj.save_typetree(t)
+    result=pack(env)
+    _,check=named(UnityPy.load(result),"TextAsset",old)
+    assert json.loads(check["m_Script"])==b
+    write(side+"-06-custom-id-original-path-22hp",{"plant_1":redirect(slot),"data_assets_39":result})
+    # Second control: custom asset path, but original internal ID; do not change progression.
+    # Retain the original object; compare whether the appended alias is ever discovered.
+    # No replacement is used in the eventual editor; test 06 isolates ID lookup only.
