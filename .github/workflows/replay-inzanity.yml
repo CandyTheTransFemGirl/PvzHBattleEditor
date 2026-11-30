@@ -29,11 +29,11 @@ jobs:
           const ctx=vm.createContext({crypto,TextEncoder,console});
           vm.runInContext(source,ctx);
           (async()=>{
-            const {seed}=await ctx.parseInzanitySeed('🧠🍌💀');
+            const {seed}=await ctx.parseInzanitySeed("Baldi's Basics");
             const g=ctx.dualInzanity(base,cat,opts,seed,{remix:true,unstable:false,experimental:false,bossEvents:false,boardModifiers:false,modifiers:[],powerPools:powers,limits:{hp:797,resources:100,deck:440}});
             const name=id=>cat[id]?.localizedName||cat[id]?.internalName||String(id);
             const summary={seed};
-            for(const side of ['plant','zombie']){
+            for(const side of ['plant']){
               const b=g[side],out={board:b.BoardConfig,elo:b.OpponentElo,skipHeroSelect:b.SkipHeroSelect,rules:Object.fromEntries(['DisableDynamicDifficulty','MustPlayAllPlayableCards','DisableSurprisePhase','DelayHeroIntros','HideSurpriseVisual','EnableReadySetPlant'].map(k=>[k,b[k]]))};
               for(const role of ['Player','Opponent']){
                 const c=b[role+'Config'],d=g[side+role+'Deck'],freq={};
@@ -42,7 +42,7 @@ jobs:
               }
               summary[side]=out;
             }
-            fs.writeFileSync('seed-replay.json',JSON.stringify({summary,generated:g},null,2));
+            fs.writeFileSync('seed-replay.json',JSON.stringify({summary,generated:{plant:g.plant,plantPlayerDeck:g.plantPlayerDeck,plantOpponentDeck:g.plantOpponentDeck}},null,2));
             console.log('REPLAY_RESULT '+JSON.stringify(summary));
           })().catch(e=>{console.error(e);process.exitCode=1});
           JS
