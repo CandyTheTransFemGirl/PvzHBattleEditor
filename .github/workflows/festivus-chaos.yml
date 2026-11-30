@@ -108,7 +108,7 @@ jobs:
                   b.update(Id=slot,SkipHeroSelect=False,DisableDynamicDifficulty=True,MustPlayAllPlayableCards=False,DisableSurprisePhase=False,DelayHeroIntros=False,EnableReadySetPlant=False,GameEvents=[])
                   for role,side in [('PlayerConfig',f),('OpponentConfig',1-f)]:
                       c=b[role];player=role=='PlayerConfig'
-                      c.update(HeroSelection=1 if player else 0,HeroId='' if player else ['ZMech','Scortchwood'][side],DeckId='Empty Deck',SuperblockMultiplier=1)
+                      c.update(HeroSelection=1 if player else 0,HeroId='' if player else ['Scortchwood','ZMech'][side],DeckId='Empty Deck',SuperblockMultiplier=1)
                       c['Parameters'].update(Faction=side,InitialHealth=1000,InitialSunCount=0,InitialCardsToDrawFromDeck=0,InitialCardsToDrawFromSuperpowerPool=0,NumCardsToDrawPerTurn=0,MinimumDeckSize=0,MaxHandSize=10,MulliganAtStartOfGame=False,DiesWhenDrawingOnEmpty=False,HasTimedTurns=False,SuperBlockChance=0,CreateAllCardsInDeck=False)
                   b['BoardConfig'].update(PlantsBoardName='Feastivus',ZombiesBoardName='Feastivus',LaneEntries=[{'LaneType':t,'Cards':[]} for t in lanes],BoardAbilities=abilities)
                   o,t=named(env,'TextAsset',slot);t['m_Script']=json.dumps(b);o.save_typetree(t)
