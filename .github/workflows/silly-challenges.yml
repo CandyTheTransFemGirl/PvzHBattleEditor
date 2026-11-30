@@ -1,0 +1,65 @@
+name: Build silly challenge ZIPs
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/silly-challenges.yml']
+permissions:
+  contents: read
+jobs:
+  challenges:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Generate and verify challenge bundles
+        run: |
+          mkdir -p /tmp/challenges
+          python - <<'PY'
+          import copy,json,zipfile
+          from pathlib import Path
+          import UnityPy
+          from editor_server import named
+          base=json.loads(Path('data/presets/legendary-chaos.json').read_text())['battle']
+          catalogue=json.loads(Path('card-guids.json').read_text())['byGuid']
+          configs=[
+              ('PLAY-AS-PLANTS-Identity-Crisis','Chomper','Professor',[436,637,110,97,104,651,312,417,554,594]*4,[503,621,304,514,334,504,505,542,177,175]*4,35,45,5,5,[[637],[97],[104],[312],[]],'Arcade'),
+              ('PLAY-AS-ZOMBIES-Housing-Crisis','WallKnight','Professor',[77,646,316,422,594,415,554,315,87,84]*4,[514,621,503,177,66,334,171,327,482,672]*4,40,35,6,6,[[327],[175],[505],[304],[617]],'Junkyard'),
+              ('PLAY-AS-PLANTS-Stop-Hitting-Yourself','Spudow','Disco',[339,100,97,312,434,427,594,84,104,417]*4,[327,514,12,227,220,24,641,3,510,223]*4,35,45,4,4,[[339],[327],[339],[327],[]],'HauntedMansion'),
+          ]
+          for name,ph,zh,pd,zd,php,zhp,ps,zs,board,arena in configs:
+              for i in pd+zd+sum(board,[]): assert str(i) in catalogue
+              env=UnityPy.load('data_assets_39')
+              decks={'Plant Environment Test Deck':pd,'Zombie Test Deck':zd,'Zombie Environment Test Deck':zd,'Plant Test deck':pd}
+              for slot,ids in decks.items():
+                  obj,t=named(env,'TextAsset',slot)
+                  t['m_Script']=json.dumps({'DeckName':name,'MainDeckCardIds':ids,'SuperpowerOverrideCardIds':[]})
+                  obj.save_typetree(t)
+              for f in (0,1):
+                  b=copy.deepcopy(base);slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
+                  b.update(Id=slot,SkipHeroSelect=True,OpponentElo=1500)
+                  for role,side in [('PlayerConfig',f),('OpponentConfig',1-f)]:
+                      c=b[role];c['HeroSelection']=0;c['HeroId']=[ph,zh][side];c['SuperblockMultiplier']=1
+                      c['DeckId']=('Plant Environment Test Deck' if f==0 else 'Zombie Environment Test Deck') if role=='PlayerConfig' else ('Zombie Test Deck' if f==0 else 'Plant Test deck')
+                      c['Parameters'].update(Faction=side,InitialHealth=[php,zhp][side],InitialSunCount=[ps,zs][side],InitialCardsToDrawFromDeck=4,InitialCardsToDrawFromSuperpowerPool=1,NumCardsToDrawPerTurn=1,MaxHandSize=10,BlockMeterMax=80,ShuffleDeckAtStartOfGame=True,ShuffleSuperpowerPoolAtStartOfGame=True)
+                  b['BoardConfig'].update(PlantsBoardName=arena,ZombiesBoardName=arena,LaneEntries=[{'LaneType':0 if i==0 else 1,'Cards':cards} for i,cards in enumerate(board)])
+                  obj,t=named(env,'TextAsset',slot);t['m_Script']=json.dumps(b);obj.save_typetree(t)
+              packed=next(iter(env.files.values())).save(packer='original')
+              check=UnityPy.load(packed)
+              for slot,ids in decks.items():
+                  assert json.loads(named(check,'TextAsset',slot)[1]['m_Script'])['MainDeckCardIds']==ids
+              for f in (0,1):
+                  slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
+                  b=json.loads(named(check,'TextAsset',slot)[1]['m_Script'])
+                  assert b['PlayerConfig']['Parameters']['Faction']==f
+              progression=Path('data/browser-export/v7-dual-progression.bin').read_bytes()
+              with zipfile.ZipFile('/tmp/challenges/'+name+'.zip','w',zipfile.ZIP_DEFLATED) as z:
+                  z.writestr('data_assets_39',packed);z.writestr('plant_1',progression)
+              print('Verified',name,len(packed))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Silly-Challenge-Pack
+          path: /tmp/challenges/*.zip
