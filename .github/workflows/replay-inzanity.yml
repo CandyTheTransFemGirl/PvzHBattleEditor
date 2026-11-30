@@ -1,0 +1,52 @@
+name: Replay Inzanity V16
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/replay-inzanity.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: db0adbb2978842152324753f9b4dfff0fd441504
+      - name: Execute original generator
+        run: |
+          node <<'JS'
+          const fs=require('fs'),vm=require('vm'),crypto=require('crypto').webcrypto;
+          const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+          const html=fs.readFileSync('index.html','utf8');
+          const source=html.slice(html.indexOf('async function parseInzanitySeed'),html.indexOf('async function exportDualInzanity'));
+          const cat=read('card-guids.json').byGuid,opts=read('data/editor-options.json'),base=read('data/presets/legendary-chaos.json').battle;
+          const powers=[[],[]];
+          for(const id of read('data/card-inspection/guid-index.json').matched.filter(id=>/S/.test(cat[id]?.flags||''))){
+            const c=read('data/card-inspection/by-guid/'+id+'.json');
+            if(c.isPower&&['Plants','Zombies'].includes(c.faction))powers[c.faction==='Plants'?0:1].push(Number(id));
+          }
+          const ctx=vm.createContext({crypto,TextEncoder,console});
+          vm.runInContext(source,ctx);
+          (async()=>{
+            const {seed}=await ctx.parseInzanitySeed('😀');
+            const g=ctx.dualInzanity(base,cat,opts,seed,{remix:true,unstable:false,experimental:false,bossEvents:false,boardModifiers:false,modifiers:[],powerPools:powers,limits:{hp:797,resources:100,deck:440}});
+            const name=id=>cat[id]?.localizedName||cat[id]?.internalName||String(id);
+            const summary={seed};
+            for(const side of ['plant','zombie']){
+              const b=g[side],out={board:b.BoardConfig,elo:b.OpponentElo,skipHeroSelect:b.SkipHeroSelect,rules:Object.fromEntries(['DisableDynamicDifficulty','MustPlayAllPlayableCards','DisableSurprisePhase','DelayHeroIntros','HideSurpriseVisual','EnableReadySetPlant'].map(k=>[k,b[k]]))};
+              for(const role of ['Player','Opponent']){
+                const c=b[role+'Config'],d=g[side+role+'Deck'],freq={};
+                for(const id of d.MainDeckCardIds)freq[id]=(freq[id]||0)+1;
+                out[role]={hero:c.HeroId,parameters:c.Parameters,size:d.MainDeckCardIds.length,unique:Object.keys(freq).length,cards:Object.entries(freq).sort((a,b)=>b[1]-a[1]).map(([id,count])=>[name(id),count]),powers:d.SuperpowerOverrideCardIds.map(name)};
+              }
+              summary[side]=out;
+            }
+            fs.writeFileSync('seed-replay.json',JSON.stringify({summary,generated:g},null,2));
+            console.log('REPLAY_RESULT '+JSON.stringify(summary));
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: seed-replay
+          path: seed-replay.json
