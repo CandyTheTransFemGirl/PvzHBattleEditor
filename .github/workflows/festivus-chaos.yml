@@ -47,6 +47,16 @@ jobs:
               elif isinstance(x,list):
                   for v in x: scan(v)
           scan(cards)
+          print('Resource engine types:',{k:v for k,v in types.items() if any(t in k.lower() for t in ('sun','brain','resource'))})
+          def resource_examples(x,g):
+              if isinstance(x,dict):
+                  t=x.get('$type','').split(',')[0]
+                  if ('Sun' in t or 'Resource' in t or 'Brain' in t) and ('Effect' in t or 'Modifier' in t): print('RESOURCE',g,json.dumps(x))
+                  for v in x.values(): resource_examples(v,g)
+              elif isinstance(x,list):
+                  for v in x: resource_examples(v,g)
+          for g in ('376','394','378','377'): resource_examples(cards[g],g)
+
           print('Turn-related engine types:',{k:v for k,v in types.items() if 'Turn' in k})
           def locate(x,g):
               if isinstance(x,dict):
