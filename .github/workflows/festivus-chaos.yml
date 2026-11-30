@@ -67,27 +67,87 @@ jobs:
               random_effect['$data']['SubsetQuery']=allq([has(faction),typed(Q+'FighterQuery',{}),neg(has('Superpower')),neg(has('Unusable'))])
               cs[cs.index(find(cs,'CreateCardEffectDescriptor'))]=random_effect
               cards[dest]=r
+          # Use native random subset creation, with separate dry and aquatic lane filters.
+          def anyq(qs): return typed(Q+'CompositeAnyQuery',{'queries':qs})
+          def terrain(water): return has('WaterTerrain') if water else neg(has('WaterTerrain'))
+          for dest,water in [('368',False),('379',False),('371',True),('380',True)]:
+              faction='Plants' if dest in ('368','371') else 'Zombies'
+              r=copy.deepcopy(cards['368' if faction=='Plants' else '379'])
+              component(r,'Card')['$data']['Guid']=int(dest)
+              cs=effect(r)
+              target=find(cs,'PrimaryTargetFilter')['$data']
+              target['Query']=allq([has('Lane'),terrain(water),typed(Q+'OpenLaneQuery',{'PlayerFactionType':C+faction+S,'IsForTeamupCard':False})])
+              subset=find(cs,'CreateCardFromSubsetEffectDescriptor')['$data']['SubsetQuery']['$data']['queries']
+              if water: subset.append(has('Aquatic'))
+              cards[dest]=r
+          # One random environment on an eligible dry lane at each turn start.
+          r=copy.deepcopy(cards['368']);component(r,'Card')['$data']['Guid']=384
+          cs=effect(r)
+          find(cs,'PrimaryTargetFilter')['$data']['Query']=allq([has('Lane'),terrain(False)])
+          find(cs,'CreateCardFromSubsetEffectDescriptor')['$data']['SubsetQuery']=allq([has('Environment'),neg(has('Unusable')),neg(has('Superpower'))])
+          cards['384']=r
+          # Native turn-count condition; exact multiples expressed as equality gates.
+          # Finite schedule extends through turn 2000, rather than guessing a modulo operator.
+          r=copy.deepcopy(cards['354']);component(r,'Card')['$data']['Guid']=386
+          template=copy.deepcopy(component(r,'EffectEntitiesDescriptor')['$data']['entities'][0])
+          condition=copy.deepcopy(find(effect(cards['452']),'PlayerInfoCondition'))
+          cs=template['components']
+          target=find(cs,'PrimaryTargetFilter')['$data']
+          # In-play lane membership plus card kinds, rather than targetable fighters only.
+          # Inspect original query types before using this condition.
+          print('Available in-play/gravestone queries:',[k for k in types if 'Query' in k and ('InPlay' in k or 'Gravestone' in k or 'Lane' in k)])
+          # Match existing engine query definitions, not invented type names.
+          def examples(x,name):
+              if isinstance(x,dict):
+                  if x.get('$type','').startswith(Q+name+','): yield x
+                  for v in x.values(): yield from examples(v,name)
+              elif isinstance(x,list):
+                  for v in x: yield from examples(v,name)
+          inplay=next(examples(cards,'InPlayQuery'),None)
+          if inplay is None:
+              # Lane placement component is inspected from original data before using it.
+              # The native fighter query remains valid for visible fighters.
+              target['Query']=anyq([typed(Q+'TargetableInPlayFighterQuery',{}),allq([has('Environment'),neg(has('MarkedForDeath'))]),allq([has('Gravestone'),neg(has('MarkedForDeath'))])])
+          else: target['Query']=allq([copy.deepcopy(inplay),anyq([typed(Q+'FighterQuery',{}),has('Environment'),has('Gravestone')])])
+          cs[cs.index(find(cs,'DamageEffectDescriptor'))]=typed(C+'DestroyCardEffectDescriptor',{})
+          entities=[]
+          for turn in range(10,2001,10):
+              e=copy.deepcopy(template)
+              cond=copy.deepcopy(condition)
+              cond['$data']['Query']['$data'].update(TurnCount=turn,ComparisonOperator='Equal')
+              e['components'].insert(2,cond)
+              find(e['components'],'EffectEntityGrouping')['$data']['AbilityGroupId']=turn//10
+              entities.append(e)
+          component(r,'EffectEntitiesDescriptor')['$data']['entities']=entities
+          cards['386']=r
           tree['m_Script']=json.dumps(cards,separators=(',',':'))
           obj.save_typetree(tree)
           packed_cards=next(iter(cardenv.files.values())).save(packer='original')
-          env=UnityPy.load('data_assets_39')
+          variants={'Ground':[1]*5,'Heights':[0]*5,'Water':[2]*5,'One-Water':[1,1,1,1,2],'One-Heights':[0,1,1,1,1],'Mixed':[0,1,1,1,2]}
           base=json.loads(Path('data/presets/legendary-chaos.json').read_text())['battle']
-          for f in (0,1):
-              b=copy.deepcopy(base);slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
-              b.update(Id=slot,SkipHeroSelect=False,DisableDynamicDifficulty=True,MustPlayAllPlayableCards=False,DisableSurprisePhase=False,DelayHeroIntros=False,EnableReadySetPlant=False,GameEvents=[])
-              for role,side in [('PlayerConfig',f),('OpponentConfig',1-f)]:
-                  c=b[role];player=role=='PlayerConfig'
-                  c.update(HeroSelection=1 if player else 0,HeroId='' if player else ['ZMech','Scortchwood'][side],DeckId='Empty Deck',SuperblockMultiplier=1)
-                  c['Parameters'].update(Faction=side,InitialHealth=1000,InitialSunCount=999,InitialCardsToDrawFromDeck=0,InitialCardsToDrawFromSuperpowerPool=0,NumCardsToDrawPerTurn=0,MinimumDeckSize=0,MaxHandSize=10,MulliganAtStartOfGame=False,DiesWhenDrawingOnEmpty=False,HasTimedTurns=False,SuperBlockChance=0,CreateAllCardsInDeck=False)
-              b['BoardConfig'].update(PlantsBoardName='Feastivus',ZombiesBoardName='Feastivus',LaneEntries=[{'LaneType':1,'Cards':[]} for _ in range(5)],BoardAbilities=[368,379])
-              o,t=named(env,'TextAsset',slot);t['m_Script']=json.dumps(b);o.save_typetree(t)
-          packed=next(iter(env.files.values())).save(packer='original')
-          check=UnityPy.load(packed)
-          assert json.loads(named(check,'TextAsset','Empty Deck')[1]['m_Script'])['MainDeckCardIds']==[]
-          for f in (0,1):
-              b=json.loads(named(check,'TextAsset',('Plant' if f==0 else 'Zombie')+' Environment Test Node')[1]['m_Script'])
-              assert b['BoardConfig']['BoardAbilities']==[368,379]
-              assert all(c['Parameters']['InitialHealth']==1000 and c['Parameters']['NumCardsToDrawPerTurn']==0 for c in [b['PlayerConfig'],b['OpponentConfig']])
+          for name,lanes in variants.items():
+              env=UnityPy.load('data_assets_39')
+              abilities=[386]+([371,380] if name=='Water' else [368,379,384])
+              for f in (0,1):
+                  b=copy.deepcopy(base);slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
+                  b.update(Id=slot,SkipHeroSelect=False,DisableDynamicDifficulty=True,MustPlayAllPlayableCards=False,DisableSurprisePhase=False,DelayHeroIntros=False,EnableReadySetPlant=False,GameEvents=[])
+                  for role,side in [('PlayerConfig',f),('OpponentConfig',1-f)]:
+                      c=b[role];player=role=='PlayerConfig'
+                      c.update(HeroSelection=1 if player else 0,HeroId='' if player else ['ZMech','Scortchwood'][side],DeckId='Empty Deck',SuperblockMultiplier=1)
+                      c['Parameters'].update(Faction=side,InitialHealth=1000,InitialSunCount=0,InitialCardsToDrawFromDeck=0,InitialCardsToDrawFromSuperpowerPool=0,NumCardsToDrawPerTurn=0,MinimumDeckSize=0,MaxHandSize=10,MulliganAtStartOfGame=False,DiesWhenDrawingOnEmpty=False,HasTimedTurns=False,SuperBlockChance=0,CreateAllCardsInDeck=False)
+                  b['BoardConfig'].update(PlantsBoardName='Feastivus',ZombiesBoardName='Feastivus',LaneEntries=[{'LaneType':t,'Cards':[]} for t in lanes],BoardAbilities=abilities)
+                  o,t=named(env,'TextAsset',slot);t['m_Script']=json.dumps(b);o.save_typetree(t)
+              packed=next(iter(env.files.values())).save(packer='original')
+              check=UnityPy.load(packed)
+              assert json.loads(named(check,'TextAsset','Empty Deck')[1]['m_Script'])['MainDeckCardIds']==[]
+              for f in (0,1):
+                  b=json.loads(named(check,'TextAsset',('Plant' if f==0 else 'Zombie')+' Environment Test Node')[1]['m_Script'])
+                  assert b['BoardConfig']['BoardAbilities']==abilities
+                  assert all(c['Parameters']['InitialHealth']==1000 and c['Parameters']['NumCardsToDrawPerTurn']==0 for c in [b['PlayerConfig'],b['OpponentConfig']])
+              with zipfile.ZipFile('Festivus-Chaos-'+name+'.zip','w',zipfile.ZIP_DEFLATED) as z:
+                  z.writestr('data_assets_39',packed)
+                  z.writestr('card_data_1',packed_cards)
+                  z.write('data/browser-export/v7-dual-progression.bin','plant_1')
           checked=False
           for o in UnityPy.load(packed_cards).objects:
               if o.type.name=='TextAsset':
@@ -97,13 +157,9 @@ jobs:
                       assert d['368']==cards['368'] and d['379']==cards['379']
                       checked=True
           assert checked
-          with zipfile.ZipFile('Festivus-Chaos-spawn-test.zip','w',zipfile.ZIP_DEFLATED) as z:
-              z.writestr('data_assets_39',packed)
-              z.writestr('card_data_1',packed_cards)
-              z.write('data/browser-export/v7-dual-progression.bin','plant_1')
-          print('Verified serialized assets; ten-turn reset is NOT implemented. Runtime testing required.')
+          print('Verified six serialized variants; runtime validation required for spawn, reset and resource mechanics.')
           PY
       - uses: actions/upload-artifact@v4
         with:
-          name: Festivus-Chaos-spawn-test
-          path: Festivus-Chaos-spawn-test.zip
+          name: Festivus-Chaos-variants
+          path: Festivus-Chaos-*.zip
