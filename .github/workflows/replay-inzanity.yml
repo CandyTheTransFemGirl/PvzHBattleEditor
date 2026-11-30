@@ -29,7 +29,7 @@ jobs:
           const ctx=vm.createContext({crypto,TextEncoder,console});
           vm.runInContext(source,ctx);
           (async()=>{
-            const {seed}=await ctx.parseInzanitySeed('😀');
+            const {seed}=await ctx.parseInzanitySeed('🧠🍌💀');
             const g=ctx.dualInzanity(base,cat,opts,seed,{remix:true,unstable:false,experimental:false,bossEvents:false,boardModifiers:false,modifiers:[],powerPools:powers,limits:{hp:797,resources:100,deck:440}});
             const name=id=>cat[id]?.localizedName||cat[id]?.internalName||String(id);
             const summary={seed};
