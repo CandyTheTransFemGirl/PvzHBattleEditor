@@ -130,13 +130,6 @@ jobs:
               entities.append(e)
           component(r,'EffectEntitiesDescriptor')['$data']['entities']=entities
           cards['386']=r
-          # Counter the standard +1 resource progression with the native permanent gain effect.
-          for dest,source in [('355','376'),('367','394')]:
-              r=copy.deepcopy(cards[source])
-              component(r,'Card')['$data']['Guid']=int(dest)
-              find(effect(r),'GainSunEffectDescriptor')['$data']['Amount']=-1
-              cards[dest]=r
-          print('Resource counter effects:',[find(effect(cards[g]),'GainSunEffectDescriptor') for g in ('355','367')])
           tree['m_Script']=json.dumps(cards,separators=(',',':'))
           obj.save_typetree(tree)
           packed_cards=next(iter(cardenv.files.values())).save(packer='original')
@@ -144,7 +137,7 @@ jobs:
           base=json.loads(Path('data/presets/legendary-chaos.json').read_text())['battle']
           for name,lanes in variants.items():
               env=UnityPy.load('data_assets_39')
-              abilities=[355,367,386]+([371,380] if name=='Water' else [368,379,384])
+              abilities=[386]+([371,380] if name=='Water' else [368,379,384])
               for f in (0,1):
                   b=copy.deepcopy(base);slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
                   b.update(Id=slot,SkipHeroSelect=False,DisableDynamicDifficulty=True,MustPlayAllPlayableCards=False,DisableSurprisePhase=False,DelayHeroIntros=False,EnableReadySetPlant=False,GameEvents=[])
