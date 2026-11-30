@@ -83,7 +83,7 @@ jobs:
               cs=effect(r)
               target=find(cs,'PrimaryTargetFilter')['$data']
               random_effect=copy.deepcopy(find(effect(cards['111']),'CreateCardFromSubsetEffectDescriptor'))
-              random_effect['$data']['SubsetQuery']=allq([has(faction),typed(Q+'FighterQuery',{}),neg(has('Superpower')),neg(has('Unusable'))])
+              random_effect['$data']['SubsetQuery']=allq([has(faction),neg(has('Superpower')),neg(has('Unusable'))])
               cs[cs.index(find(cs,'CreateCardEffectDescriptor'))]=random_effect
               cards[dest]=r
           tree['m_Script']=json.dumps(cards,separators=(',',':'))
