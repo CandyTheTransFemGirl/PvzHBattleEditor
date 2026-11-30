@@ -31,34 +31,48 @@ jobs:
           def has(t): return typed(Q+'HasComponentQuery',{'ComponentType':C+t+S})
           def neg(q): return typed(Q+'NotQuery',{'Query':q})
           def allq(qs): return typed(Q+'CompositeAllQuery',{'queries':qs})
-          # Audit every battle bundle asset for inline effect registration and event types.
-          events=collections.Counter(); fields=collections.Counter(); candidates=[]
-          def walk(x,path):
-              if isinstance(x,dict):
-                  for k,v in x.items():
-                      if k=='$type' and isinstance(v,str): events[v]+=1
-                      if any(t in k.lower() for t in ('ability','effect','spawn','register')): fields[k]+=1
-                      walk(v,path+'/'+k)
-              elif isinstance(x,list):
-                  for v in x: walk(v,path+'[]')
-          for filename in ('data_assets_39','plant_1','zombie_config_progression_1','bootstrap_3'):
-              env=UnityPy.load(filename)
-              for o in env.objects:
-                  if o.type.name not in ('TextAsset','MonoBehaviour'): continue
-                  try:
-                      t=o.read_typetree()
-                      x=json.loads(t['m_Script']) if o.type.name=='TextAsset' else t
-                  except Exception: continue
-                  walk(x,t.get('m_Name',''))
-                  raw=json.dumps(x)
-                  if any(k in raw for k in ('CreateCardFromSubsetEffectDescriptor','EffectEntitiesDescriptor','BoardAbilityConfig','RegisterCard','CustomEffect')):
-                      candidates.append((filename,t.get('m_Name',''),len(raw)))
-          print('REGISTRATION AUDIT',json.dumps({'fields':dict(fields),'types':dict(events),'candidates':candidates}))
+          # Patch only two unused native board-ability records, preserving their metadata.
+          cardenv=UnityPy.load('card_data_1')
+          for obj in cardenv.objects:
+              if obj.type.name!='TextAsset': continue
+              tree=obj.read_typetree()
+              try: cards=json.loads(tree['m_Script'])
+              except (ValueError,KeyError): continue
+              if isinstance(cards,dict) and '368' in cards and '379' in cards: break
+          else: raise RuntimeError('Card dictionary not found')
+          original=copy.deepcopy(cards)
+          for dest,source,faction in [('368','369','Plants'),('379','374','Zombies')]:
+              r=cards[dest]
+              component(r,'BoardAbility')
+              component(r,'Unusable')
+              e=copy.deepcopy(component(cards[source],'EffectEntitiesDescriptor')['$data'])
+              cs=e['entities'][0]['components']
+              target=find(cs,'PrimaryTargetFilter')['$data']
+              target['Query']=allq([has('Lane'),has('GrassTerrain'),typed(Q+'OpenLaneQuery',{'PlayerFactionType':C+faction+S,'IsForTeamupCard':False})])
+              random_effect=copy.deepcopy(find(effect(cards['111']),'CreateCardFromSubsetEffectDescriptor'))
+              random_effect['$data']['SubsetQuery']=allq([has(faction),neg(has('Superpower')),neg(has('Unusable'))])
+              cs[cs.index(find(cs,'CreateCardEffectDescriptor'))]=random_effect
+              component(r,'EffectEntitiesDescriptor')['$data']=e
+          assert {g for g in cards if cards[g]!=original[g]}=={'368','379'}
+          tree['m_Script']=json.dumps(cards,separators=(',',':'))
+          obj.save_typetree(tree)
+          packed_cards=next(iter(cardenv.files.values())).save(packer='original')
+          # Keep this separate from the requested two-file battle ZIP.
+          Path('Festivus-Chaos-card_data_1').write_bytes(packed_cards)
+          verified=False
+          for o in UnityPy.load(packed_cards).objects:
+              if o.type.name!='TextAsset': continue
+              try: d=json.loads(o.read_typetree()['m_Script'])
+              except (ValueError,KeyError): continue
+              if isinstance(d,dict) and '368' in d and '379' in d:
+                  assert d==cards
+                  verified=True
+          assert verified
           variants={'Ground':[1]*5}
           base=json.loads(Path('data/presets/legendary-chaos.json').read_text())['battle']
           for name,lanes in variants.items():
               env=UnityPy.load('data_assets_39')
-              abilities=[369,374]
+              abilities=[368,379]
               for f in (0,1):
                   b=copy.deepcopy(base);slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
                   b.update(Id=slot,SkipHeroSelect=False,DisableDynamicDifficulty=True,MustPlayAllPlayableCards=False,DisableSurprisePhase=False,DelayHeroIntros=False,EnableReadySetPlant=False,GameEvents=[])
@@ -78,12 +92,12 @@ jobs:
               with zipfile.ZipFile('Festivus-Chaos-'+name+'.zip','w',zipfile.ZIP_DEFLATED) as z:
                   z.writestr('data_assets_39',packed)
                   z.write('data/browser-export/v7-dual-progression.bin','plant_1')
-          print('Verified ground-only native spawn test; original card_data_1 required.')
+          print('Verified ground-only battle and separate two-record card patch; runtime test required.')
           PY
       - name: Publish downloadable variants
         run: |
           mkdir -p data/festivus-chaos
-          mv Festivus-Chaos-*.zip data/festivus-chaos/
+          mv Festivus-Chaos-*.zip Festivus-Chaos-card_data_1 data/festivus-chaos/
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/festivus-chaos
@@ -93,4 +107,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Festivus-Chaos-variants
-          path: data/festivus-chaos/Festivus-Chaos-Ground.zip
+          path: |
+            data/festivus-chaos/Festivus-Chaos-Ground.zip
+            data/festivus-chaos/Festivus-Chaos-card_data_1
