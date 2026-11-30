@@ -31,6 +31,29 @@ jobs:
           def has(t): return typed(Q+'HasComponentQuery',{'ComponentType':C+t+S})
           def neg(q): return typed(Q+'NotQuery',{'Query':q})
           def allq(qs): return typed(Q+'CompositeAllQuery',{'queries':qs})
+          # Audit every battle bundle asset for inline effect registration and event types.
+          events=collections.Counter(); fields=collections.Counter(); candidates=[]
+          def walk(x,path):
+              if isinstance(x,dict):
+                  for k,v in x.items():
+                      if k=='$type' and isinstance(v,str): events[v]+=1
+                      if any(t in k.lower() for t in ('ability','effect','spawn','register')): fields[k]+=1
+                      walk(v,path+'/'+k)
+              elif isinstance(x,list):
+                  for v in x: walk(v,path+'[]')
+          for filename in ('data_assets_39','plant_1','zombie_config_progression_1','bootstrap_3'):
+              env=UnityPy.load(filename)
+              for o in env.objects:
+                  if o.type.name not in ('TextAsset','MonoBehaviour'): continue
+                  try:
+                      t=o.read_typetree()
+                      x=json.loads(t['m_Script']) if o.type.name=='TextAsset' else t
+                  except Exception: continue
+                  walk(x,t.get('m_Name',''))
+                  raw=json.dumps(x)
+                  if any(k in raw for k in ('CreateCardFromSubsetEffectDescriptor','EffectEntitiesDescriptor','BoardAbilityConfig','RegisterCard','CustomEffect')):
+                      candidates.append((filename,t.get('m_Name',''),len(raw)))
+          print('REGISTRATION AUDIT',json.dumps({'fields':dict(fields),'types':dict(events),'candidates':candidates}))
           variants={'Ground':[1]*5}
           base=json.loads(Path('data/presets/legendary-chaos.json').read_text())['battle']
           for name,lanes in variants.items():
