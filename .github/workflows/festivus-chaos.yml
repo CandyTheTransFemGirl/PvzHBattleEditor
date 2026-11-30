@@ -1,0 +1,101 @@
+name: Build Festivus Chaos
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/festivus-chaos.yml']
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Build custom board abilities and both battle perspectives
+        run: |
+          python - <<'PY'
+          import copy,json,zipfile,collections
+          from pathlib import Path
+          import UnityPy
+          from editor_server import named
+          C='PvZCards.Engine.Components.'
+          Q='PvZCards.Engine.Queries.'
+          S=', EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null'
+          def typed(t,d): return {'$type':t+S,'$data':d}
+          def component(r,t): return next(c for c in r['entity']['components'] if c['$type'].startswith(C+t+','))
+          def effect(r): return component(r,'EffectEntitiesDescriptor')['$data']['entities'][0]['components']
+          def find(cs,t): return next(c for c in cs if c['$type'].startswith(C+t+','))
+          def has(t): return typed(Q+'HasComponentQuery',{'ComponentType':C+t+S})
+          def neg(q): return typed(Q+'NotQuery',{'Query':q})
+          def allq(qs): return typed(Q+'CompositeAllQuery',{'queries':qs})
+          cardenv=UnityPy.load('card_data_1')
+          for obj in cardenv.objects:
+              if obj.type.name!='TextAsset': continue
+              tree=obj.read_typetree()
+              try: cards=json.loads(tree['m_Script'])
+              except (ValueError,KeyError): continue
+              if isinstance(cards,dict) and '369' in cards and '374' in cards: break
+          else: raise RuntimeError('Card dictionary not found')
+          types=collections.Counter()
+          def scan(x):
+              if isinstance(x,dict):
+                  if '$type' in x: types[x['$type'].split(',')[0]]+=1
+                  for v in x.values(): scan(v)
+              elif isinstance(x,list):
+                  for v in x: scan(v)
+          scan(cards)
+          print('Turn-related engine types:',{k:v for k,v in types.items() if 'Turn' in k})
+          # Replace two otherwise unused board effects in this isolated card bundle.
+          for dest,source,faction in [('368','369','Plants'),('379','374','Zombies')]:
+              r=copy.deepcopy(cards[source])
+              component(r,'Card')['$data']['Guid']=int(dest)
+              cs=effect(r)
+              target=find(cs,'PrimaryTargetFilter')['$data']
+              target['Query']=typed(Q+'OpenLaneQuery',{'PlayerFactionType':C+faction+S,'IsForTeamupCard':False})
+              random_effect=copy.deepcopy(find(effect(cards['111']),'CreateCardFromSubsetEffectDescriptor'))
+              random_effect['$data']['SubsetQuery']=allq([has(faction),typed(Q+'FighterQuery',{}),neg(has('Superpower')),neg(has('Unusable'))])
+              cs[cs.index(find(cs,'CreateCardEffectDescriptor'))]=random_effect
+              cards[dest]=r
+          tree['m_Script']=json.dumps(cards,separators=(',',':'))
+          obj.save_typetree(tree)
+          packed_cards=next(iter(cardenv.files.values())).save(packer='original')
+          env=UnityPy.load('data_assets_39')
+          base=json.loads(Path('data/presets/legendary-chaos.json').read_text())['battle']
+          for f in (0,1):
+              b=copy.deepcopy(base);slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
+              b.update(Id=slot,SkipHeroSelect=False,DisableDynamicDifficulty=True,MustPlayAllPlayableCards=False,DisableSurprisePhase=False,DelayHeroIntros=False,EnableReadySetPlant=False,GameEvents=[])
+              for role,side in [('PlayerConfig',f),('OpponentConfig',1-f)]:
+                  c=b[role];player=role=='PlayerConfig'
+                  c.update(HeroSelection=1 if player else 0,HeroId='' if player else ['ZMech','Scortchwood'][side],DeckId='Empty Deck',SuperblockMultiplier=1)
+                  c['Parameters'].update(Faction=side,InitialHealth=1000,InitialSunCount=999,InitialCardsToDrawFromDeck=0,InitialCardsToDrawFromSuperpowerPool=0,NumCardsToDrawPerTurn=0,MinimumDeckSize=0,MaxHandSize=10,MulliganAtStartOfGame=False,DiesWhenDrawingOnEmpty=False,HasTimedTurns=False,SuperBlockChance=0,CreateAllCardsInDeck=False)
+              b['BoardConfig'].update(PlantsBoardName='Feastivus',ZombiesBoardName='Feastivus',LaneEntries=[{'LaneType':1,'Cards':[]} for _ in range(5)],BoardAbilities=[368,379])
+              o,t=named(env,'TextAsset',slot);t['m_Script']=json.dumps(b);o.save_typetree(t)
+          packed=next(iter(env.files.values())).save(packer='original')
+          check=UnityPy.load(packed)
+          assert json.loads(named(check,'TextAsset','Empty Deck')[1]['m_Script'])['MainDeckCardIds']==[]
+          for f in (0,1):
+              b=json.loads(named(check,'TextAsset',('Plant' if f==0 else 'Zombie')+' Environment Test Node')[1]['m_Script'])
+              assert b['BoardConfig']['BoardAbilities']==[368,379]
+              assert all(c['Parameters']['InitialHealth']==1000 and c['Parameters']['NumCardsToDrawPerTurn']==0 for c in [b['PlayerConfig'],b['OpponentConfig']])
+          checked=False
+          for o in UnityPy.load(packed_cards).objects:
+              if o.type.name=='TextAsset':
+                  try: d=json.loads(o.read_typetree()['m_Script'])
+                  except (ValueError,KeyError): continue
+                  if isinstance(d,dict) and '368' in d and '379' in d:
+                      assert d['368']==cards['368'] and d['379']==cards['379']
+                      checked=True
+          assert checked
+          with zipfile.ZipFile('Festivus-Chaos-spawn-test.zip','w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('data_assets_39',packed)
+              z.writestr('card_data_1',packed_cards)
+              z.write('data/browser-export/v7-dual-progression.bin','plant_1')
+          print('Verified serialized assets; ten-turn reset is NOT implemented. Runtime testing required.')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Festivus-Chaos-spawn-test
+          path: Festivus-Chaos-spawn-test.zip
