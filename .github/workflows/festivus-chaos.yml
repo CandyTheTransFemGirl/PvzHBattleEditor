@@ -48,6 +48,14 @@ jobs:
                   for v in x: scan(v)
           scan(cards)
           print('Turn-related engine types:',{k:v for k,v in types.items() if 'Turn' in k})
+          def locate(x,g):
+              if isinstance(x,dict):
+                  if 'TurnCountQuery' in x.get('$type',''): print('TURNCOUNT',g,json.dumps(x))
+                  for v in x.values(): locate(v,g)
+              elif isinstance(x,list):
+                  for v in x: locate(v,g)
+          for g,r in cards.items(): locate(r,g)
+
           # Replace two otherwise unused board effects in this isolated card bundle.
           for dest,source,faction in [('368','369','Plants'),('379','374','Zombies')]:
               r=copy.deepcopy(cards[source])
