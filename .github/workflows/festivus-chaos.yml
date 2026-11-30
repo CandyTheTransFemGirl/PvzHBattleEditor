@@ -62,10 +62,18 @@ jobs:
               e=copy.deepcopy(component(cards[source],'EffectEntitiesDescriptor')['$data'])
               cs=e['entities'][0]['components']
               target=find(cs,'PrimaryTargetFilter')['$data']
-              target['Query']=allq([has('Lane'),has('GrassTerrain'),typed(Q+'OpenLaneQuery',{'PlayerFactionType':C+faction+S,'IsForTeamupCard':False})])
+              target['Query']=allq([has('Lane'),neg(has('WaterTerrain')),typed(Q+'OpenLaneQuery',{'PlayerFactionType':C+faction+S,'IsForTeamupCard':False})])
               random_effect=copy.deepcopy(find(effect(cards['111']),'CreateCardFromSubsetEffectDescriptor'))
               random_effect['$data']['SubsetQuery']=allq([has(faction),neg(has('Superpower')),neg(has('Unusable'))])
               cs[cs.index(find(cs,'CreateCardEffectDescriptor'))]=random_effect
+              component(r,'EffectEntitiesDescriptor')['$data']=e
+          for dest,source in [('371','368'),('380','379')]:
+              r=cards[dest]
+              component(r,'BoardAbility')
+              e=copy.deepcopy(component(cards[source],'EffectEntitiesDescriptor')['$data'])
+              cs=e['entities'][0]['components']
+              find(cs,'PrimaryTargetFilter')['$data']['Query']['$data']['queries'][1]=has('WaterTerrain')
+              find(cs,'CreateCardFromSubsetEffectDescriptor')['$data']['SubsetQuery']['$data']['queries'].append(typed(Q+'CompositeAnyQuery',{'queries':[has('Aquatic'),typed(Q+'TrickQuery',{})]}))
               component(r,'EffectEntitiesDescriptor')['$data']=e
           # Third unused board ability: native board-clear destruction, limited to lane occupants.
           # Use original InLaneQuery schema and exact comparison enums.
@@ -99,7 +107,7 @@ jobs:
               # Preserve native grouping value.
               entities.append(e)
           component(r,'EffectEntitiesDescriptor')['$data']['entities']=entities
-          assert {g for g in cards if cards[g]!=original[g]}=={'368','379','386'}
+          assert {g for g in cards if cards[g]!=original[g]}=={'368','379','386','371','380'}
           tree['m_Script']=json.dumps(cards,separators=(',',':'))
           obj.save_typetree(tree)
           packed_cards=next(iter(cardenv.files.values())).save(packer='original')
@@ -112,11 +120,11 @@ jobs:
                   assert d==cards
                   verified=True
           assert verified
-          variants={'Ground':[1]*5}
+          variants={'Ground':[1]*5,'Heights':[0]*5,'Water':[2]*5,'One-Water':[1,1,1,1,2],'One-Heights':[0,1,1,1,1],'Mixed':[0,1,1,1,2]}
           base=json.loads(Path('data/presets/legendary-chaos.json').read_text())['battle']
           for name,lanes in variants.items():
               env=UnityPy.load('data_assets_39')
-              abilities=[386,368,379]
+              abilities=[386]+([371,380] if name=='Water' else [368,379,371,380] if 2 in lanes else [368,379])
               for f in (0,1):
                   b=copy.deepcopy(base);slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
                   b.update(Id=slot,SkipHeroSelect=False,DisableDynamicDifficulty=True,MustPlayAllPlayableCards=False,DisableSurprisePhase=False,DelayHeroIntros=False,EnableReadySetPlant=False,GameEvents=[])
@@ -137,7 +145,7 @@ jobs:
                   z.writestr('data_assets_39',packed)
                   z.writestr('card_data_1',packed_cards)
                   z.write('data/browser-export/v7-dual-progression.bin','plant_1')
-          print('Verified ground-only battle with three patched records; runtime test required.')
+          print('Verified six terrain battle assets; runtime test required.')
           PY
       - name: Publish downloadable variants
         run: |
@@ -154,4 +162,4 @@ jobs:
         with:
           name: Festivus-Chaos-variants
           path: |
-            data/festivus-chaos/Festivus-Chaos-Ground.zip
+            data/festivus-chaos/Festivus-Chaos-*.zip
