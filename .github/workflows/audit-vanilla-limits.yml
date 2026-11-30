@@ -1,0 +1,74 @@
+name: Audit vanilla battle limits
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/audit-vanilla-limits.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan every extracted original asset
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from collections import Counter
+          root=Path('data')
+          def read(p): return json.loads(p.read_text(encoding='utf-8-sig'))
+          expected=set(read(root/'editor-options.json')['battles'])
+          battles=[]
+          decks=[]
+          scanned=Counter()
+          def walk(x, name, file):
+              if isinstance(x,list):
+                  for v in x: walk(v,name,file)
+              elif isinstance(x,dict):
+                  if isinstance(x.get('PlayerConfig',{}).get('Parameters'),dict) and isinstance(x.get('OpponentConfig',{}).get('Parameters'),dict):
+                      for role in ('PlayerConfig','OpponentConfig'):
+                          c=x[role]; p=c['Parameters']
+                          battles.append(dict(id=x.get('Id',name),role=role,hero=c.get('HeroId'),deck=c.get('DeckId'),hp=p.get('InitialHealth'),resources=p.get('InitialSunCount'),hand=p.get('MaxHandSize'),draw=p.get('InitialCardsToDrawFromDeck'),per_turn=p.get('NumCardsToDrawPerTurn'),minimum_deck=p.get('MinimumDeckSize'),file=str(file)))
+                  if isinstance(x.get('MainDeckCardIds'),list):
+                      decks.append(dict(name=name,size=len(x['MainDeckCardIds']),file=str(file)))
+                  if isinstance(x.get('Cards'),dict) and isinstance(x['Cards'].get('CardEntries'),list):
+                      entries=x['Cards']['CardEntries']
+                      assert all(type(c.get('NumCopies')) is int and c['NumCopies']>=0 for c in entries), str(file)
+                      decks.append(dict(name=name,size=sum(c['NumCopies'] for c in entries),file=str(file)))
+                  for v in x.values():
+                      if isinstance(v,(dict,list)): walk(v,name,file)
+          for folder in ('unity-battles','unity-decks'):
+              directory=root/folder
+              for a in read(directory/'manifest.json'):
+                  if folder=='unity-battles':
+                      if not a.get('embedded_json_count'): continue
+                      file=directory/('%04d_%s.embedded.json'%(a['index'],a['type']))
+                  else:
+                      if a['type']!='MonoBehaviour': continue
+                      file=directory/('%04d_%s.json'%(a['index'],a['type']))
+                  walk(read(file),a['name'],file)
+                  scanned[folder]+=1
+          seen={b['id'] for b in battles}
+          missing=sorted(expected-seen)
+          assert not missing, f'Missing indexed battle IDs: {missing}'
+          assert battles and decks
+          def maxima(rows, key):
+              valid=[r for r in rows if type(r.get(key)) is int]
+              assert valid, key
+              m=max(r[key] for r in valid)
+              return dict(max=m,records=len(valid),missing=len(rows)-len(valid),sources=[r for r in valid if r[key]==m])
+          report=dict(scanned=dict(scanned),indexed_battles=len(expected),unique_battles=len(seen),battle_sides=len(battles),deck_records=len(decks),missing_battles=missing,extra_battles=sorted(seen-expected),maxima={k:maxima(battles,k) for k in ('hp','resources','hand','draw','per_turn','minimum_deck')},deck_max=maxima(decks,'size'))
+          Path('vanilla-audit.json').write_text(json.dumps(report,indent=2))
+          print('VANILLA AUDIT SUMMARY')
+          print(json.dumps({k:v for k,v in report.items() if k not in ('maxima','deck_max')},indent=2))
+          for k,v in {**report['maxima'],'deck':report['deck_max']}.items():
+              print(k, 'MAX',v['max'],'records',v['records'],'missing',v['missing'],'ties',len(v['sources']))
+              for row in v['sources'][:12]: print(json.dumps(row))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vanilla-limits-audit
+          path: vanilla-audit.json
