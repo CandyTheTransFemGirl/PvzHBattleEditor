@@ -53,12 +53,42 @@ jobs:
               random_effect['$data']['SubsetQuery']=allq([has(faction),neg(has('Superpower')),neg(has('Unusable'))])
               cs[cs.index(find(cs,'CreateCardEffectDescriptor'))]=random_effect
               component(r,'EffectEntitiesDescriptor')['$data']=e
-          assert {g for g in cards if cards[g]!=original[g]}=={'368','379'}
+          # Third unused board ability: native board-clear destruction, limited to lane occupants.
+          # Use original InLaneQuery schema and exact comparison enums.
+          def examples(x,name):
+              if isinstance(x,dict):
+                  if x.get('$type','').startswith(Q+name+','): yield x
+                  for v in x.values(): yield from examples(v,name)
+              elif isinstance(x,list):
+                  for v in x: yield from examples(v,name)
+          print('Native lane queries:',list(examples(original,'InLaneQuery'))[:12])
+          r=cards['386']
+          component(r,'BoardAbility')
+          template=copy.deepcopy(component(cards['338'],'EffectEntitiesDescriptor')['$data']['entities'][0])
+          cs=template['components']
+          cs[cs.index(find(cs,'PlayTrigger'))]=typed(C+'TurnStartTrigger',{})
+          cs.remove(find(cs,'TriggerTargetFilter'))
+          # Select lane occupants using native query variants with explicit lane index if available.
+          # Do not guess component names for gravestones.
+          lane_queries=list(examples(original,'InLaneQuery'))
+          print('Reset lane query candidates:',lane_queries[:5])
+          target=find(cs,'PrimaryTargetFilter')['$data']
+          target['Query']=typed(Q+'CompositeAnyQuery',{'queries':[typed(Q+'TargetableInPlayFighterQuery',{}),allq([has('Environment'),neg(has('MarkedForDeath'))])]})
+          condition=copy.deepcopy(find(effect(cards['452']),'PlayerInfoCondition'))
+          # Limit first test to ten reset points, avoiding the earlier 200-effect record.
+          entities=[]
+          for turn in range(10,101,10):
+              e=copy.deepcopy(template)
+              cond=copy.deepcopy(condition)
+              cond['$data']['Query']['$data'].update(TurnCount=turn,ComparisonOperator='Equal')
+              e['components'].insert(2,cond)
+              # Preserve native grouping value.
+              entities.append(e)
+          component(r,'EffectEntitiesDescriptor')['$data']['entities']=entities
+          assert {g for g in cards if cards[g]!=original[g]}=={'368','379','386'}
           tree['m_Script']=json.dumps(cards,separators=(',',':'))
           obj.save_typetree(tree)
           packed_cards=next(iter(cardenv.files.values())).save(packer='original')
-          # Keep this separate from the requested two-file battle ZIP.
-          Path('Festivus-Chaos-card_data_1').write_bytes(packed_cards)
           verified=False
           for o in UnityPy.load(packed_cards).objects:
               if o.type.name!='TextAsset': continue
@@ -72,7 +102,7 @@ jobs:
           base=json.loads(Path('data/presets/legendary-chaos.json').read_text())['battle']
           for name,lanes in variants.items():
               env=UnityPy.load('data_assets_39')
-              abilities=[368,379]
+              abilities=[386,368,379]
               for f in (0,1):
                   b=copy.deepcopy(base);slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
                   b.update(Id=slot,SkipHeroSelect=False,DisableDynamicDifficulty=True,MustPlayAllPlayableCards=False,DisableSurprisePhase=False,DelayHeroIntros=False,EnableReadySetPlant=False,GameEvents=[])
@@ -91,15 +121,17 @@ jobs:
                   assert all(c['Parameters']['InitialHealth']==1000 and c['Parameters']['NumCardsToDrawPerTurn']==0 for c in [b['PlayerConfig'],b['OpponentConfig']])
               with zipfile.ZipFile('Festivus-Chaos-'+name+'.zip','w',zipfile.ZIP_DEFLATED) as z:
                   z.writestr('data_assets_39',packed)
+                  z.writestr('card_data_1',packed_cards)
                   z.write('data/browser-export/v7-dual-progression.bin','plant_1')
-          print('Verified ground-only battle and separate two-record card patch; runtime test required.')
+          print('Verified ground-only battle with three patched records; runtime test required.')
           PY
       - name: Publish downloadable variants
         run: |
           mkdir -p data/festivus-chaos
-          mv Festivus-Chaos-*.zip Festivus-Chaos-card_data_1 data/festivus-chaos/
+          mv Festivus-Chaos-*.zip data/festivus-chaos/
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          rm -f data/festivus-chaos/Festivus-Chaos-card_data_1
           git add data/festivus-chaos
           git diff --cached --quiet || git commit -m "Publish Festivus Chaos variants"
           git pull --rebase origin main
@@ -109,4 +141,3 @@ jobs:
           name: Festivus-Chaos-variants
           path: |
             data/festivus-chaos/Festivus-Chaos-Ground.zip
-            data/festivus-chaos/Festivus-Chaos-card_data_1
