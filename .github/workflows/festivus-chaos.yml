@@ -31,69 +31,11 @@ jobs:
           def has(t): return typed(Q+'HasComponentQuery',{'ComponentType':C+t+S})
           def neg(q): return typed(Q+'NotQuery',{'Query':q})
           def allq(qs): return typed(Q+'CompositeAllQuery',{'queries':qs})
-          cardenv=UnityPy.load('card_data_1')
-          for obj in cardenv.objects:
-              if obj.type.name!='TextAsset': continue
-              tree=obj.read_typetree()
-              try: cards=json.loads(tree['m_Script'])
-              except (ValueError,KeyError): continue
-              if isinstance(cards,dict) and '369' in cards and '374' in cards: break
-          else: raise RuntimeError('Card dictionary not found')
-          types=collections.Counter()
-          def scan(x):
-              if isinstance(x,dict):
-                  if '$type' in x: types[x['$type'].split(',')[0]]+=1
-                  for v in x.values(): scan(v)
-              elif isinstance(x,list):
-                  for v in x: scan(v)
-          scan(cards)
-          def audit(x):
-              if isinstance(x,dict):
-                  if 'ComparisonOperator' in x: operators.add(x['ComparisonOperator'])
-                  for v in x.values(): audit(v)
-              elif isinstance(x,list):
-                  for v in x: audit(v)
-          operators=set();audit(cards)
-          print('Native comparison operators:',sorted(operators))
-          print('Gravestone components:',[k for k in types if 'Grave' in k])
-
-          print('Resource engine types:',{k:v for k,v in types.items() if any(t in k.lower() for t in ('sun','brain','resource'))})
-          def resource_examples(x,g):
-              if isinstance(x,dict):
-                  t=x.get('$type','').split(',')[0]
-                  if ('Sun' in t or 'Resource' in t or 'Brain' in t) and ('Effect' in t or 'Modifier' in t): print('RESOURCE',g,json.dumps(x))
-                  for v in x.values(): resource_examples(v,g)
-              elif isinstance(x,list):
-                  for v in x: resource_examples(v,g)
-          for g in ('376','394','378','377'): resource_examples(cards[g],g)
-
-          print('Turn-related engine types:',{k:v for k,v in types.items() if 'Turn' in k})
-          def locate(x,g):
-              if isinstance(x,dict):
-                  if 'TurnCountQuery' in x.get('$type',''): print('TURNCOUNT',g,json.dumps(x))
-                  for v in x.values(): locate(v,g)
-              elif isinstance(x,list):
-                  for v in x: locate(v,g)
-          for g,r in cards.items(): locate(r,g)
-
-          # Replace two otherwise unused board effects in this isolated card bundle.
-          for dest,source,faction in [('368','369','Plants'),('379','374','Zombies')]:
-              r=copy.deepcopy(cards[source])
-              component(r,'Card')['$data']['Guid']=int(dest)
-              cs=effect(r)
-              target=find(cs,'PrimaryTargetFilter')['$data']
-              random_effect=copy.deepcopy(find(effect(cards['111']),'CreateCardFromSubsetEffectDescriptor'))
-              random_effect['$data']['SubsetQuery']=allq([has(faction),neg(has('Superpower')),neg(has('Unusable'))])
-              cs[cs.index(find(cs,'CreateCardEffectDescriptor'))]=random_effect
-              cards[dest]=r
-          tree['m_Script']=json.dumps(cards,separators=(',',':'))
-          obj.save_typetree(tree)
-          packed_cards=next(iter(cardenv.files.values())).save(packer='original')
           variants={'Ground':[1]*5}
           base=json.loads(Path('data/presets/legendary-chaos.json').read_text())['battle']
           for name,lanes in variants.items():
               env=UnityPy.load('data_assets_39')
-              abilities=[368,379]
+              abilities=[369,374]
               for f in (0,1):
                   b=copy.deepcopy(base);slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
                   b.update(Id=slot,SkipHeroSelect=False,DisableDynamicDifficulty=True,MustPlayAllPlayableCards=False,DisableSurprisePhase=False,DelayHeroIntros=False,EnableReadySetPlant=False,GameEvents=[])
@@ -112,18 +54,8 @@ jobs:
                   assert all(c['Parameters']['InitialHealth']==1000 and c['Parameters']['NumCardsToDrawPerTurn']==0 for c in [b['PlayerConfig'],b['OpponentConfig']])
               with zipfile.ZipFile('Festivus-Chaos-'+name+'.zip','w',zipfile.ZIP_DEFLATED) as z:
                   z.writestr('data_assets_39',packed)
-                  z.writestr('card_data_1',packed_cards)
                   z.write('data/browser-export/v7-dual-progression.bin','plant_1')
-          checked=False
-          for o in UnityPy.load(packed_cards).objects:
-              if o.type.name=='TextAsset':
-                  try: d=json.loads(o.read_typetree()['m_Script'])
-                  except (ValueError,KeyError): continue
-                  if isinstance(d,dict) and '368' in d and '379' in d:
-                      assert d['368']==cards['368'] and d['379']==cards['379']
-                      checked=True
-          assert checked
-          print('Verified ground-only spawn test; runtime validation required.')
+          print('Verified ground-only native spawn test; original card_data_1 required.')
           PY
       - name: Publish downloadable variants
         run: |
