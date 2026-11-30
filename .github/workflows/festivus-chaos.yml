@@ -41,6 +41,20 @@ jobs:
               if isinstance(cards,dict) and '368' in cards and '379' in cards: break
           else: raise RuntimeError('Card dictionary not found')
           original=copy.deepcopy(cards)
+          # Audit native counter, condition and trigger components without altering the build.
+          found={}
+          def counter_audit(x,g):
+              if isinstance(x,dict):
+                  t=x.get('$type','').split(',')[0]
+                  if any(k in t for k in ('Counter','Count','Condition','Turn','AbilityGroup')):
+                      a=found.setdefault(t,[])
+                      if len(a)<3 and not any(v[1]==x for v in a): a.append((g,x))
+                  for v in x.values(): counter_audit(v,g)
+              elif isinstance(x,list):
+                  for v in x: counter_audit(v,g)
+          for g,r in original.items(): counter_audit(r,g)
+          print('COUNTER AUDIT',json.dumps(found))
+
           for dest,source,faction in [('368','369','Plants'),('379','374','Zombies')]:
               r=cards[dest]
               component(r,'BoardAbility')
