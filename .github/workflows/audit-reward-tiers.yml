@@ -1,0 +1,61 @@
+name: Audit reward tiers
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/audit-reward-tiers.yml
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Scan decoded data
+        run: |
+          python - <<'PY'
+          import pathlib,json,re,collections
+          root=pathlib.Path('data')
+          pattern=re.compile(r'reward.{0,30}tier|tier.{0,30}reward|quest.{0,30}reward|reward.{0,30}quest|hero.{0,20}(?:choice|unlock)|(?:choice|unlock).{0,20}hero|FeatureUnlock|StarterHero',re.I)
+          results=[]; counts=collections.Counter(); errors=[]
+          def visit(v,p,hits,depth=0):
+              if isinstance(v,dict):
+                  for k,x in v.items():
+                      if pattern.search(k):
+                          hits.append({'path':p+[k],'value':str(x)[:800]})
+                      visit(x,p+[k],hits,depth+1)
+              elif isinstance(v,list):
+                  for i,x in enumerate(v): visit(x,p+[i],hits,depth+1)
+              elif isinstance(v,str):
+                  if v.lstrip().startswith(('{','[')):
+                      try: visit(json.loads(v),p+['embedded'],hits,depth+1); return
+                      except (ValueError,RecursionError): pass
+                  for m in list(pattern.finditer(v))[:40]:
+                      hits.append({'path':p,'value':v[max(0,m.start()-80):m.end()+120]})
+          for f in sorted(root.rglob('*')):
+              if not f.is_file() or f.suffix.lower() not in ('.json','.txt','.csv','.yaml','.yml','.xml'): continue
+              if 'reward-tier-audit' in f.parts: continue
+              counts[str(f.relative_to(root)).split('/')[0]]+=1
+              try:
+                  raw=f.read_text(encoding='utf-8')
+                  hits=[]
+                  try: visit(json.loads(raw),[],hits)
+                  except ValueError: visit(raw,[],hits)
+                  if hits: results.append({'file':str(f),'matches':hits})
+              except Exception as e: errors.append({'file':str(f),'error':str(e)})
+          out=root/'reward-tier-audit';out.mkdir(exist_ok=True)
+          (out/'matches.json').write_text(json.dumps(results,indent=2))
+          candidates=[r for r in results if any(str(h['path'][-1] if h['path'] else '').lower() not in ('rewardtiers','title','description','questid','m_script') for h in r['matches']) and not re.search(r'/quests/(?:[HRLF]_|all-quests|index)',r['file'])]
+          (out/'candidates.json').write_text(json.dumps(candidates,indent=2))
+          (out/'summary.json').write_text(json.dumps({'scanned':sum(counts.values()),'directories':dict(counts),'matching_files':len(results),'candidate_files':[r['file'] for r in candidates],'errors':errors},indent=2))
+          print('Scanned',sum(counts.values()),'files; matched',len(results))
+          PY
+      - name: Publish audit
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/reward-tier-audit
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish repository-wide reward tier audit"
+          git pull --rebase
+          git push
