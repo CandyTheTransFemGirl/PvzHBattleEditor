@@ -1,0 +1,78 @@
+name: Extract all quests
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - data_assets_39
+      - .github/workflows/extract-quests.yml
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Extract quest definitions and related configurations
+        run: |
+          python - <<'PY'
+          import UnityPy, json, pathlib, re, collections
+          out=pathlib.Path('data/quests')
+          out.mkdir(parents=True,exist_ok=True)
+          for p in out.glob('*.json'): p.unlink()
+          env=UnityPy.load('data_assets_39')
+          quests=[]; related=[]; errors=[]
+          def walk(value):
+              if isinstance(value,dict):
+                  if isinstance(value.get('QuestId'),str) and ('GoalAmt' in value or 'Trigger' in value):
+                      yield value
+                  for v in value.values(): yield from walk(v)
+              elif isinstance(value,list):
+                  for v in value: yield from walk(v)
+          for obj in env.objects:
+              if obj.type.name!='TextAsset': continue
+              try:
+                  t=obj.read_typetree()
+                  name=t.get('m_Name','')
+                  data=json.loads(t['m_Script'])
+              except (ValueError,UnicodeError): continue
+              except Exception as e:
+                  errors.append({'path_id':str(obj.path_id),'error':str(e)})
+                  continue
+              found=list(walk(data))
+              for q in found:
+                  quests.append({'asset':name,'path_id':str(obj.path_id),'quest':q})
+              if not found and re.search(r'quest|rewardtier',name,re.I):
+                  related.append({'asset':name,'path_id':str(obj.path_id),'data':data})
+              elif not found and re.search(r'"(?:RewardTiers|QuestRewards|QuestReward|RewardTier)"\s*:',json.dumps(data)):
+                  related.append({'asset':name,'path_id':str(obj.path_id),'data':data})
+          quests.sort(key=lambda x:(x['quest']['QuestId'],x['path_id']))
+          index=[]
+          counts=collections.Counter()
+          for row in quests:
+              q=row['quest'];qid=q['QuestId']
+              counts[qid]+=1
+              safe=re.sub(r'[^A-Za-z0-9_.-]','_',qid)
+              filename=f'{safe}.json'
+              if (out/filename).exists(): filename=f'{safe}_{row["path_id"]}_{counts[qid]}.json'
+              (out/filename).write_text(json.dumps(q,indent=2,ensure_ascii=True)+'\n')
+              index.append({'id':qid,'file':filename,'asset':row['asset'],'path_id':row['path_id'],'goal':q.get('GoalAmt'),'rewardTiers':q.get('RewardTiers'),'factions':q.get('RelevantFactions'),'trigger':q.get('Trigger'),'title':q.get('Title'),'description':q.get('Description')})
+          assert any(x['id']=='L_WinAsPlantsQuest' for x in index), 'Known starter quest missing'
+          (out/'all-quests.json').write_text(json.dumps(quests,indent=2)+'\n')
+          (out/'index.json').write_text(json.dumps(index,indent=2)+'\n')
+          (out/'related-assets.json').write_text(json.dumps(related,indent=2)+'\n')
+          (out/'report.json').write_text(json.dumps({'quest_count':len(quests),'unique_ids':len(counts),'prefix_counts':dict(collections.Counter(x['id'].split('_')[0] for x in index)),'related_assets':len(related),'errors':errors},indent=2)+'\n')
+          print('Extracted',len(quests),'quest definitions and',len(related),'related assets')
+          PY
+      - name: Publish quest catalogue
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/quests
+          git diff --cached --quiet && exit 0
+          git commit -m "Extract all quest definitions into named JSON catalogue"
+          git pull --rebase
+          git push
