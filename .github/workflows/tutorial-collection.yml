@@ -45,13 +45,10 @@ jobs:
                   slots.extend([[{'group':group,'chance':1}] for _ in range(copies)])
               report.setdefault(pack,[]).append({'kind':kind,'count':len(values),'copies':copies,'values':values})
           add('FTUE_Plants_1_Pack','hero',heroes['Plant'],1)
-          add('FTUE_Plants_2_Pack','card',ids['Plant'],4)
           # Active Slim and Soft2 tutorials use the individual pack lists.
           # Append to the last pack in each list, keeping all original slots.
           add('FTUE_Torchwood','hero',heroes['Plant'],1)
-          add('FTUE_Cattail','card',ids['Plant'],4)
           add('Node Reward Pack Early','hero',heroes['Zombie'],1)
-          add('Node Reward Pack Early','card',ids['Zombie'],4)
           assert set(data['packs'])==set(original['packs'])
           for k,p in original['packs'].items():
               if k in report:
