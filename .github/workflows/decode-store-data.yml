@@ -1,0 +1,65 @@
+name: Decode store data
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - store_data_11
+      - .github/workflows/decode-store-data.yml
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Extract store bundle
+        run: |
+          python - <<'PY'
+          import UnityPy, json, pathlib, re, base64
+          out=pathlib.Path('data/store-data')
+          out.mkdir(parents=True,exist_ok=True)
+          env=UnityPy.load('store_data_11')
+          rows=[]
+          def fallback(x):
+              if isinstance(x,(bytes,bytearray)):
+                  return {'base64':base64.b64encode(x).decode()}
+              return str(x)
+          for i,obj in enumerate(env.objects):
+              stem=f'{i:04d}_{obj.type.name}'
+              row={'index':i,'type':obj.type.name,'path_id':str(obj.path_id)}
+              try:
+                  t=obj.read_typetree()
+                  row['name']=t.get('m_Name','')
+                  (out/(stem+'.json')).write_text(json.dumps(t,indent=2,default=fallback),encoding='utf-8')
+                  if obj.type.name=='TextAsset':
+                      raw=t.get('m_Script','')
+                      if isinstance(raw,str):
+                          raw=raw.encode('utf-8',errors='surrogateescape')
+                      if isinstance(raw,(bytes,bytearray)):
+                          (out/(stem+'.txt')).write_bytes(raw)
+                          try:
+                              parsed=json.loads(raw)
+                              (out/(stem+'.embedded.json')).write_text(json.dumps(parsed,indent=2),encoding='utf-8')
+                          except (ValueError,UnicodeError): pass
+                  s=json.dumps(t,default=fallback)
+                  row['reward_matches']=sorted(set(re.findall(r'FTUE_[A-Za-z0-9_ -]+|Node Reward Pack(?: Early)?',s)))[:100]
+              except Exception as e:
+                  row['error']=repr(e)
+                  (out/(stem+'.raw.bin')).write_bytes(obj.get_raw_data())
+              rows.append(row)
+          (out/'manifest.json').write_text(json.dumps(rows,indent=2),encoding='utf-8')
+          print(json.dumps(rows,indent=2))
+          PY
+      - name: Publish decoded assets
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/store-data
+          git diff --cached --quiet && exit 0
+          git commit -m "Decode original store_data_11 bundle"
+          git pull --rebase
+          git push
