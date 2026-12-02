@@ -1,0 +1,57 @@
+name: Audit tutorial reward sources
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/audit-tutorial-rewards.yml
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - run: |
+          python - <<'PY'
+          import pathlib, UnityPy, json, re, hashlib
+          pattern=re.compile(rb'FTUE_Torchwood|FTUE_Cattail|FTUE_Repeater|FTUE_Plants_1_Pack|Node Reward Pack Early|RewardPackIds|PackData|PackArtMap',re.I)
+          report={}
+          for p in sorted(pathlib.Path('.').iterdir()):
+              if not p.is_file() or not re.search(r'_\d+$',p.name): continue
+              row={'size':p.stat().st_size,'matches':[],'errors':[]}
+              report[p.name]=row
+              try:
+                  env=UnityPy.load(str(p))
+                  row['objects']=len(env.objects)
+                  for obj in env.objects:
+                      try:
+                          raw=obj.get_raw_data()
+                          matches=list(pattern.finditer(raw))
+                          if not matches: continue
+                          name=''
+                          try: name=obj.read_typetree().get('m_Name','')
+                          except Exception: pass
+                          row['matches'].append({'name':name,'type':obj.type.name,'path_id':str(obj.path_id),'count':len(matches),'terms':sorted(set(m.group().decode() for m in matches)),'samples':[raw[max(0,m.start()-60):m.end()+100].decode('utf-8','replace') for m in matches[:8]]})
+                      except Exception as e: row['errors'].append(str(e)[:200])
+              except Exception as e: row['errors'].append(str(e)[:200])
+          for p in [pathlib.Path('store_data_11'),pathlib.Path('data/tutorial-collection/store_data_11')]:
+              env=UnityPy.load(str(p))
+              obj=next(o for o in env.objects if o.type.name=='TextAsset' and o.read_typetree().get('m_Name')=='PackData')
+              data=json.loads(obj.read_typetree()['m_Script'])
+              report[str(p)+' verification']={'sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'pack_slots':{k:len(data['packs'][k]['slots']) for k in ['FTUE_Torchwood','FTUE_Cattail','Node Reward Pack Early']}}
+          out=pathlib.Path('data/tutorial-reward-audit.json')
+          out.write_text(json.dumps(report,indent=2))
+          print(json.dumps(report,indent=2))
+          PY
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/tutorial-reward-audit.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Audit raw original bundles for duplicate tutorial reward definitions"
+          git pull --rebase
+          git push
