@@ -1,0 +1,25 @@
+{
+  "m_Name": "AudioEventOnAnimationFrame",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 60,
+    "bytes[1]": 28,
+    "bytes[2]": 156,
+    "bytes[3]": 67,
+    "bytes[4]": 8,
+    "bytes[5]": 5,
+    "bytes[6]": 155,
+    "bytes[7]": 231,
+    "bytes[8]": 135,
+    "bytes[9]": 123,
+    "bytes[10]": 46,
+    "bytes[11]": 194,
+    "bytes[12]": 207,
+    "bytes[13]": 23,
+    "bytes[14]": 131,
+    "bytes[15]": 170
+  },
+  "m_ClassName": "AudioEventOnAnimationFrame",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

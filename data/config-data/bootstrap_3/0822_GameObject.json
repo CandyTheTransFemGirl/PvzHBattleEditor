@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7215438809296366249
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6231941172685843352
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4692098422114838000
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3232519766912308665
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "SplashImage",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

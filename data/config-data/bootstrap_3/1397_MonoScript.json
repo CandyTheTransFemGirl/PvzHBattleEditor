@@ -1,0 +1,25 @@
+{
+  "m_Name": "DownloaderBackgroundColorPulseBehavior",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 219,
+    "bytes[1]": 54,
+    "bytes[2]": 81,
+    "bytes[3]": 105,
+    "bytes[4]": 8,
+    "bytes[5]": 62,
+    "bytes[6]": 60,
+    "bytes[7]": 116,
+    "bytes[8]": 135,
+    "bytes[9]": 194,
+    "bytes[10]": 249,
+    "bytes[11]": 61,
+    "bytes[12]": 228,
+    "bytes[13]": 133,
+    "bytes[14]": 142,
+    "bytes[15]": 128
+  },
+  "m_ClassName": "DownloaderBackgroundColorPulseBehavior",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

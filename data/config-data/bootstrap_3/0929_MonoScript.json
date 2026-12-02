@@ -1,0 +1,25 @@
+{
+  "m_Name": "LinkClickHandler",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 218,
+    "bytes[1]": 184,
+    "bytes[2]": 99,
+    "bytes[3]": 229,
+    "bytes[4]": 249,
+    "bytes[5]": 103,
+    "bytes[6]": 165,
+    "bytes[7]": 17,
+    "bytes[8]": 218,
+    "bytes[9]": 218,
+    "bytes[10]": 85,
+    "bytes[11]": 250,
+    "bytes[12]": 182,
+    "bytes[13]": 199,
+    "bytes[14]": 230,
+    "bytes[15]": 148
+  },
+  "m_ClassName": "LinkClickHandler",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

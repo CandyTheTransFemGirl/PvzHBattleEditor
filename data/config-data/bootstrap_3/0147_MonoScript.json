@@ -1,0 +1,25 @@
+{
+  "m_Name": "SoundManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 118,
+    "bytes[1]": 180,
+    "bytes[2]": 187,
+    "bytes[3]": 39,
+    "bytes[4]": 219,
+    "bytes[5]": 106,
+    "bytes[6]": 243,
+    "bytes[7]": 42,
+    "bytes[8]": 106,
+    "bytes[9]": 179,
+    "bytes[10]": 53,
+    "bytes[11]": 128,
+    "bytes[12]": 138,
+    "bytes[13]": 62,
+    "bytes[14]": 21,
+    "bytes[15]": 45
+  },
+  "m_ClassName": "SoundManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

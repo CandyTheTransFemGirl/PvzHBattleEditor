@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2443212957070538854
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8240277752391650743
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3046865209129233498
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6633901321876746235
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "MessageBoxFrame",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

@@ -1,0 +1,26 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2701580467949098420
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2827104884438922429
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7374203571625127395
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "BlackBox",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

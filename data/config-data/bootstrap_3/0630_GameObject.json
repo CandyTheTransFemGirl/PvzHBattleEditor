@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5751936973396974285
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3198067344558680121
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7163466482914854325
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7291224497625029971
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6521307257851617589
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "BlankScrim",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

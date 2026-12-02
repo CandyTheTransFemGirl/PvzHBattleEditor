@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6320749046715690738
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5859968359622532163
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6384767058649518947
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8141370912446564188
+      }
+    }
+  ],
+  "m_Layer": 5,
+  "m_Name": "Fade",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

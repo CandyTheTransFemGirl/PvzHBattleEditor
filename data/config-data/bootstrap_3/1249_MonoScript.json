@@ -1,0 +1,25 @@
+{
+  "m_Name": "TutorialView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 208,
+    "bytes[1]": 166,
+    "bytes[2]": 241,
+    "bytes[3]": 246,
+    "bytes[4]": 211,
+    "bytes[5]": 217,
+    "bytes[6]": 242,
+    "bytes[7]": 105,
+    "bytes[8]": 189,
+    "bytes[9]": 141,
+    "bytes[10]": 219,
+    "bytes[11]": 174,
+    "bytes[12]": 161,
+    "bytes[13]": 108,
+    "bytes[14]": 78,
+    "bytes[15]": 44
+  },
+  "m_ClassName": "TutorialView",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

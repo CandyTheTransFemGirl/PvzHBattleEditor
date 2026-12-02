@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6288940392293537894
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4302621699342297531
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4295041141496241319
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7787578405396559014
+      }
+    }
+  ],
+  "m_Layer": 5,
+  "m_Name": "Dialog",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

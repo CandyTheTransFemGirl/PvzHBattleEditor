@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1295748783269571298
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1588421701476212764
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5806666591537340013
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2109269146871942520
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "NumberBlock",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

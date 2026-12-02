@@ -1,0 +1,16 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -7202029977695992446
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -6473971681269284544
+  },
+  "m_Name": "",
+  "AutoLaunch": 1,
+  "ShouldInitiateSocialComponentsAutomatically": 0,
+  "ShouldSetUserCoppaCompliantAutomatically": 0,
+  "PreventIdentityReconciliationScreenFromShowing": 0
+}

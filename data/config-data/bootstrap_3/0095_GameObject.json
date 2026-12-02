@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4378091956654857576
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5837324698201619081
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5675110232787549939
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4181461404096050439
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Frame",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

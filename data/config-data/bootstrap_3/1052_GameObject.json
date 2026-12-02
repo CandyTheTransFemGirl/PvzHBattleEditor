@@ -1,0 +1,26 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6362784221774226154
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7722672153293347476
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2367732070093520501
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "AADLoadingView",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

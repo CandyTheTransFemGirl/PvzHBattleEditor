@@ -1,0 +1,25 @@
+{
+  "m_Name": "HeroesAntFarmInterface",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 93,
+    "bytes[1]": 206,
+    "bytes[2]": 51,
+    "bytes[3]": 79,
+    "bytes[4]": 42,
+    "bytes[5]": 127,
+    "bytes[6]": 130,
+    "bytes[7]": 76,
+    "bytes[8]": 37,
+    "bytes[9]": 42,
+    "bytes[10]": 102,
+    "bytes[11]": 247,
+    "bytes[12]": 154,
+    "bytes[13]": 42,
+    "bytes[14]": 60,
+    "bytes[15]": 234
+  },
+  "m_ClassName": "HeroesAntFarmInterface",
+  "m_Namespace": "PvZCards.Social",
+  "m_AssemblyName": "Assembly-CSharp"
+}

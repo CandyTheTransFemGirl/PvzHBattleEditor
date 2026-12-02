@@ -1,0 +1,25 @@
+{
+  "m_Name": "AkGameObj",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 148,
+    "bytes[1]": 127,
+    "bytes[2]": 238,
+    "bytes[3]": 124,
+    "bytes[4]": 208,
+    "bytes[5]": 7,
+    "bytes[6]": 37,
+    "bytes[7]": 13,
+    "bytes[8]": 9,
+    "bytes[9]": 130,
+    "bytes[10]": 207,
+    "bytes[11]": 141,
+    "bytes[12]": 236,
+    "bytes[13]": 237,
+    "bytes[14]": 48,
+    "bytes[15]": 10
+  },
+  "m_ClassName": "AkGameObj",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "AkAudioListener",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 166,
+    "bytes[1]": 69,
+    "bytes[2]": 187,
+    "bytes[3]": 85,
+    "bytes[4]": 241,
+    "bytes[5]": 70,
+    "bytes[6]": 46,
+    "bytes[7]": 45,
+    "bytes[8]": 178,
+    "bytes[9]": 102,
+    "bytes[10]": 182,
+    "bytes[11]": 230,
+    "bytes[12]": 163,
+    "bytes[13]": 94,
+    "bytes[14]": 229,
+    "bytes[15]": 6
+  },
+  "m_ClassName": "AkAudioListener",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

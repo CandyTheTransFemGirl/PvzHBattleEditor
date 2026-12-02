@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1028585691950688208
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8778612595039229969
+  },
+  "m_Name": "",
+  "BackgroundSpriteRenderer": {
+    "m_FileID": 0,
+    "m_PathID": -7333629602377869509
+  },
+  "FromColor": {
+    "r": 0.0,
+    "g": 0.8344826698303223,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "ToColor": {
+    "r": 0.6029411554336548,
+    "g": 0.9671399593353271,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "PulseDurationSeconds": 1.0
+}

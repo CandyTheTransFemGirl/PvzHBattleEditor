@@ -1,0 +1,26 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8951650752427798407
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7540826396509246300
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5260072532251817661
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "AADSuccessView",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

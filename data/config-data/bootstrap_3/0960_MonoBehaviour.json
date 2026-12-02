@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2458338877698160234
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1008244197024978830
+  },
+  "m_Name": "",
+  "m_pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "m_anchorPosition": 4,
+  "m_rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 10.0,
+    "height": 3.9883065223693848
+  },
+  "m_margins": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  }
+}

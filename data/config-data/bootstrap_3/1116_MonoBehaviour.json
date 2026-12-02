@@ -1,0 +1,16 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8576763397317017339
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2841204777076636459
+  },
+  "m_Name": "",
+  "MessageIds": [
+    "AAD_SUCCESS_TEXT"
+  ],
+  "TapDelay": 0.5
+}

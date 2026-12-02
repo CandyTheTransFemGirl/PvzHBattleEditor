@@ -1,0 +1,25 @@
+{
+  "m_Name": "MessageList",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 116,
+    "bytes[1]": 250,
+    "bytes[2]": 33,
+    "bytes[3]": 245,
+    "bytes[4]": 47,
+    "bytes[5]": 209,
+    "bytes[6]": 189,
+    "bytes[7]": 81,
+    "bytes[8]": 237,
+    "bytes[9]": 54,
+    "bytes[10]": 70,
+    "bytes[11]": 123,
+    "bytes[12]": 32,
+    "bytes[13]": 90,
+    "bytes[14]": 205,
+    "bytes[15]": 45
+  },
+  "m_ClassName": "MessageList",
+  "m_Namespace": "PvZCards.Store",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,20 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1494989750073741601
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1209102393495382414
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Core",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

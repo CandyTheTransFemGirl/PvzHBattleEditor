@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4375935003604487249
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3788674515288190203
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3992725150052868535
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5834505438521406786
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5205736688638965288
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "InputField",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

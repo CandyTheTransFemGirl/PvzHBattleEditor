@@ -1,0 +1,25 @@
+{
+  "m_Name": "AudioPluginManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 149,
+    "bytes[1]": 182,
+    "bytes[2]": 18,
+    "bytes[3]": 62,
+    "bytes[4]": 69,
+    "bytes[5]": 50,
+    "bytes[6]": 11,
+    "bytes[7]": 60,
+    "bytes[8]": 84,
+    "bytes[9]": 199,
+    "bytes[10]": 204,
+    "bytes[11]": 112,
+    "bytes[12]": 87,
+    "bytes[13]": 236,
+    "bytes[14]": 74,
+    "bytes[15]": 75
+  },
+  "m_ClassName": "AudioPluginManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

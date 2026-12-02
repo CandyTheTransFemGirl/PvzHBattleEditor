@@ -1,0 +1,25 @@
+{
+  "m_Name": "MixManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 97,
+    "bytes[1]": 206,
+    "bytes[2]": 8,
+    "bytes[3]": 82,
+    "bytes[4]": 170,
+    "bytes[5]": 34,
+    "bytes[6]": 177,
+    "bytes[7]": 132,
+    "bytes[8]": 229,
+    "bytes[9]": 19,
+    "bytes[10]": 108,
+    "bytes[11]": 53,
+    "bytes[12]": 202,
+    "bytes[13]": 43,
+    "bytes[14]": 145,
+    "bytes[15]": 43
+  },
+  "m_ClassName": "MixManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

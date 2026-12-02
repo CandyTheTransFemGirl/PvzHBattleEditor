@@ -1,0 +1,25 @@
+{
+  "m_Name": "EaLinkUpsellScreenView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 154,
+    "bytes[1]": 92,
+    "bytes[2]": 72,
+    "bytes[3]": 202,
+    "bytes[4]": 195,
+    "bytes[5]": 101,
+    "bytes[6]": 141,
+    "bytes[7]": 126,
+    "bytes[8]": 227,
+    "bytes[9]": 104,
+    "bytes[10]": 204,
+    "bytes[11]": 33,
+    "bytes[12]": 48,
+    "bytes[13]": 6,
+    "bytes[14]": 58,
+    "bytes[15]": 190
+  },
+  "m_ClassName": "EaLinkUpsellScreenView",
+  "m_Namespace": "PvZCards.PC",
+  "m_AssemblyName": "Assembly-CSharp"
+}

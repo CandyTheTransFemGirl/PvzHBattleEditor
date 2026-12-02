@@ -1,0 +1,29 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8336952056472723017
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3735544831085231599
+  },
+  "m_Name": "",
+  "registerWithContext": 1,
+  "LabelText": {
+    "m_FileID": 0,
+    "m_PathID": 8085871283357134149
+  },
+  "ButtonText": {
+    "m_FileID": 0,
+    "m_PathID": -3782005932906312349
+  },
+  "AutomationFindable": {
+    "m_FileID": 0,
+    "m_PathID": -147626705013378615
+  },
+  "Button": {
+    "m_FileID": 0,
+    "m_PathID": 1237447112608966492
+  }
+}

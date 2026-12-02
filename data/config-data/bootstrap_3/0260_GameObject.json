@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2156626952301726360
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8137637113582592234
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5278897960272631732
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5751536546333048244
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5220000018549899869
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5141978130117207722
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "TapToPlayButton",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

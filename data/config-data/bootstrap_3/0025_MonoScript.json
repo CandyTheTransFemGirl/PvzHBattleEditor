@@ -1,0 +1,25 @@
+{
+  "m_Name": "ScreenSpaceScrimViewMediator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 124,
+    "bytes[1]": 38,
+    "bytes[2]": 25,
+    "bytes[3]": 47,
+    "bytes[4]": 37,
+    "bytes[5]": 93,
+    "bytes[6]": 171,
+    "bytes[7]": 191,
+    "bytes[8]": 238,
+    "bytes[9]": 12,
+    "bytes[10]": 190,
+    "bytes[11]": 228,
+    "bytes[12]": 57,
+    "bytes[13]": 89,
+    "bytes[14]": 40,
+    "bytes[15]": 16
+  },
+  "m_ClassName": "ScreenSpaceScrimViewMediator",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

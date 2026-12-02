@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1123204033754978719
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7233662782680470779
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2722195508341138892
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 305126494094600747
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 578051683568378146
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2295285666624414241
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "UpdateCheckText",
+  "m_Tag": 0,
+  "m_IsActive": false
+}

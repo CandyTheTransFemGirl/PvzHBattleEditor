@@ -1,0 +1,25 @@
+{
+  "m_Name": "CarrotCheatManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 39,
+    "bytes[1]": 228,
+    "bytes[2]": 12,
+    "bytes[3]": 82,
+    "bytes[4]": 170,
+    "bytes[5]": 99,
+    "bytes[6]": 181,
+    "bytes[7]": 14,
+    "bytes[8]": 109,
+    "bytes[9]": 21,
+    "bytes[10]": 164,
+    "bytes[11]": 0,
+    "bytes[12]": 19,
+    "bytes[13]": 58,
+    "bytes[14]": 179,
+    "bytes[15]": 88
+  },
+  "m_ClassName": "CarrotCheatManager",
+  "m_Namespace": "Carrot",
+  "m_AssemblyName": "Assembly-CSharp"
+}

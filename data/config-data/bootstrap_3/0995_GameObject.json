@@ -1,0 +1,62 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1027052164024666919
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6876449913386564061
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -9076260260223419864
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8771772669633371827
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3692617585119833759
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3102243934681979733
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5410574906233642455
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -20384855693178966
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1532190692297471693
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Text",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

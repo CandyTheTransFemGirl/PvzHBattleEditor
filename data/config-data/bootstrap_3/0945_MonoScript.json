@@ -1,0 +1,25 @@
+{
+  "m_Name": "AADSuccessView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 55,
+    "bytes[1]": 8,
+    "bytes[2]": 11,
+    "bytes[3]": 96,
+    "bytes[4]": 68,
+    "bytes[5]": 140,
+    "bytes[6]": 94,
+    "bytes[7]": 2,
+    "bytes[8]": 112,
+    "bytes[9]": 157,
+    "bytes[10]": 91,
+    "bytes[11]": 234,
+    "bytes[12]": 105,
+    "bytes[13]": 152,
+    "bytes[14]": 147,
+    "bytes[15]": 140
+  },
+  "m_ClassName": "AADSuccessView",
+  "m_Namespace": "PvZCards.Accounts",
+  "m_AssemblyName": "Assembly-CSharp"
+}

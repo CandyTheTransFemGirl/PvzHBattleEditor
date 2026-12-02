@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4878322820975782307
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6622398490184589041
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4436050638385960865
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4264168511933010872
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3287988175663968315
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Label",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

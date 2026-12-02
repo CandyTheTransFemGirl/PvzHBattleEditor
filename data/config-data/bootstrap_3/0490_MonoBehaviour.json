@@ -1,0 +1,168 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1728531074052487275
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -1550973087310933443
+  },
+  "m_Name": "",
+  "m_Navigation": {
+    "m_Mode": 0,
+    "m_WrapAround": 0,
+    "m_SelectOnUp": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_SelectOnDown": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_SelectOnLeft": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_SelectOnRight": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_Transition": 3,
+  "m_Colors": {
+    "m_NormalColor": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "m_HighlightedColor": {
+      "r": 0.9607843160629272,
+      "g": 0.9607843160629272,
+      "b": 0.9607843160629272,
+      "a": 1.0
+    },
+    "m_PressedColor": {
+      "r": 0.7843137383460999,
+      "g": 0.7843137383460999,
+      "b": 0.7843137383460999,
+      "a": 1.0
+    },
+    "m_SelectedColor": {
+      "r": 0.9607843160629272,
+      "g": 0.9607843160629272,
+      "b": 0.9607843160629272,
+      "a": 1.0
+    },
+    "m_DisabledColor": {
+      "r": 0.7843137383460999,
+      "g": 0.7843137383460999,
+      "b": 0.7843137383460999,
+      "a": 0.501960813999176
+    },
+    "m_ColorMultiplier": 1.0,
+    "m_FadeDuration": 0.10000000149011612
+  },
+  "m_SpriteState": {
+    "m_HighlightedSprite": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_PressedSprite": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_SelectedSprite": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "m_DisabledSprite": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_AnimationTriggers": {
+    "m_NormalTrigger": "ButtonNormal",
+    "m_HighlightedTrigger": "UNUSED",
+    "m_PressedTrigger": "ButtonPressed",
+    "m_SelectedTrigger": "UNUSED",
+    "m_DisabledTrigger": "UNUSED"
+  },
+  "m_Interactable": 1,
+  "m_TargetGraphic": {
+    "m_FileID": 0,
+    "m_PathID": -7357143536001588603
+  },
+  "m_OnClick": {
+    "m_PersistentCalls": {
+      "m_Calls": [
+        {
+          "m_Target": {
+            "m_FileID": 0,
+            "m_PathID": -3180832566711998016
+          },
+          "m_TargetAssemblyTypeName": "",
+          "m_MethodName": "Tap",
+          "m_Mode": 1,
+          "m_Arguments": {
+            "m_ObjectArgument": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+            "m_IntArgument": 0,
+            "m_FloatArgument": 0.0,
+            "m_StringArgument": "",
+            "m_BoolArgument": 0
+          },
+          "m_CallState": 1
+        },
+        {
+          "m_Target": {
+            "m_FileID": 0,
+            "m_PathID": 7713597522392682608
+          },
+          "m_TargetAssemblyTypeName": "",
+          "m_MethodName": "CloseScreen",
+          "m_Mode": 1,
+          "m_Arguments": {
+            "m_ObjectArgument": {
+              "m_FileID": 0,
+              "m_PathID": 0
+            },
+            "m_ObjectArgumentAssemblyTypeName": "UnityEngine.Object, UnityEngine",
+            "m_IntArgument": 0,
+            "m_FloatArgument": 0.0,
+            "m_StringArgument": "",
+            "m_BoolArgument": 0
+          },
+          "m_CallState": 1
+        }
+      ]
+    }
+  },
+  "Image": {
+    "m_FileID": 0,
+    "m_PathID": -7357143536001588603
+  },
+  "Label": {
+    "m_FileID": 0,
+    "m_PathID": 2094829986963532097
+  },
+  "LabelGUI": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "EnableResetButton": 0,
+  "EnableLongPress": 0,
+  "LongPressDelay": 1.0,
+  "EnableLongPressRepeat": 0,
+  "LongPressRepeatDelay": 1.0,
+  "LongPressCancelsTap": 1,
+  "BackingOnLongPress": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  }
+}

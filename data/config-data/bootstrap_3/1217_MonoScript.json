@@ -1,0 +1,25 @@
+{
+  "m_Name": "AADConfirmationView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 133,
+    "bytes[1]": 127,
+    "bytes[2]": 171,
+    "bytes[3]": 112,
+    "bytes[4]": 163,
+    "bytes[5]": 82,
+    "bytes[6]": 147,
+    "bytes[7]": 75,
+    "bytes[8]": 186,
+    "bytes[9]": 208,
+    "bytes[10]": 225,
+    "bytes[11]": 164,
+    "bytes[12]": 77,
+    "bytes[13]": 62,
+    "bytes[14]": 24,
+    "bytes[15]": 104
+  },
+  "m_ClassName": "AADConfirmationView",
+  "m_Namespace": "PvZCards.SettingsScreen",
+  "m_AssemblyName": "Assembly-CSharp"
+}

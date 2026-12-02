@@ -1,0 +1,25 @@
+{
+  "m_Name": "CarrotDebugLog",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 248,
+    "bytes[1]": 14,
+    "bytes[2]": 200,
+    "bytes[3]": 12,
+    "bytes[4]": 15,
+    "bytes[5]": 145,
+    "bytes[6]": 6,
+    "bytes[7]": 42,
+    "bytes[8]": 243,
+    "bytes[9]": 185,
+    "bytes[10]": 187,
+    "bytes[11]": 180,
+    "bytes[12]": 121,
+    "bytes[13]": 138,
+    "bytes[14]": 92,
+    "bytes[15]": 179
+  },
+  "m_ClassName": "CarrotDebugLog",
+  "m_Namespace": "Carrot",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,49 @@
+{
+  "m_Name": "TransitionWithLoader",
+  "m_Controller": {
+    "m_FileID": 7,
+    "m_PathID": 4673539970777088610
+  },
+  "m_Clips": [
+    {
+      "m_OriginalClip": {
+        "m_FileID": 7,
+        "m_PathID": -3662828880396594351
+      },
+      "m_OverrideClip": {
+        "m_FileID": 0,
+        "m_PathID": -7361915596898803414
+      }
+    },
+    {
+      "m_OriginalClip": {
+        "m_FileID": 7,
+        "m_PathID": -5446243345878853802
+      },
+      "m_OverrideClip": {
+        "m_FileID": 0,
+        "m_PathID": 3234991796072867807
+      }
+    },
+    {
+      "m_OriginalClip": {
+        "m_FileID": 7,
+        "m_PathID": 557883584536399044
+      },
+      "m_OverrideClip": {
+        "m_FileID": 7,
+        "m_PathID": 557883584536399044
+      }
+    },
+    {
+      "m_OriginalClip": {
+        "m_FileID": 7,
+        "m_PathID": -7672067807478276874
+      },
+      "m_OverrideClip": {
+        "m_FileID": 0,
+        "m_PathID": -2685699542634820191
+      }
+    }
+  ]
+}

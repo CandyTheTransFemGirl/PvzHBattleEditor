@@ -1,0 +1,25 @@
+{
+  "m_Name": "StateMachineBehaviourListener",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 180,
+    "bytes[1]": 132,
+    "bytes[2]": 32,
+    "bytes[3]": 164,
+    "bytes[4]": 200,
+    "bytes[5]": 31,
+    "bytes[6]": 135,
+    "bytes[7]": 98,
+    "bytes[8]": 83,
+    "bytes[9]": 2,
+    "bytes[10]": 215,
+    "bytes[11]": 249,
+    "bytes[12]": 216,
+    "bytes[13]": 124,
+    "bytes[14]": 234,
+    "bytes[15]": 162
+  },
+  "m_ClassName": "StateMachineBehaviourListener",
+  "m_Namespace": "PvZCards.Common",
+  "m_AssemblyName": "Assembly-CSharp"
+}

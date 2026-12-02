@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8531971003169708721
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6638157881087406394
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8793381853896278305
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1247783888821930959
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8406630306784329078
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "DismissButton",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

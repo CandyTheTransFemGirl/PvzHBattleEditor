@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3127585317289737472
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5473810184578008686
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1039613394335291751
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2883519201624598990
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4776898412452543674
+      }
+    }
+  ],
+  "m_Layer": 5,
+  "m_Name": "TextMeshPro Text",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

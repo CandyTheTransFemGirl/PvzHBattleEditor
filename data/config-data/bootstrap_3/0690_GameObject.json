@@ -1,0 +1,26 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2991482282086924582
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2427822638571414811
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5599993952591309676
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "AADConfirmationScreen",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

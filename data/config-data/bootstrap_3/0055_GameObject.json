@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3487638676081025703
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7301483564095125011
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 9015530728275812402
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3574244942479588178
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1854874291502017417
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4220569660837159243
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Rewards (1)",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

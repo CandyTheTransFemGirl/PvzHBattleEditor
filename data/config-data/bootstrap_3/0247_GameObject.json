@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5266282632831967704
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8907464373185900729
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5266453872045794957
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3884825358275072404
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6637728486870308536
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "RetryText",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

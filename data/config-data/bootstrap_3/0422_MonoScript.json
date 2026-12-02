@@ -1,0 +1,25 @@
+{
+  "m_Name": "AADFailureView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 86,
+    "bytes[1]": 22,
+    "bytes[2]": 36,
+    "bytes[3]": 232,
+    "bytes[4]": 39,
+    "bytes[5]": 110,
+    "bytes[6]": 99,
+    "bytes[7]": 167,
+    "bytes[8]": 13,
+    "bytes[9]": 7,
+    "bytes[10]": 64,
+    "bytes[11]": 20,
+    "bytes[12]": 180,
+    "bytes[13]": 7,
+    "bytes[14]": 186,
+    "bytes[15]": 57
+  },
+  "m_ClassName": "AADFailureView",
+  "m_Namespace": "PvZCards.SettingsScreen",
+  "m_AssemblyName": "Assembly-CSharp"
+}

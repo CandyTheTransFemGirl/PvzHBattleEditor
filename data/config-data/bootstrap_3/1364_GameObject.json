@@ -1,0 +1,68 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5833851536764280836
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5216872323540483092
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5454206218862178047
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5041657362320547303
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3828238860959141590
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7792613960004054889
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4716754420956486213
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5591555081716601978
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7976347835502755086
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1914530549397254284
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "SoundEngine",
+  "m_Tag": 20000,
+  "m_IsActive": true
+}

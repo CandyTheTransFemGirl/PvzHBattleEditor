@@ -1,0 +1,25 @@
+{
+  "m_Name": "SoundBankManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 89,
+    "bytes[1]": 8,
+    "bytes[2]": 62,
+    "bytes[3]": 187,
+    "bytes[4]": 43,
+    "bytes[5]": 158,
+    "bytes[6]": 224,
+    "bytes[7]": 22,
+    "bytes[8]": 192,
+    "bytes[9]": 39,
+    "bytes[10]": 41,
+    "bytes[11]": 62,
+    "bytes[12]": 221,
+    "bytes[13]": 66,
+    "bytes[14]": 80,
+    "bytes[15]": 147
+  },
+  "m_ClassName": "SoundBankManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

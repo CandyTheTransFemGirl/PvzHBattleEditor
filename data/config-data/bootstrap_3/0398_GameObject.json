@@ -1,0 +1,26 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -977576072596471141
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 9063359791537621707
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -894482613948378532
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "DebugBackground",
+  "m_Tag": 0,
+  "m_IsActive": false
+}

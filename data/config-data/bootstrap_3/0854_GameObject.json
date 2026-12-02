@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7193668084955039969
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6331729770877330217
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8658767905963712122
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5408668076523437003
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8002773206772830683
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Visuals",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "index": 0,
+    "type": "MonoScript",
+    "path_id": "-5098049661146758220",
+    "name": "QuestAchievementMappingList",
+    "reward_matches": [
+      "Achievement",
+      "Quest"
+    ]
+  },
+  {
+    "index": 1,
+    "type": "MonoBehaviour",
+    "path_id": "-2336535837775926752",
+    "name": "QuestAchievementMappingList",
+    "reward_matches": [
+      "Achievement",
+      "Quest",
+      "Win"
+    ]
+  },
+  {
+    "index": 2,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "achievement_mapping",
+    "reward_matches": [
+      "achievement",
+      "quest"
+    ]
+  }
+]

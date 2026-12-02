@@ -1,0 +1,25 @@
+{
+  "m_Name": "HeroesImage",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 109,
+    "bytes[1]": 105,
+    "bytes[2]": 55,
+    "bytes[3]": 141,
+    "bytes[4]": 113,
+    "bytes[5]": 245,
+    "bytes[6]": 37,
+    "bytes[7]": 227,
+    "bytes[8]": 175,
+    "bytes[9]": 123,
+    "bytes[10]": 121,
+    "bytes[11]": 248,
+    "bytes[12]": 255,
+    "bytes[13]": 225,
+    "bytes[14]": 200,
+    "bytes[15]": 197
+  },
+  "m_ClassName": "HeroesImage",
+  "m_Namespace": "PvZCards.UI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3303314603686704811
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8632376157902762953
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6197861490798266224
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5048778392769367665
+      }
+    }
+  ],
+  "m_Layer": 12,
+  "m_Name": "ScreenTransitionWithLoader",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

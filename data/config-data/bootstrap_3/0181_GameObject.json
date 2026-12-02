@@ -1,0 +1,26 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7414049773685478885
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8892317472098255394
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4430065105504995237
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "OnlineRequiredForIdentity",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

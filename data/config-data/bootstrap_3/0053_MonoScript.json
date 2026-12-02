@@ -1,0 +1,25 @@
+{
+  "m_Name": "CarrotMultiLogSystem",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 74,
+    "bytes[1]": 156,
+    "bytes[2]": 208,
+    "bytes[3]": 30,
+    "bytes[4]": 125,
+    "bytes[5]": 238,
+    "bytes[6]": 165,
+    "bytes[7]": 81,
+    "bytes[8]": 244,
+    "bytes[9]": 169,
+    "bytes[10]": 239,
+    "bytes[11]": 216,
+    "bytes[12]": 191,
+    "bytes[13]": 51,
+    "bytes[14]": 58,
+    "bytes[15]": 250
+  },
+  "m_ClassName": "CarrotMultiLogSystem",
+  "m_Namespace": "Carrot",
+  "m_AssemblyName": "Assembly-CSharp"
+}

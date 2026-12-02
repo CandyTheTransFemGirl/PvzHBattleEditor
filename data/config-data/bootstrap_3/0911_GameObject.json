@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5707733852239494215
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3130927003878208789
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6925773864481590145
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8923324347414605024
+      }
+    }
+  ],
+  "m_Layer": 15,
+  "m_Name": "Message",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

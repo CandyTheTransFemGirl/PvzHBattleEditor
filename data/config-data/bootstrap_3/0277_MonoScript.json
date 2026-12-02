@@ -1,0 +1,25 @@
+{
+  "m_Name": "AssetBundlesDownloadProgressView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 73,
+    "bytes[1]": 200,
+    "bytes[2]": 236,
+    "bytes[3]": 226,
+    "bytes[4]": 86,
+    "bytes[5]": 243,
+    "bytes[6]": 249,
+    "bytes[7]": 234,
+    "bytes[8]": 173,
+    "bytes[9]": 159,
+    "bytes[10]": 200,
+    "bytes[11]": 216,
+    "bytes[12]": 25,
+    "bytes[13]": 9,
+    "bytes[14]": 229,
+    "bytes[15]": 58
+  },
+  "m_ClassName": "AssetBundlesDownloadProgressView",
+  "m_Namespace": "PvZCards.Common.AssetBundles",
+  "m_AssemblyName": "Assembly-CSharp"
+}

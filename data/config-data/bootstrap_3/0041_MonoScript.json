@@ -1,0 +1,25 @@
+{
+  "m_Name": "InputNotifierComponent",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 173,
+    "bytes[1]": 157,
+    "bytes[2]": 78,
+    "bytes[3]": 252,
+    "bytes[4]": 26,
+    "bytes[5]": 118,
+    "bytes[6]": 212,
+    "bytes[7]": 178,
+    "bytes[8]": 89,
+    "bytes[9]": 156,
+    "bytes[10]": 38,
+    "bytes[11]": 118,
+    "bytes[12]": 245,
+    "bytes[13]": 228,
+    "bytes[14]": 95,
+    "bytes[15]": 88
+  },
+  "m_ClassName": "InputNotifierComponent",
+  "m_Namespace": "PvZCards.Application",
+  "m_AssemblyName": "Assembly-CSharp"
+}

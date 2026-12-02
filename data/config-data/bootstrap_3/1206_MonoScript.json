@@ -1,0 +1,25 @@
+{
+  "m_Name": "ScreenSpaceScrimView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 47,
+    "bytes[1]": 14,
+    "bytes[2]": 199,
+    "bytes[3]": 238,
+    "bytes[4]": 218,
+    "bytes[5]": 151,
+    "bytes[6]": 139,
+    "bytes[7]": 207,
+    "bytes[8]": 207,
+    "bytes[9]": 100,
+    "bytes[10]": 95,
+    "bytes[11]": 246,
+    "bytes[12]": 113,
+    "bytes[13]": 96,
+    "bytes[14]": 48,
+    "bytes[15]": 42
+  },
+  "m_ClassName": "ScreenSpaceScrimView",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

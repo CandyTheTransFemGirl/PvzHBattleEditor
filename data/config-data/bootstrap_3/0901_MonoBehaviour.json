@@ -1,0 +1,105 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -6035108297033729372
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -984013376664688330
+  },
+  "m_Name": "",
+  "m_text": "",
+  "m_fontAsset": {
+    "m_FileID": 10,
+    "m_PathID": -8752870057736623864
+  },
+  "m_fontStyle": 0,
+  "m_isOverlay": 0,
+  "m_fontColor32": {
+    "rgba": 4278190080
+  },
+  "m_fontColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "m_fontColorGradient": {
+    "topLeft": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "topRight": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "bottomLeft": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "bottomRight": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    }
+  },
+  "m_enableVertexGradient": 0,
+  "m_faceColor": {
+    "rgba": 4294967295
+  },
+  "m_outlineColor": {
+    "rgba": 4278190080
+  },
+  "m_fontSize": 10.0,
+  "m_fontSizeMin": 6.0,
+  "m_fontSizeMax": 72.0,
+  "m_fontSizeBase": 10.0,
+  "m_charSpacingMax": 0.0,
+  "m_lineSpacingMax": 0.0,
+  "m_charWidthMaxAdj": 0.0,
+  "m_characterSpacing": 0.0,
+  "m_lineSpacing": 0.0,
+  "m_paragraphSpacing": 0.0,
+  "m_lineLength": 0.0,
+  "m_anchor": 0,
+  "m_textAlignment": 0,
+  "m_enableKerning": 0,
+  "m_overrideHtmlColors": 0,
+  "m_enableExtraPadding": 0,
+  "checkPaddingRequired": 1,
+  "m_enableWordWrapping": 0,
+  "m_overflowMode": 0,
+  "m_wordWrappingRatios": 0.4000000059604645,
+  "m_horizontalMapping": 0,
+  "m_verticalMapping": 0,
+  "m_uvOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_uvLineOffset": 0.30000001192092896,
+  "isInputParsingRequired": 1,
+  "havePropertiesChanged": 1,
+  "hasFontAssetChanged": 0,
+  "m_isRichText": 1,
+  "m_parseCtrlCharacters": 1,
+  "m_isRightToLeft": 0,
+  "m_inputSource": 0,
+  "m_renderer": {
+    "m_FileID": 0,
+    "m_PathID": -3101453695118497329
+  },
+  "m_ignoreCulling": 1,
+  "m_isOrthographic": 0,
+  "m_isCullingEnabled": 0,
+  "m_pageToDisplay": 0,
+  "m_maskType": 0,
+  "m_enableAutoSizing": 0
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "AudioIntensityCapture",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 86,
+    "bytes[1]": 143,
+    "bytes[2]": 34,
+    "bytes[3]": 203,
+    "bytes[4]": 33,
+    "bytes[5]": 99,
+    "bytes[6]": 150,
+    "bytes[7]": 100,
+    "bytes[8]": 110,
+    "bytes[9]": 13,
+    "bytes[10]": 231,
+    "bytes[11]": 160,
+    "bytes[12]": 11,
+    "bytes[13]": 227,
+    "bytes[14]": 172,
+    "bytes[15]": 58
+  },
+  "m_ClassName": "AudioIntensityCapture",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

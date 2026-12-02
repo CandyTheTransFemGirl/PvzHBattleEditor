@@ -1,0 +1,25 @@
+{
+  "m_Name": "AssetBundleShaderHack",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 111,
+    "bytes[1]": 24,
+    "bytes[2]": 208,
+    "bytes[3]": 44,
+    "bytes[4]": 75,
+    "bytes[5]": 77,
+    "bytes[6]": 79,
+    "bytes[7]": 95,
+    "bytes[8]": 155,
+    "bytes[9]": 105,
+    "bytes[10]": 141,
+    "bytes[11]": 210,
+    "bytes[12]": 81,
+    "bytes[13]": 129,
+    "bytes[14]": 195,
+    "bytes[15]": 214
+  },
+  "m_ClassName": "AssetBundleShaderHack",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

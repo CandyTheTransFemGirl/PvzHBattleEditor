@@ -1,0 +1,25 @@
+{
+  "m_Name": "InitialLoginPromptView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 56,
+    "bytes[1]": 30,
+    "bytes[2]": 60,
+    "bytes[3]": 217,
+    "bytes[4]": 196,
+    "bytes[5]": 171,
+    "bytes[6]": 164,
+    "bytes[7]": 116,
+    "bytes[8]": 9,
+    "bytes[9]": 63,
+    "bytes[10]": 83,
+    "bytes[11]": 148,
+    "bytes[12]": 17,
+    "bytes[13]": 212,
+    "bytes[14]": 30,
+    "bytes[15]": 195
+  },
+  "m_ClassName": "InitialLoginPromptView",
+  "m_Namespace": "PvZCards.Social",
+  "m_AssemblyName": "Assembly-CSharp"
+}

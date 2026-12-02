@@ -1,0 +1,25 @@
+{
+  "m_Name": "CarrotDataCore",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 130,
+    "bytes[1]": 144,
+    "bytes[2]": 255,
+    "bytes[3]": 38,
+    "bytes[4]": 68,
+    "bytes[5]": 177,
+    "bytes[6]": 114,
+    "bytes[7]": 159,
+    "bytes[8]": 65,
+    "bytes[9]": 232,
+    "bytes[10]": 8,
+    "bytes[11]": 137,
+    "bytes[12]": 8,
+    "bytes[13]": 210,
+    "bytes[14]": 246,
+    "bytes[15]": 26
+  },
+  "m_ClassName": "CarrotDataCore",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

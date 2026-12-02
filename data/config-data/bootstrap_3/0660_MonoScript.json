@@ -1,0 +1,25 @@
+{
+  "m_Name": "TextMeshPro",
+  "m_ExecutionOrder": -101,
+  "m_PropertiesHash": {
+    "bytes[0]": 250,
+    "bytes[1]": 60,
+    "bytes[2]": 154,
+    "bytes[3]": 197,
+    "bytes[4]": 71,
+    "bytes[5]": 60,
+    "bytes[6]": 211,
+    "bytes[7]": 21,
+    "bytes[8]": 137,
+    "bytes[9]": 189,
+    "bytes[10]": 226,
+    "bytes[11]": 175,
+    "bytes[12]": 81,
+    "bytes[13]": 220,
+    "bytes[14]": 86,
+    "bytes[15]": 79
+  },
+  "m_ClassName": "TextMeshPro",
+  "m_Namespace": "TMPro",
+  "m_AssemblyName": "Assembly-CSharp-firstpass"
+}

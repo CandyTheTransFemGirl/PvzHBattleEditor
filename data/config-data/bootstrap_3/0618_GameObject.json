@@ -1,0 +1,50 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -9199516415220266589
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4409587079731848869
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1402515581199936836
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7598428232564502788
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 972740548034451698
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6101472235505628912
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5948863907307940982
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Scrim",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

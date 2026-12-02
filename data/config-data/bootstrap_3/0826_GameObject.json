@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6142996455485084852
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5787713663887219907
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1734721672118795948
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7099111193352136187
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3067132730859537875
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7416389828879632836
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "DeleteButton",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

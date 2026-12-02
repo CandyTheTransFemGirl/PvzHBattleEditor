@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2662162704904700377
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8729390536803303257
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6065388999076033664
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2552010402781806338
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Number",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2451522217241694501
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8773188356476162366
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 584437172046186081
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6346467389465433849
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4807575436152125415
+      }
+    }
+  ],
+  "m_Layer": 5,
+  "m_Name": "Message",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

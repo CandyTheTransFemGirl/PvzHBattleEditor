@@ -1,0 +1,22 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 471067077193145999
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4772997847196535646
+  },
+  "m_Name": "",
+  "SpawnEditorReason": 1,
+  "SpawnEditorReasonKey": 9,
+  "SpawnDeviceReason": 5,
+  "AllowInRelease": 0,
+  "CloseEditorByReason": 1,
+  "CloseDeviceByReason": 0,
+  "CheatMenuPrefab": {
+    "m_FileID": 27,
+    "m_PathID": 3557561619455797339
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7210052335548707184
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3511556529502430310
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5766966901272341439
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8811354473451358153
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1456557755791947697
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "StepsBlock (1)",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

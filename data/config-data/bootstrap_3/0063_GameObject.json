@@ -1,0 +1,68 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8249938357162623351
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8019665598721176072
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8541093468732856229
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4232548758752848485
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6510468250431023827
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -147626705013378615
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2412732293905673766
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5725918110157116843
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -92917582269282089
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6771655260224352172
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "GenericErrorMessageBox",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

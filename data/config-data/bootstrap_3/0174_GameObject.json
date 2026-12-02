@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5528134960373298914
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5358441217588461813
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2387540187135987544
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1737205200065952436
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -989247492454368951
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 724022159255818087
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "CancelButton",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

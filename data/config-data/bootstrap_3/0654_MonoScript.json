@@ -1,0 +1,25 @@
+{
+  "m_Name": "TextContainer",
+  "m_ExecutionOrder": -102,
+  "m_PropertiesHash": {
+    "bytes[0]": 225,
+    "bytes[1]": 184,
+    "bytes[2]": 127,
+    "bytes[3]": 3,
+    "bytes[4]": 231,
+    "bytes[5]": 7,
+    "bytes[6]": 118,
+    "bytes[7]": 30,
+    "bytes[8]": 72,
+    "bytes[9]": 15,
+    "bytes[10]": 98,
+    "bytes[11]": 115,
+    "bytes[12]": 103,
+    "bytes[13]": 97,
+    "bytes[14]": 130,
+    "bytes[15]": 6
+  },
+  "m_ClassName": "TextContainer",
+  "m_Namespace": "TMPro",
+  "m_AssemblyName": "Assembly-CSharp-firstpass"
+}

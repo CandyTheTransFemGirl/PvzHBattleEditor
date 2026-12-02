@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6430075820429314900
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5870909175933152628
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1213288352636535070
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7188384578443978798
+      }
+    }
+  ],
+  "m_Layer": 12,
+  "m_Name": "Marigold",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

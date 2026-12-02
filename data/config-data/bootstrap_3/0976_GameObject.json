@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 79124306154358001
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6999721609049077311
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2151159716614613293
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4945016618444654428
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5867649228073343747
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "icon_transfer",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

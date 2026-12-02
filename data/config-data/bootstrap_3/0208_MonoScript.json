@@ -1,0 +1,25 @@
+{
+  "m_Name": "GenericMessageBoxView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 66,
+    "bytes[1]": 1,
+    "bytes[2]": 215,
+    "bytes[3]": 158,
+    "bytes[4]": 66,
+    "bytes[5]": 20,
+    "bytes[6]": 145,
+    "bytes[7]": 33,
+    "bytes[8]": 168,
+    "bytes[9]": 240,
+    "bytes[10]": 176,
+    "bytes[11]": 96,
+    "bytes[12]": 10,
+    "bytes[13]": 147,
+    "bytes[14]": 41,
+    "bytes[15]": 31
+  },
+  "m_ClassName": "GenericMessageBoxView",
+  "m_Namespace": "PvZCards.Common",
+  "m_AssemblyName": "Assembly-CSharp"
+}

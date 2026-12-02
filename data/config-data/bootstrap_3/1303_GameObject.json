@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6556387768767214542
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5209835671827669178
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -219021560143931458
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6015984414570459885
+      }
+    }
+  ],
+  "m_Layer": 15,
+  "m_Name": "Panel",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

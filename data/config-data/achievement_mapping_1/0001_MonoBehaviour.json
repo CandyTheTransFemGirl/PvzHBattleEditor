@@ -1,0 +1,62 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5098049661146758220
+  },
+  "m_Name": "QuestAchievementMappingList",
+  "Mappings": [
+    {
+      "QuestId": "R_Win1AsGreenShadow",
+      "Achievement": 0
+    },
+    {
+      "QuestId": "R_Win1AsCptBrainz",
+      "Achievement": 1
+    },
+    {
+      "QuestId": "L_WinAsCptBrainz",
+      "Achievement": 1
+    },
+    {
+      "QuestId": "R_Destroy25P",
+      "Achievement": 3
+    },
+    {
+      "QuestId": "R_PVPWin",
+      "Achievement": 6
+    },
+    {
+      "QuestId": "L_PVPWin",
+      "Achievement": 6
+    },
+    {
+      "QuestId": "R_PVP5Win",
+      "Achievement": 7
+    },
+    {
+      "QuestId": "R_Do30DamageAsPlant",
+      "Achievement": 4
+    },
+    {
+      "QuestId": "R_Do30DamageAsZombie",
+      "Achievement": 5
+    },
+    {
+      "QuestId": "R_Do300",
+      "Achievement": 8
+    },
+    {
+      "QuestId": "R_3Barrel",
+      "Achievement": 9
+    },
+    {
+      "QuestId": "R_Destroy25Z",
+      "Achievement": 2
+    }
+  ]
+}

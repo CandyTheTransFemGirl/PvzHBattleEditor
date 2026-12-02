@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7146638596656489172
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4638138614914944780
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6775248903635551372
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5238224248530973568
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -171014788826920925
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3784349715986073981
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "DownloadsRemainingText",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

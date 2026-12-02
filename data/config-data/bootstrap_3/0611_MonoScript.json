@@ -1,0 +1,25 @@
+{
+  "m_Name": "HeroesButton",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 156,
+    "bytes[1]": 233,
+    "bytes[2]": 1,
+    "bytes[3]": 56,
+    "bytes[4]": 21,
+    "bytes[5]": 88,
+    "bytes[6]": 222,
+    "bytes[7]": 65,
+    "bytes[8]": 144,
+    "bytes[9]": 97,
+    "bytes[10]": 58,
+    "bytes[11]": 49,
+    "bytes[12]": 20,
+    "bytes[13]": 241,
+    "bytes[14]": 104,
+    "bytes[15]": 223
+  },
+  "m_ClassName": "HeroesButton",
+  "m_Namespace": "PvZCards.UI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

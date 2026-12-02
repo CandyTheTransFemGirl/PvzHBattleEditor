@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2621133338075289795
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8129118416245409058
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8756176764904921683
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6648007513058723707
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "HeaderImage",
+  "m_Tag": 0,
+  "m_IsActive": false
+}

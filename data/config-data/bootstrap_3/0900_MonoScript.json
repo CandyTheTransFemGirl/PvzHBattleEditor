@@ -1,0 +1,25 @@
+{
+  "m_Name": "CanvasResizer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 120,
+    "bytes[1]": 147,
+    "bytes[2]": 106,
+    "bytes[3]": 208,
+    "bytes[4]": 85,
+    "bytes[5]": 172,
+    "bytes[6]": 91,
+    "bytes[7]": 70,
+    "bytes[8]": 122,
+    "bytes[9]": 131,
+    "bytes[10]": 76,
+    "bytes[11]": 40,
+    "bytes[12]": 141,
+    "bytes[13]": 240,
+    "bytes[14]": 191,
+    "bytes[15]": 91
+  },
+  "m_ClassName": "CanvasResizer",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2363088681415959532
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4912864829325584258
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8474632424032661214
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2609444464853405268
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "ProgressBar",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

@@ -1,0 +1,26 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -18017890507123997
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5084512669439451561
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7727872251737404071
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "PressedGlow",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

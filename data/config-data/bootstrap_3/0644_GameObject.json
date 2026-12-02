@@ -1,0 +1,26 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6568101325036163279
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7502917268401450589
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2615336871546515860
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "AADFailureScreen",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

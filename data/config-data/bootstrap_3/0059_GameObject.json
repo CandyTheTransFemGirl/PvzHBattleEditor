@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3744302356961760318
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5656649693686171419
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6363215067156033943
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 190132526611688209
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4880911997166261560
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -143578561055001165
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "LoadingText",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

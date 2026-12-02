@@ -1,0 +1,20 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2186624133055300857
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7078807242386330859
+      }
+    }
+  ],
+  "m_Layer": 15,
+  "m_Name": "SpeechBubble",
+  "m_Tag": 0,
+  "m_IsActive": false
+}

@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -942862375942915167
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 891393306109173267
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5278709237683101007
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 705914139610097021
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4948152580437635066
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4509734419669816987
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "ReturningPlayerButton",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

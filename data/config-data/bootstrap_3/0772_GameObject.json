@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6879094489811277517
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6823944078825683876
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2262128623836987142
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5085984800853797047
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3617807665485446016
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3161455980677098829
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "CloseButton",
+  "m_Tag": 0,
+  "m_IsActive": false
+}

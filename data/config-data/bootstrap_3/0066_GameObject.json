@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3028432534253213763
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 528011321646255486
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4260244487712917961
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 930532380532864395
+      }
+    }
+  ],
+  "m_Layer": 15,
+  "m_Name": "Dimmer",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

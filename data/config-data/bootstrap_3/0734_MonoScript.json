@@ -1,0 +1,25 @@
+{
+  "m_Name": "DownloadRetryButtonListener",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 121,
+    "bytes[1]": 13,
+    "bytes[2]": 9,
+    "bytes[3]": 16,
+    "bytes[4]": 252,
+    "bytes[5]": 76,
+    "bytes[6]": 169,
+    "bytes[7]": 98,
+    "bytes[8]": 44,
+    "bytes[9]": 44,
+    "bytes[10]": 81,
+    "bytes[11]": 32,
+    "bytes[12]": 6,
+    "bytes[13]": 112,
+    "bytes[14]": 59,
+    "bytes[15]": 141
+  },
+  "m_ClassName": "DownloadRetryButtonListener",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

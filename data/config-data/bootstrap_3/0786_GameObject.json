@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6355759120312093986
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4765906696281724181
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7667097539708405948
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 850431483147643664
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "BackgroundInside",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

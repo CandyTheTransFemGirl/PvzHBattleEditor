@@ -1,0 +1,25 @@
+{
+  "m_Name": "LocalizedTextSetterMediator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 178,
+    "bytes[1]": 25,
+    "bytes[2]": 75,
+    "bytes[3]": 217,
+    "bytes[4]": 186,
+    "bytes[5]": 134,
+    "bytes[6]": 255,
+    "bytes[7]": 204,
+    "bytes[8]": 151,
+    "bytes[9]": 54,
+    "bytes[10]": 13,
+    "bytes[11]": 200,
+    "bytes[12]": 241,
+    "bytes[13]": 46,
+    "bytes[14]": 204,
+    "bytes[15]": 205
+  },
+  "m_ClassName": "LocalizedTextSetterMediator",
+  "m_Namespace": "PvZCards.Utilities",
+  "m_AssemblyName": "Assembly-CSharp"
+}

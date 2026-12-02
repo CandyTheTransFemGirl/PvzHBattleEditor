@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1309122501008806967
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 9161457080132055165
+  },
+  "m_Name": "",
+  "BackButtonBehaviour": 1,
+  "ScreenName": "InitialLoginPrompt",
+  "OnBackButtonPressed": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  }
+}

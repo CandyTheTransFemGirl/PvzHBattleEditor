@@ -1,0 +1,25 @@
+{
+  "m_Name": "AADLoadingView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 220,
+    "bytes[1]": 25,
+    "bytes[2]": 86,
+    "bytes[3]": 10,
+    "bytes[4]": 89,
+    "bytes[5]": 22,
+    "bytes[6]": 138,
+    "bytes[7]": 35,
+    "bytes[8]": 239,
+    "bytes[9]": 133,
+    "bytes[10]": 228,
+    "bytes[11]": 102,
+    "bytes[12]": 245,
+    "bytes[13]": 192,
+    "bytes[14]": 21,
+    "bytes[15]": 189
+  },
+  "m_ClassName": "AADLoadingView",
+  "m_Namespace": "PvZCards.SettingsScreen",
+  "m_AssemblyName": "Assembly-CSharp"
+}

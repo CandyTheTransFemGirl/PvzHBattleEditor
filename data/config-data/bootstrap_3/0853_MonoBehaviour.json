@@ -1,0 +1,65 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2639925175319075494
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -5748789421487408353
+  },
+  "m_Name": "",
+  "registerWithContext": 1,
+  "DownloadsRemainingCountTextMeshPro": {
+    "m_FileID": 0,
+    "m_PathID": -4492596720689652369
+  },
+  "DownloadsSucceededCountTextMeshPro": {
+    "m_FileID": 0,
+    "m_PathID": 2286692112661329620
+  },
+  "DownloadsFailedCountTextMeshPro": {
+    "m_FileID": 0,
+    "m_PathID": 2287244974214478195
+  },
+  "DownloadDetailsTextMeshPro": {
+    "m_FileID": 0,
+    "m_PathID": -6704332996314775138
+  },
+  "ErrorTextMeshPro": {
+    "m_FileID": 0,
+    "m_PathID": 7615792144914342949
+  },
+  "DebugBackground": {
+    "m_FileID": 0,
+    "m_PathID": -4302646858949177850
+  },
+  "ProgressBar": {
+    "m_FileID": 0,
+    "m_PathID": 2851334714375230324
+  },
+  "UpdateCheckText": {
+    "m_FileID": 0,
+    "m_PathID": -2722195508341138892
+  },
+  "LoadingText": {
+    "m_FileID": 0,
+    "m_PathID": 6363215067156033943
+  },
+  "LoadingProgressText": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "RetryButtonListener": {
+    "m_FileID": 0,
+    "m_PathID": 7035034994536997282
+  },
+  "RetryButton": {
+    "m_FileID": 0,
+    "m_PathID": -3244793248295852289
+  },
+  "RetryText": {
+    "m_FileID": 0,
+    "m_PathID": -8710426501794310794
+  }
+}

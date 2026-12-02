@@ -1,0 +1,25 @@
+{
+  "m_Name": "AudioQualityManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 236,
+    "bytes[1]": 168,
+    "bytes[2]": 1,
+    "bytes[3]": 81,
+    "bytes[4]": 164,
+    "bytes[5]": 4,
+    "bytes[6]": 10,
+    "bytes[7]": 227,
+    "bytes[8]": 47,
+    "bytes[9]": 214,
+    "bytes[10]": 177,
+    "bytes[11]": 1,
+    "bytes[12]": 158,
+    "bytes[13]": 153,
+    "bytes[14]": 244,
+    "bytes[15]": 106
+  },
+  "m_ClassName": "AudioQualityManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

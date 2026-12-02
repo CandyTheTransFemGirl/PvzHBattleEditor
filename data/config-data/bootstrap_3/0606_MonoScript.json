@@ -1,0 +1,25 @@
+{
+  "m_Name": "AppOutOfDateView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 117,
+    "bytes[1]": 99,
+    "bytes[2]": 102,
+    "bytes[3]": 219,
+    "bytes[4]": 198,
+    "bytes[5]": 221,
+    "bytes[6]": 189,
+    "bytes[7]": 128,
+    "bytes[8]": 238,
+    "bytes[9]": 75,
+    "bytes[10]": 93,
+    "bytes[11]": 161,
+    "bytes[12]": 192,
+    "bytes[13]": 128,
+    "bytes[14]": 73,
+    "bytes[15]": 187
+  },
+  "m_ClassName": "AppOutOfDateView",
+  "m_Namespace": "PvZCards.LandingScreen",
+  "m_AssemblyName": "Assembly-CSharp"
+}

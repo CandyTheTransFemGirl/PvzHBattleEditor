@@ -1,0 +1,25 @@
+{
+  "m_Name": "AntFarmLog",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 78,
+    "bytes[1]": 2,
+    "bytes[2]": 81,
+    "bytes[3]": 71,
+    "bytes[4]": 228,
+    "bytes[5]": 89,
+    "bytes[6]": 249,
+    "bytes[7]": 225,
+    "bytes[8]": 63,
+    "bytes[9]": 21,
+    "bytes[10]": 146,
+    "bytes[11]": 132,
+    "bytes[12]": 136,
+    "bytes[13]": 231,
+    "bytes[14]": 249,
+    "bytes[15]": 23
+  },
+  "m_ClassName": "AntFarmLog",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

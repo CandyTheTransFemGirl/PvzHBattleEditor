@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3120261224836415542
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1725817939853272149
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3809724235489309502
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1846192632719568902
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5135293407516355421
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "MessagText",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

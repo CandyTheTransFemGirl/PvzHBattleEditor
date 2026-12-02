@@ -1,0 +1,24 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 885109826178601201
+  },
+  "m_Enabled": 1,
+  "m_Avatar": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Controller": {
+    "m_FileID": 11,
+    "m_PathID": -2109932938057658844
+  },
+  "m_CullingMode": 0,
+  "m_UpdateMode": 0,
+  "m_ApplyRootMotion": false,
+  "m_LinearVelocityBlending": false,
+  "m_StabilizeFeet": false,
+  "m_HasTransformHierarchy": true,
+  "m_AllowConstantClipSamplingOptimization": true,
+  "m_KeepAnimatorStateOnDisable": false,
+  "m_WriteDefaultValuesOnDisable": false
+}

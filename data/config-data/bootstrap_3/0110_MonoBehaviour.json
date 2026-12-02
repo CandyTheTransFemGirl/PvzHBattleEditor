@@ -1,0 +1,13 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3986050059782963622
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -2252782430415081737
+  },
+  "m_Name": "",
+  "AutomationId": "DeviceNotSupportedMessage"
+}

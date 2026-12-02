@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5444891140284633323
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8100112779766389406
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8331533658325724844
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7569384840913503991
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4344112989918376814
+      }
+    }
+  ],
+  "m_Layer": 15,
+  "m_Name": "Dialog",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

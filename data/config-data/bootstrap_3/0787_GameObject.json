@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3775159698769593103
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2662537650777523836
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4235863416668094461
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4145830443949463227
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Canvas",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

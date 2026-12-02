@@ -1,0 +1,25 @@
+{
+  "m_Name": "PresenceLog",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 144,
+    "bytes[1]": 32,
+    "bytes[2]": 68,
+    "bytes[3]": 246,
+    "bytes[4]": 94,
+    "bytes[5]": 248,
+    "bytes[6]": 208,
+    "bytes[7]": 136,
+    "bytes[8]": 37,
+    "bytes[9]": 212,
+    "bytes[10]": 166,
+    "bytes[11]": 109,
+    "bytes[12]": 102,
+    "bytes[13]": 9,
+    "bytes[14]": 193,
+    "bytes[15]": 244
+  },
+  "m_ClassName": "PresenceLog",
+  "m_Namespace": "AntFarm",
+  "m_AssemblyName": "Assembly-CSharp"
+}

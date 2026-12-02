@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4837273060903583395
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 153181504761631078
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2243010279528121027
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2023886777905465364
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Spacer",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

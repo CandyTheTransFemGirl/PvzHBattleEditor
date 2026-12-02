@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2166761240443728504
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1689620489998087316
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1063136477486810829
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6961641885818525501
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "AssetBundleDownloadProgress",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

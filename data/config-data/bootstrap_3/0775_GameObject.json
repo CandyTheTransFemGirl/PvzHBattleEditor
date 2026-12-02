@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7397642892436803422
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6046875148736251183
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5068741804418546815
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2016636591704780058
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7035034994536997282
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -605718283705925082
+      }
+    }
+  ],
+  "m_Layer": 5,
+  "m_Name": "CoolButton",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

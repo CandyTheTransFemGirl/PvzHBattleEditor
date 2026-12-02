@@ -1,0 +1,25 @@
+{
+  "m_Name": "SafeAreaContainer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 184,
+    "bytes[1]": 196,
+    "bytes[2]": 99,
+    "bytes[3]": 42,
+    "bytes[4]": 71,
+    "bytes[5]": 151,
+    "bytes[6]": 87,
+    "bytes[7]": 157,
+    "bytes[8]": 54,
+    "bytes[9]": 213,
+    "bytes[10]": 82,
+    "bytes[11]": 129,
+    "bytes[12]": 6,
+    "bytes[13]": 154,
+    "bytes[14]": 244,
+    "bytes[15]": 54
+  },
+  "m_ClassName": "SafeAreaContainer",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

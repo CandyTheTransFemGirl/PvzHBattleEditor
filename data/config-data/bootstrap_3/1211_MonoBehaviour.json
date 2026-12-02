@@ -1,0 +1,147 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -8391440485479161153
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 938656192180352302
+  },
+  "m_Name": "",
+  "m_Material": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Color": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "m_RaycastTarget": 1,
+  "m_RaycastPadding": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "m_Maskable": 1,
+  "m_OnCullStateChanged": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  },
+  "texture": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_text": "Downloading...",
+  "m_fontAsset": {
+    "m_FileID": 1,
+    "m_PathID": 4674474132256883185
+  },
+  "m_fontMaterial": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_sharedMaterial": {
+    "m_FileID": 2,
+    "m_PathID": -7177448245634270010
+  },
+  "m_fontStyle": 0,
+  "m_fontColor32": {
+    "rgba": 4294967295
+  },
+  "m_fontColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "m_enableVertexGradient": 0,
+  "m_fontColorGradient": {
+    "topLeft": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "topRight": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "bottomLeft": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    },
+    "bottomRight": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0
+    }
+  },
+  "m_faceColor": {
+    "rgba": 4294967295
+  },
+  "m_outlineColor": {
+    "rgba": 4278190080
+  },
+  "m_fontSize": 25.0,
+  "m_fontSizeMin": 17.0,
+  "m_fontSizeMax": 25.0,
+  "m_fontSizeBase": 36.0,
+  "m_lineSpacingMax": 0.0,
+  "m_charWidthMaxAdj": 0.0,
+  "m_characterSpacing": 0.0,
+  "m_lineSpacing": 0.0,
+  "m_paragraphSpacing": 0.0,
+  "m_textAlignment": 1,
+  "m_enableKerning": 0,
+  "m_overrideHtmlColors": 0,
+  "m_enableExtraPadding": 0,
+  "checkPaddingRequired": 0,
+  "m_enableWordWrapping": 0,
+  "m_overflowMode": 0,
+  "m_wordWrappingRatios": 0.4000000059604645,
+  "m_horizontalMapping": 0,
+  "m_verticalMapping": 0,
+  "m_uvOffset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_uvLineOffset": 0.30000001192092896,
+  "isInputParsingRequired": 1,
+  "havePropertiesChanged": 1,
+  "hasFontAssetChanged": 0,
+  "m_isRichText": 1,
+  "m_parseCtrlCharacters": 1,
+  "m_inputSource": 0,
+  "m_ignoreCulling": 1,
+  "m_isOrthographic": 0,
+  "m_isCullingEnabled": 0,
+  "m_pageToDisplay": 1,
+  "m_baseMaterial": {
+    "m_FileID": 2,
+    "m_PathID": -7177448245634270010
+  },
+  "m_isNewBaseMaterial": 0,
+  "m_maskOffset": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "m_margin": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "m_enableAutoSizing": 1
+}

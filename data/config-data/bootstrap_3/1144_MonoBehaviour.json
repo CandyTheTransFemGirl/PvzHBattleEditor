@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 8363049496003169485
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4242395269488117890
+  },
+  "m_Name": "",
+  "registerWithContext": 1,
+  "GlobalSoundBanks": [
+    "Global_Persistent",
+    "Global_Data"
+  ],
+  "GlobalMenuSoundBank": "Global_Menu",
+  "GlobalGameplaySoundBank": "Global_Gameplay"
+}

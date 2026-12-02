@@ -1,0 +1,18 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1309122501008806967
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -3933600839599576698
+  },
+  "m_Name": "",
+  "registerWithContext": 1,
+  "RootButtonHolder": {
+    "m_FileID": 0,
+    "m_PathID": 342395923157421050
+  },
+  "WaitForConflictDetectionTime": 6.0
+}

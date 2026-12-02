@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4416620611489184127
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2696755851169033008
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4715110565105547728
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1220191309696523985
+      }
+    }
+  ],
+  "m_Layer": 12,
+  "m_Name": "DefaultScreenTransition",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

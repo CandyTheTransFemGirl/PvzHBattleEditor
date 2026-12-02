@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8680775366232187837
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6942619228500477681
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2935362145210718675
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7144061944215543343
+      }
+    }
+  ],
+  "m_Layer": 15,
+  "m_Name": "ButtonLabel",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

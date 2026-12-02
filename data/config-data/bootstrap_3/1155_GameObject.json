@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -138379779643492051
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7826017142669579962
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4375078517676826918
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7733562260759635739
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3897377352736098147
+      }
+    }
+  ],
+  "m_Layer": 5,
+  "m_Name": "ExceptionHandlerMessageUI",
+  "m_Tag": 0,
+  "m_IsActive": false
+}

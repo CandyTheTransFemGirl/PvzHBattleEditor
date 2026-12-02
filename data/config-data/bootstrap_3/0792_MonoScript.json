@@ -1,0 +1,25 @@
+{
+  "m_Name": "TextMeshProUGUI",
+  "m_ExecutionOrder": -100,
+  "m_PropertiesHash": {
+    "bytes[0]": 32,
+    "bytes[1]": 83,
+    "bytes[2]": 87,
+    "bytes[3]": 86,
+    "bytes[4]": 95,
+    "bytes[5]": 133,
+    "bytes[6]": 75,
+    "bytes[7]": 76,
+    "bytes[8]": 1,
+    "bytes[9]": 230,
+    "bytes[10]": 199,
+    "bytes[11]": 243,
+    "bytes[12]": 119,
+    "bytes[13]": 148,
+    "bytes[14]": 35,
+    "bytes[15]": 235
+  },
+  "m_ClassName": "TextMeshProUGUI",
+  "m_Namespace": "TMPro",
+  "m_AssemblyName": "Assembly-CSharp-firstpass"
+}

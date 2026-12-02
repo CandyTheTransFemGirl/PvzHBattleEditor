@@ -1,0 +1,27 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1467736419775507445
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6339434737546516000
+  },
+  "m_Name": "",
+  "registerWithContext": 1,
+  "ShapeObject": {
+    "m_FileID": 0,
+    "m_PathID": -5823924545672366932
+  },
+  "ShapeImage": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "CutOutObjectAutomationId": "",
+  "AllowClickThrough": 0,
+  "LocalScaleFactors": {
+    "x": 0.10000000149011612,
+    "y": 0.10000000149011612
+  }
+}

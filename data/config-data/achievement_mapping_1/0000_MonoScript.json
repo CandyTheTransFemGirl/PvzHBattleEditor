@@ -1,0 +1,25 @@
+{
+  "m_Name": "QuestAchievementMappingList",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 65,
+    "bytes[1]": 51,
+    "bytes[2]": 217,
+    "bytes[3]": 75,
+    "bytes[4]": 25,
+    "bytes[5]": 32,
+    "bytes[6]": 248,
+    "bytes[7]": 248,
+    "bytes[8]": 49,
+    "bytes[9]": 11,
+    "bytes[10]": 92,
+    "bytes[11]": 96,
+    "bytes[12]": 164,
+    "bytes[13]": 128,
+    "bytes[14]": 14,
+    "bytes[15]": 237
+  },
+  "m_ClassName": "QuestAchievementMappingList",
+  "m_Namespace": "PvZCards.Quests",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2538402187336022660
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 6056733432346106263
+  },
+  "m_Name": "",
+  "registerWithContext": 0,
+  "ErrorMessage": {
+    "m_FileID": 0,
+    "m_PathID": -7827377442073521416
+  },
+  "AutomationFindable": {
+    "m_FileID": 0,
+    "m_PathID": 7846753759106825806
+  },
+  "ExceptionHandlerUI": {
+    "m_FileID": 0,
+    "m_PathID": 5659958681366989985
+  }
+}

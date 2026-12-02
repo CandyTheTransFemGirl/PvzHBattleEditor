@@ -1,0 +1,56 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6297294319296389276
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1611445531782175579
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7158957652300125308
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8596142260590397177
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7205541470060302707
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6368340939381212046
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2419811830849330424
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6549835973143039782
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "InitialLoginPrompt",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

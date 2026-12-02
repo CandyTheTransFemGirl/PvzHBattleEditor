@@ -1,0 +1,33 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 6228126618443601525
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 3705890290941804598
+  },
+  "m_Name": "",
+  "registerWithContext": 1,
+  "OverridesList": [
+    {
+      "Language": "ja",
+      "FontSize": 16.0,
+      "OffsetX": 0.0,
+      "OffsetY": 0.0,
+      "CharSpacing": 0.0,
+      "LineSpacing": 0.0,
+      "OverwriteFontStyle": 0,
+      "Bold": 0,
+      "Italics": 0,
+      "Underline": 0,
+      "Strikethrough": 0,
+      "Lowercase": 0,
+      "Uppercase": 0,
+      "Smallcaps": 0,
+      "OverrideTextAllignment": 0,
+      "TextAlignment": 0
+    }
+  ]
+}

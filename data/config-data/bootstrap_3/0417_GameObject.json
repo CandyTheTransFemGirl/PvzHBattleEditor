@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7231288268903971678
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2910005758239775327
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3329614411313125127
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5021709691370611868
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "CrazyDave",
+  "m_Tag": 0,
+  "m_IsActive": false
+}

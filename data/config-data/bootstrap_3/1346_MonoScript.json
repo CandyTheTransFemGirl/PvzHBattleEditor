@@ -1,0 +1,25 @@
+{
+  "m_Name": "StrangeLog",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 138,
+    "bytes[1]": 157,
+    "bytes[2]": 253,
+    "bytes[3]": 37,
+    "bytes[4]": 96,
+    "bytes[5]": 121,
+    "bytes[6]": 135,
+    "bytes[7]": 172,
+    "bytes[8]": 179,
+    "bytes[9]": 19,
+    "bytes[10]": 217,
+    "bytes[11]": 190,
+    "bytes[12]": 158,
+    "bytes[13]": 69,
+    "bytes[14]": 16,
+    "bytes[15]": 110
+  },
+  "m_ClassName": "StrangeLog",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "CheatMenuSpawner",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 183,
+    "bytes[1]": 234,
+    "bytes[2]": 30,
+    "bytes[3]": 107,
+    "bytes[4]": 83,
+    "bytes[5]": 46,
+    "bytes[6]": 191,
+    "bytes[7]": 191,
+    "bytes[8]": 18,
+    "bytes[9]": 140,
+    "bytes[10]": 65,
+    "bytes[11]": 107,
+    "bytes[12]": 222,
+    "bytes[13]": 198,
+    "bytes[14]": 121,
+    "bytes[15]": 211
+  },
+  "m_ClassName": "CheatMenuSpawner",
+  "m_Namespace": "Carrot",
+  "m_AssemblyName": "Assembly-CSharp"
+}

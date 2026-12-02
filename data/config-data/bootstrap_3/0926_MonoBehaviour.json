@@ -1,0 +1,25 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -1127925639796325974
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4073615744576903769
+  },
+  "m_Name": "",
+  "registerWithContext": 1,
+  "TitleLabel": {
+    "m_FileID": 0,
+    "m_PathID": 2088503166399648520
+  },
+  "androidBackButtonHandler": {
+    "m_FileID": 0,
+    "m_PathID": 7502917268401450589
+  },
+  "okButton": {
+    "m_FileID": 0,
+    "m_PathID": 6936182310253495297
+  }
+}

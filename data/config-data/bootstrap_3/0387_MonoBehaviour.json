@@ -1,0 +1,57 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 1378159651010770988
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8394054892793981764
+  },
+  "m_Name": "",
+  "Animation": {
+    "m_Curve": [
+      {
+        "time": 0.0,
+        "value": 0.9999821186065674,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.3333333432674408
+      },
+      {
+        "time": 1.0013095140457153,
+        "value": 1.024933934211731,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.3333333432674408
+      },
+      {
+        "time": 2.0,
+        "value": 0.9999821186065674,
+        "inSlope": 0.0,
+        "outSlope": 0.0,
+        "weightedMode": 0,
+        "inWeight": 0.3333333432674408,
+        "outWeight": 0.3333333432674408
+      }
+    ],
+    "m_PreInfinity": 2,
+    "m_PostInfinity": 1,
+    "m_RotationOrder": 0
+  },
+  "StartOnActivate": 1,
+  "SetFirstFrameOnActivate": 0,
+  "OnEnd": 0,
+  "UseGlobalTime": 1,
+  "TargetGameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "ApplyToX": 1,
+  "ApplyToY": 1,
+  "ApplyToZ": 1
+}

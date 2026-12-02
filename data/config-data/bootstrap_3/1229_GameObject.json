@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8598007651195579865
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -9050599196445745851
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1529345772762907167
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3146367022598315228
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "ReusableDownloadScreen",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

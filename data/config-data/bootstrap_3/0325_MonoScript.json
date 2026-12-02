@@ -1,0 +1,25 @@
+{
+  "m_Name": "MusicManager",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 34,
+    "bytes[1]": 36,
+    "bytes[2]": 169,
+    "bytes[3]": 55,
+    "bytes[4]": 161,
+    "bytes[5]": 73,
+    "bytes[6]": 155,
+    "bytes[7]": 254,
+    "bytes[8]": 113,
+    "bytes[9]": 227,
+    "bytes[10]": 15,
+    "bytes[11]": 218,
+    "bytes[12]": 187,
+    "bytes[13]": 252,
+    "bytes[14]": 213,
+    "bytes[15]": 218
+  },
+  "m_ClassName": "MusicManager",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

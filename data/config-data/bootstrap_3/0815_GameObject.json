@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2316017447414444067
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -9060178510078046311
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8650950349060666087
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6401568837447518572
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3441305437050090138
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -319208940785764738
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Button",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

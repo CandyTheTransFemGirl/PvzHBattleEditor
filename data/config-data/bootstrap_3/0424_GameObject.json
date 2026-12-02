@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2155643614149785270
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5079654840112282330
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6706414624625399747
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6936182310253495297
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5644514111549547194
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1068081359313558047
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "OkButton",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2759148827877797015
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3698399159287860444
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7063643343857253963
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4993044033283697773
+      }
+    }
+  ],
+  "m_Layer": 12,
+  "m_Name": "NetworkSpinnerScreenTransition",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

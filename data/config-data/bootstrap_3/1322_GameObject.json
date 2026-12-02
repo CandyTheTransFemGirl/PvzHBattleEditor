@@ -1,0 +1,56 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7191471350740748371
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1907263713823339724
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5623407783133561900
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4043791713045999129
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3138512644441357824
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3061546399146753893
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8393796402326754606
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5169522496602205131
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "CheatSupport",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1908364471018153199
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2157767093462799334
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3551276455999096291
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -883047512547854662
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Background",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

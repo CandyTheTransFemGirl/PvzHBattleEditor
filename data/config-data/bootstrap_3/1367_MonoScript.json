@@ -1,0 +1,25 @@
+{
+  "m_Name": "ScalePropertyAnimator",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 167,
+    "bytes[1]": 12,
+    "bytes[2]": 215,
+    "bytes[3]": 102,
+    "bytes[4]": 201,
+    "bytes[5]": 241,
+    "bytes[6]": 69,
+    "bytes[7]": 108,
+    "bytes[8]": 45,
+    "bytes[9]": 34,
+    "bytes[10]": 231,
+    "bytes[11]": 180,
+    "bytes[12]": 5,
+    "bytes[13]": 249,
+    "bytes[14]": 122,
+    "bytes[15]": 166
+  },
+  "m_ClassName": "ScalePropertyAnimator",
+  "m_Namespace": "PvZCards.UI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

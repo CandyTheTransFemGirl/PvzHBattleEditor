@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2303174397539859236
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1143595048675641148
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 567303476948169691
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3229174850713108004
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7744317370526969795
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7872962393448886232
+      }
+    }
+  ],
+  "m_Layer": 5,
+  "m_Name": "DeviceNotSupportedMessage",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

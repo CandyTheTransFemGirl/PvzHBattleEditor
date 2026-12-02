@@ -1,0 +1,50 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 305570743279977015
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5466562675452178367
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6289704812110572607
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4224197706213450738
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4311348473956058194
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4081095827194813181
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7713597522392682608
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "EALinkUpsellScreen",
+  "m_Tag": 0,
+  "m_IsActive": true
+}
