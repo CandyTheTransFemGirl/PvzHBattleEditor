@@ -1,0 +1,46 @@
+name: Inspect Alone card assets
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/alone-assets.yml'
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Decode card and localization assets
+        run: |
+          python - <<'PY'
+          import UnityPy, json, pathlib
+          out=pathlib.Path('alone-inspection')
+          out.mkdir(exist_ok=True)
+          terms=['5a972ff5-d6b6-422c-b9a9-863f31c60957','Flick-a-Plant','DamageEffectDescriptor','Cheat Turn Into Gravediggers']
+          for filename in ['card_data_1','en_14','data_assets_39']:
+              env=UnityPy.load(filename)
+              inventory=[]
+              for obj in env.objects:
+                  try:
+                      tree=obj.read_typetree()
+                  except Exception as exc:
+                      inventory.append({'id':obj.path_id,'type':obj.type.name,'error':str(exc)})
+                      continue
+                  name=tree.get('m_Name','')
+                  inventory.append({'id':obj.path_id,'type':obj.type.name,'name':name,'keys':list(tree)})
+                  raw=json.dumps(tree,default=str,ensure_ascii=True)
+                  if filename!='data_assets_39' and (obj.type.name=='TextAsset' or any(t.lower() in raw.lower() for t in terms)):
+                      (out/f'{filename}-{obj.path_id}.json').write_text(raw)
+                      print(filename,obj.path_id,name,len(raw),[t for t in terms if t.lower() in raw.lower()])
+              (out/f'{filename}-inventory.json').write_text(json.dumps(inventory,indent=2))
+              print(filename,'objects',len(inventory))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alone-inspection
+          path: alone-inspection/
