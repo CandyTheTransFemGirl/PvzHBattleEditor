@@ -1,0 +1,106 @@
+name: Build full campaign randomizer template
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/campaign-randomizer.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Prepare original battle slots and vanilla domains
+        run: |
+          python - <<'PY'
+          import json,struct,collections
+          from pathlib import Path
+          import UnityPy
+          env=UnityPy.load('data_assets_39')
+          cat=json.loads(Path('card-guids.json').read_text())['byGuid']
+          opts=json.loads(Path('data/editor-options.json').read_text())
+          domains=collections.defaultdict(dict);boards={};battle_slots=[];deck_slots=[];original_decks=[[],[]]
+          classes=[set(['Guardian','Kabloom','Mega-Grow','Smarty','Solar']),set(['Beastly','Brainy','Crazy','Hearty','Sneaky'])]
+          def save_domain(key,value):
+              if value is not None: domains[key][json.dumps(value,sort_keys=True)]=value
+          def slot(obj,t,x,kind,slots):
+              marker='PVZH_CAMPAIGN_'+kind+'_'+str(obj.path_id)+':'
+              capacity=max(16384 if kind=='BATTLE' else 8192,len(json.dumps(x).encode())+4096)
+              pad=marker.encode().ljust(capacity,b' ')
+              slots.append(dict(id=t['m_Name'],original=x,marker=marker,capacity=capacity))
+              t['m_Script']=pad.decode();obj.save_typetree(t)
+              return slots[-1]
+          for obj in env.objects:
+              if obj.type.name!='TextAsset': continue
+              t=obj.read_typetree()
+              try: x=json.loads(t['m_Script'])
+              except (ValueError,KeyError): continue
+              if not isinstance(x,dict): continue
+              if isinstance(x.get('PlayerConfig',{}).get('Parameters'),dict) and isinstance(x.get('OpponentConfig',{}).get('Parameters'),dict) and isinstance(x.get('BoardConfig'),dict):
+                  for k in ['MustPlayAllPlayableCards','DisableSurprisePhase','DelayHeroIntros','HideSurpriseVisual','DisableDynamicDifficulty','EnableReadySetPlant','OpponentElo','EloGainMultiplier']: save_domain('battle.'+k,x.get(k))
+                  for c in [x['PlayerConfig'],x['OpponentConfig']]:
+                      save_domain('config.SuperblockMultiplier',c.get('SuperblockMultiplier'))
+                      for k,v in c['Parameters'].items(): save_domain('parameters.'+k,v)
+                  board=x['BoardConfig'];boards[json.dumps(board,sort_keys=True)]=board
+                  slot(obj,t,x,'BATTLE',battle_slots)
+              elif isinstance(x.get('MainDeckCardIds'),list):
+                  ids=x['MainDeckCardIds'];f=next((i for i,cs in enumerate(classes) if ids and all((cat.get(str(n),{}).get('stats') or {}).get('Class') in cs for n in ids)),None)
+                  if f is not None and len(ids)<=440: original_decks[f].append(dict(id=t['m_Name'],size=len(ids)))
+                  m=slot(obj,t,x,'DECK',deck_slots);m['faction']=f
+          assert battle_slots and all(original_decks)
+          seen={m['original']['Id'] for m in battle_slots}
+          missing=set(opts['battles'])-seen
+          assert not missing,sorted(missing)
+          template=next(iter(env.files.values())).save(packer='none')
+          for m in battle_slots+deck_slots:
+              pad=m['marker'].encode().ljust(m['capacity'],b' ')
+              assert template.count(pad)==1
+              m['offset']=template.index(pad)
+          def header(data):
+              p=data.index(b'\x00')+1;version=struct.unpack_from('>I',data,p)[0];p+=4
+              for _ in range(2): p=data.index(b'\x00',p)+1
+              return p,version,*struct.unpack_from('>QIII',data,p)
+          hp,version,total,cs,raw,flags=header(template)
+          assert flags&63==0 and cs==raw and not flags&128
+          codec=header(Path('data_assets_39').read_bytes())[-1]&63
+          meta_start=hp+20
+          if version>=7: meta_start=(meta_start+15)&~15
+          data_start=meta_start+raw
+          if flags&512: data_start=(data_start+15)&~15
+          info=template[meta_start:meta_start+raw]
+          n=struct.unpack_from('>I',info,16)[0]
+          blocks=[struct.unpack_from('>IIH',info,20+10*i) for i in range(n)]
+          assert all(a==b and c&63==0 for a,b,c in blocks)
+          assert sum(a for a,b,c in blocks)==len(template)-data_start
+          layout=dict(header=hp,metaStart=meta_start,dataStart=data_start,flags=flags,codec=codec,blocks=[a for a,b,c in blocks])
+          for key,limit in [('InitialHealth',797),('InitialSunCount',100)]:
+              assert max(domains['parameters.'+key].values())<=limit
+          meta=dict(battles=battle_slots,decks=deck_slots,domains={k:list(v.values()) for k,v in domains.items()},boards=list(boards.values()),originalDecks=original_decks,layout=layout)
+          out=Path('data/browser-export')
+          (out/'campaign-v1.bin').write_bytes(template)
+          (out/'campaign-v1.json').write_text(json.dumps(meta,separators=(',',':')))
+          print('CAMPAIGN VERIFIED',len(battle_slots),'battle records',len(seen),'unique IDs',len(deck_slots),'decks',len(template),'bytes')
+          assert len(template)<95*1024*1024
+          PY
+      - name: Check browser JavaScript syntax
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          h=Path('index.html').read_text()
+          scripts=re.findall(r'<script(?:\s[^>]*)?>(.*?)</script>',h,re.S)
+          Path('/tmp/browser.js').write_text('\n'.join(scripts))
+          PY
+          node --check /tmp/browser.js
+      - name: Publish full campaign template
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/browser-export/campaign-v1.*
+          git diff --cached --quiet || git commit -m "Publish full campaign randomizer template"
+          git pull --rebase origin main
+          git push origin HEAD:main
