@@ -1,0 +1,81 @@
+name: Build tutorial collection test bundle
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/tutorial-collection.yml
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Append collection rewards to existing tutorial packs
+        run: |
+          python - <<'PY'
+          import UnityPy, json, pathlib, copy, zipfile
+          out=pathlib.Path('data/tutorial-collection')
+          out.mkdir(parents=True,exist_ok=True)
+          env=UnityPy.load('store_data_11')
+          obj=next(o for o in env.objects if o.type.name=='TextAsset' and o.read_typetree().get('m_Name')=='PackData')
+          tree=obj.read_typetree()
+          raw=tree['m_Script']
+          data=json.loads(raw)
+          original=copy.deepcopy(data)
+          cards=json.loads(pathlib.Path('card-guids.json').read_text())['byGuid']
+          classes={'Plant':{'Guardian','Kabloom','Mega-Grow','Smarty','Solar'},'Zombie':{'Beastly','Brainy','Crazy','Hearty','Sneaky'}}
+          heroes={side:sorted(set(data['groups']['Heroes_'+side]['heroes'])|{extra}) for side,extra in [('Plant','BetaCarrotina'),('Zombie','HugeGigantacus')]}
+          ids={side:sorted(int(k) for k,c in cards.items() if not c.get('flags') and c.get('stats',{}).get('Class') in cls) for side,cls in classes.items()}
+          assert len(ids['Plant'])==251 and len(ids['Zombie'])==252, 'Collectible catalogue changed'
+          assert all(len(h)==10 for h in heroes.values())
+          report={}
+          def add(pack,kind,values,copies):
+              slots=data['packs'][pack]['slots']
+              for value in values:
+                  field='heroes' if kind=='hero' else 'cards'
+                  group=next((k for k,v in original['groups'].items() if v=={field:[value]}),None)
+                  if group is None:
+                      group='TutorialCollection_'+kind+'_'+str(value)
+                      data['groups'][group]={field:[value]}
+                  slots.extend([[{'group':group,'chance':1}] for _ in range(copies)])
+              report.setdefault(pack,[]).append({'kind':kind,'count':len(values),'copies':copies,'values':values})
+          add('FTUE_Plants_1_Pack','hero',heroes['Plant'],1)
+          add('FTUE_Plants_2_Pack','card',ids['Plant'],4)
+          add('Node Reward Pack Early','hero',heroes['Zombie'],1)
+          add('Node Reward Pack Early','card',ids['Zombie'],4)
+          assert set(data['packs'])==set(original['packs'])
+          for k,p in original['packs'].items():
+              if k in report:
+                  assert data['packs'][k]['slots'][:len(p['slots'])]==p['slots']
+              else:
+                  assert data['packs'][k]==p
+          assert all(data['groups'][k]==v for k,v in original['groups'].items())
+          encoded=json.dumps(data,separators=(',',':'),ensure_ascii=True)
+          tree['m_Script']=encoded if isinstance(raw,str) else encoded.encode('utf-8')
+          obj.save_typetree(tree)
+          binary=env.file.save(packer='lz4')
+          check=UnityPy.load(binary)
+          verify=next(o.read_typetree() for o in check.objects if o.type.name=='TextAsset' and o.read_typetree().get('m_Name')=='PackData')
+          assert json.loads(verify['m_Script'])==data
+          assert len(check.objects)==len(env.objects)
+          (out/'PackData.json').write_text(json.dumps(data,indent=2))
+          (out/'report.json').write_text(json.dumps(report,indent=2))
+          (out/'store_data_11').write_bytes(binary)
+          with zipfile.ZipFile(out/'Tutorial-Collection.zip','w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('store_data_11',binary)
+          print(json.dumps({k:[{a:b for a,b in x.items() if a!='values'} for x in v] for k,v in report.items()},indent=2))
+          PY
+      - name: Publish test bundle
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/tutorial-collection
+          git diff --cached --quiet && exit 0
+          git commit -m "Build appended tutorial collection rewards for isolated test save"
+          git pull --rebase
+          git push
