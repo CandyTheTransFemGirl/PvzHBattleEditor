@@ -5,7 +5,7 @@ const aliases={greenShadow:'Penelopea',solarFlare:'Sunflower',captainCombustible
 const fields={hp:'InitialHealth',herohealth:'InitialHealth',initialhealth:'InitialHealth',sun:'InitialSunCount',brains:'InitialSunCount',resources:'InitialSunCount',startingsun:'InitialSunCount',startingbrains:'InitialSunCount',initialsuncount:'InitialSunCount',draw:'NumCardsToDrawPerTurn',drawperturn:'NumCardsToDrawPerTurn',numcardstodrawperturn:'NumCardsToDrawPerTurn',initialcards:'InitialCardsToDrawFromDeck',initialcardstodrawfromdeck:'InitialCardsToDrawFromDeck',hand:'MaxHandSize',maxhandsize:'MaxHandSize',blockchance:'SuperBlockChance',superblockchance:'SuperBlockChance'};
 const flags={disablesurprisephase:'DisableSurprisePhase',mustplayallplayablecards:'MustPlayAllPlayableCards',disabledynamicdifficulty:'DisableDynamicDifficulty',delayherointros:'DelayHeroIntros',enablereadysetplant:'EnableReadySetPlant',hidesurprisevisual:'HideSurpriseVisual'};
 const factions=[new Set(['Guardian','Kabloom','Mega-Grow','Smarty','Solar']),new Set(['Beastly','Brainy','Crazy','Hearty','Sneaky'])];
-function parse(raw,cat,opts,index,limits,originalDecks=[[],[]]){
+function parse(raw,cat,opts,index,limits,originalDecks=[[],[]],modifiers=[]){
  const out={sides:[{},{}],roles:{player:{},opponent:{}},global:{},flags:{},notes:[],unmatched:[]};
  const heroRows=[0,1].flatMap(side=>opts.heroes[String(side)].filter(h=>!h.startsWith('Empty')).map(id=>({side,id,names:[norm(id),...Object.entries(aliases).filter(([k,v])=>v===id).map(([k])=>norm(k))]})));
  const entries=Object.entries(cat);
@@ -26,9 +26,12 @@ function parse(raw,cat,opts,index,limits,originalDecks=[[],[]]){
   m=line.match(/^([a-z ]+?)\s*[:=]?\s*(\d+)$/i);if(m&&fields[norm(m[1])]){let k=fields[norm(m[1])],cap=k==='InitialHealth'?limits.hp:k==='InitialSunCount'?limits.resources:k==='SuperBlockChance'?100:k==='MaxHandSize'?10:4;for(let d of dest)(d.params??={})[k]=bounded(m[2],k==='InitialHealth'||k==='MaxHandSize'?1:0,cap,m[1]);continue;}
   m=line.match(/^(?:powers?|superpowers?)\s*[:=]\s*(.+)$/i);if(m){let ids=m[1].split(/[,]+/).flatMap(v=>cardIds(v.trim().replace(/^(?:guid|guuid)\s*[:=]?\s*/i,'')));if(!ids.length||ids.some(id=>!index[id]?.isPower))throw Error('Unknown superpower: '+m[1]);for(let d of dest)d.powers=ids;continue;}
   m=line.match(/^deck\s*size\s*[:=]?\s*(\d+)$/i);if(m){for(let d of dest)d.size=bounded(m[1],1,limits.deck,'Deck size');continue;}
-  m=line.match(/^(?:board\s*ability|boardability)\s*[:=]?\s*(.+)$/i);if(m){let ids=/^all$/i.test(m[1].trim())?entries.filter(([id,c])=>String(c.flags||'').includes('B')).map(([id])=>Number(id)):m[1].split(/[ ,]+/).map(Number);if(ids.some(id=>!String(cat[id]?.flags||'').includes('B')))throw Error('Unknown board ability: '+m[1]);out.global.abilities=[...new Set([...(out.global.abilities||[]),...ids])];continue;}
+  m=line.match(/^(?:board\s*ability|boardability)\s*[:=]?\s*(.+)$/i);if(m){let ids=/^(used|vanilla|all used)$/i.test(m[1].trim())?[...new Set(modifiers.flatMap(x=>x.abilities||[]))].filter(id=>String(cat[id]?.flags||'').includes('B')).sort((a,b)=>a-b):/^all$/i.test(m[1].trim())?entries.filter(([id,c])=>String(c.flags||'').includes('B')).map(([id])=>Number(id)):m[1].split(/[ ,]+/).map(Number);if(ids.some(id=>!String(cat[id]?.flags||'').includes('B')))throw Error('Unknown board ability: '+m[1]);out.global.abilities=[...new Set([...(out.global.abilities||[]),...ids])];continue;}
   m=line.match(/^(?:terrain\s*[:=]?\s*)?(ground|heights?|water)(?:\s+only)?$/i);if(m){out.global.terrain=/water/i.test(m[1])?2:/height/i.test(m[1])?0:1;continue;}
   m=line.match(/^(?:background|board)\s*[:=]\s*(.+)$/i);if(m){let name=(opts.choices.PlantsBoardName||[]).find(x=>norm(x)===norm(m[1])&&(opts.choices.ZombiesBoardName||[]).includes(x));if(!name)throw Error('Unknown common board background '+m[1]);out.global.background=name;continue;}
+  m=line.match(/^(?:starting board|board cards)\s*[:=]\s*empty$/i);if(m){out.global.empty=true;continue;}
+  m=line.match(/^superblock\s*[:=]\s*normal$/i);if(m){out.global.normalBlock=true;continue;}
+  m=line.match(/^(deck exhaustion|dieswhendrawingonempty|timed turns|hastimedturns|mulliganatstartofgame|mulligan)\s*[:=]\s*(true|false|on|off)$/i);if(m){let k=/exhaustion|dieswhen/i.test(m[1])?'DiesWhenDrawingOnEmpty':/timed/i.test(m[1])?'HasTimedTurns':'MulliganAtStartOfGame';for(let d of dest)(d.params??={})[k]=/true|on/i.test(m[2]);continue;}
   m=line.match(/^([a-z]+)\s*[:=]\s*(true|false)$/i);if(m&&flags[norm(m[1])]){out.flags[flags[norm(m[1])]]=m[2].toLowerCase()==='true';continue;}
   m=line.match(/^(?:guid|guuid|card)\s*[:=]?\s*(.+)$/i);if(m){let ids=cardIds(m[1]);if(!ids.length)throw Error('Unknown card identifier: '+m[1]);for(let id of ids){let f=factions.findIndex(x=>x.has(cat[id]?.stats?.Class));if(f<0)throw Error('Not a playable faction card: '+id+' (board abilities use BoardAbility)');if(side!==null&&side!==f)throw Error('Card '+id+' belongs to the other faction');((role?out.roles[role]:out.sides[f]).required??=[]).push(id);}continue;}
   m=line.match(/^(?:deck|tribe|trait|ability|component|rarity|class)\s*[:=]\s*(.+)$/i);let q=filter(m?m[1]:line);
@@ -39,12 +42,13 @@ function parse(raw,cat,opts,index,limits,originalDecks=[[],[]]){
  out.deckSizes=Object.fromEntries(originalDecks.flat().map(x=>[x.id,x.size]));return out;
 }
 function matches(id,c,meta,q){if(q.ids)return q.ids.includes(Number(id));if(q.stat)return c.stats?.[q.stat]!==null&&c.stats?.[q.stat]!==undefined&&Number(c.stats[q.stat])===q.value;let v=norm(q.word);if(!v)return false;let variants=[v,v.replace(/s$/,''),v==='amphibious'?'aquatic':v];let strings=[c.localizedName,c.cardId,c.internalName,c.stats?.Type,c.stats?.Class,c.stats?.Rarity,c.stats?.Description,c.stats?.Set,...(meta?.types||[]).map(x=>x.split('.').pop()),...(meta?.tags||[]),...(meta?.subtypes||[])];return strings.some(x=>variants.some(w=>w&&norm(x).includes(w)));}
+function outOfNormalBlock(cmd){return cmd.global.normalBlock===true;}
 function apply(g,cmd,cat,index,limits,rand){
  let b=g.battle;const pick=a=>a[Math.floor(rand()*a.length)];
  for(let [role,k] of [['player','PlayerConfig'],['opponent','OpponentConfig']]){
   let c=b[k],side=c.Parameters.Faction,s={...cmd.sides[side],...cmd.roles[role],params:{...cmd.sides[side].params,...cmd.roles[role].params}},p=c.Parameters;
   if(s.hero!==undefined){c.HeroSelection=s.hero===''?1:0;c.HeroId=s.hero;if(role==='player')b.SkipHeroSelect=s.hero!=='';}
-  Object.assign(p,s.params||{});
+  Object.assign(p,s.params||{});if(outOfNormalBlock(cmd)){c.SuperblockMultiplier=1;p.SuperBlockChance=100;p.BlockMeterMax=80;p.SuperBlockTable={TableEntries:[{RngWeight:33,ChargeAmount:10},{RngWeight:34,ChargeAmount:20},{RngWeight:33,ChargeAmount:30}]};}
   if(s.deck!==undefined){c.DeckId=s.deck;g.decks[role]=null;if(s.deck===''){if(role==='player')b.SkipHeroSelect=false;}else{let d=cmd.deckSizes?.[s.deck];if(d!==undefined)p.InitialCardsToDrawFromDeck=Math.min(p.InitialCardsToDrawFromDeck,d);}}else if(s.filters?.length||s.required?.length||s.size){
    let all=Object.entries(cat).filter(([id,x])=>factions[side].has(x.stats?.Class)&&index[id]?.usable!==false&&!index[id]?.isPower);
    let qs=s.filters||[],pool=all.filter(([id,x])=>qs.every(q=>matches(id,x,index[id],q)));
@@ -63,7 +67,7 @@ function apply(g,cmd,cat,index,limits,rand){
  Object.assign(b,cmd.flags);
  if(cmd.global.abilities){b.BoardConfig.BoardAbilities=cmd.global.abilities.slice();b.GameEvents=[];}
  if(cmd.global.background)b.BoardConfig.PlantsBoardName=b.BoardConfig.ZombiesBoardName=cmd.global.background;
- for(let [i,l] of b.BoardConfig.LaneEntries.entries()){let t=cmd.global.lanes?.[i]??cmd.global.terrain;if(t!==undefined){l.LaneType=t;l.Cards=l.Cards.filter(id=>t!==2||index[id]?.isAquatic);}}
+ for(let [i,l] of b.BoardConfig.LaneEntries.entries()){let t=cmd.global.lanes?.[i]??cmd.global.terrain;if(t!==undefined){l.LaneType=t;l.Cards=l.Cards.filter(id=>t!==2||index[id]?.isAquatic);}if(cmd.global.empty)l.Cards=[];}
  return g;
 }
 function reference(panel,cat,opts,index,input){
@@ -75,7 +79,7 @@ function reference(panel,cat,opts,index,input){
  for(let t of [...new Set(Object.values(index).flatMap(c=>[...(c.tags||[]),...(c.subtypes||[])]))].sort())add('Tag/subtype',String(t),'Trait: '+t);
  for(let t of [...new Set(Object.values(cat).flatMap(c=>[c.stats?.Type,c.stats?.Class,c.stats?.Rarity].filter(Boolean)))].sort())add('Card category',t,'Deck: '+t);
  for(let t of ['Amphibious','Bullseye','Gravestone','Overshoot','Frenzy','Strikethrough','Team-Up','Deadly','Untrickable','Armored','Hunt','Double Strike','Anti-Hero'])add('Trait',t,'Trait: '+t);
- for(let t of ['Plant HP: 50','Zombie HP: 50','Plant Sun: 10','Zombie Brains: 10','Draw: 1','InitialCards: 4','Hand: 10','BlockChance: 50','Deck size: 40','BoardAbility: All','Plant Powers: 96','Zombie Powers: 55','Cost: 5','Strength: 1','Health: 3','Terrain: water','Terrain: heights','Terrain: ground','DisableSurprisePhase: false'])add('Command',t,t);
+ for(let t of ['Plant HP: 50','Zombie HP: 50','Plant Sun: 10','Zombie Brains: 10','Draw: 1','InitialCards: 4','Hand: 10','BlockChance: 50','Deck size: 40','BoardAbility: All','BoardAbility: Used','Starting Board: Empty','Superblock: Normal','Deck exhaustion: Off','Timed turns: Off','Mulligan: Off','Plant Powers: 96','Zombie Powers: 55','Cost: 5','Strength: 1','Health: 3','Terrain: water','Terrain: heights','Terrain: ground','DisableSurprisePhase: false'])add('Command',t,t);
  for(let n of (opts.decks||opts.choices.DeckId||[]))if(n)add('Deck ID',n,'Player Deck: '+n);
  for(let t of ['Player Faction: Plants','Player Faction: Zombies','Opponent Faction: Plants','Opponent Faction: Zombies','Player Hero:','Player Deck:','Opponent Hero:','Opponent Deck:','Lane 1: Water','Terrain: Heights, Ground, Ground, Ground, Water'])add('Command',t,t);
  for(let n of opts.choices.PlantsBoardName||[])if((opts.choices.ZombiesBoardName||[]).includes(n))add('Background',n,'Background: '+n);
