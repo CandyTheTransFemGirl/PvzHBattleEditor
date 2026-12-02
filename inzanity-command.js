@@ -13,6 +13,8 @@ function parse(raw,cat,opts,index,limits,originalDecks=[[],[]],modifiers=[]){
  function bounded(v,min,max,label){let n=Number(v);if(!Number.isSafeInteger(n)||n<min||n>max)throw Error(label+' must be '+min+'–'+max+' (selected limits apply).');return n;}
  function filter(value){let s=value.trim(),m=s.match(/^(cost|strength|attack|health)\s*[:=]?\s*(\d+)$/i);if(!m)m=s.match(/^(\d+)\s+(cost|strength|attack|health)$/i)?.map((v,i,a)=>i===1?a[2]:i===2?a[1]:v);if(m){let key={cost:'Cost',strength:'Strength',attack:'Strength',health:'Health'}[m[1].toLowerCase()];return {stat:key,value:Number(m[2])};}let ids=cardIds(s);if(ids.length)return {ids};return {word:s};}
  for(let line of String(raw).split(/[\n;]+/).map(x=>x.trim()).filter(Boolean)){
+  let laneCards=line.match(/^cards\s+in\s+lane\s+(\d+)\s*[:=]\s*(.*)$/i);if(laneCards){let lane=bounded(laneCards[1],1,5,'Lane'),value=laneCards[2].trim(),ids=[];if(value&&!/^(empty|none)$/i.test(value)){for(let chunk of value.split(',').map(x=>x.trim())){let words=chunk.match(/"[^"]+"|\S+/g)||[];while(words.length){let found=false;for(let n=words.length;n>=1;n--){let token=words.slice(0,n).join(' ').replace(/^"|"$/g,''),matches=cardIds(token);if(matches.length>1)throw Error('Ambiguous lane card: '+token+' — use a numeric GUID');if(matches.length===1){ids.push(matches[0]);words.splice(0,n);found=true;break;}}if(!found)throw Error('Unknown lane card: '+words[0]+' (lane '+lane+')');}}}(out.global.laneCards??={})[lane-1]=ids;continue;}
+  let original=line.match(/^original\s+battle\s*[:=]\s*(.+)$/i);if(original){out.global.originalBattle=original[1].trim();continue;}
   let name=line.match(/^name\s*[:=]\s*(.+)$/i);if(name){out.global.name=name[1];continue;}
   let side=null,role=null,m=line.match(/^(plants?|zombies?|player|opponent|ai)\s+/i);if(m){let v=m[1].toLowerCase();if(v==='player'||v==='opponent'||v==='ai')role=v==='player'?'player':'opponent';else side=/^plant/.test(v)?0:1;line=line.slice(m[0].length);}
   let targets=side===null?[0,1]:[side],dest=role?[out.roles[role]]:targets.map(f=>out.sides[f]);
@@ -68,9 +70,9 @@ function apply(g,cmd,cat,index,limits,rand){
  }
 
  Object.assign(b,cmd.flags);
- if(cmd.global.name!==undefined){b.Name=cmd.global.name;}if(cmd.global.abilities){b.BoardConfig.BoardAbilities=cmd.global.abilities.slice();b.GameEvents=[];}
+ if(cmd.global.name!==undefined){b.Name=cmd.global.name;}if(cmd.global.abilities){b.BoardConfig.BoardAbilities=cmd.global.abilities.slice();if(!cmd.global.originalBattle)b.GameEvents=[];}
  if(cmd.global.background)b.BoardConfig.PlantsBoardName=b.BoardConfig.ZombiesBoardName=cmd.global.background;
- for(let [i,l] of b.BoardConfig.LaneEntries.entries()){let t=cmd.global.lanes?.[i]??cmd.global.terrain;if(t!==undefined){l.LaneType=t;l.Cards=l.Cards.filter(id=>t!==2||index[id]?.isAquatic);}if(cmd.global.empty)l.Cards=[];}
+ for(let [i,l] of b.BoardConfig.LaneEntries.entries()){let t=cmd.global.lanes?.[i]??cmd.global.terrain;if(t!==undefined){l.LaneType=t;l.Cards=l.Cards.filter(id=>t!==2||index[id]?.isAquatic);}if(cmd.global.empty)l.Cards=[];if(cmd.global.laneCards?.[i]!==undefined)l.Cards=cmd.global.laneCards[i].slice();}
  return g;
 }
 function reference(panel,cat,opts,index,input){
@@ -84,7 +86,7 @@ function reference(panel,cat,opts,index,input){
  for(let t of ['Amphibious','Bullseye','Gravestone','Overshoot','Frenzy','Strikethrough','Team-Up','Deadly','Untrickable','Armored','Hunt','Double Strike','Anti-Hero'])add('Trait',t,'Trait: '+t);
  for(let t of ['Plant HP: 50','Zombie HP: 50','Plant Sun: 10','Zombie Brains: 10','Draw: 1','InitialCards: 4','Hand: 10','BlockChance: 50','Deck size: 40','Name: Break time!','Plant Deck: 300x 336','Zombie Deck: 300x 337','Plant Deck: Empty','Powers: None','BoardAbility: None','BoardAbility: All','BoardAbility: Used','Starting Board: Empty','Superblock: Normal','Deck exhaustion: Off','Timed turns: Off','Mulligan: Off','Plant Powers: 96','Zombie Powers: 55','Cost: 5','Strength: 1','Health: 3','Terrain: water','Terrain: heights','Terrain: ground','DisableSurprisePhase: false'])add('Command',t,t);
  for(let n of (opts.decks||opts.choices.DeckId||[]))if(n)add('Deck ID',n,'Player Deck: '+n);
- for(let t of ['Player Faction: Plants','Player Faction: Zombies','Opponent Faction: Plants','Opponent Faction: Zombies','Player Hero:','Player Deck:','Opponent Hero:','Opponent Deck:','Lane 1: Water','Terrain: Heights, Ground, Ground, Ground, Water'])add('Command',t,t);
+ for(let t of ['Player Faction: Plants','Player Faction: Zombies','Opponent Faction: Plants','Opponent Faction: Zombies','Player Hero:','Player Deck:','Opponent Hero:','Opponent Deck:','Cards In Lane 1: 23 33','Cards In Lane 2: Peashooter, Wall-Nut','Cards In Lane 3: Empty','Lane 1: Water','Terrain: Heights, Ground, Ground, Ground, Water'])add('Command',t,t);
  for(let n of opts.choices.PlantsBoardName||[])if((opts.choices.ZombiesBoardName||[]).includes(n))add('Background',n,'Background: '+n);
  const format=a=>a.map(r=>r.kind+' | '+r.label+' | '+r.command+(r.description?' | '+r.description:'')).join('\n');
  let copyStatus=el('p');async function copyText(t){try{await navigator.clipboard.writeText(t);copyStatus.textContent='Copied.';}catch{let box=el('textarea');box.value=t;d.append(box);box.select();copyStatus.textContent='Select and copy the text below.';}}
