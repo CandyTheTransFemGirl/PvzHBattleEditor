@@ -1,0 +1,31 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7803617778497220939
+  },
+  "m_Name": "GamePaceConfig",
+  "AiThinking": 1.2999999523162842,
+  "AiPlayCard": 0.30000001192092896,
+  "EndGame": 0.0,
+  "StartGameToDrawCard": 0.20000000298023224,
+  "CombatPhaseStart": 0.699999988079071,
+  "CombatPhaseEnd": 1.0,
+  "CombatLaneSwitch": 0.10000000149011612,
+  "CombatAttack": 0.0,
+  "CombatBlock": 0.15000000596046448,
+  "PhaseTextDelay": 0.10000000149011612,
+  "AttackSpeedBonusPercent": 0.30000001192092896,
+  "DelayBetweenRevealedCards": 3.0,
+  "DelayBetweenHeroIntros": 0.5,
+  "GravestoneTooltipTime": 2.0,
+  "FighterTooltipTime": 2.0,
+  "BuffDelay": 0.20000000298023224,
+  "TimeToShowConcedeMessage": 2.0,
+  "AutoSkipSurprisePhase": 0,
+  "AutoEndSuperBlockPhase": 1
+}

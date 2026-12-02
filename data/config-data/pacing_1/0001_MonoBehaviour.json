@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 8560061921515503411
+  },
+  "m_Name": "FinalBlowConfig",
+  "HeroSlowdownSpeed": 0.4000000059604645,
+  "HeroZoomCameraSize": 5.0,
+  "HeroZoomTime": 1.5,
+  "ZoomInTweenType": 12,
+  "OpponentHeroZoomPosition": {
+    "x": 0.0,
+    "y": 4.699999809265137
+  },
+  "LocalHeroZoomPosition": {
+    "x": 0.0,
+    "y": -4.699999809265137
+  },
+  "HeroZoomOutDelay": 0.009999999776482582,
+  "HeroZoomOutTime": 2.0,
+  "ZoomOutTweenType": 4,
+  "DelayAfterZoomOut": 0.0
+}

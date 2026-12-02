@@ -1,0 +1,25 @@
+{
+  "m_Name": "AiConfigurationAsset",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 180,
+    "bytes[1]": 244,
+    "bytes[2]": 187,
+    "bytes[3]": 3,
+    "bytes[4]": 52,
+    "bytes[5]": 212,
+    "bytes[6]": 7,
+    "bytes[7]": 15,
+    "bytes[8]": 77,
+    "bytes[9]": 78,
+    "bytes[10]": 74,
+    "bytes[11]": 158,
+    "bytes[12]": 196,
+    "bytes[13]": 160,
+    "bytes[14]": 43,
+    "bytes[15]": 245
+  },
+  "m_ClassName": "AiConfigurationAsset",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

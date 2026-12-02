@@ -1,0 +1,25 @@
+[
+  {
+    "index": 0,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "config/player_parameters",
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "MonoBehaviour",
+    "path_id": "898245160316357836",
+    "name": "DefaultPlayerParameters",
+    "reward_matches": [
+      "win"
+    ]
+  },
+  {
+    "index": 2,
+    "type": "MonoScript",
+    "path_id": "4241412575718249297",
+    "name": "PlayerParametersAsset",
+    "reward_matches": []
+  }
+]

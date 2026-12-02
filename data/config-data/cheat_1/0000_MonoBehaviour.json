@@ -1,0 +1,73 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "MainProgressionPath",
+  "TitleKey": "MAINPROGRESSIONPATH_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "No Hero Test Plant"
+    },
+    {
+      "NodeId": "No Hero Test Zombie"
+    },
+    {
+      "NodeId": "Plant Environment Test Node"
+    },
+    {
+      "NodeId": "Zombie Environment Test Node"
+    },
+    {
+      "NodeId": "FTUE_Node_1_Slim"
+    },
+    {
+      "NodeId": "FTUE_Node_2_Soft2_Superblock"
+    },
+    {
+      "NodeId": "FTUE_Node_3_Soft2_Lanes"
+    },
+    {
+      "NodeId": "FTUE_Zombie_1"
+    },
+    {
+      "NodeId": "FTUE_Node_1"
+    },
+    {
+      "NodeId": "FTUE_Node_2_Soft2_Superblock"
+    },
+    {
+      "NodeId": "FTUE_Node_3_Soft2_Lanes"
+    },
+    {
+      "NodeId": "FPS Stress Test"
+    },
+    {
+      "NodeId": "Red Event Node 1"
+    },
+    {
+      "NodeId": "Red Event Node 2"
+    },
+    {
+      "NodeId": "Red Event Node 3"
+    },
+    {
+      "NodeId": "Red Event Node 4"
+    },
+    {
+      "NodeId": "Red Event Node 5"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Id": 110,
+  "MapPrefabName": ""
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "FinalBlowConfigAsset",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 55,
+    "bytes[1]": 246,
+    "bytes[2]": 92,
+    "bytes[3]": 159,
+    "bytes[4]": 39,
+    "bytes[5]": 155,
+    "bytes[6]": 126,
+    "bytes[7]": 249,
+    "bytes[8]": 6,
+    "bytes[9]": 67,
+    "bytes[10]": 28,
+    "bytes[11]": 210,
+    "bytes[12]": 29,
+    "bytes[13]": 235,
+    "bytes[14]": 153,
+    "bytes[15]": 253
+  },
+  "m_ClassName": "FinalBlowConfigAsset",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

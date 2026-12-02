@@ -1,0 +1,25 @@
+{
+  "m_Name": "PlayerParametersAsset",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 102,
+    "bytes[1]": 8,
+    "bytes[2]": 18,
+    "bytes[3]": 149,
+    "bytes[4]": 15,
+    "bytes[5]": 67,
+    "bytes[6]": 231,
+    "bytes[7]": 182,
+    "bytes[8]": 30,
+    "bytes[9]": 97,
+    "bytes[10]": 10,
+    "bytes[11]": 122,
+    "bytes[12]": 137,
+    "bytes[13]": 32,
+    "bytes[14]": 182,
+    "bytes[15]": 250
+  },
+  "m_ClassName": "PlayerParametersAsset",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

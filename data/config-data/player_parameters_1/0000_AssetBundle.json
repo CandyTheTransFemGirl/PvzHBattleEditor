@@ -1,0 +1,41 @@
+{
+  "m_Name": "config/player_parameters",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 898245160316357836
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4241412575718249297
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/ship/playerparameters/defaultplayerparameters.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 898245160316357836
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "config/player_parameters",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

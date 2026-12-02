@@ -1,0 +1,41 @@
+[
+  {
+    "index": 0,
+    "type": "MonoScript",
+    "path_id": "-7803617778497220939",
+    "name": "ScriptableObjectGamePaceConfig",
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "MonoBehaviour",
+    "path_id": "-5148868368868025780",
+    "name": "FinalBlowConfig",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 2,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "config/pacing",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "MonoBehaviour",
+    "path_id": "6738708500243693449",
+    "name": "GamePaceConfig",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 4,
+    "type": "MonoScript",
+    "path_id": "8560061921515503411",
+    "name": "FinalBlowConfigAsset",
+    "reward_matches": []
+  }
+]

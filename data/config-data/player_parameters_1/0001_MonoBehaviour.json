@@ -1,0 +1,47 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 4241412575718249297
+  },
+  "m_Name": "DefaultPlayerParameters",
+  "Parameters": {
+    "Faction": 2,
+    "MinimumDeckSize": 0,
+    "InitialCardsToDrawFromDeck": 4,
+    "InitialCardsToDrawFromSuperpowerPool": 1,
+    "NumCardsToDrawPerTurn": 1,
+    "InitialSunCount": 1,
+    "ShuffleDeckAtStartOfGame": 1,
+    "ShuffleSuperpowerPoolAtStartOfGame": 1,
+    "MulliganAtStartOfGame": 0,
+    "MaxHandSize": 10,
+    "InitialHealth": 20,
+    "SuperBlockChance": 15,
+    "DiesWhenDrawingOnEmpty": 1,
+    "HasTimedTurns": 0,
+    "CreateAllCardsInDeck": 0,
+    "SuperBlockTable": {
+      "TableEntries": [
+        {
+          "RngWeight": 33,
+          "ChargeAmount": 10
+        },
+        {
+          "RngWeight": 34,
+          "ChargeAmount": 20
+        },
+        {
+          "RngWeight": 33,
+          "ChargeAmount": 30
+        }
+      ]
+    },
+    "BlockMeterMax": 80,
+    "SuperBlockHealthThreshold": 2147483647
+  }
+}

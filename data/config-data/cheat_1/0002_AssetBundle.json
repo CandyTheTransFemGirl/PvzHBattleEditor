@@ -1,0 +1,79 @@
+{
+  "m_Name": "config/progression/cheat",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4300813716382453642
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8923996532254207466
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5420414126125300001
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4300813716382453642
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4300813716382453642
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3566238440028942352
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/ship/progression/automatedgameprogression.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 8923996532254207466
+        }
+      }
+    ],
+    [
+      "assets/ship/progression/mainprogressionpath.asset",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5420414126125300001
+        }
+      }
+    ],
+    [
+      "assets/ship/progression/pvp_progression.asset",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3566238440028942352
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "config/progression/cheat",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

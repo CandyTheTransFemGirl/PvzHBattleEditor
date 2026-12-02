@@ -1,0 +1,54 @@
+[
+  {
+    "index": 0,
+    "type": "MonoBehaviour",
+    "path_id": "-7512708275746539103",
+    "name": "RandomAiConfig",
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "MonoScript",
+    "path_id": "-4121038939270174040",
+    "name": "AiConfigurationAsset",
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "MonoBehaviour",
+    "path_id": "-3443324226714459238",
+    "name": "AutoPlayLessSmartAiConfig",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "config/ai",
+    "reward_matches": []
+  },
+  {
+    "index": 4,
+    "type": "MonoScript",
+    "path_id": "4105832258484908665",
+    "name": "AiGameStateScoringValuesAsset",
+    "reward_matches": []
+  },
+  {
+    "index": 5,
+    "type": "MonoBehaviour",
+    "path_id": "7276437300416434026",
+    "name": "DefaultAiConfig",
+    "reward_matches": []
+  },
+  {
+    "index": 6,
+    "type": "MonoBehaviour",
+    "path_id": "7516122327714889760",
+    "name": "DefaultAiGameStateScoringValues",
+    "reward_matches": [
+      "Hero",
+      "Win"
+    ]
+  }
+]

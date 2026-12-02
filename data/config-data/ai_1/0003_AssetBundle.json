@@ -1,0 +1,98 @@
+{
+  "m_Name": "config/ai",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4105832258484908665
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7516122327714889760
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7512708275746539103
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4121038939270174040
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4121038939270174040
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7276437300416434026
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4121038939270174040
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3443324226714459238
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/ship/ai/autoplaylesssmartaiconfig.asset",
+      {
+        "preloadIndex": 6,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3443324226714459238
+        }
+      }
+    ],
+    [
+      "assets/ship/ai/defaultaiconfig.asset",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7276437300416434026
+        }
+      }
+    ],
+    [
+      "assets/ship/ai/defaultaigamestatescoringvalues.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7516122327714889760
+        }
+      }
+    ],
+    [
+      "assets/ship/ai/randomaiconfig.asset",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7512708275746539103
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "config/ai",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

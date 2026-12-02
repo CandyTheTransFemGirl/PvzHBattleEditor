@@ -1,0 +1,20 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4121038939270174040
+  },
+  "m_Name": "RandomAiConfig",
+  "MaxSimulationDepthForScoredPlays": -1,
+  "MaxSimulationDepthForScoredTargeting": 1,
+  "TurnsToFinishBeforeScoringPlays": 1,
+  "TurnsToFinishBeforeScoringTargets": 1,
+  "PlaysToLookAhead": 1,
+  "ReserveSurpriseCards": 1,
+  "EnableDeckStripping": 1,
+  "SecondsBeforeAbortingCalculation": 12.0
+}

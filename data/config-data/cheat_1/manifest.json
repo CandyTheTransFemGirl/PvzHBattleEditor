@@ -1,0 +1,39 @@
+[
+  {
+    "index": 0,
+    "type": "MonoBehaviour",
+    "path_id": "-5420414126125300001",
+    "name": "MainProgressionPath",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 1,
+    "type": "MonoScript",
+    "path_id": "-4300813716382453642",
+    "name": "ProgressionAsset",
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "config/progression/cheat",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "MonoBehaviour",
+    "path_id": "3566238440028942352",
+    "name": "PvP_Progression",
+    "reward_matches": []
+  },
+  {
+    "index": 4,
+    "type": "MonoBehaviour",
+    "path_id": "8923996532254207466",
+    "name": "AutomatedGameProgression",
+    "reward_matches": []
+  }
+]
