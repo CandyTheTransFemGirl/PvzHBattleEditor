@@ -62,7 +62,27 @@ jobs:
           encoded=json.dumps(data,separators=(',',':'),ensure_ascii=True)
           tree['m_Script']=encoded if isinstance(raw,str) else encoded.encode('utf-8')
           obj.save_typetree(tree)
-          binary=env.file.save(packer='lz4')
+          # Preserve the original UnityFS compression and alignment flags.
+          binary=env.file.save(packer='original')
+          import struct, hashlib
+          def header(blob):
+              pos=blob.index(b'\x00')+1
+              version=struct.unpack_from('>I',blob,pos)[0];pos+=4
+              pos=blob.index(b'\x00',pos)+1
+              pos=blob.index(b'\x00',pos)+1
+              size,cs,us,flags=struct.unpack_from('>QIII',blob,pos)
+              return {'version':version,'size':size,'flags':flags,'metadata_codec':flags&63}
+          source=pathlib.Path('store_data_11').read_bytes()
+          before=header(source);after=header(binary)
+          assert before['version']==after['version'] and before['flags']==after['flags'], (before,after)
+          original_env=UnityPy.load(source)
+          before_objects={o.path_id:o for o in original_env.objects}
+          rebuilt=UnityPy.load(binary)
+          assert set(before_objects)=={o.path_id for o in rebuilt.objects}
+          for o in rebuilt.objects:
+              if o.path_id!=obj.path_id:
+                  assert o.get_raw_data()==before_objects[o.path_id].get_raw_data(), ('Unexpected change',o.path_id)
+          (out/'bundle-verification.json').write_text(json.dumps({'original':before,'modified':after,'sha256':hashlib.sha256(binary).hexdigest(),'unchanged_objects':len(before_objects)-1},indent=2))
           check=UnityPy.load(binary)
           verify=next(o.read_typetree() for o in check.objects if o.type.name=='TextAsset' and o.read_typetree().get('m_Name')=='PackData')
           assert json.loads(verify['m_Script'])==data
