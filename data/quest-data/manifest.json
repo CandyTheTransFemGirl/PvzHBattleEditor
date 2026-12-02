@@ -1,0 +1,30 @@
+[
+  {
+    "index": 0,
+    "type": "MonoScript",
+    "path_id": "-7771951784335414379",
+    "name": "LinearQuestProgression",
+    "reward_matches": [
+      "Quest"
+    ]
+  },
+  {
+    "index": 1,
+    "type": "MonoBehaviour",
+    "path_id": "-6979352086864896093",
+    "name": "LocalQuestProgression",
+    "reward_matches": [
+      "Quest",
+      "Win"
+    ]
+  },
+  {
+    "index": 2,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "config/quests_config",
+    "reward_matches": [
+      "quest"
+    ]
+  }
+]

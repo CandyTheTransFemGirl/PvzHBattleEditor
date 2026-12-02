@@ -1,0 +1,25 @@
+{
+  "m_Name": "LinearQuestProgression",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 91,
+    "bytes[1]": 24,
+    "bytes[2]": 220,
+    "bytes[3]": 134,
+    "bytes[4]": 198,
+    "bytes[5]": 236,
+    "bytes[6]": 234,
+    "bytes[7]": 146,
+    "bytes[8]": 36,
+    "bytes[9]": 31,
+    "bytes[10]": 70,
+    "bytes[11]": 236,
+    "bytes[12]": 49,
+    "bytes[13]": 225,
+    "bytes[14]": 203,
+    "bytes[15]": 230
+  },
+  "m_ClassName": "LinearQuestProgression",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

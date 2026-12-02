@@ -1,0 +1,41 @@
+{
+  "m_Name": "config/quests_config",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7771951784335414379
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6979352086864896093
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/ship/quests/localquestprogression.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6979352086864896093
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "config/quests_config",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

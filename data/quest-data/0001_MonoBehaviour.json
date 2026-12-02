@@ -1,0 +1,94 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7771951784335414379
+  },
+  "m_Name": "LocalQuestProgression",
+  "LegacyQuests": [
+    {
+      "Tag": 7,
+      "QuestId": "L_WinAsSolar"
+    },
+    {
+      "Tag": 7,
+      "QuestId": "L_WinAsSpudow"
+    },
+    {
+      "Tag": 8,
+      "QuestId": "L_WinAsZombies"
+    },
+    {
+      "Tag": 9,
+      "QuestId": "L_WinAsCptBrainz"
+    },
+    {
+      "Tag": 10,
+      "QuestId": "L_WinAs2Zombies"
+    },
+    {
+      "Tag": 11,
+      "QuestId": "L_WinAsDisco"
+    },
+    {
+      "Tag": 12,
+      "QuestId": "L_WinAsGargantuar"
+    },
+    {
+      "Tag": 13,
+      "QuestId": "L_Win2Games"
+    },
+    {
+      "Tag": 14,
+      "QuestId": "L_PVPWin"
+    }
+  ],
+  "Quests2": [
+    {
+      "QuestIds": [
+        "L_WinAsPlantsQuest"
+      ]
+    },
+    {
+      "QuestIds": [
+        "L_WinAsSolar",
+        "L_WinAsSpudow"
+      ]
+    },
+    {
+      "QuestIds": [
+        "L_WinAsZombies"
+      ]
+    },
+    {
+      "QuestIds": [
+        "L_WinAsCptBrainz"
+      ]
+    },
+    {
+      "QuestIds": [
+        "L_WinAs2Zombies"
+      ]
+    },
+    {
+      "QuestIds": [
+        "L_WinAsDisco",
+        "L_WinAsGargantuar"
+      ]
+    },
+    {
+      "QuestIds": [
+        "L_Win2Games"
+      ]
+    },
+    {
+      "QuestIds": [
+        "L_PVPWin"
+      ]
+    }
+  ]
+}
