@@ -75,18 +75,18 @@ function apply(g,cmd,cat,index,limits,rand){
 }
 function reference(panel,cat,opts,index,input){
  const d=el('details');d.append(el('summary','Internal identifier list — searchable'));let search=el('input');search.placeholder='Search cards, GUIDs, heroes, components, tribes…';d.append(search);
- const rows=[];const add=(kind,label,command)=>rows.push({kind,label,command});
+ const rows=[];const add=(kind,label,command,description='')=>rows.push({kind,label,command,description});
  for(let side of [0,1])for(let id of opts.heroes[String(side)])if(!id.startsWith('Empty'))add('Hero',id,(side?'Zombie':'Plant')+' Hero: '+id);
- for(let [id,c] of Object.entries(cat)){let b=String(c.flags||'').includes('B');add(b?'Board ability':'Card',id+' · '+(c.localizedName||c.additionalInfo||c.internalName)+' · '+(c.internalName||'')+' · '+(c.cardId||''),(b?'BoardAbility: ':'GUID: ')+id);}
- for(let t of [...new Set(Object.values(index).flatMap(c=>c.types||[]))].sort())add('Engine',t,'Component: '+t.split('.').pop());
- for(let t of [...new Set(Object.values(index).flatMap(c=>[...(c.tags||[]),...(c.subtypes||[])]))].sort())add('Tag/subtype',String(t),'Trait: '+t);
+ for(let [id,c] of Object.entries(cat)){let b=String(c.flags||'').includes('B');add(b?'Board ability':'Card',id+' · '+(c.localizedName||c.additionalInfo||c.internalName)+' · '+(c.internalName||'')+' · '+(c.cardId||''),(b?'BoardAbility: ':'GUID: ')+id,c.stats?.Description||c.additionalInfo||'No verified description in the catalogue.');}
+ for(let t of [...new Set(Object.values(index).flatMap(c=>c.types||[]))].sort())add('Engine',t,'Component: '+t.split('.').pop(),'Matches decoded cards containing this component or query; does not add the component to a card.');
+ for(let t of [...new Set(Object.values(index).flatMap(c=>[...(c.tags||[]),...(c.subtypes||[])]))].sort())add('Tag/subtype',String(t),'Trait: '+t,'Matches cards with this decoded tag or subtype.');
  for(let t of [...new Set(Object.values(cat).flatMap(c=>[c.stats?.Type,c.stats?.Class,c.stats?.Rarity].filter(Boolean)))].sort())add('Card category',t,'Deck: '+t);
  for(let t of ['Amphibious','Bullseye','Gravestone','Overshoot','Frenzy','Strikethrough','Team-Up','Deadly','Untrickable','Armored','Hunt','Double Strike','Anti-Hero'])add('Trait',t,'Trait: '+t);
  for(let t of ['Plant HP: 50','Zombie HP: 50','Plant Sun: 10','Zombie Brains: 10','Draw: 1','InitialCards: 4','Hand: 10','BlockChance: 50','Deck size: 40','Name: Break time!','Plant Deck: 300x 336','Zombie Deck: 300x 337','Plant Deck: Empty','Powers: None','BoardAbility: None','BoardAbility: All','BoardAbility: Used','Starting Board: Empty','Superblock: Normal','Deck exhaustion: Off','Timed turns: Off','Mulligan: Off','Plant Powers: 96','Zombie Powers: 55','Cost: 5','Strength: 1','Health: 3','Terrain: water','Terrain: heights','Terrain: ground','DisableSurprisePhase: false'])add('Command',t,t);
  for(let n of (opts.decks||opts.choices.DeckId||[]))if(n)add('Deck ID',n,'Player Deck: '+n);
  for(let t of ['Player Faction: Plants','Player Faction: Zombies','Opponent Faction: Plants','Opponent Faction: Zombies','Player Hero:','Player Deck:','Opponent Hero:','Opponent Deck:','Lane 1: Water','Terrain: Heights, Ground, Ground, Ground, Water'])add('Command',t,t);
  for(let n of opts.choices.PlantsBoardName||[])if((opts.choices.ZombiesBoardName||[]).includes(n))add('Background',n,'Background: '+n);
- const format=a=>a.map(r=>r.kind+' | '+r.label+' | '+r.command).join('\n');
+ const format=a=>a.map(r=>r.kind+' | '+r.label+' | '+r.command+(r.description?' | '+r.description:'')).join('\n');
  let copyStatus=el('p');async function copyText(t){try{await navigator.clipboard.writeText(t);copyStatus.textContent='Copied.';}catch{let box=el('textarea');box.value=t;d.append(box);box.select();copyStatus.textContent='Select and copy the text below.';}}
  function action(parent,label,fn){let b=el('button',label);b.type='button';b.onclick=fn;parent.append(b);return b;}
  function saveList(list,name){let a=el('a'),u=URL.createObjectURL(new Blob([format(list)],{type:'text/plain;charset=utf-8'}));a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000);}
@@ -96,7 +96,7 @@ function reference(panel,cat,opts,index,input){
  for(let [title,kinds] of groups){let group=el('details'),summary=el('summary'),bar=el('div',undefined,'toolbar'),result=el('div'),limit=35;group.append(summary,bar,result);let all=rows.filter(r=>kinds.includes(r.kind)),filtered=all;
  action(bar,'Copy section',()=>copyText(format(filtered)));action(bar,'Download TXT',()=>saveList(filtered,'PvZH-'+title.toLowerCase().replace(/[^a-z]+/g,'-')+'.txt'));
  let more=action(group,'Show more',()=>{limit+=80;render();});
- function render(){let q=norm(search.value);filtered=all.filter(r=>!q||norm(r.kind+' '+r.label+' '+r.command).includes(q));group.hidden=!filtered.length;summary.textContent=title+' ('+filtered.length+')';result.replaceChildren();for(let r of filtered.slice(0,limit)){let row=el('div',undefined,'toolbar'),b=el('button',r.label);b.type='button';b.style.cssText='flex:1;min-width:0;text-align:left;overflow-wrap:anywhere';b.onclick=()=>{input.value+=(input.value?'\n':'')+r.command;input.dispatchEvent(new Event('input'));};row.style.margin='5px 0';row.append(b);action(row,'Copy',()=>copyText(r.command));result.append(row);}more.hidden=filtered.length<=limit;}
+ function render(){let q=norm(search.value);filtered=all.filter(r=>!q||norm(r.kind+' '+r.label+' '+r.command+' '+r.description).includes(q));group.hidden=!filtered.length;summary.textContent=title+' ('+filtered.length+')';result.replaceChildren();for(let r of filtered.slice(0,limit)){let row=el('div',undefined,'toolbar'),b=el('button',r.label);b.type='button';b.style.cssText='flex:1;min-width:0;text-align:left;overflow-wrap:anywhere';b.onclick=()=>{input.value+=(input.value?'\n':'')+r.command;input.dispatchEvent(new Event('input'));};row.style.margin='5px 0';row.append(b);action(row,'Copy',()=>copyText(r.command));result.append(row);if(r.description){let desc=el('small',r.description);desc.style.cssText='display:block;margin:0 0 10px;overflow-wrap:anywhere';result.append(desc);}}more.hidden=filtered.length<=limit;}
  sections.push(()=>{limit=35;render();if(search.value.trim())group.open=true;});render();d.append(group);}
  search.oninput=()=>sections.forEach(fn=>fn());panel.append(d);
 
