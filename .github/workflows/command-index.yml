@@ -1,0 +1,44 @@
+name: Build command identifier index
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/command-index.yml','inzanity-command.js']
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract identifiers from all decoded card definitions
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path('data/card-inspection/by-guid')
+          out={}
+          for path in sorted(root.glob('*.json')):
+              c=json.loads(path.read_text())
+              types=set()
+              def walk(x):
+                  if isinstance(x,dict):
+                      for k,v in x.items():
+                          if k in ('$type','ComponentType') and isinstance(v,str): types.add(v.split(',')[0])
+                          walk(v)
+                  elif isinstance(x,list):
+                      for v in x: walk(v)
+              walk(c['entity'])
+              out[path.stem]={'types':sorted(types),'tags':c.get('tags',[]),'subtypes':c.get('subtypes',[]),'faction':c.get('faction'),'usable':c.get('usable'),'isPower':c.get('isPower'),'isFighter':c.get('isFighter'),'isAquatic':c.get('isAquatic')}
+          assert len(out)==650,len(out)
+          Path('data/command-identifiers.json').write_text(json.dumps(out,separators=(',',':')))
+          print('Indexed',len(out),'cards')
+          PY
+      - run: node --check inzanity-command.js
+      - name: Publish
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/command-identifiers.json
+          git diff --cached --quiet || git commit -m "Publish decoded command identifiers"
+          git pull --rebase origin main
+          git push origin HEAD:main
