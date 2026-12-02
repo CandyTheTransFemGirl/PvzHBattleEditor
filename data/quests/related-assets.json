@@ -1,0 +1,448 @@
+[
+  {
+    "asset": "Professor_Quest1",
+    "path_id": "-8632891838740932835",
+    "data": {
+      "QuestId": "Professor_Quest1",
+      "Title": "",
+      "Description": "",
+      "RewardTiers": [
+        0
+      ],
+      "RelevantFactions": 1,
+      "QuestEvents": []
+    }
+  },
+  {
+    "asset": "F_UnlockTeamEditor",
+    "path_id": "-8325938703403779774",
+    "data": {
+      "QuestId": "F_UnlockTeamEditor",
+      "Title": "QUEST_UNLOCK_TEAM_EDITOR_TITLE",
+      "Description": "QUEST_UNLOCK_TEAM_EDITOR_DESCRIPTION",
+      "RewardTiers": [
+        6
+      ],
+      "RelevantFactions": 0,
+      "QuestEvents": [
+        {
+          "GamesPlayedToFulfill": 2,
+          "QuestId": "F_UnlockTeamEditor",
+          "EventId": "FeatureUnlock",
+          "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "L_RankedWin",
+    "path_id": "-7167810351770672604",
+    "data": {
+      "QuestId": "L_RankedWin",
+      "Title": "QUEST_WIN_RANKED_TITLE",
+      "Description": "QUEST_WIN_RANKED_DESCRIPTION",
+      "RewardTiers": [
+        0
+      ],
+      "RelevantFactions": 2,
+      "QuestEvents": [
+        {
+          "Wins": 1,
+          "GameType": 2,
+          "Faction": 2,
+          "Color": 0,
+          "HeroId": "",
+          "TriggerConfig": {
+            "Type": 5,
+            "CardId": 0,
+            "TurnNumber": 0,
+            "RecordType": 40
+          },
+          "QuestId": "L_RankedWin",
+          "EventId": "WinCriteria",
+          "$type": "PvZCards.Core.Data.WinCriteriaQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "LocalFeatureUnlockQuestProgression",
+    "path_id": "-6144639980394061282",
+    "data": {
+      "QuestsEnabled": true,
+      "MaxActiveQuests": 1,
+      "TestOverrideReminderDelay": -1,
+      "Quests": [
+        {
+          "GamesPlayedToShow": 3,
+          "IsDependsOnPrevious": false,
+          "QuestId": "F_UnlockPlantHero2",
+          "ToastMessage": "F_UnlockPlantHero2_Screen_Description",
+          "ToastImageName": "featureunlock_planthero",
+          "FunnelNumber": 3200
+        },
+        {
+          "GamesPlayedToShow": 4,
+          "IsDependsOnPrevious": false,
+          "QuestId": "F_UnlockZombieHQ",
+          "ToastMessage": "F_UnlockZombieHQ_Screen_Description",
+          "ToastImageName": "featureunlock_zombiehq",
+          "FunnelNumber": 3400
+        },
+        {
+          "GamesPlayedToShow": 8,
+          "IsDependsOnPrevious": false,
+          "QuestId": "F_UnlockMulligan",
+          "ToastMessage": "F_UnlockMulligan_Screen_Description",
+          "ToastImageName": "featureunlock_mulligans",
+          "FunnelNumber": 3500
+        },
+        {
+          "GamesPlayedToShow": 11,
+          "IsDependsOnPrevious": false,
+          "QuestId": "F_UnlockZombieHero2",
+          "ToastMessage": "F_UnlockZombieHero2_Screen_Description",
+          "ToastImageName": "featureunlock_zombiehero",
+          "FunnelNumber": 3600
+        },
+        {
+          "GamesPlayedToShow": 14,
+          "IsDependsOnPrevious": false,
+          "QuestId": "F_UnlockPlantHero3",
+          "ToastMessage": "F_UnlockPlantHero3_Screen_Description",
+          "ToastImageName": "featureunlock_planthero",
+          "FunnelNumber": 3700
+        },
+        {
+          "GamesPlayedToShow": 18,
+          "IsDependsOnPrevious": false,
+          "QuestId": "F_UnlockZombieHero3",
+          "ToastMessage": "F_UnlockZombieHero3_Screen_Description",
+          "ToastImageName": "featureunlock_zombiehero",
+          "FunnelNumber": 3800
+        }
+      ]
+    }
+  },
+  {
+    "asset": "F_UnlockZombieHero3",
+    "path_id": "-6045235784027429849",
+    "data": {
+      "QuestId": "F_UnlockZombieHero3",
+      "Title": "QUEST_F_UNLOCK_ZOMBIE_HERO_3_TITLE",
+      "Description": "QUEST_F_UNLOCK_ZOMBIE_HERO_3_DESCRIPTION",
+      "RewardTiers": [
+        11
+      ],
+      "RelevantFactions": 1,
+      "QuestEvents": [
+        {
+          "GamesPlayedToFulfill": 25,
+          "QuestId": "F_UnlockZombieHero3",
+          "EventId": "FeatureUnlock",
+          "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "L_WinBlimp",
+    "path_id": "-5698438402872493949",
+    "data": {
+      "QuestId": "L_WinBlimp",
+      "Title": "QUEST_WIN_BLIMP_TITLE",
+      "Description": "QUEST_WIN_BLIMP_DESCRIPTION",
+      "RewardTiers": [
+        0
+      ],
+      "RelevantFactions": 2,
+      "QuestEvents": [
+        {
+          "Wins": 1,
+          "GameType": 0,
+          "Faction": 2,
+          "Color": 0,
+          "HeroId": "",
+          "TriggerConfig": {
+            "Type": 5,
+            "CardId": 0,
+            "TurnNumber": 0,
+            "RecordType": 40
+          },
+          "QuestId": "L_WinBlimp",
+          "EventId": "WinCriteria",
+          "$type": "PvZCards.Core.Data.WinCriteriaQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "L_NavigateToStoreQuest",
+    "path_id": "-2420357393870170557",
+    "data": {
+      "QuestId": "L_NavigateToStoreQuest",
+      "Title": "QUEST_NAVIGATE_STORE_TITLE",
+      "Description": "QUEST_NAVIGATE_STORE_DESCRIPTION",
+      "RewardTiers": [
+        1
+      ],
+      "RelevantFactions": 2,
+      "QuestEvents": [
+        {
+          "ScreenName": "PersistentStore",
+          "TriggerConfig": {
+            "Type": 0,
+            "CardId": 0,
+            "TurnNumber": 0,
+            "RecordType": 0
+          },
+          "QuestId": "L_NavigateToStoreQuest",
+          "EventId": "NavigateToScreen",
+          "$type": "PvZCards.Core.Data.NavigateToScreenQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "F_UnlockZombieHQ",
+    "path_id": "-2275129351990389441",
+    "data": {
+      "QuestId": "F_UnlockZombieHQ",
+      "Title": "QUEST_F_UNLOCK_ZOMBIE_HQ_TITLE",
+      "Description": "QUEST_F_UNLOCK_ZOMBIE_HQ_DESCRIPTION",
+      "RewardTiers": [
+        12
+      ],
+      "RelevantFactions": 1,
+      "QuestEvents": [
+        {
+          "GamesPlayedToFulfill": 4,
+          "QuestId": "F_UnlockZombieHQ",
+          "EventId": "FeatureUnlock",
+          "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "F_UnlockPlantHQ",
+    "path_id": "-504592108200778575",
+    "data": {
+      "QuestId": "F_UnlockPlantHQ",
+      "Title": "QUEST_F_UNLOCK_PLANT_HQ_TITLE",
+      "Description": "QUEST_F_UNLOCK_PLANT_HQ_DESCRIPTION",
+      "RewardTiers": [
+        9
+      ],
+      "RelevantFactions": 0,
+      "QuestEvents": [
+        {
+          "GamesPlayedToFulfill": 0,
+          "QuestId": "F_UnlockPlantHQ",
+          "EventId": "FeatureUnlock",
+          "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "L_TeamBuilder",
+    "path_id": "296391547004810569",
+    "data": {
+      "QuestId": "L_TeamBuilder",
+      "Title": "QUEST_BUILDER_TITLE",
+      "Description": "QUEST_BUILDER_DESCRIPTION",
+      "RewardTiers": [
+        2
+      ],
+      "RelevantFactions": 2,
+      "QuestEvents": [
+        {
+          "ScreenName": "TeamBuilder",
+          "TriggerConfig": {
+            "Type": 0,
+            "CardId": 0,
+            "TurnNumber": 0,
+            "RecordType": 0
+          },
+          "QuestId": "L_TeamBuilder",
+          "EventId": "NavigateToScreen",
+          "$type": "PvZCards.Core.Data.NavigateToScreenQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "Professor_Quest2",
+    "path_id": "976665816160238622",
+    "data": {
+      "QuestId": "Professor_Quest2",
+      "Title": "",
+      "Description": "",
+      "RewardTiers": [
+        0
+      ],
+      "RelevantFactions": 1,
+      "QuestEvents": []
+    }
+  },
+  {
+    "asset": "F_UnlockDailyQuests",
+    "path_id": "1896901127364762807",
+    "data": {
+      "QuestId": "F_UnlockDailyQuests",
+      "Title": "QUEST_F_UNLOCK_DAILY_QUESTS_TITLE",
+      "Description": "QUEST_F_UNLOCK_DAILY_QUESTS_DESCRIPTION",
+      "RewardTiers": [
+        0
+      ],
+      "RelevantFactions": 0,
+      "QuestEvents": [
+        {
+          "GamesPlayedToFulfill": 3,
+          "QuestId": "F_UnlockDailyQuests",
+          "EventId": "FeatureUnlock",
+          "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "F_UnlockPlantHero3",
+    "path_id": "4113975006033927800",
+    "data": {
+      "QuestId": "F_UnlockPlantHero3",
+      "Title": "QUEST_F_UNLOCK_PLANT_HERO_3_TITLE",
+      "Description": "QFU_PLANT_HERO_3_DESCRIPTION",
+      "RewardTiers": [
+        8
+      ],
+      "RelevantFactions": 0,
+      "QuestEvents": [
+        {
+          "GamesPlayedToFulfill": 20,
+          "QuestId": "F_UnlockPlantHero3",
+          "EventId": "FeatureUnlock",
+          "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "F_UnlockMulligan",
+    "path_id": "4743677797029562587",
+    "data": {
+      "QuestId": "F_UnlockMulligan",
+      "Title": "QUEST_F_UNLOCK_MULLIGAN_TITLE",
+      "Description": "QUEST_F_UNLOCK_MULLIGAN_DESCRIPTION",
+      "RewardTiers": [
+        7
+      ],
+      "RelevantFactions": 0,
+      "QuestEvents": [
+        {
+          "GamesPlayedToFulfill": 3,
+          "QuestId": "F_UnlockMulligan",
+          "EventId": "FeatureUnlock",
+          "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "L_ModSuperPowers",
+    "path_id": "6510106532340361599",
+    "data": {
+      "QuestId": "L_ModSuperPowers",
+      "Title": "QUEST_MOD_POWER_TITLE",
+      "Description": "QUEST_MOD_POWER_DESCRIPTION",
+      "RewardTiers": [
+        5
+      ],
+      "RelevantFactions": 2,
+      "QuestEvents": [
+        {
+          "Count": 1,
+          "TriggerConfig": {
+            "Type": 0,
+            "CardId": 0,
+            "TurnNumber": 0,
+            "RecordType": 0
+          },
+          "QuestId": "L_ModSuperPowers",
+          "EventId": "EditPowers",
+          "$type": "PvZCards.Core.Data.EditPowersQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "F_UnlockZombieHero2",
+    "path_id": "6892961467965650105",
+    "data": {
+      "QuestId": "F_UnlockZombieHero2",
+      "Title": "QUEST_F_UNLOCK_ZOMBIE_HERO_2_TITLE",
+      "Description": "QUEST_F_UNLOCK_ZOMBIE_HERO_2_DESCRIPTION",
+      "RewardTiers": [
+        11
+      ],
+      "RelevantFactions": 1,
+      "QuestEvents": [
+        {
+          "GamesPlayedToFulfill": 15,
+          "QuestId": "F_UnlockZombieHero2",
+          "EventId": "FeatureUnlock",
+          "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "F_UnlockPlantHero2",
+    "path_id": "7524017594431514779",
+    "data": {
+      "QuestId": "F_UnlockPlantHero2",
+      "Title": "QUEST_F_UNLOCK_PLANT_HERO_2_TITLE",
+      "Description": "QFU_PLANT_HERO_2_DESCRIPTION",
+      "RewardTiers": [
+        8
+      ],
+      "RelevantFactions": 0,
+      "QuestEvents": [
+        {
+          "GamesPlayedToFulfill": 1,
+          "QuestId": "F_UnlockPlantHero2",
+          "EventId": "FeatureUnlock",
+          "$type": "PvZCards.Quests.FeatureUnlockQuestEventConfig"
+        }
+      ]
+    }
+  },
+  {
+    "asset": "L_AutoDeck",
+    "path_id": "8995077198207977417",
+    "data": {
+      "QuestId": "L_AutoDeck",
+      "Title": "QUEST_REFRESH_TITLE",
+      "Description": "QUEST_REFRESH_DESCRIPTION",
+      "RewardTiers": [
+        2
+      ],
+      "RelevantFactions": 2,
+      "QuestEvents": [
+        {
+          "Count": 1,
+          "TriggerConfig": {
+            "Type": 0,
+            "CardId": 0,
+            "TurnNumber": 0,
+            "RecordType": 0
+          },
+          "QuestId": "L_AutoDeck",
+          "EventId": "AutoBuildDeck",
+          "$type": "PvZCards.Core.Data.AutoBuildDeckQuestEventConfig"
+        }
+      ]
+    }
+  }
+]

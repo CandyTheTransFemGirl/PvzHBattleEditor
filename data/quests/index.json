@@ -1,0 +1,6516 @@
+[
+  {
+    "id": "H_BetaCarrotina_1",
+    "file": "H_BetaCarrotina_1.json",
+    "asset": "H_BetaCarrotina_1",
+    "path_id": "6721446584951465600",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_BETACARROTINA_1_TITLE",
+    "description": "HERO_QUEST_BETACARROTINA_1_DESC"
+  },
+  {
+    "id": "H_BetaCarrotina_10",
+    "file": "H_BetaCarrotina_10.json",
+    "asset": "H_BetaCarrotina_10",
+    "path_id": "-7212402220732815094",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_BETACARROTINA_10_TITLE",
+    "description": "HERO_QUEST_BETACARROTINA_10_DESC"
+  },
+  {
+    "id": "H_BetaCarrotina_2",
+    "file": "H_BetaCarrotina_2.json",
+    "asset": "H_BetaCarrotina_2",
+    "path_id": "-2777664206763499799",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 8,
+    "title": "HERO_QUEST_BETACARROTINA_2_TITLE",
+    "description": "HERO_QUEST_BETACARROTINA_2_DESC"
+  },
+  {
+    "id": "H_BetaCarrotina_3",
+    "file": "H_BetaCarrotina_3.json",
+    "asset": "H_BetaCarrotina_3",
+    "path_id": "1674456006255309028",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_BETACARROTINA_3_TITLE",
+    "description": "HERO_QUEST_BETACARROTINA_3_DESC"
+  },
+  {
+    "id": "H_BetaCarrotina_4",
+    "file": "H_BetaCarrotina_4.json",
+    "asset": "H_BetaCarrotina_4",
+    "path_id": "-3793799412316811596",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_BETACARROTINA_4_TITLE",
+    "description": "HERO_QUEST_BETACARROTINA_4_DESC"
+  },
+  {
+    "id": "H_BetaCarrotina_5",
+    "file": "H_BetaCarrotina_5.json",
+    "asset": "H_BetaCarrotina_5",
+    "path_id": "2608133553112025327",
+    "goal": 6,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_BETACARROTINA_5_TITLE",
+    "description": "HERO_QUEST_BETACARROTINA_5_DESC"
+  },
+  {
+    "id": "H_BetaCarrotina_6",
+    "file": "H_BetaCarrotina_6.json",
+    "asset": "H_BetaCarrotina_6",
+    "path_id": "-9217498277715904654",
+    "goal": 9,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 8,
+    "title": "HERO_QUEST_BETACARROTINA_6_TITLE",
+    "description": "HERO_QUEST_BETACARROTINA_6_DESC"
+  },
+  {
+    "id": "H_BetaCarrotina_7",
+    "file": "H_BetaCarrotina_7.json",
+    "asset": "H_BetaCarrotina_7",
+    "path_id": "5216039607511338100",
+    "goal": 15,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "HERO_QUEST_BETACARROTINA_7_TITLE",
+    "description": "HERO_QUEST_BETACARROTINA_7_DESC"
+  },
+  {
+    "id": "H_BetaCarrotina_8",
+    "file": "H_BetaCarrotina_8.json",
+    "asset": "H_BetaCarrotina_8",
+    "path_id": "-6527502299718055628",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_BETACARROTINA_8_TITLE",
+    "description": "HERO_QUEST_BETACARROTINA_8_DESC"
+  },
+  {
+    "id": "H_BetaCarrotina_9",
+    "file": "H_BetaCarrotina_9.json",
+    "asset": "H_BetaCarrotina_9",
+    "path_id": "5875442024267922129",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_BETACARROTINA_9_TITLE",
+    "description": "HERO_QUEST_BETACARROTINA_9_DESC"
+  },
+  {
+    "id": "H_BrainFreeze_1",
+    "file": "H_BrainFreeze_1.json",
+    "asset": "H_BrainFreeze_1",
+    "path_id": "2244137055802773124",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_BRAINFREEZE_1_TITLE",
+    "description": "HERO_QUEST_BRAINFREEZE_1_DESC"
+  },
+  {
+    "id": "H_BrainFreeze_10",
+    "file": "H_BrainFreeze_10.json",
+    "asset": "H_BrainFreeze_10",
+    "path_id": "-750139924063022189",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_BRAINFREEZE_10_TITLE",
+    "description": "HERO_QUEST_BRAINFREEZE_10_DESC"
+  },
+  {
+    "id": "H_BrainFreeze_2",
+    "file": "H_BrainFreeze_2.json",
+    "asset": "H_BrainFreeze_2",
+    "path_id": "3906042347407476408",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_BRAINFREEZE_2_TITLE",
+    "description": "HERO_QUEST_BRAINFREEZE_2_DESC"
+  },
+  {
+    "id": "H_BrainFreeze_3",
+    "file": "H_BrainFreeze_3.json",
+    "asset": "H_BrainFreeze_3",
+    "path_id": "2791431226414551629",
+    "goal": 4,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_BRAINFREEZE_3_TITLE",
+    "description": "HERO_QUEST_BRAINFREEZE_3_DESC"
+  },
+  {
+    "id": "H_BrainFreeze_4",
+    "file": "H_BrainFreeze_4.json",
+    "asset": "H_BrainFreeze_4",
+    "path_id": "-7454879731962350367",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_BRAINFREEZE_4_TITLE",
+    "description": "HERO_QUEST_BRAINFREEZE_4_DESC"
+  },
+  {
+    "id": "H_BrainFreeze_5",
+    "file": "H_BrainFreeze_5.json",
+    "asset": "H_BrainFreeze_5",
+    "path_id": "4918508121648859093",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_BRAINFREEZE_5_TITLE",
+    "description": "HERO_QUEST_BRAINFREEZE_5_DESC"
+  },
+  {
+    "id": "H_BrainFreeze_6",
+    "file": "H_BrainFreeze_6.json",
+    "asset": "H_BrainFreeze_6",
+    "path_id": "5324751941040930963",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_BRAINFREEZE_6_TITLE",
+    "description": "HERO_QUEST_BRAINFREEZE_6_DESC"
+  },
+  {
+    "id": "H_BrainFreeze_7",
+    "file": "H_BrainFreeze_7.json",
+    "asset": "H_BrainFreeze_7",
+    "path_id": "-608111578234104510",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_BRAINFREEZE_7_TITLE",
+    "description": "HERO_QUEST_BRAINFREEZE_7_DESC"
+  },
+  {
+    "id": "H_BrainFreeze_8",
+    "file": "H_BrainFreeze_8.json",
+    "asset": "H_BrainFreeze_8",
+    "path_id": "2820913089303241448",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_BRAINFREEZE_8_TITLE",
+    "description": "HERO_QUEST_BRAINFREEZE_8_DESC"
+  },
+  {
+    "id": "H_BrainFreeze_9",
+    "file": "H_BrainFreeze_9.json",
+    "asset": "H_BrainFreeze_9",
+    "path_id": "-9108879876568709600",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_BRAINFREEZE_9_TITLE",
+    "description": "HERO_QUEST_BRAINFREEZE_9_DESC"
+  },
+  {
+    "id": "H_Chomper_1",
+    "file": "H_Chomper_1.json",
+    "asset": "H_Chomper_1",
+    "path_id": "-1019709193900225193",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_CHOMPZILLA_1_TITLE",
+    "description": "HERO_QUEST_CHOMPZILLA_1_DESC"
+  },
+  {
+    "id": "H_Chomper_10",
+    "file": "H_Chomper_10.json",
+    "asset": "H_Chomper_10",
+    "path_id": "4654367430519470807",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_CHOMPZILLA_10_TITLE",
+    "description": "HERO_QUEST_CHOMPZILLA_10_DESC"
+  },
+  {
+    "id": "H_Chomper_2",
+    "file": "H_Chomper_2.json",
+    "asset": "H_Chomper_2",
+    "path_id": "-1787610423100846435",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 11,
+    "title": "HERO_QUEST_CHOMPZILLA_2_TITLE",
+    "description": "HERO_QUEST_CHOMPZILLA_2_DESC"
+  },
+  {
+    "id": "H_Chomper_3",
+    "file": "H_Chomper_3.json",
+    "asset": "H_Chomper_3",
+    "path_id": "2668030283895934586",
+    "goal": 6,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 8,
+    "title": "HERO_QUEST_CHOMPZILLA_3_TITLE",
+    "description": "HERO_QUEST_CHOMPZILLA_3_DESC"
+  },
+  {
+    "id": "H_Chomper_4",
+    "file": "H_Chomper_4.json",
+    "asset": "H_Chomper_4",
+    "path_id": "-354327591795003287",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_CHOMPZILLA_4_TITLE",
+    "description": "HERO_QUEST_CHOMPZILLA_4_DESC"
+  },
+  {
+    "id": "H_Chomper_5",
+    "file": "H_Chomper_5.json",
+    "asset": "H_Chomper_5",
+    "path_id": "-788950212091744982",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_CHOMPZILLA_5_TITLE",
+    "description": "HERO_QUEST_CHOMPZILLA_5_DESC"
+  },
+  {
+    "id": "H_Chomper_6",
+    "file": "H_Chomper_6.json",
+    "asset": "H_Chomper_6",
+    "path_id": "8721570671247409637",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 11,
+    "title": "HERO_QUEST_CHOMPZILLA_6_TITLE",
+    "description": "HERO_QUEST_CHOMPZILLA_6_DESC"
+  },
+  {
+    "id": "H_Chomper_7",
+    "file": "H_Chomper_7.json",
+    "asset": "H_Chomper_7",
+    "path_id": "7859417058635829972",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 7,
+    "title": "HERO_QUEST_CHOMPZILLA_7_TITLE",
+    "description": "HERO_QUEST_CHOMPZILLA_7_DESC"
+  },
+  {
+    "id": "H_Chomper_8",
+    "file": "H_Chomper_8.json",
+    "asset": "H_Chomper_8",
+    "path_id": "-8469349295840651372",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_CHOMPZILLA_8_TITLE",
+    "description": "HERO_QUEST_CHOMPZILLA_8_DESC"
+  },
+  {
+    "id": "H_Chomper_9",
+    "file": "H_Chomper_9.json",
+    "asset": "H_Chomper_9",
+    "path_id": "-7248560901042684204",
+    "goal": 10,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 11,
+    "title": "HERO_QUEST_CHOMPZILLA_9_TITLE",
+    "description": "HERO_QUEST_CHOMPZILLA_9_DESC"
+  },
+  {
+    "id": "H_Citron_1",
+    "file": "H_Citron_1.json",
+    "asset": "H_Citron_1",
+    "path_id": "319893359956467120",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_CITRON_1_TITLE",
+    "description": "HERO_QUEST_CITRON_1_DESC"
+  },
+  {
+    "id": "H_Citron_10",
+    "file": "H_Citron_10.json",
+    "asset": "H_Citron_10",
+    "path_id": "8729653449261799139",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_CITRON_10_TITLE",
+    "description": "HERO_QUEST_CITRON_10_DESC"
+  },
+  {
+    "id": "H_Citron_2",
+    "file": "H_Citron_2.json",
+    "asset": "H_Citron_2",
+    "path_id": "8911558729707454489",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_CITRON_2_TITLE",
+    "description": "HERO_QUEST_CITRON_2_DESC"
+  },
+  {
+    "id": "H_Citron_3",
+    "file": "H_Citron_3.json",
+    "asset": "H_Citron_3",
+    "path_id": "-6138291101640148156",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_CITRON_3_TITLE",
+    "description": "HERO_QUEST_CITRON_3_DESC"
+  },
+  {
+    "id": "H_Citron_4",
+    "file": "H_Citron_4.json",
+    "asset": "H_Citron_4",
+    "path_id": "6308037622908783762",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_CITRON_4_TITLE",
+    "description": "HERO_QUEST_CITRON_4_DESC"
+  },
+  {
+    "id": "H_Citron_5",
+    "file": "H_Citron_5.json",
+    "asset": "H_Citron_5",
+    "path_id": "-4479514162626034639",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 9,
+    "title": "HERO_QUEST_CITRON_5_TITLE",
+    "description": "HERO_QUEST_CITRON_5_DESC"
+  },
+  {
+    "id": "H_Citron_6",
+    "file": "H_Citron_6.json",
+    "asset": "H_Citron_6",
+    "path_id": "2540202757967764866",
+    "goal": 8,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "HERO_QUEST_CITRON_6_TITLE",
+    "description": "HERO_QUEST_CITRON_6_DESC"
+  },
+  {
+    "id": "H_Citron_7",
+    "file": "H_Citron_7.json",
+    "asset": "H_Citron_7",
+    "path_id": "-4109472708171542005",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 14,
+    "title": "HERO_QUEST_CITRON_7_TITLE",
+    "description": "HERO_QUEST_CITRON_7_DESC"
+  },
+  {
+    "id": "H_Citron_8",
+    "file": "H_Citron_8.json",
+    "asset": "H_Citron_8",
+    "path_id": "-998619034189694838",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_CITRON_8_TITLE",
+    "description": "HERO_QUEST_CITRON_8_DESC"
+  },
+  {
+    "id": "H_Citron_9",
+    "file": "H_Citron_9.json",
+    "asset": "H_Citron_9",
+    "path_id": "-7815325182782748472",
+    "goal": 10,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "HERO_QUEST_CITRON_9_TITLE",
+    "description": "HERO_QUEST_CITRON_9_DESC"
+  },
+  {
+    "id": "H_CptBrainz_1",
+    "file": "H_CptBrainz_1.json",
+    "asset": "H_CptBrainz_1",
+    "path_id": "-4257045073605024417",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_SUPERBRAINZ_1_TITLE",
+    "description": "HERO_QUEST_SUPERBRAINZ_1_DESC"
+  },
+  {
+    "id": "H_CptBrainz_10",
+    "file": "H_CptBrainz_10.json",
+    "asset": "H_CptBrainz_10",
+    "path_id": "9171098074319820531",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_SUPERBRAINZ_10_TITLE",
+    "description": "HERO_QUEST_SUPERBRAINZ_10_DESC"
+  },
+  {
+    "id": "H_CptBrainz_2",
+    "file": "H_CptBrainz_2.json",
+    "asset": "H_CptBrainz_2",
+    "path_id": "1749319251438156082",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_SUPERBRAINZ_2_TITLE",
+    "description": "HERO_QUEST_SUPERBRAINZ_2_DESC"
+  },
+  {
+    "id": "H_CptBrainz_3",
+    "file": "H_CptBrainz_3.json",
+    "asset": "H_CptBrainz_3",
+    "path_id": "-8438478928976583883",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 4,
+    "title": "HERO_QUEST_SUPERBRAINZ_3_TITLE",
+    "description": "HERO_QUEST_SUPERBRAINZ_3_DESC"
+  },
+  {
+    "id": "H_CptBrainz_4",
+    "file": "H_CptBrainz_4.json",
+    "asset": "H_CptBrainz_4",
+    "path_id": "-770423367157655936",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_SUPERBRAINZ_4_TITLE",
+    "description": "HERO_QUEST_SUPERBRAINZ_4_DESC"
+  },
+  {
+    "id": "H_CptBrainz_5",
+    "file": "H_CptBrainz_5.json",
+    "asset": "H_CptBrainz_5",
+    "path_id": "-738535327168589168",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 4,
+    "title": "HERO_QUEST_SUPERBRAINZ_5_TITLE",
+    "description": "HERO_QUEST_SUPERBRAINZ_5_DESC"
+  },
+  {
+    "id": "H_CptBrainz_6",
+    "file": "H_CptBrainz_6.json",
+    "asset": "H_CptBrainz_6",
+    "path_id": "-4457458589530328271",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 2,
+    "title": "HERO_QUEST_SUPERBRAINZ_6_TITLE",
+    "description": "HERO_QUEST_SUPERBRAINZ_6_DESC"
+  },
+  {
+    "id": "H_CptBrainz_7",
+    "file": "H_CptBrainz_7.json",
+    "asset": "H_CptBrainz_7",
+    "path_id": "-5417337343484148847",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_SUPERBRAINZ_7_TITLE",
+    "description": "HERO_QUEST_SUPERBRAINZ_7_DESC"
+  },
+  {
+    "id": "H_CptBrainz_8",
+    "file": "H_CptBrainz_8.json",
+    "asset": "H_CptBrainz_8",
+    "path_id": "-7627168957583466078",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_SUPERBRAINZ_8_TITLE",
+    "description": "HERO_QUEST_SUPERBRAINZ_8_DESC"
+  },
+  {
+    "id": "H_CptBrainz_9",
+    "file": "H_CptBrainz_9.json",
+    "asset": "H_CptBrainz_9",
+    "path_id": "-2202012280351418413",
+    "goal": 40,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "HERO_QUEST_SUPERBRAINZ_9_TITLE",
+    "description": "HERO_QUEST_SUPERBRAINZ_9_DESC"
+  },
+  {
+    "id": "H_Cyborg_1",
+    "file": "H_Cyborg_1.json",
+    "asset": "H_Cyborg_1",
+    "path_id": "-8504489697160231155",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_RUSTBOLT_1_TITLE",
+    "description": "HERO_QUEST_RUSTBOLT_1_DESC"
+  },
+  {
+    "id": "H_Cyborg_10",
+    "file": "H_Cyborg_10.json",
+    "asset": "H_Cyborg_10",
+    "path_id": "-1939637513676948981",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_RUSTBOLT_10_TITLE",
+    "description": "HERO_QUEST_RUSTBOLT_10_DESC"
+  },
+  {
+    "id": "H_Cyborg_2",
+    "file": "H_Cyborg_2.json",
+    "asset": "H_Cyborg_2",
+    "path_id": "4902070138751498600",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_RUSTBOLT_2_TITLE",
+    "description": "HERO_QUEST_RUSTBOLT_2_DESC"
+  },
+  {
+    "id": "H_Cyborg_3",
+    "file": "H_Cyborg_3.json",
+    "asset": "H_Cyborg_3",
+    "path_id": "8883400275671135192",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 7,
+    "title": "HERO_QUEST_RUSTBOLT_3_TITLE",
+    "description": "HERO_QUEST_RUSTBOLT_3_DESC"
+  },
+  {
+    "id": "H_Cyborg_4",
+    "file": "H_Cyborg_4.json",
+    "asset": "H_Cyborg_4",
+    "path_id": "3803470253638297232",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_RUSTBOLT_4_TITLE",
+    "description": "HERO_QUEST_RUSTBOLT_4_DESC"
+  },
+  {
+    "id": "H_Cyborg_5",
+    "file": "H_Cyborg_5.json",
+    "asset": "H_Cyborg_5",
+    "path_id": "-728847994145632383",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 19,
+    "title": "HERO_QUEST_RUSTBOLT_5_TITLE",
+    "description": "HERO_QUEST_RUSTBOLT_5_DESC"
+  },
+  {
+    "id": "H_Cyborg_6",
+    "file": "H_Cyborg_6.json",
+    "asset": "H_Cyborg_6",
+    "path_id": "-7987805715622284545",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 11,
+    "title": "HERO_QUEST_RUSTBOLT_6_TITLE",
+    "description": "HERO_QUEST_RUSTBOLT_6_DESC"
+  },
+  {
+    "id": "H_Cyborg_7",
+    "file": "H_Cyborg_7.json",
+    "asset": "H_Cyborg_7",
+    "path_id": "-888572976561225942",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_RUSTBOLT_7_TITLE",
+    "description": "HERO_QUEST_RUSTBOLT_7_DESC"
+  },
+  {
+    "id": "H_Cyborg_8",
+    "file": "H_Cyborg_8.json",
+    "asset": "H_Cyborg_8",
+    "path_id": "3089704778941386122",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_RUSTBOLT_8_TITLE",
+    "description": "HERO_QUEST_RUSTBOLT_8_DESC"
+  },
+  {
+    "id": "H_Cyborg_9",
+    "file": "H_Cyborg_9.json",
+    "asset": "H_Cyborg_9",
+    "path_id": "-3818071511026191761",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 4,
+    "title": "HERO_QUEST_RUSTBOLT_9_TITLE",
+    "description": "HERO_QUEST_RUSTBOLT_9_DESC"
+  },
+  {
+    "id": "H_Disco_1",
+    "file": "H_Disco_1.json",
+    "asset": "H_Disco_1",
+    "path_id": "8636466325415198064",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_ELECTRICBOOGALOO_1_TITLE",
+    "description": "HERO_QUEST_ELECTRICBOOGALOO_1_DESC"
+  },
+  {
+    "id": "H_Disco_10",
+    "file": "H_Disco_10.json",
+    "asset": "H_Disco_10",
+    "path_id": "3457977236423358209",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_ELECTRICBOOGALOO_10_TITLE",
+    "description": "HERO_QUEST_ELECTRICBOOGALOO_10_DESC"
+  },
+  {
+    "id": "H_Disco_2",
+    "file": "H_Disco_2.json",
+    "asset": "H_Disco_2",
+    "path_id": "-6267841368799408729",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_ELECTRICBOOGALOO_2_TITLE",
+    "description": "HERO_QUEST_ELECTRICBOOGALOO_2_DESC"
+  },
+  {
+    "id": "H_Disco_3",
+    "file": "H_Disco_3.json",
+    "asset": "H_Disco_3",
+    "path_id": "-5117141918015620279",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_ELECTRICBOOGALOO_3_TITLE",
+    "description": "HERO_QUEST_ELECTRICBOOGALOO_3_DESC"
+  },
+  {
+    "id": "H_Disco_4",
+    "file": "H_Disco_4.json",
+    "asset": "H_Disco_4",
+    "path_id": "8939605777444128540",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_ELECTRICBOOGALOO_4_TITLE",
+    "description": "HERO_QUEST_ELECTRICBOOGALOO_4_DESC"
+  },
+  {
+    "id": "H_Disco_5",
+    "file": "H_Disco_5.json",
+    "asset": "H_Disco_5",
+    "path_id": "4518964291089587055",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_ELECTRICBOOGALOO_5_TITLE",
+    "description": "HERO_QUEST_ELECTRICBOOGALOO_5_DESC"
+  },
+  {
+    "id": "H_Disco_6",
+    "file": "H_Disco_6.json",
+    "asset": "H_Disco_6",
+    "path_id": "-1673454776007158992",
+    "goal": 6,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_ELECTRICBOOGALOO_6_TITLE",
+    "description": "HERO_QUEST_ELECTRICBOOGALOO_6_DESC"
+  },
+  {
+    "id": "H_Disco_7",
+    "file": "H_Disco_7.json",
+    "asset": "H_Disco_7",
+    "path_id": "7597289265167678210",
+    "goal": 16,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "HERO_QUEST_ELECTRICBOOGALOO_7_TITLE",
+    "description": "HERO_QUEST_ELECTRICBOOGALOO_7_DESC"
+  },
+  {
+    "id": "H_Disco_8",
+    "file": "H_Disco_8.json",
+    "asset": "H_Disco_8",
+    "path_id": "-8845568153946682951",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_ELECTRICBOOGALOO_8_TITLE",
+    "description": "HERO_QUEST_ELECTRICBOOGALOO_8_DESC"
+  },
+  {
+    "id": "H_Disco_9",
+    "file": "H_Disco_9.json",
+    "asset": "H_Disco_9",
+    "path_id": "8998666858863546770",
+    "goal": 10,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "HERO_QUEST_ELECTRICBOOGALOO_9_TITLE",
+    "description": "HERO_QUEST_ELECTRICBOOGALOO_9_DESC"
+  },
+  {
+    "id": "H_Gargantuar_1",
+    "file": "H_Gargantuar_1.json",
+    "asset": "H_Gargantuar_1",
+    "path_id": "7203436151971734898",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_THESMASH_1_TITLE",
+    "description": "HERO_QUEST_THESMASH_1_DESC"
+  },
+  {
+    "id": "H_Gargantuar_10",
+    "file": "H_Gargantuar_10.json",
+    "asset": "H_Gargantuar_10",
+    "path_id": "-6504504566097599324",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_THESMASH_10_TITLE",
+    "description": "HERO_QUEST_THESMASH_10_DESC"
+  },
+  {
+    "id": "H_Gargantuar_2",
+    "file": "H_Gargantuar_2.json",
+    "asset": "H_Gargantuar_2",
+    "path_id": "4773261074482164471",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_THESMASH_2_TITLE",
+    "description": "HERO_QUEST_THESMASH_2_DESC"
+  },
+  {
+    "id": "H_Gargantuar_3",
+    "file": "H_Gargantuar_3.json",
+    "asset": "H_Gargantuar_3",
+    "path_id": "5027663451302211643",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 7,
+    "title": "HERO_QUEST_THESMASH_3_TITLE",
+    "description": "HERO_QUEST_THESMASH_3_DESC"
+  },
+  {
+    "id": "H_Gargantuar_4",
+    "file": "H_Gargantuar_4.json",
+    "asset": "H_Gargantuar_4",
+    "path_id": "-7624454813508097158",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_THESMASH_4_TITLE",
+    "description": "HERO_QUEST_THESMASH_4_DESC"
+  },
+  {
+    "id": "H_Gargantuar_5",
+    "file": "H_Gargantuar_5.json",
+    "asset": "H_Gargantuar_5",
+    "path_id": "-7181171927041554574",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_THESMASH_5_TITLE",
+    "description": "HERO_QUEST_THESMASH_5_DESC"
+  },
+  {
+    "id": "H_Gargantuar_6",
+    "file": "H_Gargantuar_6.json",
+    "asset": "H_Gargantuar_6",
+    "path_id": "-516837861089214273",
+    "goal": 4,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 11,
+    "title": "HERO_QUEST_THESMASH_6_TITLE",
+    "description": "HERO_QUEST_THESMASH_6_DESC"
+  },
+  {
+    "id": "H_Gargantuar_7",
+    "file": "H_Gargantuar_7.json",
+    "asset": "H_Gargantuar_7",
+    "path_id": "6572801281093566124",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 16,
+    "title": "HERO_QUEST_THESMASH_7_TITLE",
+    "description": "HERO_QUEST_THESMASH_7_DESC"
+  },
+  {
+    "id": "H_Gargantuar_8",
+    "file": "H_Gargantuar_8.json",
+    "asset": "H_Gargantuar_8",
+    "path_id": "-1006627415331690886",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_THESMASH_8_TITLE",
+    "description": "HERO_QUEST_THESMASH_8_DESC"
+  },
+  {
+    "id": "H_Gargantuar_9",
+    "file": "H_Gargantuar_9.json",
+    "asset": "H_Gargantuar_9",
+    "path_id": "7738648709377509864",
+    "goal": 20,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "HERO_QUEST_THESMASH_9_TITLE",
+    "description": "HERO_QUEST_THESMASH_9_DESC"
+  },
+  {
+    "id": "H_Grass_Knuckles_1",
+    "file": "H_Grass_Knuckles_1.json",
+    "asset": "H_Grass_Knuckles_1",
+    "path_id": "109510517573950034",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_GRASSKNUCKLES_1_TITLE",
+    "description": "HERO_QUEST_GRASSKNUCKLES_1_DESC"
+  },
+  {
+    "id": "H_Grass_Knuckles_10",
+    "file": "H_Grass_Knuckles_10.json",
+    "asset": "H_Grass_Knuckles_10",
+    "path_id": "-5259624471850701752",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_GRASSKNUCKLES_10_TITLE",
+    "description": "HERO_QUEST_GRASSKNUCKLES_10_DESC"
+  },
+  {
+    "id": "H_Grass_Knuckles_2",
+    "file": "H_Grass_Knuckles_2.json",
+    "asset": "H_Grass_Knuckles_2",
+    "path_id": "3368257381821922248",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_GRASSKNUCKLES_2_TITLE",
+    "description": "HERO_QUEST_GRASSKNUCKLES_2_DESC"
+  },
+  {
+    "id": "H_Grass_Knuckles_3",
+    "file": "H_Grass_Knuckles_3.json",
+    "asset": "H_Grass_Knuckles_3",
+    "path_id": "4892817600921218866",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 15,
+    "title": "HERO_QUEST_GRASSKNUCKLES_3_TITLE",
+    "description": "HERO_QUEST_GRASSKNUCKLES_3_DESC"
+  },
+  {
+    "id": "H_Grass_Knuckles_4",
+    "file": "H_Grass_Knuckles_4.json",
+    "asset": "H_Grass_Knuckles_4",
+    "path_id": "547358275358415689",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_GRASSKNUCKLES_4_TITLE",
+    "description": "HERO_QUEST_GRASSKNUCKLES_4_DESC"
+  },
+  {
+    "id": "H_Grass_Knuckles_5",
+    "file": "H_Grass_Knuckles_5.json",
+    "asset": "H_Grass_Knuckles_5",
+    "path_id": "-7030900223465034952",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_GRASSKNUCKLES_5_TITLE",
+    "description": "HERO_QUEST_GRASSKNUCKLES_5_DESC"
+  },
+  {
+    "id": "H_Grass_Knuckles_6",
+    "file": "H_Grass_Knuckles_6.json",
+    "asset": "H_Grass_Knuckles_6",
+    "path_id": "-4762638872766229750",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_GRASSKNUCKLES_6_TITLE",
+    "description": "HERO_QUEST_GRASSKNUCKLES_6_DESC"
+  },
+  {
+    "id": "H_Grass_Knuckles_7",
+    "file": "H_Grass_Knuckles_7.json",
+    "asset": "H_Grass_Knuckles_7",
+    "path_id": "-4400442606078364933",
+    "goal": 12,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "HERO_QUEST_GRASSKNUCKLES_7_TITLE",
+    "description": "HERO_QUEST_GRASSKNUCKLES_7_DESC"
+  },
+  {
+    "id": "H_Grass_Knuckles_8",
+    "file": "H_Grass_Knuckles_8.json",
+    "asset": "H_Grass_Knuckles_8",
+    "path_id": "9126766373005319146",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_GRASSKNUCKLES_8_TITLE",
+    "description": "HERO_QUEST_GRASSKNUCKLES_8_DESC"
+  },
+  {
+    "id": "H_Grass_Knuckles_9",
+    "file": "H_Grass_Knuckles_9.json",
+    "asset": "H_Grass_Knuckles_9",
+    "path_id": "8199337011239062184",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_GRASSKNUCKLES_9_TITLE",
+    "description": "HERO_QUEST_GRASSKNUCKLES_9_DESC"
+  },
+  {
+    "id": "H_HugeGiganticus_1",
+    "file": "H_HugeGiganticus_1.json",
+    "asset": "H_HugeGiganticus_1",
+    "path_id": "-724332995502085563",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_HUGEGIGANTICUS_1_TITLE",
+    "description": "HERO_QUEST_HUGEGIGANTICUS_1_DESC"
+  },
+  {
+    "id": "H_HugeGiganticus_10",
+    "file": "H_HugeGiganticus_10.json",
+    "asset": "H_HugeGiganticus_10",
+    "path_id": "-3845642671802703637",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_HUGEGIGANTICUS_10_TITLE",
+    "description": "HERO_QUEST_HUGEGIGANTICUS_10_DESC"
+  },
+  {
+    "id": "H_HugeGiganticus_2",
+    "file": "H_HugeGiganticus_2.json",
+    "asset": "H_HugeGiganticus_2",
+    "path_id": "-8098581228326716887",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_HUGEGIGANTICUS_2_TITLE",
+    "description": "HERO_QUEST_HUGEGIGANTICUS_2_DESC"
+  },
+  {
+    "id": "H_HugeGiganticus_3",
+    "file": "H_HugeGiganticus_3.json",
+    "asset": "H_HugeGiganticus_3",
+    "path_id": "4930875695766641591",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_HUGEGIGANTICUS_3_TITLE",
+    "description": "HERO_QUEST_HUGEGIGANTICUS_3_DESC"
+  },
+  {
+    "id": "H_HugeGiganticus_4",
+    "file": "H_HugeGiganticus_4.json",
+    "asset": "H_HugeGiganticus_4",
+    "path_id": "-8740082113454310505",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_HUGEGIGANTICUS_4_TITLE",
+    "description": "HERO_QUEST_HUGEGIGANTICUS_4_DESC"
+  },
+  {
+    "id": "H_HugeGiganticus_5",
+    "file": "H_HugeGiganticus_5.json",
+    "asset": "H_HugeGiganticus_5",
+    "path_id": "-5586993010785089237",
+    "goal": 9,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 19,
+    "title": "HERO_QUEST_HUGEGIGANTICUS_5_TITLE",
+    "description": "HERO_QUEST_HUGEGIGANTICUS_5_DESC"
+  },
+  {
+    "id": "H_HugeGiganticus_6",
+    "file": "H_HugeGiganticus_6.json",
+    "asset": "H_HugeGiganticus_6",
+    "path_id": "3002480162693715377",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 10,
+    "title": "HERO_QUEST_HUGEGIGANTICUS_6_TITLE",
+    "description": "HERO_QUEST_HUGEGIGANTICUS_6_DESC"
+  },
+  {
+    "id": "H_HugeGiganticus_7",
+    "file": "H_HugeGiganticus_7.json",
+    "asset": "H_HugeGiganticus_7",
+    "path_id": "-1382258355749002416",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_HUGEGIGANTICUS_7_TITLE",
+    "description": "HERO_QUEST_HUGEGIGANTICUS_7_DESC"
+  },
+  {
+    "id": "H_HugeGiganticus_8",
+    "file": "H_HugeGiganticus_8.json",
+    "asset": "H_HugeGiganticus_8",
+    "path_id": "8107791228696468285",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_HUGEGIGANTICUS_8_TITLE",
+    "description": "HERO_QUEST_HUGEGIGANTICUS_8_DESC"
+  },
+  {
+    "id": "H_HugeGiganticus_9",
+    "file": "H_HugeGiganticus_9.json",
+    "asset": "H_HugeGiganticus_9",
+    "path_id": "8263497252006569715",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_HUGEGIGANTICUS_9_TITLE",
+    "description": "HERO_QUEST_HUGEGIGANTICUS_9_DESC"
+  },
+  {
+    "id": "H_Impfinity_1",
+    "file": "H_Impfinity_1.json",
+    "asset": "H_Impfinity_1",
+    "path_id": "-5817585102578761802",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_IMPFINITY_1_TITLE",
+    "description": "HERO_QUEST_IMPFINITY_1_DESC"
+  },
+  {
+    "id": "H_Impfinity_10",
+    "file": "H_Impfinity_10.json",
+    "asset": "H_Impfinity_10",
+    "path_id": "320657148537882686",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_IMPFINITY_10_TITLE",
+    "description": "HERO_QUEST_IMPFINITY_10_DESC"
+  },
+  {
+    "id": "H_Impfinity_2",
+    "file": "H_Impfinity_2.json",
+    "asset": "H_Impfinity_2",
+    "path_id": "-7396136632727527437",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_IMPFINITY_2_TITLE",
+    "description": "HERO_QUEST_IMPFINITY_2_DESC"
+  },
+  {
+    "id": "H_Impfinity_3",
+    "file": "H_Impfinity_3.json",
+    "asset": "H_Impfinity_3",
+    "path_id": "-5838854493826640457",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_IMPFINITY_3_TITLE",
+    "description": "HERO_QUEST_IMPFINITY_3_DESC"
+  },
+  {
+    "id": "H_Impfinity_4",
+    "file": "H_Impfinity_4.json",
+    "asset": "H_Impfinity_4",
+    "path_id": "-5614590976655857512",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_IMPFINITY_4_TITLE",
+    "description": "HERO_QUEST_IMPFINITY_4_DESC"
+  },
+  {
+    "id": "H_Impfinity_5",
+    "file": "H_Impfinity_5.json",
+    "asset": "H_Impfinity_5",
+    "path_id": "-7557466528667466268",
+    "goal": 8,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "HERO_QUEST_IMPFINITY_5_TITLE",
+    "description": "HERO_QUEST_IMPFINITY_5_DESC"
+  },
+  {
+    "id": "H_Impfinity_6",
+    "file": "H_Impfinity_6.json",
+    "asset": "H_Impfinity_6",
+    "path_id": "8426325891509810737",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "HERO_QUEST_IMPFINITY_6_TITLE",
+    "description": "HERO_QUEST_IMPFINITY_6_DESC"
+  },
+  {
+    "id": "H_Impfinity_7",
+    "file": "H_Impfinity_7.json",
+    "asset": "H_Impfinity_7",
+    "path_id": "4645453158676590736",
+    "goal": 8,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "HERO_QUEST_IMPFINITY_7_TITLE",
+    "description": "HERO_QUEST_IMPFINITY_7_DESC"
+  },
+  {
+    "id": "H_Impfinity_8",
+    "file": "H_Impfinity_8.json",
+    "asset": "H_Impfinity_8",
+    "path_id": "3346540654702137125",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_IMPFINITY_8_TITLE",
+    "description": "HERO_QUEST_IMPFINITY_8_DESC"
+  },
+  {
+    "id": "H_Impfinity_9",
+    "file": "H_Impfinity_9.json",
+    "asset": "H_Impfinity_9",
+    "path_id": "777087619701054572",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 8,
+    "title": "HERO_QUEST_IMPFINITY_9_TITLE",
+    "description": "HERO_QUEST_IMPFINITY_9_DESC"
+  },
+  {
+    "id": "H_Neptuna_1",
+    "file": "H_Neptuna_1.json",
+    "asset": "H_Neptuna_1",
+    "path_id": "-8134725720940748832",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_NEPTUNA_1_TITLE",
+    "description": "HERO_QUEST_NEPTUNA_1_DESC"
+  },
+  {
+    "id": "H_Neptuna_10",
+    "file": "H_Neptuna_10.json",
+    "asset": "H_Neptuna_10",
+    "path_id": "6002290816483477116",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_NEPTUNA_10_TITLE",
+    "description": "HERO_QUEST_NEPTUNA_10_DESC"
+  },
+  {
+    "id": "H_Neptuna_2",
+    "file": "H_Neptuna_2.json",
+    "asset": "H_Neptuna_2",
+    "path_id": "7876421328581153751",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 12,
+    "title": "HERO_QUEST_NEPTUNA_2_TITLE",
+    "description": "HERO_QUEST_NEPTUNA_2_DESC"
+  },
+  {
+    "id": "H_Neptuna_3",
+    "file": "H_Neptuna_3.json",
+    "asset": "H_Neptuna_3",
+    "path_id": "-8303874034473376000",
+    "goal": 2,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_NEPTUNA_3_TITLE",
+    "description": "HERO_QUEST_NEPTUNA_3_DESC"
+  },
+  {
+    "id": "H_Neptuna_4",
+    "file": "H_Neptuna_4.json",
+    "asset": "H_Neptuna_4",
+    "path_id": "-7273615421573104393",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_NEPTUNA_4_TITLE",
+    "description": "HERO_QUEST_NEPTUNA_4_DESC"
+  },
+  {
+    "id": "H_Neptuna_5",
+    "file": "H_Neptuna_5.json",
+    "asset": "H_Neptuna_5",
+    "path_id": "-4901941031095829238",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_NEPTUNA_5_TITLE",
+    "description": "HERO_QUEST_NEPTUNA_5_DESC"
+  },
+  {
+    "id": "H_Neptuna_6",
+    "file": "H_Neptuna_6.json",
+    "asset": "H_Neptuna_6",
+    "path_id": "3283057145793231864",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "HERO_QUEST_NEPTUNA_6_TITLE",
+    "description": "HERO_QUEST_NEPTUNA_6_DESC"
+  },
+  {
+    "id": "H_Neptuna_7",
+    "file": "H_Neptuna_7.json",
+    "asset": "H_Neptuna_7",
+    "path_id": "-3212760832472229935",
+    "goal": 6,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_NEPTUNA_7_TITLE",
+    "description": "HERO_QUEST_NEPTUNA_7_DESC"
+  },
+  {
+    "id": "H_Neptuna_8",
+    "file": "H_Neptuna_8.json",
+    "asset": "H_Neptuna_8",
+    "path_id": "4838908102267763626",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_NEPTUNA_8_TITLE",
+    "description": "HERO_QUEST_NEPTUNA_8_DESC"
+  },
+  {
+    "id": "H_Neptuna_9",
+    "file": "H_Neptuna_9.json",
+    "asset": "H_Neptuna_9",
+    "path_id": "4117519569959973767",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 4,
+    "title": "HERO_QUEST_NEPTUNA_9_TITLE",
+    "description": "HERO_QUEST_NEPTUNA_9_DESC"
+  },
+  {
+    "id": "H_NightCap_1",
+    "file": "H_NightCap_1.json",
+    "asset": "H_NightCap_1",
+    "path_id": "2531605829768030068",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_NIGHTCAP_1_TITLE",
+    "description": "HERO_QUEST_NIGHTCAP_1_DESC"
+  },
+  {
+    "id": "H_NightCap_10",
+    "file": "H_NightCap_10.json",
+    "asset": "H_NightCap_10",
+    "path_id": "-3678980158952699474",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_NIGHTCAP_10_TITLE",
+    "description": "HERO_QUEST_NIGHTCAP_10_DESC"
+  },
+  {
+    "id": "H_NightCap_2",
+    "file": "H_NightCap_2.json",
+    "asset": "H_NightCap_2",
+    "path_id": "-3356763614328764658",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_NIGHTCAP_2_TITLE",
+    "description": "HERO_QUEST_NIGHTCAP_2_DESC"
+  },
+  {
+    "id": "H_NightCap_3",
+    "file": "H_NightCap_3.json",
+    "asset": "H_NightCap_3",
+    "path_id": "-1171711214526096168",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_NIGHTCAP_3_TITLE",
+    "description": "HERO_QUEST_NIGHTCAP_3_DESC"
+  },
+  {
+    "id": "H_NightCap_4",
+    "file": "H_NightCap_4.json",
+    "asset": "H_NightCap_4",
+    "path_id": "-4595926331153082618",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_NIGHTCAP_4_TITLE",
+    "description": "HERO_QUEST_NIGHTCAP_4_DESC"
+  },
+  {
+    "id": "H_NightCap_5",
+    "file": "H_NightCap_5.json",
+    "asset": "H_NightCap_5",
+    "path_id": "-4518346982137145517",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_NIGHTCAP_5_TITLE",
+    "description": "HERO_QUEST_NIGHTCAP_5_DESC"
+  },
+  {
+    "id": "H_NightCap_6",
+    "file": "H_NightCap_6.json",
+    "asset": "H_NightCap_6",
+    "path_id": "-1933469617977561162",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_NIGHTCAP_6_TITLE",
+    "description": "HERO_QUEST_NIGHTCAP_6_DESC"
+  },
+  {
+    "id": "H_NightCap_7",
+    "file": "H_NightCap_7.json",
+    "asset": "H_NightCap_7",
+    "path_id": "5880736547617332051",
+    "goal": 4,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_NIGHTCAP_7_TITLE",
+    "description": "HERO_QUEST_NIGHTCAP_7_DESC"
+  },
+  {
+    "id": "H_NightCap_8",
+    "file": "H_NightCap_8.json",
+    "asset": "H_NightCap_8",
+    "path_id": "8653137348438849700",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_NIGHTCAP_8_TITLE",
+    "description": "HERO_QUEST_NIGHTCAP_8_DESC"
+  },
+  {
+    "id": "H_NightCap_9",
+    "file": "H_NightCap_9.json",
+    "asset": "H_NightCap_9",
+    "path_id": "8051793960892717920",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_NIGHTCAP_9_TITLE",
+    "description": "HERO_QUEST_NIGHTCAP_9_DESC"
+  },
+  {
+    "id": "H_Penelopea_1",
+    "file": "H_Penelopea_1.json",
+    "asset": "H_Penelopea_1",
+    "path_id": "840087155199991946",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_GREENSHADOW_1_TITLE",
+    "description": "HERO_QUEST_GREENSHADOW_1_DESC"
+  },
+  {
+    "id": "H_Penelopea_10",
+    "file": "H_Penelopea_10.json",
+    "asset": "H_Penelopea_10",
+    "path_id": "6427055432580120341",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_GREENSHADOW_10_TITLE",
+    "description": "HERO_QUEST_GREENSHADOW_10_DESC"
+  },
+  {
+    "id": "H_Penelopea_2",
+    "file": "H_Penelopea_2.json",
+    "asset": "H_Penelopea_2",
+    "path_id": "-1956574590490621824",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_GREENSHADOW_2_TITLE",
+    "description": "HERO_QUEST_GREENSHADOW_2_DESC"
+  },
+  {
+    "id": "H_Penelopea_3",
+    "file": "H_Penelopea_3.json",
+    "asset": "H_Penelopea_3",
+    "path_id": "6483864125330126958",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_GREENSHADOW_3_TITLE",
+    "description": "HERO_QUEST_GREENSHADOW_3_DESC"
+  },
+  {
+    "id": "H_Penelopea_4",
+    "file": "H_Penelopea_4.json",
+    "asset": "H_Penelopea_4",
+    "path_id": "4279370934845816709",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_GREENSHADOW_4_TITLE",
+    "description": "HERO_QUEST_GREENSHADOW_4_DESC"
+  },
+  {
+    "id": "H_Penelopea_5",
+    "file": "H_Penelopea_5.json",
+    "asset": "H_Penelopea_5",
+    "path_id": "206343432079785461",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_GREENSHADOW_5_TITLE",
+    "description": "HERO_QUEST_GREENSHADOW_5_DESC"
+  },
+  {
+    "id": "H_Penelopea_6",
+    "file": "H_Penelopea_6.json",
+    "asset": "H_Penelopea_6",
+    "path_id": "-6279377851131138162",
+    "goal": 4,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_GREENSHADOW_6_TITLE",
+    "description": "HERO_QUEST_GREENSHADOW_6_DESC"
+  },
+  {
+    "id": "H_Penelopea_7",
+    "file": "H_Penelopea_7.json",
+    "asset": "H_Penelopea_7",
+    "path_id": "2452780827611606222",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_GREENSHADOW_7_TITLE",
+    "description": "HERO_QUEST_GREENSHADOW_7_DESC"
+  },
+  {
+    "id": "H_Penelopea_8",
+    "file": "H_Penelopea_8.json",
+    "asset": "H_Penelopea_8",
+    "path_id": "-2261156942211516393",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_GREENSHADOW_8_TITLE",
+    "description": "HERO_QUEST_GREENSHADOW_8_DESC"
+  },
+  {
+    "id": "H_Penelopea_9",
+    "file": "H_Penelopea_9.json",
+    "asset": "H_Penelopea_9",
+    "path_id": "5766954006191761248",
+    "goal": 4,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_GREENSHADOW_9_TITLE",
+    "description": "HERO_QUEST_GREENSHADOW_9_DESC"
+  },
+  {
+    "id": "H_Professor_1",
+    "file": "H_Professor_1.json",
+    "asset": "H_Professor_1",
+    "path_id": "5615795917756484478",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_PROFESSORBRAINSTORM_1_TITLE",
+    "description": "HERO_QUEST_PROFESSORBRAINSTORM_1_DESC"
+  },
+  {
+    "id": "H_Professor_10",
+    "file": "H_Professor_10.json",
+    "asset": "H_Professor_10",
+    "path_id": "-2857159612698097368",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_PROFESSORBRAINSTORM_10_TITLE",
+    "description": "HERO_QUEST_PROFESSORBRAINSTORM_10_DESC"
+  },
+  {
+    "id": "H_Professor_2",
+    "file": "H_Professor_2.json",
+    "asset": "H_Professor_2",
+    "path_id": "-63226345719924968",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_PROFESSORBRAINSTORM_2_TITLE",
+    "description": "HERO_QUEST_PROFESSORBRAINSTORM_2_DESC"
+  },
+  {
+    "id": "H_Professor_3",
+    "file": "H_Professor_3.json",
+    "asset": "H_Professor_3",
+    "path_id": "1455586734476509671",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 2,
+    "title": "HERO_QUEST_PROFESSORBRAINSTORM_3_TITLE",
+    "description": "HERO_QUEST_PROFESSORBRAINSTORM_3_DESC"
+  },
+  {
+    "id": "H_Professor_4",
+    "file": "H_Professor_4.json",
+    "asset": "H_Professor_4",
+    "path_id": "-1911397604811604748",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_PROFESSORBRAINSTORM_4_TITLE",
+    "description": "HERO_QUEST_PROFESSORBRAINSTORM_4_DESC"
+  },
+  {
+    "id": "H_Professor_5",
+    "file": "H_Professor_5.json",
+    "asset": "H_Professor_5",
+    "path_id": "-8707589091793509488",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_PROFESSORBRAINSTORM_5_TITLE",
+    "description": "HERO_QUEST_PROFESSORBRAINSTORM_5_DESC"
+  },
+  {
+    "id": "H_Professor_6",
+    "file": "H_Professor_6.json",
+    "asset": "H_Professor_6",
+    "path_id": "-922662630807635193",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 2,
+    "title": "HERO_QUEST_PROFESSORBRAINSTORM_6_TITLE",
+    "description": "HERO_QUEST_PROFESSORBRAINSTORM_6_DESC"
+  },
+  {
+    "id": "H_Professor_7",
+    "file": "H_Professor_7.json",
+    "asset": "H_Professor_7",
+    "path_id": "4508750925462491191",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_PROFESSORBRAINSTORM_7_TITLE",
+    "description": "HERO_QUEST_PROFESSORBRAINSTORM_7_DESC"
+  },
+  {
+    "id": "H_Professor_8",
+    "file": "H_Professor_8.json",
+    "asset": "H_Professor_8",
+    "path_id": "101874298488894644",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_PROFESSORBRAINSTORM_8_TITLE",
+    "description": "HERO_QUEST_PROFESSORBRAINSTORM_8_DESC"
+  },
+  {
+    "id": "H_Professor_9",
+    "file": "H_Professor_9.json",
+    "asset": "H_Professor_9",
+    "path_id": "-5117136472528086793",
+    "goal": 8,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 2,
+    "title": "HERO_QUEST_PROFESSORBRAINSTORM_9_TITLE",
+    "description": "HERO_QUEST_PROFESSORBRAINSTORM_9_DESC"
+  },
+  {
+    "id": "H_Rose_1",
+    "file": "H_Rose_1.json",
+    "asset": "H_Rose_1",
+    "path_id": "2873780602406635254",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_ROSE_1_TITLE",
+    "description": "HERO_QUEST_ROSE_1_DESC"
+  },
+  {
+    "id": "H_Rose_10",
+    "file": "H_Rose_10.json",
+    "asset": "H_Rose_10",
+    "path_id": "-1496400524998810497",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_ROSE_10_TITLE",
+    "description": "HERO_QUEST_ROSE_10_DESC"
+  },
+  {
+    "id": "H_Rose_2",
+    "file": "H_Rose_2.json",
+    "asset": "H_Rose_2",
+    "path_id": "-1551038809098433140",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_ROSE_2_TITLE",
+    "description": "HERO_QUEST_ROSE_2_DESC"
+  },
+  {
+    "id": "H_Rose_3",
+    "file": "H_Rose_3.json",
+    "asset": "H_Rose_3",
+    "path_id": "6616876188693477845",
+    "goal": 2,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 10,
+    "title": "HERO_QUEST_ROSE_3_TITLE",
+    "description": "HERO_QUEST_ROSE_3_DESC"
+  },
+  {
+    "id": "H_Rose_4",
+    "file": "H_Rose_4.json",
+    "asset": "H_Rose_4",
+    "path_id": "5797510631290087147",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_ROSE_4_TITLE",
+    "description": "HERO_QUEST_ROSE_4_DESC"
+  },
+  {
+    "id": "H_Rose_5",
+    "file": "H_Rose_5.json",
+    "asset": "H_Rose_5",
+    "path_id": "-5100761016520792821",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 10,
+    "title": "HERO_QUEST_ROSE_5_TITLE",
+    "description": "HERO_QUEST_ROSE_5_DESC"
+  },
+  {
+    "id": "H_Rose_6",
+    "file": "H_Rose_6.json",
+    "asset": "H_Rose_6",
+    "path_id": "1208062631042935119",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_ROSE_6_TITLE",
+    "description": "HERO_QUEST_ROSE_6_DESC"
+  },
+  {
+    "id": "H_Rose_7",
+    "file": "H_Rose_7.json",
+    "asset": "H_Rose_7",
+    "path_id": "5280390032229268395",
+    "goal": 10,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "HERO_QUEST_ROSE_7_TITLE",
+    "description": "HERO_QUEST_ROSE_7_DESC"
+  },
+  {
+    "id": "H_Rose_8",
+    "file": "H_Rose_8.json",
+    "asset": "H_Rose_8",
+    "path_id": "-3483041597442644725",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_ROSE_8_TITLE",
+    "description": "HERO_QUEST_ROSE_8_DESC"
+  },
+  {
+    "id": "H_Rose_9",
+    "file": "H_Rose_9.json",
+    "asset": "H_Rose_9",
+    "path_id": "3895044402276704789",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 10,
+    "title": "HERO_QUEST_ROSE_9_TITLE",
+    "description": "HERO_QUEST_ROSE_9_DESC"
+  },
+  {
+    "id": "H_Scortchwood_1",
+    "file": "H_Scortchwood_1.json",
+    "asset": "H_Scortchwood_1",
+    "path_id": "3704532220083189601",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_1_TITLE",
+    "description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_1_DESC"
+  },
+  {
+    "id": "H_Scortchwood_10",
+    "file": "H_Scortchwood_10.json",
+    "asset": "H_Scortchwood_10",
+    "path_id": "-5296519026006661601",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_10_TITLE",
+    "description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_10_DESC"
+  },
+  {
+    "id": "H_Scortchwood_2",
+    "file": "H_Scortchwood_2.json",
+    "asset": "H_Scortchwood_2",
+    "path_id": "4040161935645829314",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 2,
+    "title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_2_TITLE",
+    "description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_2_DESC"
+  },
+  {
+    "id": "H_Scortchwood_3",
+    "file": "H_Scortchwood_3.json",
+    "asset": "H_Scortchwood_3",
+    "path_id": "1821315449340310488",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_3_TITLE",
+    "description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_3_DESC"
+  },
+  {
+    "id": "H_Scortchwood_4",
+    "file": "H_Scortchwood_4.json",
+    "asset": "H_Scortchwood_4",
+    "path_id": "-4140304460042103990",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_4_TITLE",
+    "description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_4_DESC"
+  },
+  {
+    "id": "H_Scortchwood_5",
+    "file": "H_Scortchwood_5.json",
+    "asset": "H_Scortchwood_5",
+    "path_id": "-3898186393491785471",
+    "goal": 4,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_5_TITLE",
+    "description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_5_DESC"
+  },
+  {
+    "id": "H_Scortchwood_6",
+    "file": "H_Scortchwood_6.json",
+    "asset": "H_Scortchwood_6",
+    "path_id": "5962624157650402144",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_6_TITLE",
+    "description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_6_DESC"
+  },
+  {
+    "id": "H_Scortchwood_7",
+    "file": "H_Scortchwood_7.json",
+    "asset": "H_Scortchwood_7",
+    "path_id": "8894505954663868628",
+    "goal": 15,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_7_TITLE",
+    "description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_7_DESC"
+  },
+  {
+    "id": "H_Scortchwood_8",
+    "file": "H_Scortchwood_8.json",
+    "asset": "H_Scortchwood_8",
+    "path_id": "-8600949006792543648",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_8_TITLE",
+    "description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_8_DESC"
+  },
+  {
+    "id": "H_Scortchwood_9",
+    "file": "H_Scortchwood_9.json",
+    "asset": "H_Scortchwood_9",
+    "path_id": "-1700398002028557769",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 2,
+    "title": "HERO_QUEST_CAPTAINCOMBUSTIBLE_9_TITLE",
+    "description": "HERO_QUEST_CAPTAINCOMBUSTIBLE_9_DESC"
+  },
+  {
+    "id": "H_Spudow_1",
+    "file": "H_Spudow_1.json",
+    "asset": "H_Spudow_1",
+    "path_id": "8396633839415933564",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_SPUDOW_1_TITLE",
+    "description": "HERO_QUEST_SPUDOW_1_DESC"
+  },
+  {
+    "id": "H_Spudow_10",
+    "file": "H_Spudow_10.json",
+    "asset": "H_Spudow_10",
+    "path_id": "-7446675228947135797",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_SPUDOW_10_TITLE",
+    "description": "HERO_QUEST_SPUDOW_10_DESC"
+  },
+  {
+    "id": "H_Spudow_2",
+    "file": "H_Spudow_2.json",
+    "asset": "H_Spudow_2",
+    "path_id": "-5417030166981372779",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 14,
+    "title": "HERO_QUEST_SPUDOW_2_TITLE",
+    "description": "HERO_QUEST_SPUDOW_2_DESC"
+  },
+  {
+    "id": "H_Spudow_3",
+    "file": "H_Spudow_3.json",
+    "asset": "H_Spudow_3",
+    "path_id": "-5905428883171084680",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_SPUDOW_3_TITLE",
+    "description": "HERO_QUEST_SPUDOW_3_DESC"
+  },
+  {
+    "id": "H_Spudow_4",
+    "file": "H_Spudow_4.json",
+    "asset": "H_Spudow_4",
+    "path_id": "5543419006438856021",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_SPUDOW_4_TITLE",
+    "description": "HERO_QUEST_SPUDOW_4_DESC"
+  },
+  {
+    "id": "H_Spudow_5",
+    "file": "H_Spudow_5.json",
+    "asset": "H_Spudow_5",
+    "path_id": "-557353793640664431",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_SPUDOW_5_TITLE",
+    "description": "HERO_QUEST_SPUDOW_5_DESC"
+  },
+  {
+    "id": "H_Spudow_6",
+    "file": "H_Spudow_6.json",
+    "asset": "H_Spudow_6",
+    "path_id": "-979667707400083571",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 18,
+    "title": "HERO_QUEST_SPUDOW_6_TITLE",
+    "description": "HERO_QUEST_SPUDOW_6_DESC"
+  },
+  {
+    "id": "H_Spudow_7",
+    "file": "H_Spudow_7.json",
+    "asset": "H_Spudow_7",
+    "path_id": "3966701273360589376",
+    "goal": 4,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 4,
+    "title": "HERO_QUEST_SPUDOW_7_TITLE",
+    "description": "HERO_QUEST_SPUDOW_7_DESC"
+  },
+  {
+    "id": "H_Spudow_8",
+    "file": "H_Spudow_8.json",
+    "asset": "H_Spudow_8",
+    "path_id": "-6737121960911100873",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_SPUDOW_8_TITLE",
+    "description": "HERO_QUEST_SPUDOW_8_DESC"
+  },
+  {
+    "id": "H_Spudow_9",
+    "file": "H_Spudow_9.json",
+    "asset": "H_Spudow_9",
+    "path_id": "1882416723489596900",
+    "goal": 18,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "HERO_QUEST_SPUDOW_9_TITLE",
+    "description": "HERO_QUEST_SPUDOW_9_DESC"
+  },
+  {
+    "id": "H_Sunflower_1",
+    "file": "H_Sunflower_1.json",
+    "asset": "H_Sunflower_1",
+    "path_id": "315018411431793200",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_SOLARFLARE_1_TITLE",
+    "description": "HERO_QUEST_SOLARFLARE_1_DESC"
+  },
+  {
+    "id": "H_Sunflower_10",
+    "file": "H_Sunflower_10.json",
+    "asset": "H_Sunflower_10",
+    "path_id": "-1239231135915697361",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_SOLARFLARE_10_TITLE",
+    "description": "HERO_QUEST_SOLARFLARE_10_DESC"
+  },
+  {
+    "id": "H_Sunflower_2",
+    "file": "H_Sunflower_2.json",
+    "asset": "H_Sunflower_2",
+    "path_id": "7025283650408904344",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_SOLARFLARE_2_TITLE",
+    "description": "HERO_QUEST_SOLARFLARE_2_DESC"
+  },
+  {
+    "id": "H_Sunflower_3",
+    "file": "H_Sunflower_3.json",
+    "asset": "H_Sunflower_3",
+    "path_id": "5781101294021913136",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_SOLARFLARE_3_TITLE",
+    "description": "HERO_QUEST_SOLARFLARE_3_DESC"
+  },
+  {
+    "id": "H_Sunflower_4",
+    "file": "H_Sunflower_4.json",
+    "asset": "H_Sunflower_4",
+    "path_id": "-9115871277768358806",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_SOLARFLARE_4_TITLE",
+    "description": "HERO_QUEST_SOLARFLARE_4_DESC"
+  },
+  {
+    "id": "H_Sunflower_5",
+    "file": "H_Sunflower_5.json",
+    "asset": "H_Sunflower_5",
+    "path_id": "-1057753906935709595",
+    "goal": 9,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "HERO_QUEST_SOLARFLARE_5_TITLE",
+    "description": "HERO_QUEST_SOLARFLARE_5_DESC"
+  },
+  {
+    "id": "H_Sunflower_6",
+    "file": "H_Sunflower_6.json",
+    "asset": "H_Sunflower_6",
+    "path_id": "2108890905238434823",
+    "goal": 4,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 21,
+    "title": "HERO_QUEST_SOLARFLARE_6_TITLE",
+    "description": "HERO_QUEST_SOLARFLARE_6_DESC"
+  },
+  {
+    "id": "H_Sunflower_7",
+    "file": "H_Sunflower_7.json",
+    "asset": "H_Sunflower_7",
+    "path_id": "5738207938659964733",
+    "goal": 6,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 19,
+    "title": "HERO_QUEST_SOLARFLARE_7_TITLE",
+    "description": "HERO_QUEST_SOLARFLARE_7_DESC"
+  },
+  {
+    "id": "H_Sunflower_8",
+    "file": "H_Sunflower_8.json",
+    "asset": "H_Sunflower_8",
+    "path_id": "-1268401139968491944",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_SOLARFLARE_8_TITLE",
+    "description": "HERO_QUEST_SOLARFLARE_8_DESC"
+  },
+  {
+    "id": "H_Sunflower_9",
+    "file": "H_Sunflower_9.json",
+    "asset": "H_Sunflower_9",
+    "path_id": "8726954735156628052",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_SOLARFLARE_9_TITLE",
+    "description": "HERO_QUEST_SOLARFLARE_9_DESC"
+  },
+  {
+    "id": "H_WallKnight_1",
+    "file": "H_WallKnight_1.json",
+    "asset": "H_WallKnight_1",
+    "path_id": "3095692773422321149",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_WALLKNIGHT_1_TITLE",
+    "description": "HERO_QUEST_WALLKNIGHT_1_DESC"
+  },
+  {
+    "id": "H_WallKnight_10",
+    "file": "H_WallKnight_10.json",
+    "asset": "H_WallKnight_10",
+    "path_id": "-996761870324479323",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "HERO_QUEST_WALLKNIGHT_10_TITLE",
+    "description": "HERO_QUEST_WALLKNIGHT_10_DESC"
+  },
+  {
+    "id": "H_WallKnight_2",
+    "file": "H_WallKnight_2.json",
+    "asset": "H_WallKnight_2",
+    "path_id": "9164057758858580954",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "HERO_QUEST_WALLKNIGHT_2_TITLE",
+    "description": "HERO_QUEST_WALLKNIGHT_2_DESC"
+  },
+  {
+    "id": "H_WallKnight_3",
+    "file": "H_WallKnight_3.json",
+    "asset": "H_WallKnight_3",
+    "path_id": "-1566169843746158099",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_WALLKNIGHT_3_TITLE",
+    "description": "HERO_QUEST_WALLKNIGHT_3_DESC"
+  },
+  {
+    "id": "H_WallKnight_4",
+    "file": "H_WallKnight_4.json",
+    "asset": "H_WallKnight_4",
+    "path_id": "-3384994368087683164",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_WALLKNIGHT_4_TITLE",
+    "description": "HERO_QUEST_WALLKNIGHT_4_DESC"
+  },
+  {
+    "id": "H_WallKnight_5",
+    "file": "H_WallKnight_5.json",
+    "asset": "H_WallKnight_5",
+    "path_id": "3944121293684604151",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 14,
+    "title": "HERO_QUEST_WALLKNIGHT_5_TITLE",
+    "description": "HERO_QUEST_WALLKNIGHT_5_DESC"
+  },
+  {
+    "id": "H_WallKnight_6",
+    "file": "H_WallKnight_6.json",
+    "asset": "H_WallKnight_6",
+    "path_id": "5200563718058069854",
+    "goal": 6,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_WALLKNIGHT_6_TITLE",
+    "description": "HERO_QUEST_WALLKNIGHT_6_DESC"
+  },
+  {
+    "id": "H_WallKnight_7",
+    "file": "H_WallKnight_7.json",
+    "asset": "H_WallKnight_7",
+    "path_id": "5617368385534733799",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 7,
+    "title": "HERO_QUEST_WALLKNIGHT_7_TITLE",
+    "description": "HERO_QUEST_WALLKNIGHT_7_DESC"
+  },
+  {
+    "id": "H_WallKnight_8",
+    "file": "H_WallKnight_8.json",
+    "asset": "H_WallKnight_8",
+    "path_id": "-8257554717810819995",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 20,
+    "title": "HERO_QUEST_WALLKNIGHT_8_TITLE",
+    "description": "HERO_QUEST_WALLKNIGHT_8_DESC"
+  },
+  {
+    "id": "H_WallKnight_9",
+    "file": "H_WallKnight_9.json",
+    "asset": "H_WallKnight_9",
+    "path_id": "6000452027973980361",
+    "goal": 6,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "HERO_QUEST_WALLKNIGHT_9_TITLE",
+    "description": "HERO_QUEST_WALLKNIGHT_9_DESC"
+  },
+  {
+    "id": "H_Witch_1",
+    "file": "H_Witch_1.json",
+    "asset": "H_Witch_1",
+    "path_id": "7945187803800536074",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_IMMORTICIA_1_TITLE",
+    "description": "HERO_QUEST_IMMORTICIA_1_DESC"
+  },
+  {
+    "id": "H_Witch_10",
+    "file": "H_Witch_10.json",
+    "asset": "H_Witch_10",
+    "path_id": "-7827394706194887713",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_IMMORTICIA_10_TITLE",
+    "description": "HERO_QUEST_IMMORTICIA_10_DESC"
+  },
+  {
+    "id": "H_Witch_2",
+    "file": "H_Witch_2.json",
+    "asset": "H_Witch_2",
+    "path_id": "-1333815431439042330",
+    "goal": 4,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_IMMORTICIA_2_TITLE",
+    "description": "HERO_QUEST_IMMORTICIA_2_DESC"
+  },
+  {
+    "id": "H_Witch_3",
+    "file": "H_Witch_3.json",
+    "asset": "H_Witch_3",
+    "path_id": "-568458963857633873",
+    "goal": 1,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_IMMORTICIA_3_TITLE",
+    "description": "HERO_QUEST_IMMORTICIA_3_DESC"
+  },
+  {
+    "id": "H_Witch_4",
+    "file": "H_Witch_4.json",
+    "asset": "H_Witch_4",
+    "path_id": "836366240608365617",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_IMMORTICIA_4_TITLE",
+    "description": "HERO_QUEST_IMMORTICIA_4_DESC"
+  },
+  {
+    "id": "H_Witch_5",
+    "file": "H_Witch_5.json",
+    "asset": "H_Witch_5",
+    "path_id": "-8788180169280876085",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 6,
+    "title": "HERO_QUEST_IMMORTICIA_5_TITLE",
+    "description": "HERO_QUEST_IMMORTICIA_5_DESC"
+  },
+  {
+    "id": "H_Witch_6",
+    "file": "H_Witch_6.json",
+    "asset": "H_Witch_6",
+    "path_id": "8514661160323292719",
+    "goal": 6,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 8,
+    "title": "HERO_QUEST_IMMORTICIA_6_TITLE",
+    "description": "HERO_QUEST_IMMORTICIA_6_DESC"
+  },
+  {
+    "id": "H_Witch_7",
+    "file": "H_Witch_7.json",
+    "asset": "H_Witch_7",
+    "path_id": "6085846537086195740",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 21,
+    "title": "HERO_QUEST_IMMORTICIA_7_TITLE",
+    "description": "HERO_QUEST_IMMORTICIA_7_DESC"
+  },
+  {
+    "id": "H_Witch_8",
+    "file": "H_Witch_8.json",
+    "asset": "H_Witch_8",
+    "path_id": "-67260299730534131",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_IMMORTICIA_8_TITLE",
+    "description": "HERO_QUEST_IMMORTICIA_8_DESC"
+  },
+  {
+    "id": "H_Witch_9",
+    "file": "H_Witch_9.json",
+    "asset": "H_Witch_9",
+    "path_id": "-2822377851733529359",
+    "goal": 25,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_IMMORTICIA_9_TITLE",
+    "description": "HERO_QUEST_IMMORTICIA_9_DESC"
+  },
+  {
+    "id": "H_ZMech_1",
+    "file": "H_ZMech_1.json",
+    "asset": "H_ZMech_1",
+    "path_id": "4225974065432377534",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_ZMECH_1_TITLE",
+    "description": "HERO_QUEST_ZMECH_1_DESC"
+  },
+  {
+    "id": "H_ZMech_10",
+    "file": "H_ZMech_10.json",
+    "asset": "H_ZMech_10",
+    "path_id": "-352140336353916796",
+    "goal": 3,
+    "rewardTiers": [
+      13
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "HERO_QUEST_ZMECH_10_TITLE",
+    "description": "HERO_QUEST_ZMECH_10_DESC"
+  },
+  {
+    "id": "H_ZMech_2",
+    "file": "H_ZMech_2.json",
+    "asset": "H_ZMech_2",
+    "path_id": "-4356900877920677657",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_ZMECH_2_TITLE",
+    "description": "HERO_QUEST_ZMECH_2_DESC"
+  },
+  {
+    "id": "H_ZMech_3",
+    "file": "H_ZMech_3.json",
+    "asset": "H_ZMech_3",
+    "path_id": "6555609089574041157",
+    "goal": 3,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "HERO_QUEST_ZMECH_3_TITLE",
+    "description": "HERO_QUEST_ZMECH_3_DESC"
+  },
+  {
+    "id": "H_ZMech_4",
+    "file": "H_ZMech_4.json",
+    "asset": "H_ZMech_4",
+    "path_id": "7551810272169022017",
+    "goal": 1,
+    "rewardTiers": [],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_ZMECH_4_TITLE",
+    "description": "HERO_QUEST_ZMECH_4_DESC"
+  },
+  {
+    "id": "H_ZMech_5",
+    "file": "H_ZMech_5.json",
+    "asset": "H_ZMech_5",
+    "path_id": "-3444135605010055450",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_ZMECH_5_TITLE",
+    "description": "HERO_QUEST_ZMECH_5_DESC"
+  },
+  {
+    "id": "H_ZMech_6",
+    "file": "H_ZMech_6.json",
+    "asset": "H_ZMech_6",
+    "path_id": "3774578088202002104",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "HERO_QUEST_ZMECH_6_TITLE",
+    "description": "HERO_QUEST_ZMECH_6_DESC"
+  },
+  {
+    "id": "H_ZMech_7",
+    "file": "H_ZMech_7.json",
+    "asset": "H_ZMech_7",
+    "path_id": "-736236540916636346",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "HERO_QUEST_ZMECH_7_TITLE",
+    "description": "HERO_QUEST_ZMECH_7_DESC"
+  },
+  {
+    "id": "H_ZMech_8",
+    "file": "H_ZMech_8.json",
+    "asset": "H_ZMech_8",
+    "path_id": "146422335751845565",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 20,
+    "title": "HERO_QUEST_ZMECH_8_TITLE",
+    "description": "HERO_QUEST_ZMECH_8_DESC"
+  },
+  {
+    "id": "H_ZMech_9",
+    "file": "H_ZMech_9.json",
+    "asset": "H_ZMech_9",
+    "path_id": "-3793079359915173024",
+    "goal": 5,
+    "rewardTiers": [
+      10
+    ],
+    "factions": 1,
+    "trigger": 5,
+    "title": "HERO_QUEST_ZMECH_9_TITLE",
+    "description": "HERO_QUEST_ZMECH_9_DESC"
+  },
+  {
+    "id": "L_PVPWin",
+    "file": "L_PVPWin.json",
+    "asset": "L_PVPWin",
+    "path_id": "6012941228038621254",
+    "goal": 1,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 2,
+    "trigger": 22,
+    "title": "QUEST_WIN_PVP_TITLE",
+    "description": "QUEST_WIN_PVP_DESCRIPTION"
+  },
+  {
+    "id": "L_RankedWin",
+    "file": "L_RankedWin.json",
+    "asset": "L_RankedWin",
+    "path_id": "8011952090024742160",
+    "goal": 1,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 2,
+    "trigger": 22,
+    "title": "QUEST_WIN_RANKED_TITLE",
+    "description": "QUEST_WIN_RANKED_DESCRIPTION"
+  },
+  {
+    "id": "L_Win2Games",
+    "file": "L_Win2Games.json",
+    "asset": "L_Win2Games",
+    "path_id": "-3504367444352719239",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 2,
+    "trigger": 22,
+    "title": "QUEST_WIN_2_TITLE",
+    "description": "QUEST_WIN_2_DESCRIPTION"
+  },
+  {
+    "id": "L_WinAs2Zombies",
+    "file": "L_WinAs2Zombies.json",
+    "asset": "L_WinAs2Zombies",
+    "path_id": "8894856494735669710",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_2_AS_ZOMBIES_TITLE",
+    "description": "QUEST_WIN_2_AS_ZOMBIES_DESCRIPTION"
+  },
+  {
+    "id": "L_WinAsCptBrainz",
+    "file": "L_WinAsCptBrainz.json",
+    "asset": "L_WinAsCptBrainz",
+    "path_id": "2021939924234433632",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_CPTBRAINZ_TITLE",
+    "description": "QUEST_WIN_AS_CPTBRAINZ_DESCRIPTION"
+  },
+  {
+    "id": "L_WinAsDisco",
+    "file": "L_WinAsDisco.json",
+    "asset": "L_WinAsDisco",
+    "path_id": "7595332017511926355",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_DISCO_TITLE",
+    "description": "QUEST_WIN1_AS_DISCO_DESCRIPTION"
+  },
+  {
+    "id": "L_WinAsGargantuar",
+    "file": "L_WinAsGargantuar.json",
+    "asset": "L_WinAsGargantuar",
+    "path_id": "8342348170319884709",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_GARG_TITLE",
+    "description": "QUEST_WIN_AS_GARG_DESCRIPTION"
+  },
+  {
+    "id": "L_WinAsPlantsQuest",
+    "file": "L_WinAsPlantsQuest.json",
+    "asset": "L_WinAsPlantsQuest",
+    "path_id": "4055015717241991405",
+    "goal": 1,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_PLANT_TITLE",
+    "description": "QUEST_WIN_AS_PLANT_DESCRIPTION"
+  },
+  {
+    "id": "L_WinAsSolar",
+    "file": "L_WinAsSolar.json",
+    "asset": "L_WinAsSolar",
+    "path_id": "-3704135674905459515",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_SOLAR_TITLE",
+    "description": "QUEST_WIN_AS_SOLAR_DESCRIPTION"
+  },
+  {
+    "id": "L_WinAsSpudow",
+    "file": "L_WinAsSpudow.json",
+    "asset": "L_WinAsSpudow",
+    "path_id": "-8849906317351001489",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_SPUDOW_TITLE",
+    "description": "QUEST_WIN_AS_SPUDOW_DESCRIPTION"
+  },
+  {
+    "id": "L_WinAsZombies",
+    "file": "L_WinAsZombies.json",
+    "asset": "L_WinAsZombies",
+    "path_id": "4954679211302514327",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_ZOMBIE_TITLE",
+    "description": "QUEST_WIN_AS_ZOMBIE_DESCRIPTION"
+  },
+  {
+    "id": "L_WinBlimp",
+    "file": "L_WinBlimp.json",
+    "asset": "L_WinBlimp",
+    "path_id": "7523643591642177806",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 22,
+    "title": "QUEST_WIN_BLIMP_TITLE",
+    "description": "QUEST_WIN_BLIMP_DESCRIPTION"
+  },
+  {
+    "id": "NewQuest",
+    "file": "NewQuest.json",
+    "asset": "NewQuest",
+    "path_id": "3693548779307060781",
+    "goal": 0,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 0,
+    "title": null,
+    "description": null
+  },
+  {
+    "id": "NewQuest1",
+    "file": "NewQuest1.json",
+    "asset": "NewQuest1",
+    "path_id": "3454452429708824738",
+    "goal": 0,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 0,
+    "title": null,
+    "description": null
+  },
+  {
+    "id": "NewQuest2",
+    "file": "NewQuest2.json",
+    "asset": "NewQuest2",
+    "path_id": "-4646687034181938380",
+    "goal": 0,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 0,
+    "title": null,
+    "description": null
+  },
+  {
+    "id": "NewQuest3",
+    "file": "NewQuest3.json",
+    "asset": "NewQuest3",
+    "path_id": "-4961464987698646696",
+    "goal": 0,
+    "rewardTiers": [],
+    "factions": 0,
+    "trigger": 0,
+    "title": null,
+    "description": null
+  },
+  {
+    "id": "R_10Beans",
+    "file": "R_10Beans.json",
+    "asset": "R_10Beans",
+    "path_id": "-6870490067599691783",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_BEAN_TITLE",
+    "description": "QUEST_PLAY_10_BEAN_DESCRIPTION"
+  },
+  {
+    "id": "R_10Berries",
+    "file": "R_10Berries.json",
+    "asset": "R_10Berries",
+    "path_id": "-6227486634622422157",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_BERRY_TITLE",
+    "description": "QUEST_PLAY_10_BERRY_DESCRIPTION"
+  },
+  {
+    "id": "R_10Dancing",
+    "file": "R_10Dancing.json",
+    "asset": "R_10Dancing",
+    "path_id": "7578086219220034011",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_DANCING_TITLE",
+    "description": "QUEST_PLAY_10_DANCING_DESCRIPTION"
+  },
+  {
+    "id": "R_10Flowers",
+    "file": "R_10Flowers.json",
+    "asset": "R_10Flowers",
+    "path_id": "1279040317226969476",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_FLOWER_TITLE",
+    "description": "QUEST_PLAY_10_FLOWER_DESCRIPTION"
+  },
+  {
+    "id": "R_10Gadget",
+    "file": "R_10Gadget.json",
+    "asset": "R_10Gadget",
+    "path_id": "-2437590151963707566",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_GADGET_TITLE",
+    "description": "QUEST_PLAY_10_GADGET_DESCRIPTION"
+  },
+  {
+    "id": "R_10Imps",
+    "file": "R_10Imps.json",
+    "asset": "R_10Imps",
+    "path_id": "6235110043165941549",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_IMP_TITLE",
+    "description": "QUEST_PLAY_10_IMP_DESCRIPTION"
+  },
+  {
+    "id": "R_10Mushrooms",
+    "file": "R_10Mushrooms.json",
+    "asset": "R_10Mushrooms",
+    "path_id": "-3718112671346261530",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_MUSHROOM_TITLE",
+    "description": "QUEST_PLAY_10_MUSHROOM_DESCRIPTION"
+  },
+  {
+    "id": "R_10Nuts",
+    "file": "R_10Nuts.json",
+    "asset": "R_10Nuts",
+    "path_id": "-6109225950796572430",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_NUT_TITLE",
+    "description": "QUEST_PLAY_10_NUT_DESCRIPTION"
+  },
+  {
+    "id": "R_10Party",
+    "file": "R_10Party.json",
+    "asset": "R_10Party",
+    "path_id": "-5136121877090895673",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_PARTY_ZOMBIES_TITLE",
+    "description": "QUEST_PLAY_10_PARTY_ZOMBIES_DESCRIPTION"
+  },
+  {
+    "id": "R_10Peas",
+    "file": "R_10Peas.json",
+    "asset": "R_10Peas",
+    "path_id": "-6702402209245382040",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_PEAS_TITLE",
+    "description": "QUEST_PLAY_10_PEAS_DESCRIPTION"
+  },
+  {
+    "id": "R_10Pets",
+    "file": "R_10Pets.json",
+    "asset": "R_10Pets",
+    "path_id": "-1190065688939367702",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_PET_TITLE",
+    "description": "QUEST_PLAY_10_PET_DESCRIPTION"
+  },
+  {
+    "id": "R_10Sports",
+    "file": "R_10Sports.json",
+    "asset": "R_10Sports",
+    "path_id": "1987059231984720825",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_SPORTS_TITLE",
+    "description": "QUEST_PLAY_10_SPORTS_DESCRIPTION"
+  },
+  {
+    "id": "R_30Imps",
+    "file": "R_30Imps.json",
+    "asset": "R_30Imps",
+    "path_id": "-5297238339971362613",
+    "goal": 30,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_PLAY_30_IMP_DESCRIPTION"
+  },
+  {
+    "id": "R_30Peas",
+    "file": "R_30Peas.json",
+    "asset": "R_30Peas",
+    "path_id": "5030242783045119336",
+    "goal": 30,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_PLAY_30_PEAS_DESCRIPTION"
+  },
+  {
+    "id": "R_3Barrel",
+    "file": "R_3Barrel.json",
+    "asset": "R_3Barrel",
+    "path_id": "8415346551604637389",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_BARREL_TITLE",
+    "description": "QUEST_PLAY_3_BARREL_DESCRIPTION"
+  },
+  {
+    "id": "R_3Beans",
+    "file": "R_3Beans.json",
+    "asset": "R_3Beans",
+    "path_id": "-8773698992870828027",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_BEAN_TITLE",
+    "description": "QUEST_PLAY_3_BEAN_DESCRIPTION"
+  },
+  {
+    "id": "R_3Berries",
+    "file": "R_3Berries.json",
+    "asset": "R_3Berries",
+    "path_id": "6301534120984709260",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_BERRY_TITLE",
+    "description": "QUEST_PLAY_3_BERRY_DESCRIPTION"
+  },
+  {
+    "id": "R_3Dancing",
+    "file": "R_3Dancing.json",
+    "asset": "R_3Dancing",
+    "path_id": "7172938100583570169",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_DANCING_TITLE",
+    "description": "QUEST_PLAY_3_DANCING_DESCRIPTION"
+  },
+  {
+    "id": "R_3Flowers",
+    "file": "R_3Flowers.json",
+    "asset": "R_3Flowers",
+    "path_id": "-4393554062877974171",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_FLOWER_TITLE",
+    "description": "QUEST_PLAY_3_FLOWER_DESCRIPTION"
+  },
+  {
+    "id": "R_3Garg",
+    "file": "R_3Garg.json",
+    "asset": "R_3Garg",
+    "path_id": "-1264969246546847661",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_GARGANTUAR_TITLE",
+    "description": "QUEST_PLAY_3_GARGANTUAR_DESCRIPTION"
+  },
+  {
+    "id": "R_3Imps",
+    "file": "R_3Imps.json",
+    "asset": "R_3Imps",
+    "path_id": "-3424277178160634151",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_IMP_TITLE",
+    "description": "QUEST_PLAY_3_IMP_DESCRIPTION"
+  },
+  {
+    "id": "R_3Mushrooms",
+    "file": "R_3Mushrooms.json",
+    "asset": "R_3Mushrooms",
+    "path_id": "7527834349658992755",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_MUSHROOM_TITLE",
+    "description": "QUEST_PLAY_3_MUSHROOM_DESCRIPTION"
+  },
+  {
+    "id": "R_3Nuts",
+    "file": "R_3Nuts.json",
+    "asset": "R_3Nuts",
+    "path_id": "-2061227522935600919",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_NUT_TITLE",
+    "description": "QUEST_PLAY_3_NUT_DESCRIPTION"
+  },
+  {
+    "id": "R_3Peas",
+    "file": "R_3Peas.json",
+    "asset": "R_3Peas",
+    "path_id": "-5890825000826051637",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_PEAS_TITLE",
+    "description": "QUEST_PLAY_3_PEAS_DESCRIPTION"
+  },
+  {
+    "id": "R_3Pets",
+    "file": "R_3Pets.json",
+    "asset": "R_3Pets",
+    "path_id": "1338912995302854752",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_PET_TITLE",
+    "description": "QUEST_PLAY_3_PET_DESCRIPTION"
+  },
+  {
+    "id": "R_3Pirate",
+    "file": "R_3Pirate.json",
+    "asset": "R_3Pirate",
+    "path_id": "8222393030016488949",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_PIRATE_TITLE",
+    "description": "QUEST_PLAY_3_PIRATE_DESCRIPTION"
+  },
+  {
+    "id": "R_3Science",
+    "file": "R_3Science.json",
+    "asset": "R_3Science",
+    "path_id": "901960256103207253",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_SCIENCE_TITLE",
+    "description": "QUEST_PLAY_3_SCIENCE_DESCRIPTION"
+  },
+  {
+    "id": "R_3Sports",
+    "file": "R_3Sports.json",
+    "asset": "R_3Sports",
+    "path_id": "4135574697751613566",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_SPORTS_TITLE",
+    "description": "QUEST_PLAY_3_SPORTS_DESCRIPTION"
+  },
+  {
+    "id": "R_5Barrel",
+    "file": "R_5Barrel.json",
+    "asset": "R_5Barrel",
+    "path_id": "-1054115673059511754",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_BARREL_TITLE",
+    "description": "QUEST_PLAY_5_BARREL_DESCRIPTION"
+  },
+  {
+    "id": "R_5Beans",
+    "file": "R_5Beans.json",
+    "asset": "R_5Beans",
+    "path_id": "8054549793595138809",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_BEAN_TITLE",
+    "description": "QUEST_PLAY_5_BEAN_DESCRIPTION"
+  },
+  {
+    "id": "R_5Berries",
+    "file": "R_5Berries.json",
+    "asset": "R_5Berries",
+    "path_id": "-5193203545404159455",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_BERRY_TITLE",
+    "description": "QUEST_PLAY_5_BERRY_DESCRIPTION"
+  },
+  {
+    "id": "R_5Dancing",
+    "file": "R_5Dancing.json",
+    "asset": "R_5Dancing",
+    "path_id": "3418113661797531878",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_DANCING_TITLE",
+    "description": "QUEST_PLAY_5_DANCING_DESCRIPTION"
+  },
+  {
+    "id": "R_5Flowers",
+    "file": "R_5Flowers.json",
+    "asset": "R_5Flowers",
+    "path_id": "9075465487028734858",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_FLOWER_TITLE",
+    "description": "QUEST_PLAY_5_FLOWER_DESCRIPTION"
+  },
+  {
+    "id": "R_5Gadget",
+    "file": "R_5Gadget.json",
+    "asset": "R_5Gadget",
+    "path_id": "-3704777994581479212",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_GADGET_TITLE",
+    "description": "QUEST_PLAY_5_GADGET_DESCRIPTION"
+  },
+  {
+    "id": "R_5Gourmet_event",
+    "file": "R_5Gourmet_event.json",
+    "asset": "R_5Gourmet_event",
+    "path_id": "-699934259262625964",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_PARTY_ZOMBIES_TITLE",
+    "description": "QUEST_PLAY_10_PARTY_ZOMBIES_DESCRIPTION"
+  },
+  {
+    "id": "R_5Imps",
+    "file": "R_5Imps.json",
+    "asset": "R_5Imps",
+    "path_id": "2248215937433382128",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_IMP_TITLE",
+    "description": "QUEST_PLAY_5_IMP_DESCRIPTION"
+  },
+  {
+    "id": "R_5Mushrooms",
+    "file": "R_5Mushrooms.json",
+    "asset": "R_5Mushrooms",
+    "path_id": "-26078158486239177",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_MUSHROOM_TITLE",
+    "description": "QUEST_PLAY_5_MUSHROOM_DESCRIPTION"
+  },
+  {
+    "id": "R_5Nuts",
+    "file": "R_5Nuts.json",
+    "asset": "R_5Nuts",
+    "path_id": "-4008581690781204189",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_NUT_TITLE",
+    "description": "QUEST_PLAY_5_NUT_DESCRIPTION"
+  },
+  {
+    "id": "R_5Peas",
+    "file": "R_5Peas.json",
+    "asset": "R_5Peas",
+    "path_id": "3542933511488968698",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_PEAS_TITLE",
+    "description": "QUEST_PLAY_5_PEAS_DESCRIPTION"
+  },
+  {
+    "id": "R_5Pets",
+    "file": "R_5Pets.json",
+    "asset": "R_5Pets",
+    "path_id": "-5916484039530225538",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_PET_TITLE",
+    "description": "QUEST_PLAY_5_PET_DESCRIPTION"
+  },
+  {
+    "id": "R_5Pirate",
+    "file": "R_5Pirate.json",
+    "asset": "R_5Pirate",
+    "path_id": "192501601437147229",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_PIRATE_TITLE",
+    "description": "QUEST_PLAY_5_PIRATE_DESCRIPTION"
+  },
+  {
+    "id": "R_5Sports",
+    "file": "R_5Sports.json",
+    "asset": "R_5Sports",
+    "path_id": "5512983612869600383",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_SPORTS_TITLE",
+    "description": "QUEST_PLAY_5_SPORTS_DESCRIPTION"
+  },
+  {
+    "id": "R_Bounce_1_Card",
+    "file": "R_Bounce_1_Card.json",
+    "asset": "R_Bounce_1_Card",
+    "path_id": "-4098596717233541265",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 9,
+    "title": "QUEST_BOUNCE_1_CARD_TITLE",
+    "description": "QUEST_BOUNCE_1_CARD_DESCRIPTION"
+  },
+  {
+    "id": "R_Buff_3_Plant_Strength",
+    "file": "R_Buff_3_Plant_Strength.json",
+    "asset": "R_Buff_3_Plant_Strength",
+    "path_id": "2453140627070205452",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "QUEST_BUFF_3_PLANTS_STRENGTH_TITLE",
+    "description": "QUEST_BUFF_3_PLANTS_STRENGTH_DESCRIPTION"
+  },
+  {
+    "id": "R_Buff_3_Zombie_Strength",
+    "file": "R_Buff_3_Zombie_Strength.json",
+    "asset": "R_Buff_3_Zombie_Strength",
+    "path_id": "7276941286003428358",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "QUEST_BUFF_3_ZOMBIES_STRENGTH_TITLE",
+    "description": "QUEST_BUFF_3_ZOMBIES_STRENGTH_DESCRIPTION"
+  },
+  {
+    "id": "R_Buff_Plant_Strength_To_6",
+    "file": "R_Buff_Plant_Strength_To_6.json",
+    "asset": "R_Buff_Plant_Strength_To_6",
+    "path_id": "1911701984901631992",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 3,
+    "title": "QUEST_BUFF_PLANT_TO_6_STRENGTH_TITLE",
+    "description": "QUEST_BUFF_PLANT_TO_6_STRENGTH_DESCRIPTION"
+  },
+  {
+    "id": "R_Buff_Zombie_Strength_To_6",
+    "file": "R_Buff_Zombie_Strength_To_6.json",
+    "asset": "R_Buff_Zombie_Strength_To_6",
+    "path_id": "4283195170166455696",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 3,
+    "title": "QUEST_BUFF_ZOMBIE_TO_6_STRENGTH_TITLE",
+    "description": "QUEST_BUFF_ZOMBIE_TO_6_STRENGTH_DESCRIPTION"
+  },
+  {
+    "id": "R_Craft1Card",
+    "file": "R_Craft1Card.json",
+    "asset": "R_Craft1Card",
+    "path_id": "1600366973161164239",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 20,
+    "title": "QUEST_CRAFTING_CRAFT_1_TITLE",
+    "description": "QUEST_CRAFTING_CRAFT_1_DESCRIPTION"
+  },
+  {
+    "id": "R_Craft1CardTut",
+    "file": "R_Craft1CardTut.json",
+    "asset": "R_Craft1CardTut",
+    "path_id": "-3816817836088129039",
+    "goal": 1,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 2,
+    "trigger": 20,
+    "title": "QUEST_CRAFTING_CRAFT_1_TITLE",
+    "description": "QUEST_CRAFTING_CRAFT_1_TUTORIAL_DESCRIPTION"
+  },
+  {
+    "id": "R_Craft3Cards",
+    "file": "R_Craft3Cards.json",
+    "asset": "R_Craft3Cards",
+    "path_id": "5280170928016577774",
+    "goal": 3,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 2,
+    "trigger": 20,
+    "title": "QUEST_CRAFTING_CRAFT_3_TITLE",
+    "description": "QUEST_CRAFTING_CRAFT_3_DESCRIPTION"
+  },
+  {
+    "id": "R_Craft_1_Card_event",
+    "file": "R_Craft_1_Card_event.json",
+    "asset": "R_Craft_1_Card_event",
+    "path_id": "-1887022795166580149",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 20,
+    "title": "QUEST_CRAFTING_CRAFT_1_TITLE",
+    "description": "QUEST_CRAFTING_CRAFT_1_DESCRIPTION"
+  },
+  {
+    "id": "R_Destroy200P",
+    "file": "R_Destroy200P.json",
+    "asset": "R_Destroy200P",
+    "path_id": "3373876417376820148",
+    "goal": 200,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 1,
+    "trigger": 21,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_DESTROY_200_PLANTS_DESCRIPTION"
+  },
+  {
+    "id": "R_Destroy200Z",
+    "file": "R_Destroy200Z.json",
+    "asset": "R_Destroy200Z",
+    "path_id": "5712299478980490446",
+    "goal": 200,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 0,
+    "trigger": 21,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_DESTROY_200_ZOMBIES_DESCRIPTION"
+  },
+  {
+    "id": "R_Destroy25P",
+    "file": "R_Destroy25P.json",
+    "asset": "R_Destroy25P",
+    "path_id": "-971887112146456718",
+    "goal": 25,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 21,
+    "title": "QUEST_DESTROY_25_PLANTS_TITLE",
+    "description": "QUEST_DESTROY_25_PLANTS_DESCRIPTION"
+  },
+  {
+    "id": "R_Destroy25Z",
+    "file": "R_Destroy25Z.json",
+    "asset": "R_Destroy25Z",
+    "path_id": "-5777525220619026257",
+    "goal": 25,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 21,
+    "title": "QUEST_DESTROY_25_ZOMBIES_TITLE",
+    "description": "QUEST_DESTROY_25_ZOMBIES_DESCRIPTION"
+  },
+  {
+    "id": "R_DestroyZombieQuest",
+    "file": "R_DestroyZombieQuest.json",
+    "asset": "R_DestroyZombieQuest",
+    "path_id": "-849934885377541344",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 21,
+    "title": "QUEST_DESTROY_1_ZOMBIE_TITLE",
+    "description": "QUEST_DESTROY_1_ZOMBIE_DESCRIPTION"
+  },
+  {
+    "id": "R_Destroy_5_Plants",
+    "file": "R_Destroy_5_Plants.json",
+    "asset": "R_Destroy_5_Plants",
+    "path_id": "616632745328277903",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 21,
+    "title": "QUEST_DESTROY_5_PLANTS_TITLE",
+    "description": "QUEST_DESTROY_5_PLANTS_DESCRIPTION"
+  },
+  {
+    "id": "R_Destroy_5_Zombies",
+    "file": "R_Destroy_5_Zombies.json",
+    "asset": "R_Destroy_5_Zombies",
+    "path_id": "-1878079358344810896",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 21,
+    "title": "QUEST_DESTROY_5_ZOMBIES_TITLE",
+    "description": "QUEST_DESTROY_5_ZOMBIES_DESCRIPTION"
+  },
+  {
+    "id": "R_Do200DamageAsPlant",
+    "file": "R_Do200DamageAsPlant.json",
+    "asset": "R_Do200DamageAsPlant",
+    "path_id": "4190224754251520423",
+    "goal": 200,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_DO_200_DAMAGE_AS_PLANT_DESCRIPTION"
+  },
+  {
+    "id": "R_Do200DamageAsZombie",
+    "file": "R_Do200DamageAsZombie.json",
+    "asset": "R_Do200DamageAsZombie",
+    "path_id": "5328621939462319238",
+    "goal": 200,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_DO_200_DAMAGE_AS_ZOMBIE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsBrainFreeze",
+    "file": "R_Do20AsBrainFreeze.json",
+    "asset": "R_Do20AsBrainFreeze",
+    "path_id": "7332831869074415609",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASBRAINFREEZE_TITLE",
+    "description": "QUEST_DO20ASBRAINFREEZE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsChompzilla",
+    "file": "R_Do20AsChompzilla.json",
+    "asset": "R_Do20AsChompzilla",
+    "path_id": "-2430988316427697280",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASCHOMPZILLA_TITLE",
+    "description": "QUEST_DO20ASCHOMPZILLA_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsCitron",
+    "file": "R_Do20AsCitron.json",
+    "asset": "R_Do20AsCitron",
+    "path_id": "6315536975520197884",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASCITRON_TITLE",
+    "description": "QUEST_DO20ASCITRON_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsCptCombustible",
+    "file": "R_Do20AsCptCombustible.json",
+    "asset": "R_Do20AsCptCombustible",
+    "path_id": "-7342403456859339742",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASCPTCOMBUSTIBLE_TITLE",
+    "description": "QUEST_DO20ASCPTCOMBUSTIBLE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsElectricBoogaloo",
+    "file": "R_Do20AsElectricBoogaloo.json",
+    "asset": "R_Do20AsElectricBoogaloo",
+    "path_id": "-8777878999824678052",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASELECTRICBOOGALOO_TITLE",
+    "description": "QUEST_DO20ASELECTRICBOOGALOO_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsGrassKnuckles",
+    "file": "R_Do20AsGrassKnuckles.json",
+    "asset": "R_Do20AsGrassKnuckles",
+    "path_id": "-2890474275368644813",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASGRASSKNUCKLES_TITLE",
+    "description": "QUEST_DO20ASGRASSKNUCKLES_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsGreenShadow",
+    "file": "R_Do20AsGreenShadow.json",
+    "asset": "R_Do20AsGreenShadow",
+    "path_id": "6277421157042161181",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASGREENSHADOW_TITLE",
+    "description": "QUEST_DO20ASGREENSHADOW_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsImmorticia",
+    "file": "R_Do20AsImmorticia.json",
+    "asset": "R_Do20AsImmorticia",
+    "path_id": "11937622091368417",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASIMMORTICIA_TITLE",
+    "description": "QUEST_DO20ASIMMORTICIA_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsImpfinity",
+    "file": "R_Do20AsImpfinity.json",
+    "asset": "R_Do20AsImpfinity",
+    "path_id": "5024324490824118858",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASIMPFINITY_TITLE",
+    "description": "QUEST_DO20ASIMPFINITY_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsNeptuna",
+    "file": "R_Do20AsNeptuna.json",
+    "asset": "R_Do20AsNeptuna",
+    "path_id": "-369182454259690225",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASNEPTUNA_TITLE",
+    "description": "QUEST_DO20ASNEPTUNA_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsNightCap",
+    "file": "R_Do20AsNightCap.json",
+    "asset": "R_Do20AsNightCap",
+    "path_id": "7326676618264618451",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASNIGHTCAP_TITLE",
+    "description": "QUEST_DO20ASNIGHTCAP_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsProfBrainstorm",
+    "file": "R_Do20AsProfBrainstorm.json",
+    "asset": "R_Do20AsProfBrainstorm",
+    "path_id": "-8951489958398500969",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASPROFBRAINSTORM_TITLE",
+    "description": "QUEST_DO20ASPROFBRAINSTORM_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsRose",
+    "file": "R_Do20AsRose.json",
+    "asset": "R_Do20AsRose",
+    "path_id": "-2571630155390680295",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASROSE_TITLE",
+    "description": "QUEST_DO20ASROSE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsRustbolt",
+    "file": "R_Do20AsRustbolt.json",
+    "asset": "R_Do20AsRustbolt",
+    "path_id": "-248121430391059734",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASRUSTBOLT_TITLE",
+    "description": "QUEST_DO20ASRUSTBOLT_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsSmash",
+    "file": "R_Do20AsSmash.json",
+    "asset": "R_Do20AsSmash",
+    "path_id": "-8084398890518699897",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASSMASH_TITLE",
+    "description": "QUEST_DO20ASSMASH_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsSolarFlare",
+    "file": "R_Do20AsSolarFlare.json",
+    "asset": "R_Do20AsSolarFlare",
+    "path_id": "329254142827661620",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASSOLARFLARE_TITLE",
+    "description": "QUEST_DO20ASSOLARFLARE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsSpudow",
+    "file": "R_Do20AsSpudow.json",
+    "asset": "R_Do20AsSpudow",
+    "path_id": "7675726913672908560",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASSPUDOW_TITLE",
+    "description": "QUEST_DO20ASSPUDOW_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20AsWallKnight",
+    "file": "R_Do20AsWallKnight.json",
+    "asset": "R_Do20AsWallKnight",
+    "path_id": "-7476939306913866092",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASWALLKNIGHT_TITLE",
+    "description": "QUEST_DO20ASWALLKNIGHT_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20DamageAsSuperBrainz",
+    "file": "R_Do20DamageAsSuperBrainz.json",
+    "asset": "R_Do20DamageAsSuperBrainz",
+    "path_id": "8665146184401077808",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASSUPERBRAINZ_TITLE",
+    "description": "QUEST_DO20ASSUPERBRAINZ_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20DamageAsZMech",
+    "file": "R_Do20DamageAsZMech.json",
+    "asset": "R_Do20DamageAsZMech",
+    "path_id": "318275905616340939",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASZMECH_TITLE",
+    "description": "QUEST_DO20ASZMECH_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20asBetaCarrotina",
+    "file": "R_Do20asBetaCarrotina.json",
+    "asset": "R_Do20asBetaCarrotina",
+    "path_id": "-792100060340914661",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO20ASBETACARROTINA_TITLE",
+    "description": "QUEST_DO20ASBETACARROTINA_DESCRIPTION"
+  },
+  {
+    "id": "R_Do20asHugeGiganticus",
+    "file": "R_Do20asHugeGiganticus.json",
+    "asset": "R_Do20asHugeGiganticus",
+    "path_id": "3407927583657230726",
+    "goal": 20,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO20ASHUGEGIGANTICUS_TITLE",
+    "description": "QUEST_DO20ASHUGEGIGANTICUS_DESCRIPTION"
+  },
+  {
+    "id": "R_Do30",
+    "file": "R_Do30.json",
+    "asset": "R_Do30",
+    "path_id": "6913032352211100880",
+    "goal": 30,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 1,
+    "title": "QUEST_DO_30_DAMAGE_TITLE",
+    "description": "QUEST_DO_30_DAMAGE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do300",
+    "file": "R_Do300.json",
+    "asset": "R_Do300",
+    "path_id": "-3889815475376327856",
+    "goal": 300,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 2,
+    "trigger": 1,
+    "title": "QUEST_DO_300_DAMAGE_TITLE",
+    "description": "QUEST_DO_300_DAMAGE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do30DamageAsPlant",
+    "file": "R_Do30DamageAsPlant.json",
+    "asset": "R_Do30DamageAsPlant",
+    "path_id": "-1914589672731292880",
+    "goal": 30,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 1,
+    "title": "QUEST_DO_30_DAMAGE_AS_PLANT_TITLE",
+    "description": "QUEST_DO_30_DAMAGE_AS_PLANT_DESCRIPTION"
+  },
+  {
+    "id": "R_Do30DamageAsZombie",
+    "file": "R_Do30DamageAsZombie.json",
+    "asset": "R_Do30DamageAsZombie",
+    "path_id": "514885627261967861",
+    "goal": 30,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 1,
+    "title": "QUEST_DO_30_DAMAGE_AS_ZOMBIE_TITLE",
+    "description": "QUEST_DO_30_DAMAGE_AS_ZOMBIE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do50",
+    "file": "R_Do50.json",
+    "asset": "R_Do50",
+    "path_id": "5433855324658318278",
+    "goal": 50,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 1,
+    "title": "QUEST_DO_50_DAMAGE_TITLE",
+    "description": "QUEST_DO_50_DAMAGE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do_1_Bonus_Attack",
+    "file": "R_Do_1_Bonus_Attack.json",
+    "asset": "R_Do_1_Bonus_Attack",
+    "path_id": "-2232369578741485062",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 2,
+    "title": "QUEST_DO_1_BONUS_ATTACK_TITLE",
+    "description": "QUEST_DO_1_BONUS_ATTACK_DESCRIPTION"
+  },
+  {
+    "id": "R_Do_5_Antihero_Damage",
+    "file": "R_Do_5_Antihero_Damage.json",
+    "asset": "R_Do_5_Antihero_Damage",
+    "path_id": "338782460299384039",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 1,
+    "title": "QUEST_DO_5_ANTIHERO_DAMAGE_TITLE",
+    "description": "QUEST_DO_5_ANTIHERO_DAMAGE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do_5_Bullseye_Damage",
+    "file": "R_Do_5_Bullseye_Damage.json",
+    "asset": "R_Do_5_Bullseye_Damage",
+    "path_id": "7749934102701613026",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 1,
+    "title": "QUEST_DO_5_BULLSEYE_DAMAGE_TITLE",
+    "description": "QUEST_DO_5_BULLSEYE_DAMAGE_DESCRIPTION"
+  },
+  {
+    "id": "R_Do_5_Strikethrough_Damage",
+    "file": "R_Do_5_Strikethrough_Damage.json",
+    "asset": "R_Do_5_Strikethrough_Damage",
+    "path_id": "-1256470743330734909",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 1,
+    "title": "QUEST_DO_5_STRIKETHROUGH_DAMAGE_TITLE",
+    "description": "QUEST_DO_5_STRIKETHROUGH_DAMAGE_DESCRIPTION"
+  },
+  {
+    "id": "R_Draw_1",
+    "file": "R_Draw_1.json",
+    "asset": "R_Draw_1",
+    "path_id": "1959361730390474048",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 8,
+    "title": "QUEST_DRAW_1_TITLE",
+    "description": "QUEST_DRAW_1_DESCRIPTION"
+  },
+  {
+    "id": "R_Fill_All_Lanes_Plants",
+    "file": "R_Fill_All_Lanes_Plants.json",
+    "asset": "R_Fill_All_Lanes_Plants",
+    "path_id": "-3066843715448593744",
+    "goal": 1,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_FILL_ALL_LANES_PLANTS_TITLE",
+    "description": "QUEST_FILL_ALL_LANES_PLANTS_DESCRIPTION"
+  },
+  {
+    "id": "R_Fill_All_Lanes_Zombie",
+    "file": "R_Fill_All_Lanes_Zombie.json",
+    "asset": "R_Fill_All_Lanes_Zombie",
+    "path_id": "6413531890613270492",
+    "goal": 1,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_FILL_ALL_LANES_ZOMBIES_TITLE",
+    "description": "QUEST_FILL_ALL_LANES_ZOMBIES_DESCRIPTION"
+  },
+  {
+    "id": "R_Freeze_1_Zombie",
+    "file": "R_Freeze_1_Zombie.json",
+    "asset": "R_Freeze_1_Zombie",
+    "path_id": "-5481082788288208480",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 10,
+    "title": "QUEST_FREEZE_1_ZOMBIE_TITLE",
+    "description": "QUEST_FREEZE_1_ZOMBIE_DESCRIPTION"
+  },
+  {
+    "id": "R_Freeze_5_Zombie",
+    "file": "R_Freeze_5_Zombie.json",
+    "asset": "R_Freeze_5_Zombies_event",
+    "path_id": "8193134726663827348",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 10,
+    "title": "QUEST_FREEZE_5_ZOMBIES_EVENT_TITLE",
+    "description": "QUEST_FREEZE_5_ZOMBIES_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_Gain_10_Health_event",
+    "file": "R_Gain_10_Health_event.json",
+    "asset": "R_Gain_10_Health_event",
+    "path_id": "-2483450943173955287",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 11,
+    "title": "QUEST_GAIN_10_HEALTH_EVENT_TITLE",
+    "description": "QUEST_GAIN_10_HEALTH_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_GuaMeg",
+    "file": "R_GuaMeg.json",
+    "asset": "R_GuaMeg",
+    "path_id": "7605142116062901957",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "R_GUAMEG_TITLE",
+    "description": "R_GUAMEG_DESC"
+  },
+  {
+    "id": "R_GuaSma",
+    "file": "R_GuaSma.json",
+    "asset": "R_GuaSma",
+    "path_id": "-1019833490485512961",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "Test",
+    "description": "Win 3 as Guardian or Smarty"
+  },
+  {
+    "id": "R_GuaSol",
+    "file": "R_GuaSol.json",
+    "asset": "R_GuaSol",
+    "path_id": "5847173630909025196",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "R_GUASOL_TITLE",
+    "description": "R_GUASOL_DESC"
+  },
+  {
+    "id": "R_Heal_Hero_4",
+    "file": "R_Heal_Hero_4.json",
+    "asset": "R_Heal_Hero_4",
+    "path_id": "483186525092474983",
+    "goal": 4,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 11,
+    "title": "QUEST_HEAL_HERO_4_TITLE",
+    "description": "QUEST_HEAL_HERO_4_DESCRIPTION"
+  },
+  {
+    "id": "R_Make_2_Sun",
+    "file": "R_Make_2_Sun.json",
+    "asset": "R_Make_2_Sun",
+    "path_id": "985123592424385887",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 19,
+    "title": "QUEST_MAKE_2_SUN_TITLE",
+    "description": "QUEST_MAKE_2_SUN_DESCRIPTION"
+  },
+  {
+    "id": "R_MegKab",
+    "file": "R_MegKab.json",
+    "asset": "R_MegKab",
+    "path_id": "5489460970610175372",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "R_MEGKAB_TITLE",
+    "description": "R_MEGKAB_DESC"
+  },
+  {
+    "id": "R_MegSma",
+    "file": "R_MegSma.json",
+    "asset": "R_MegSma",
+    "path_id": "-7780612696714512158",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "R_MEGSMA_TITLE",
+    "description": "R_MEGSMA_DESC"
+  },
+  {
+    "id": "R_MegSol",
+    "file": "R_MegSol.json",
+    "asset": "R_MegSol",
+    "path_id": "-740031920506659655",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "R_MEGSOL_TITLE",
+    "description": "R_MEGSOL_DESC"
+  },
+  {
+    "id": "R_Move_1_Card",
+    "file": "R_Move_1_Card.json",
+    "asset": "R_Move_1_Card",
+    "path_id": "-3834760245215649663",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 4,
+    "title": "QUEST_MOVE_1_CARD_TITLE",
+    "description": "QUEST_MOVE_1_CARD_DESCRIPTION"
+  },
+  {
+    "id": "R_PVP5Win",
+    "file": "R_PVP5Win.json",
+    "asset": "R_PVP5Win",
+    "path_id": "-1769812465034306837",
+    "goal": 5,
+    "rewardTiers": [
+      2
+    ],
+    "factions": 2,
+    "trigger": 22,
+    "title": "QUEST_WIN_5_PVP_TITLE",
+    "description": "QUEST_WIN_5_PVP_DESCRIPTION"
+  },
+  {
+    "id": "R_PVPWin",
+    "file": "R_PVPWin.json",
+    "asset": "R_PVPWin",
+    "path_id": "-257672164496498656",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 22,
+    "title": "QUEST_WIN_PVP_TITLE",
+    "description": "QUEST_WIN_PVP_DESCRIPTION"
+  },
+  {
+    "id": "R_PVPWinZombies",
+    "file": "R_PVPWinZombies.json",
+    "asset": "R_PVPWinZombies",
+    "path_id": "-573549540655453137",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "R_PVPWINZOMBIES_TITLE",
+    "description": "R_PVPWINZOMBIES_DESCRIPTION"
+  },
+  {
+    "id": "R_Play10Monstersevent",
+    "file": "R_Play10Monstersevent.json",
+    "asset": "R_Play10Monstersevent",
+    "path_id": "-6384099847449668276",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_MONSTERS_EVENT_TITLE",
+    "description": "QUEST_PLAY_10_MONSTERS_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_Play10Plants5",
+    "file": "R_Play10Plants5.json",
+    "asset": "R_Play10Plants5",
+    "path_id": "7413184604010480930",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_PLANTS_COST_5_OR_MORE_TITLE",
+    "description": "QUEST_PLAY_10_PLANTS_COST_5_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play10Sports3Levent",
+    "file": "R_Play10Sports3Levent.json",
+    "asset": "R_Play10Sports3Levent",
+    "path_id": "1908962656931347208",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_EVT_OLYMPICS_TITLE",
+    "description": "QUEST_EVT_PLAY_10_SPORTS_3_OR_LESS_DESCRIPTION"
+  },
+  {
+    "id": "R_Play10Sports5event",
+    "file": "R_Play10Sports5event.json",
+    "asset": "R_Play10Sports5event",
+    "path_id": "-5845965837158441066",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_EVT_OLYMPICS_TITLE",
+    "description": "QUEST_EVT_PLAY_10_SPORTS_5_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play10Tricksevent",
+    "file": "R_Play10Tricksevent.json",
+    "asset": "R_Play10Tricksevent",
+    "path_id": "441267499276479374",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_TRICKS_EVENT_TITLE",
+    "description": "QUEST_PLAY_10_TRICKS_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_Play10Trickseventcard",
+    "file": "R_Play10Trickseventcard.json",
+    "asset": "R_Play10Trickseventcard",
+    "path_id": "8320635521229839512",
+    "goal": 10,
+    "rewardTiers": [
+      14
+    ],
+    "factions": 2,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_TRICKS_EVENT_TITLE",
+    "description": "QUEST_PLAY_10_TRICKS_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_Play10Zombies5",
+    "file": "R_Play10Zombies5.json",
+    "asset": "R_Play10Zombies5",
+    "path_id": "-1211353039270378421",
+    "goal": 10,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_10_ZOMBIES_COST_5_OR_MORE_TITLE",
+    "description": "QUEST_PLAY_10_ZOMBIES_COST_5_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play3Plants4",
+    "file": "R_Play3Plants4.json",
+    "asset": "R_Play3Plants4",
+    "path_id": "3979879109846992102",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_PLANTS_COST_4_OR_MORE_TITLE",
+    "description": "QUEST_PLAY_3_PLANTS_COST_4_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play3Sports3Levent",
+    "file": "R_Play3Sports3Levent.json",
+    "asset": "R_Play3Sports3Levent",
+    "path_id": "-278411845417838222",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_EVT_OLYMPICS_TITLE",
+    "description": "QUEST_EVT_PLAY_3_SPORTS_3_OR_LESS_DESCRIPTION"
+  },
+  {
+    "id": "R_Play3Sports5event",
+    "file": "R_Play3Sports5event.json",
+    "asset": "R_Play3Sports5event",
+    "path_id": "1400774559674685130",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_EVT_OLYMPICS_TITLE",
+    "description": "QUEST_EVT_PLAY_3_SPORTS_5_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play3Zombies4",
+    "file": "R_Play3Zombies4.json",
+    "asset": "R_Play3Zombies4",
+    "path_id": "6607137966206582010",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_ZOMBIES_COST_4_OR_MORE_TITLE",
+    "description": "QUEST_PLAY_3_ZOMBIES_COST_4_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play50Plants3L",
+    "file": "R_Play50Plants3L.json",
+    "asset": "R_Play50Plants3L",
+    "path_id": "-5620034981824914829",
+    "goal": 50,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_PLAY_50_PLANTS_COST_3_OR_LESS_DESCRIPTION"
+  },
+  {
+    "id": "R_Play50Plants5",
+    "file": "R_Play50Plants5.json",
+    "asset": "R_Play50Plants5",
+    "path_id": "-5576613970680822326",
+    "goal": 50,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_PLAY_50_PLANTS_COST_5_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play50Zombies3L",
+    "file": "R_Play50Zombies3L.json",
+    "asset": "R_Play50Zombies3L",
+    "path_id": "-1383508281020516765",
+    "goal": 50,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_PLAY_50_ZOMBIES_COST_3_OR_LESS_DESCRIPTION"
+  },
+  {
+    "id": "R_Play50Zombies5",
+    "file": "R_Play50Zombies5.json",
+    "asset": "R_Play50Zombies5",
+    "path_id": "-1653827491143643391",
+    "goal": 50,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_PLAY_50_ZOMBIES_COST_5_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play5Plants3L",
+    "file": "R_Play5Plants3L.json",
+    "asset": "R_Play5Plants3L",
+    "path_id": "-6286528384823913027",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_PLANTS_COST_3_OR_LESS_TITLE",
+    "description": "QUEST_PLAY_5_PLANTS_COST_3_OR_LESS_DESCRIPTION"
+  },
+  {
+    "id": "R_Play5Plants5",
+    "file": "R_Play5Plants5.json",
+    "asset": "R_Play5Plants5",
+    "path_id": "2932446370772806730",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_PLANTS_COST_5_OR_MORE_TITLE",
+    "description": "QUEST_PLAY_5_PLANTS_COST_5_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play5Sports3Levent",
+    "file": "R_Play5Sports3Levent.json",
+    "asset": "R_Play5Sports3Levent",
+    "path_id": "-1456299815759169857",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_EVT_OLYMPICS_TITLE",
+    "description": "QUEST_EVT_PLAY_5_SPORTS_3_OR_LESS_DESCRIPTION"
+  },
+  {
+    "id": "R_Play5Sports5event",
+    "file": "R_Play5Sports5event.json",
+    "asset": "R_Play5Sports5event",
+    "path_id": "-5842565635433021438",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_EVT_OLYMPICS_TITLE",
+    "description": "QUEST_EVT_PLAY_5_SPORTS_5_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play5Squashevent",
+    "file": "R_Play5Squashevent.json",
+    "asset": "R_Play5Squashevent",
+    "path_id": "8060248759453448946",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_SQUASH_EVENT_TITLE",
+    "description": "QUEST_PLAY_5_SQUASH_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_Play5Zombies3L",
+    "file": "R_Play5Zombies3L.json",
+    "asset": "R_Play5Zombies3L",
+    "path_id": "8091071891885568292",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_ZOMBIES_COST_3_OR_LESS_TITLE",
+    "description": "QUEST_PLAY_5_ZOMBIES_COST_3_OR_LESS_DESCRIPTION"
+  },
+  {
+    "id": "R_Play5Zombies5",
+    "file": "R_Play5Zombies5.json",
+    "asset": "R_Play5Zombies5",
+    "path_id": "587761658090376497",
+    "goal": 5,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_ZOMBIES_COST_5_OR_MORE_TITLE",
+    "description": "QUEST_PLAY_5_ZOMBIES_COST_5_OR_MORE_DESCRIPTION"
+  },
+  {
+    "id": "R_PlayBeanQuest",
+    "file": "R_PlayBeanQuest.json",
+    "asset": "R_PlayBeanQuest",
+    "path_id": "1608033586931877171",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_1_BEAN_TITLE",
+    "description": "QUEST_PLAY_1_BEAN_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_2_Gravestone",
+    "file": "R_Play_2_Gravestone.json",
+    "asset": "R_Play_2_Gravestone",
+    "path_id": "-4270199874883605333",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_2_GRAVESTONE_TITLE",
+    "description": "QUEST_PLAY_2_GRAVESTONE_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_2_Plant_Water",
+    "file": "R_Play_2_Plant_Water.json",
+    "asset": "R_Play_2_Plant_Water",
+    "path_id": "-6064840379327994002",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_2_PLANT_IN_WATER_TITLE",
+    "description": "QUEST_PLAY_2_PLANT_IN_WATER_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_2_Teamup",
+    "file": "R_Play_2_Teamup.json",
+    "asset": "R_Play_2_Teamup",
+    "path_id": "-2050700336423887520",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_2_TEAMUP_TITLE",
+    "description": "QUEST_PLAY_2_TEAMUP_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_2_Zombie_Water",
+    "file": "R_Play_2_Zombie_Water.json",
+    "asset": "R_Play_2_Zombie_Water",
+    "path_id": "4328974285635752977",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_2_ZOMBIE_IN_WATER_TITLE",
+    "description": "QUEST_PLAY_2_ZOMBIE_IN_WATER_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_3_Tricks",
+    "file": "R_Play_3_Tricks.json",
+    "asset": "R_Play_3_Tricks",
+    "path_id": "46692297482966785",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 0,
+    "title": "QUEST_PLAY_3_TRICKS_TITLE",
+    "description": "QUEST_PLAY_3_TRICKS_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_5_Gourmet_event",
+    "file": "R_Play_5_Gourmet_event.json",
+    "asset": "R_Play_5_Gourmet_event",
+    "path_id": "-4823371437783192139",
+    "goal": 5,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 0,
+    "title": "QUEST_PLAY_5_GOURMET_EVENT_TITLE",
+    "description": "QUEST_PLAY_5_GOURMET_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_Cornucopia_event",
+    "file": "R_Play_Cornucopia_event.json",
+    "asset": "R_Play_Cornucopia_event",
+    "path_id": "-5024431591302357218",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_CORNUCOPIA_EVENT_TITLE",
+    "description": "QUEST_PLAY_CORNUCOPIA_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_Fireworks_Zombie_event",
+    "file": "R_Play_Fireworks_Zombie_event.json",
+    "asset": "R_Play_Fireworks_Zombie_event",
+    "path_id": "-2487843888254428459",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_FIREWORKS_ZOMBIE_EVENT_TITLE",
+    "description": "QUEST_PLAY_FIREWORKS_ZOMBIE_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_Medic_event",
+    "file": "R_Play_Medic_event.json",
+    "asset": "R_Play_Medic_event",
+    "path_id": "-1825621899333633125",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_MEDIC_EVENT_TITLE",
+    "description": "QUEST_PLAY_MEDIC_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_Pepper_MD_event",
+    "file": "R_Play_Pepper_MD_event.json",
+    "asset": "R_Play_Pepper_MD_event",
+    "path_id": "-5137105725307790109",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_PEPPER_MD_EVENT_TITLE",
+    "description": "QUEST_PLAY_PEPPER_MD_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_Play_Sweet_Potato_event",
+    "file": "R_Play_Sweet_Potato_event.json",
+    "asset": "R_Play_Sweet_Potato_event",
+    "path_id": "5739012511471382570",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 0,
+    "title": "QUEST_PLAY_SWEET_POTATO_EVENT_TITLE",
+    "description": "QUEST_PLAY_SWEET_POTATO_EVENT_DESCRIPTION"
+  },
+  {
+    "id": "R_RankedWin",
+    "file": "R_RankedWin.json",
+    "asset": "R_RankedWin",
+    "path_id": "-3494021543627100210",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 22,
+    "title": "QUEST_WIN_RANKED_TITLE",
+    "description": "QUEST_WIN_RANKED_DESCRIPTION"
+  },
+  {
+    "id": "R_Recycle1Card",
+    "file": "R_Recycle1Card.json",
+    "asset": "R_Recycle1Card",
+    "path_id": "-1144734612999483282",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 2,
+    "trigger": 23,
+    "title": "QUEST_CRAFTING_RECYCLE_1_TITLE",
+    "description": "QUEST_CRAFTING_RECYCLE_1_DESCRIPTION"
+  },
+  {
+    "id": "R_Recycle1CardTut",
+    "file": "R_Recycle1CardTut.json",
+    "asset": "R_Recycle1CardTut",
+    "path_id": "-5632821043691954240",
+    "goal": 1,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 2,
+    "trigger": 23,
+    "title": "QUEST_CRAFTING_RECYCLE_1_TITLE",
+    "description": "QUEST_CRAFTING_RECYCLE_1_TUTORIAL_DESCRIPTION"
+  },
+  {
+    "id": "R_Recycle3Cards",
+    "file": "R_Recycle3Cards.json",
+    "asset": "R_Recycle3Cards",
+    "path_id": "3767151735972428340",
+    "goal": 3,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 2,
+    "trigger": 23,
+    "title": "QUEST_CRAFTING_RECYCLE_3_TITLE",
+    "description": "QUEST_CRAFTING_RECYCLE_3_DESCRIPTION"
+  },
+  {
+    "id": "R_SmaKab",
+    "file": "R_SmaKab.json",
+    "asset": "R_SmaKab",
+    "path_id": "-7280828354273832436",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_SMARTY_OR_KABLOOM_TITLE",
+    "description": "QUEST_WIN_3_AS_SMARTY_OR_KABLOOM_DESCRIPTION"
+  },
+  {
+    "id": "R_SmaSol",
+    "file": "R_SmaSol.json",
+    "asset": "R_SmaSol",
+    "path_id": "-3954809384144123928",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_SMARTY_OR_SOLAR_TITLE",
+    "description": "QUEST_WIN_3_AS_SMARTY_OR_SOLAR_DESCRIPTION"
+  },
+  {
+    "id": "R_SolKab",
+    "file": "R_SolKab.json",
+    "asset": "R_SolKab",
+    "path_id": "6571922981671886771",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_SOLAR_OR_KABLOOM_TITLE",
+    "description": "QUEST_WIN_3_AS_SOLAR_OR_KABLOOM_DESCRIPTION"
+  },
+  {
+    "id": "R_Win10Plants",
+    "file": "R_Win10Plants.json",
+    "asset": "R_Win10Plants",
+    "path_id": "-3259910646833535990",
+    "goal": 10,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_WIN_10_AS_PLANTS_DESCRIPTION"
+  },
+  {
+    "id": "R_Win10Zombies",
+    "file": "R_Win10Zombies.json",
+    "asset": "R_Win10Zombies",
+    "path_id": "-5733436633443008066",
+    "goal": 10,
+    "rewardTiers": [
+      4
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_HEROES_ELITE_TITLE",
+    "description": "QUEST_WIN_10_AS_ZOMBIES_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsBrainFreeze",
+    "file": "R_Win1AsBrainFreeze.json",
+    "asset": "R_Win1AsBrainFreeze",
+    "path_id": "4332288596583236461",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_BRAINFREEZE_TITLE",
+    "description": "QUEST_WIN_1_AS_BRAINFREEZE_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsChomper",
+    "file": "R_Win1AsChomper.json",
+    "asset": "R_Win1AsChomper",
+    "path_id": "2195164273431136092",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_CHOMPER_TITLE",
+    "description": "QUEST_WIN_1_AS_CHOMPER_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsCitron",
+    "file": "R_Win1AsCitron.json",
+    "asset": "R_Win1AsCitron",
+    "path_id": "-8743983265120720634",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_CITRON_TITLE",
+    "description": "QUEST_WIN_1_AS_CITRON_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsCptBrainz",
+    "file": "R_Win1AsCptBrainz.json",
+    "asset": "R_Win1AsCptBrainz",
+    "path_id": "-1481654364014859897",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_CPTBRAINZ_TITLE",
+    "description": "QUEST_WIN_1_AS_CPTBRAINZ_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsCyborg",
+    "file": "R_Win1AsCyborg.json",
+    "asset": "R_Win1AsCyborg",
+    "path_id": "-7680313044887790188",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_CYBORG_TITLE",
+    "description": "QUEST_WIN_1_AS_CYBORG_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsDisco",
+    "file": "R_Win1AsDisco.json",
+    "asset": "R_Win1AsDisco",
+    "path_id": "-2159351866611091127",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_DISCO_TITLE",
+    "description": "QUEST_WIN_1_AS_DISCO_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsGargantuar",
+    "file": "R_Win1AsGargantuar.json",
+    "asset": "R_Win1AsGargantuar",
+    "path_id": "-3644772647033824890",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_GARGANTUAR_TITLE",
+    "description": "QUEST_WIN_1_AS_GARGANTUAR_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsGrassKnuckle",
+    "file": "R_Win1AsGrassKnuckle.json",
+    "asset": "R_Win1AsGrassKnuckle",
+    "path_id": "894069116992810672",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_GRASS_KNUCKLES_TITLE",
+    "description": "QUEST_WIN_1_AS_GRASS_KNUCKLES_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsGreenShadow",
+    "file": "R_Win1AsGreenShadow.json",
+    "asset": "R_Win1AsGreenShadow",
+    "path_id": "-366405391373467431",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_GREEN_SHADOW_TITLE",
+    "description": "QUEST_WIN_1_AS_GREEN_SHADOW_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsImpfinity",
+    "file": "R_Win1AsImpfinity.json",
+    "asset": "R_Win1AsImpfinity",
+    "path_id": "-9010063566949055696",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_IMPFINITY_TITLE",
+    "description": "QUEST_WIN_1_AS_IMPFINITY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsNeptuna",
+    "file": "R_Win1AsNeptuna.json",
+    "asset": "R_Win1AsNeptuna",
+    "path_id": "-4839580319552416934",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_NEPTUNA_TITLE",
+    "description": "QUEST_WIN_1_AS_NEPTUNA_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsNightCap",
+    "file": "R_Win1AsNightCap.json",
+    "asset": "R_Win1AsNightCap",
+    "path_id": "3292397663825389104",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_NIGHTCAP_TITLE",
+    "description": "QUEST_WIN_1_AS_NIGHTCAP_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsProfessor",
+    "file": "R_Win1AsProfessor.json",
+    "asset": "R_Win1AsProfessor",
+    "path_id": "-857943604931675807",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_PROFESSOR_TITLE",
+    "description": "QUEST_WIN_1_AS_PROFESSOR_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsRose",
+    "file": "R_Win1AsRose.json",
+    "asset": "R_Win1AsRose",
+    "path_id": "-8039466874957049321",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_ROSE_TITLE",
+    "description": "QUEST_WIN_1_AS_ROSE_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsScortchwood",
+    "file": "R_Win1AsScortchwood.json",
+    "asset": "R_Win1AsScortchwood",
+    "path_id": "-6195173327680047436",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_SCORTCHWOOD_TITLE",
+    "description": "QUEST_WIN_1_AS_SCORTCHWOOD_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsSolarFlare",
+    "file": "R_Win1AsSolarFlare.json",
+    "asset": "R_Win1AsSolarFlare",
+    "path_id": "-3626776228763859413",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_SOLAR_FLARE_TITLE",
+    "description": "QUEST_WIN_1_AS_SOLAR_FLARE_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsSpudow",
+    "file": "R_Win1AsSpudow.json",
+    "asset": "R_Win1AsSpudow",
+    "path_id": "1540072727124972760",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_SPUDOW_TITLE",
+    "description": "QUEST_WIN_1_AS_SPUDOW_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsWallKnight",
+    "file": "R_Win1AsWallKnight.json",
+    "asset": "R_Win1AsWallKnight",
+    "path_id": "-606912766552575091",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_WALL_KNIGHT_TITLE",
+    "description": "QUEST_WIN_1_AS_WALL_KNIGHT_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsWitch",
+    "file": "R_Win1AsWitch.json",
+    "asset": "R_Win1AsWitch",
+    "path_id": "-6672495781877185116",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_WITCH_TITLE",
+    "description": "QUEST_WIN_1_AS_WITCH_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1AsZMech",
+    "file": "R_Win1AsZMech.json",
+    "asset": "R_Win1AsZMech",
+    "path_id": "6726039396562676172",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_ZMECH_TITLE",
+    "description": "QUEST_WIN_1_AS_ZMECH_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1Beastly",
+    "file": "R_Win1Beastly.json",
+    "asset": "R_Win1Beastly",
+    "path_id": "1351198015811804419",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_BEASTLY_TITLE",
+    "description": "QUEST_WIN_1_AS_BEASTLY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1Brainy",
+    "file": "R_Win1Brainy.json",
+    "asset": "R_Win1Brainy",
+    "path_id": "9180950783697692159",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_BRAINY_TITLE",
+    "description": "QUEST_WIN_1_AS_BRAINY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1Crazy",
+    "file": "R_Win1Crazy.json",
+    "asset": "R_Win1Crazy",
+    "path_id": "4236200288071404087",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_CRAZY_TITLE",
+    "description": "QUEST_WIN_1_AS_CRAZY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1Guardian",
+    "file": "R_Win1Guardian.json",
+    "asset": "R_Win1Guardian",
+    "path_id": "1887018809814703216",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_GUARDIAN_TITLE",
+    "description": "QUEST_WIN_1_AS_GUARDIAN_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1Hearty",
+    "file": "R_Win1Hearty.json",
+    "asset": "R_Win1Hearty",
+    "path_id": "4528064274723212753",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_HEARTY_TITLE",
+    "description": "QUEST_WIN_1_AS_HEARTY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1Kabloom",
+    "file": "R_Win1Kabloom.json",
+    "asset": "R_Win1Kabloom",
+    "path_id": "2184230325558668910",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_KABLOOM_TITLE",
+    "description": "QUEST_WIN_1_AS_KABLOOM_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1MegaGrow",
+    "file": "R_Win1MegaGrow.json",
+    "asset": "R_Win1MegaGrow",
+    "path_id": "2088762018682772975",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_MEGAGRO_TITLE",
+    "description": "QUEST_WIN_1_AS_MEGAGRO_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1Smarty",
+    "file": "R_Win1Smarty.json",
+    "asset": "R_Win1Smarty",
+    "path_id": "7138563447485890397",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_SMARTY_TITLE",
+    "description": "QUEST_WIN_1_AS_SMARTY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1Sneaky",
+    "file": "R_Win1Sneaky.json",
+    "asset": "R_Win1Sneaky",
+    "path_id": "-4870656941834961931",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_SNEAKY_TITLE",
+    "description": "QUEST_WIN_1_AS_SNEAKY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win1Solar",
+    "file": "R_Win1Solar.json",
+    "asset": "R_Win1Solar",
+    "path_id": "-7433693368032766557",
+    "goal": 1,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_1_AS_SOLAR_TITLE",
+    "description": "QUEST_WIN_1_AS_SOLAR_DESCRIPTION"
+  },
+  {
+    "id": "R_Win2Plants",
+    "file": "R_Win2Plants.json",
+    "asset": "R_Win2Plants",
+    "path_id": "-2512655003735046621",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_2_AS_PLANTS_TITLE",
+    "description": "QUEST_WIN_2_AS_PLANTS_DESCRIPTION"
+  },
+  {
+    "id": "R_Win2Zombies",
+    "file": "R_Win2Zombies.json",
+    "asset": "R_Win2Zombies",
+    "path_id": "-76261808331342163",
+    "goal": 2,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_2_AS_ZOMBIES_TITLE",
+    "description": "QUEST_WIN_2_AS_ZOMBIES_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3BraHea",
+    "file": "R_Win3BraHea.json",
+    "asset": "R_Win3BraHea",
+    "path_id": "-934686438464687690",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_BRAINY_OR_HEARTY_TITLE",
+    "description": "QUEST_WIN_3_AS_BRAINY_OR_HEARTY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3BraHun",
+    "file": "R_Win3BraHun.json",
+    "asset": "R_Win3BraHun",
+    "path_id": "1876339336456592644",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_BRAINY_OR_HUNGRY_TITLE",
+    "description": "QUEST_WIN_3_AS_BRAINY_OR_HUNGRY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3BraMad",
+    "file": "R_Win3BraMad.json",
+    "asset": "R_Win3BraMad",
+    "path_id": "1662191330005011789",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_BRAINY_OR_MADCAP_TITLE",
+    "description": "QUEST_WIN_3_AS_BRAINY_OR_MADCAP_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3BraSnea",
+    "file": "R_Win3BraSnea.json",
+    "asset": "R_Win3BraSnea",
+    "path_id": "1244473403411228414",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_BRAINY_OR_SNEAKY_TITLE",
+    "description": "QUEST_WIN_3_AS_BRAINY_OR_SNEAKY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3Brainy",
+    "file": "R_Win3Brainy.json",
+    "asset": "R_Win3Brainy",
+    "path_id": "2807829900120177158",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_BRAINY_TITLE",
+    "description": "QUEST_WIN_3_AS_BRAINY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3GuaMeg",
+    "file": "R_Win3GuaMeg.json",
+    "asset": "R_Win3GuaMeg",
+    "path_id": "8507032606351280764",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_GUARDIAN_OR_MEGAGRO_TITLE",
+    "description": "QUEST_WIN_3_AS_GUARDIAN_OR_MEGAGRO_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3GuaSma",
+    "file": "R_Win3GuaSma.json",
+    "asset": "R_Win3GuaSma",
+    "path_id": "3676786449278461840",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_GUARDIAN_OR_SMARTY_TITLE",
+    "description": "QUEST_WIN_3_AS_GUARDIAN_OR_SMARTY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3Guardian",
+    "file": "R_Win3Guardian.json",
+    "asset": "R_Win3Guardian",
+    "path_id": "3320475597014347522",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_GUARDIAN_TITLE",
+    "description": "QUEST_WIN_3_AS_GUARDIAN_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3HeaHun",
+    "file": "R_Win3HeaHun.json",
+    "asset": "R_Win3HeaHun",
+    "path_id": "-1592236802324734190",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_HEARTY_OR_HUNGRY_TITLE",
+    "description": "QUEST_WIN_3_AS_HEARTY_OR_HUNGRY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3HeaSne",
+    "file": "R_Win3HeaSne.json",
+    "asset": "R_Win3HeaSne",
+    "path_id": "-8256629801230921112",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_HEARTY_OR_SNEAKY_TITLE",
+    "description": "QUEST_WIN_3_AS_HEARTY_OR_SNEAKY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3Hearty",
+    "file": "R_Win3Hearty.json",
+    "asset": "R_Win3Hearty",
+    "path_id": "6863450108623623799",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_HEARTY_TITLE",
+    "description": "QUEST_WIN_3_AS_HEARTY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3Hungry",
+    "file": "R_Win3Hungry.json",
+    "asset": "R_Win3Hungry",
+    "path_id": "-4072041669650461925",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_HUNGRY_TITLE",
+    "description": "QUEST_WIN_3_AS_HUNGRY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3KabGua",
+    "file": "R_Win3KabGua.json",
+    "asset": "R_Win3KabGua",
+    "path_id": "6575598778479926487",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_KABLOOM_OR_GUARDIAN_TITLE",
+    "description": "QUEST_WIN_3_AS_KABLOOM_OR_GUARDIAN_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3Kabloom",
+    "file": "R_Win3Kabloom.json",
+    "asset": "R_Win3Kabloom",
+    "path_id": "6198182233406819610",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_KABLOOM_TITLE",
+    "description": "QUEST_WIN_3_AS_KABLOOM_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3MadHea",
+    "file": "R_Win3MadHea.json",
+    "asset": "R_Win3MadHea",
+    "path_id": "4669842325882512675",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_MADCAP_OR_HEARTY_TITLE",
+    "description": "QUEST_WIN_3_AS_MADCAP_OR_HEARTY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3MadHun",
+    "file": "R_Win3MadHun.json",
+    "asset": "R_Win3MadHun",
+    "path_id": "-5041884473470471655",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_MADCAP_OR_HUNGRY_TITLE",
+    "description": "QUEST_WIN_3_AS_MADCAP_OR_HUNGRY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3MadSnea",
+    "file": "R_Win3MadSnea.json",
+    "asset": "R_Win3MadSnea",
+    "path_id": "5688846808226387693",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_MADCAP_OR_SNEAKY_TITLE",
+    "description": "QUEST_WIN_3_AS_MADCAP_OR_SNEAKY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3Madcap",
+    "file": "R_Win3Madcap.json",
+    "asset": "R_Win3Madcap",
+    "path_id": "-2144845814487514522",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_MADCAP_TITLE",
+    "description": "QUEST_WIN_3_AS_MADCAP_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3MegKab",
+    "file": "R_Win3MegKab.json",
+    "asset": "R_Win3MegKab",
+    "path_id": "-1268222228974674550",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_MEGAGRO_OR_KABLOOM_TITLE",
+    "description": "QUEST_WIN_3_AS_MEGAGRO_OR_KABLOOM_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3MegSma",
+    "file": "R_Win3MegSma.json",
+    "asset": "R_Win3MegSma",
+    "path_id": "-7729363282318500147",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_MEGAGRO_OR_SMARTY_TITLE",
+    "description": "QUEST_WIN_3_AS_MEGAGRO_OR_SMARTY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3MegSol",
+    "file": "R_Win3MegSol.json",
+    "asset": "R_Win3MegSol",
+    "path_id": "-9075912372073793206",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_MEGAGRO_OR_SOLAR_TITLE",
+    "description": "QUEST_WIN_3_AS_MEGAGRO_OR_SOLAR_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3MegaGro",
+    "file": "R_Win3MegaGro.json",
+    "asset": "R_Win3MegaGro",
+    "path_id": "1863264437216967871",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_MEGAGRO_TITLE",
+    "description": "QUEST_WIN_3_AS_MEGAGRO_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3SmaKab",
+    "file": "R_Win3SmaKab.json",
+    "asset": "R_Win3SmaKab",
+    "path_id": "6447222592484118652",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_SMARTY_OR_KABLOOM_TITLE",
+    "description": "QUEST_WIN_3_AS_SMARTY_OR_KABLOOM_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3SmaSol",
+    "file": "R_Win3SmaSol.json",
+    "asset": "R_Win3SmaSol",
+    "path_id": "-4373458859179764664",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_SMARTY_OR_SOLAR_TITLE",
+    "description": "QUEST_WIN_3_AS_SMARTY_OR_SOLAR_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3Smarty",
+    "file": "R_Win3Smarty.json",
+    "asset": "R_Win3Smarty",
+    "path_id": "1662642063895590245",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_SMARTY_TITLE",
+    "description": "QUEST_WIN_3_AS_SMARTY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3SneHun",
+    "file": "R_Win3SneHun.json",
+    "asset": "R_Win3SneHun",
+    "path_id": "-9060629252371739447",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_HUNGRY_OR_SNEAKY_TITLE",
+    "description": "QUEST_WIN_3_AS_HUNGRY_OR_SNEAKY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3Sneaky",
+    "file": "R_Win3Sneaky.json",
+    "asset": "R_Win3Sneaky",
+    "path_id": "345046140133671330",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_SNEAKY_TITLE",
+    "description": "QUEST_WIN_3_AS_SNEAKY_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3SolKab",
+    "file": "R_Win3SolKab.json",
+    "asset": "R_Win3SolKab",
+    "path_id": "-261032506499030761",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_SOLAR_OR_KABLOOM_TITLE",
+    "description": "QUEST_WIN_3_AS_SOLAR_OR_KABLOOM_DESCRIPTION"
+  },
+  {
+    "id": "R_Win3Solar",
+    "file": "R_Win3Solar.json",
+    "asset": "R_Win3Solar",
+    "path_id": "1971096219693986081",
+    "goal": 3,
+    "rewardTiers": [
+      0
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_3_AS_SOLAR_TITLE",
+    "description": "QUEST_WIN_3_AS_SOLAR_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsBrainFreeze",
+    "file": "R_WinAsBrainFreeze.json",
+    "asset": "R_WinAsBrainFreeze",
+    "path_id": "2504851408177450756",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_BRAINFREEZE_TITLE",
+    "description": "QUEST_WIN_AS_BRAINFREEZE_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsChomper",
+    "file": "R_WinAsChomper.json",
+    "asset": "R_WinAsChomper",
+    "path_id": "-2463137014729177477",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_CHOMPER_TITLE",
+    "description": "QUEST_WIN_AS_CHOMPER_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsCitron",
+    "file": "R_WinAsCitron.json",
+    "asset": "R_WinAsCitron",
+    "path_id": "6026579170591407977",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_CITRON_TITLE",
+    "description": "QUEST_WIN_AS_CITRON_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsCptBrainz",
+    "file": "R_WinAsCptBrainz.json",
+    "asset": "R_WinAsCptBrainz",
+    "path_id": "4227625086487801838",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_CPTBRAINZ_TITLE",
+    "description": "QUEST_WIN_AS_CPTBRAINZ_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsCyborg",
+    "file": "R_WinAsCyborg.json",
+    "asset": "R_WinAsCyborg",
+    "path_id": "4636363646658750602",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_CYBORG_TITLE",
+    "description": "QUEST_WIN_AS_CYBORG_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsDisco",
+    "file": "R_WinAsDisco.json",
+    "asset": "R_WinAsDisco",
+    "path_id": "5175892154799333525",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_DISCO_TITLE",
+    "description": "QUEST_WIN_AS_DISCO_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsGargantuar",
+    "file": "R_WinAsGargantuar.json",
+    "asset": "R_WinAsGargantuar",
+    "path_id": "8315328854958475389",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_GARGANTUAR_TITLE",
+    "description": "QUEST_WIN_AS_GARGANTUAR_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsGrassKnuckles",
+    "file": "R_WinAsGrassKnuckles.json",
+    "asset": "R_WinAsGrassKnuckles",
+    "path_id": "7793955655061281078",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_GRASS_KNUCKLES_TITLE",
+    "description": "QUEST_WIN_AS_GRASS_KNUCKLES_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsGreenShadow",
+    "file": "R_WinAsGreenShadow.json",
+    "asset": "R_WinAsGreenShadow",
+    "path_id": "386072283263629511",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_GREEN_SHADOW_TITLE",
+    "description": "QUEST_WIN_AS_GREEN_SHADOW_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsImpfinity",
+    "file": "R_WinAsImpfinity.json",
+    "asset": "R_WinAsImpfinity",
+    "path_id": "-6783948757637480031",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_IMPFINITY_TITLE",
+    "description": "QUEST_WIN_AS_IMPFINITY_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsNeptuna",
+    "file": "R_WinAsNeptuna.json",
+    "asset": "R_WinAsNeptuna",
+    "path_id": "8389458448243141886",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_NEPTUNA_TITLE",
+    "description": "QUEST_WIN_AS_NEPTUNA_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsNightCap",
+    "file": "R_WinAsNightCap.json",
+    "asset": "R_WinAsNightCap",
+    "path_id": "-6167799548211804845",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_NIGHTCAP_TITLE",
+    "description": "QUEST_WIN_AS_NIGHTCAP_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsProfessor",
+    "file": "R_WinAsProfessor.json",
+    "asset": "R_WinAsProfessor",
+    "path_id": "-1962242437320800147",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_PROFESSOR_TITLE",
+    "description": "QUEST_WIN_AS_PROFESSOR_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsRose",
+    "file": "R_WinAsRose.json",
+    "asset": "R_WinAsRose",
+    "path_id": "5220646064193082853",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_ROSE_TITLE",
+    "description": "QUEST_WIN_AS_ROSE_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsScortchwood",
+    "file": "R_WinAsScortchwood.json",
+    "asset": "R_WinAsScortchwood",
+    "path_id": "-4665276690177807321",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_SCORTCHWOOD_TITLE",
+    "description": "QUEST_WIN_AS_SCORTCHWOOD_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsSolarFlare",
+    "file": "R_WinAsSolarFlare.json",
+    "asset": "R_WinAsSolarFlare",
+    "path_id": "4269717815047555757",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_SUNFLOWER_TITLE",
+    "description": "QUEST_WIN_AS_SUNFLOWER_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsSpudow",
+    "file": "R_WinAsSpudow.json",
+    "asset": "R_WinAsSpudow",
+    "path_id": "1469064542134884159",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_2_AS_SPUDOW_TITLE",
+    "description": "QUEST_WIN_2_AS_SPUDOW_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsWallKnight",
+    "file": "R_WinAsWallKnight.json",
+    "asset": "R_WinAsWallKnight",
+    "path_id": "4018227494042315608",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 0,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_WALL_KNIGHT_TITLE",
+    "description": "QUEST_WIN_AS_WALL_KNIGHT_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsWitch",
+    "file": "R_WinAsWitch.json",
+    "asset": "R_WinAsWitch",
+    "path_id": "-6898741172756240962",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_WITCH_TITLE",
+    "description": "QUEST_WIN_AS_WITCH_DESCRIPTION"
+  },
+  {
+    "id": "R_WinAsZMech",
+    "file": "R_WinAsZMech.json",
+    "asset": "R_WinAsZMech",
+    "path_id": "-504370829485706799",
+    "goal": 2,
+    "rewardTiers": [
+      1
+    ],
+    "factions": 1,
+    "trigger": 22,
+    "title": "QUEST_WIN_AS_ZMECH_TITLE",
+    "description": "QUEST_WIN_AS_ZMECH_DESCRIPTION"
+  }
+]
