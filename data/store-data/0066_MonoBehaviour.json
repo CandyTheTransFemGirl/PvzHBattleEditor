@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "StarterPack2",
+  "ExpirationType": 0,
+  "Heading": "STH",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.13333334028720856,
+    "g": 0.5921568870544434,
+    "b": 0.8196078538894653,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.3490196168422699,
+    "g": 0.8588235378265381,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "Image": "SS",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": ""
+    }
+  ],
+  "SpecialOfferText": "HG",
+  "Description": "STD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "STA",
+    "Duration": {
+      "Days": 7,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "SS",
+    "LocalNoteLocKey": "SS"
+  },
+  "HeroRequired": "",
+  "SkuId": "starterpack_t5"
+}

@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "DeckRec_Rose",
+  "ExpirationType": 0,
+  "Heading": "STORE_PREMIUM_ROSE_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.4117647111415863,
+    "g": 0.0941176488995552,
+    "b": 0.11372549086809158,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.8274509906768799,
+    "g": 0.5921568870544434,
+    "b": 0.6431372761726379,
+    "a": 1.0
+  },
+  "Image": "P_RO",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": "STORE_POWERUPDECKS"
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "STORE_PREMIUM_ROSE_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "DR1_Rose",
+    "DR11_Rose"
+  ],
+  "SkuNames": [
+    "SIN",
+    "TEN"
+  ]
+}

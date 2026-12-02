@@ -1,0 +1,644 @@
+[
+  {
+    "index": 0,
+    "type": "MonoBehaviour",
+    "path_id": "-8886946179209146604",
+    "name": "HeroView_SolarFlare",
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "MonoBehaviour",
+    "path_id": "-8871610417001813152",
+    "name": "Ally_ElectricBoogaloo",
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "MonoBehaviour",
+    "path_id": "-8407001751186126967",
+    "name": "DeckRec_Set4Multipack",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "MonoBehaviour",
+    "path_id": "-8227925940170901611",
+    "name": "Ally_ZMech",
+    "reward_matches": []
+  },
+  {
+    "index": 4,
+    "type": "MonoBehaviour",
+    "path_id": "-8093031083180412647",
+    "name": "Ally_Neptuna",
+    "reward_matches": []
+  },
+  {
+    "index": 5,
+    "type": "MonoBehaviour",
+    "path_id": "-7773618741233801382",
+    "name": "HeroView_NightCap",
+    "reward_matches": []
+  },
+  {
+    "index": 6,
+    "type": "MonoBehaviour",
+    "path_id": "-7773592681349437563",
+    "name": "StarterPack",
+    "reward_matches": []
+  },
+  {
+    "index": 7,
+    "type": "MonoScript",
+    "path_id": "-7638752976162460754",
+    "name": "ScriptableSkuOffer",
+    "reward_matches": []
+  },
+  {
+    "index": 8,
+    "type": "MonoBehaviour",
+    "path_id": "-7403518626336107509",
+    "name": "DeckRec_Citron",
+    "reward_matches": []
+  },
+  {
+    "index": 9,
+    "type": "MonoBehaviour",
+    "path_id": "-6706523027108020064",
+    "name": "DeckRec_GalaxyPack",
+    "reward_matches": []
+  },
+  {
+    "index": 10,
+    "type": "MonoBehaviour",
+    "path_id": "-6608372629655897977",
+    "name": "Ally_CaptainCombustible",
+    "reward_matches": []
+  },
+  {
+    "index": 11,
+    "type": "MonoBehaviour",
+    "path_id": "-6189653906609271018",
+    "name": "LimitedTimeSlot1",
+    "reward_matches": []
+  },
+  {
+    "index": 12,
+    "type": "MonoBehaviour",
+    "path_id": "-5957510646170763667",
+    "name": "HeroView_Smash",
+    "reward_matches": []
+  },
+  {
+    "index": 13,
+    "type": "MonoBehaviour",
+    "path_id": "-5783879973705112430",
+    "name": "LegendaryPack",
+    "reward_matches": []
+  },
+  {
+    "index": 14,
+    "type": "MonoBehaviour",
+    "path_id": "-5770860942733782474",
+    "name": "DeckRec_GrassKnuckles",
+    "reward_matches": []
+  },
+  {
+    "index": 15,
+    "type": "MonoBehaviour",
+    "path_id": "-5533532648945119789",
+    "name": "Ally_GreenShadow",
+    "reward_matches": []
+  },
+  {
+    "index": 16,
+    "type": "MonoBehaviour",
+    "path_id": "-5470509392971914427",
+    "name": "DeckRec_ElectricBoogaloo",
+    "reward_matches": []
+  },
+  {
+    "index": 17,
+    "type": "MonoBehaviour",
+    "path_id": "-5291147624736087628",
+    "name": "DeckRec_Chompzilla",
+    "reward_matches": []
+  },
+  {
+    "index": 18,
+    "type": "MonoBehaviour",
+    "path_id": "-5230208358670335968",
+    "name": "LimitedTimeSlot2",
+    "reward_matches": []
+  },
+  {
+    "index": 19,
+    "type": "MonoBehaviour",
+    "path_id": "-4966178446654249070",
+    "name": "Ally_Immorticia",
+    "reward_matches": []
+  },
+  {
+    "index": 20,
+    "type": "MonoBehaviour",
+    "path_id": "-4875735916675318033",
+    "name": "HeroView_Rustbolt",
+    "reward_matches": []
+  },
+  {
+    "index": 21,
+    "type": "MonoBehaviour",
+    "path_id": "-4792065147960983269",
+    "name": "Ally_Impfinity",
+    "reward_matches": []
+  },
+  {
+    "index": 22,
+    "type": "MonoBehaviour",
+    "path_id": "-4730804159120485615",
+    "name": "Ally_Chompzilla",
+    "reward_matches": []
+  },
+  {
+    "index": 23,
+    "type": "MonoBehaviour",
+    "path_id": "-4707283801285765734",
+    "name": "DeckRec_Rose",
+    "reward_matches": []
+  },
+  {
+    "index": 24,
+    "type": "MonoScript",
+    "path_id": "-4539239194876574931",
+    "name": "ScriptableChoiceOffer",
+    "reward_matches": []
+  },
+  {
+    "index": 25,
+    "type": "MonoBehaviour",
+    "path_id": "-4524514360264456104",
+    "name": "HeroView_Rose",
+    "reward_matches": []
+  },
+  {
+    "index": 26,
+    "type": "MonoBehaviour",
+    "path_id": "-4379601584070043835",
+    "name": "HeroView_CaptainCombustible",
+    "reward_matches": []
+  },
+  {
+    "index": 27,
+    "type": "MonoBehaviour",
+    "path_id": "-4292521504058402637",
+    "name": "PremiumPack_Early",
+    "reward_matches": []
+  },
+  {
+    "index": 28,
+    "type": "MonoBehaviour",
+    "path_id": "-4205531490654681447",
+    "name": "DeckRec_HugeGigantacus",
+    "reward_matches": []
+  },
+  {
+    "index": 29,
+    "type": "MonoBehaviour",
+    "path_id": "-3384206323506722200",
+    "name": "HeroView_ProfessorBrainstorm",
+    "reward_matches": []
+  },
+  {
+    "index": 30,
+    "type": "MonoBehaviour",
+    "path_id": "-3377219628056257422",
+    "name": "DeckRec_Immorticia",
+    "reward_matches": []
+  },
+  {
+    "index": 31,
+    "type": "MonoBehaviour",
+    "path_id": "-3254911415352371369",
+    "name": "DeckRec_Rustbolt",
+    "reward_matches": []
+  },
+  {
+    "index": 32,
+    "type": "MonoBehaviour",
+    "path_id": "-3084029404464365404",
+    "name": "HeroView_Citron",
+    "reward_matches": []
+  },
+  {
+    "index": 33,
+    "type": "MonoBehaviour",
+    "path_id": "-2938755212218901275",
+    "name": "Ally_Rose",
+    "reward_matches": []
+  },
+  {
+    "index": 34,
+    "type": "MonoBehaviour",
+    "path_id": "-2673183140410206361",
+    "name": "Ally_NightCap",
+    "reward_matches": []
+  },
+  {
+    "index": 35,
+    "type": "MonoBehaviour",
+    "path_id": "-2179948643805329487",
+    "name": "TESTPremiumChoiceOffer2",
+    "reward_matches": []
+  },
+  {
+    "index": 36,
+    "type": "MonoBehaviour",
+    "path_id": "-1898746557711375769",
+    "name": "DeckRec_Neptuna",
+    "reward_matches": []
+  },
+  {
+    "index": 37,
+    "type": "MonoBehaviour",
+    "path_id": "-1430903548358125942",
+    "name": "DeckRec_Set4Pack",
+    "reward_matches": []
+  },
+  {
+    "index": 38,
+    "type": "MonoBehaviour",
+    "path_id": "-1150507110257075227",
+    "name": "BasicPack_Silver",
+    "reward_matches": []
+  },
+  {
+    "index": 39,
+    "type": "MonoBehaviour",
+    "path_id": "-1091330133899542920",
+    "name": "Ally_WallKnight",
+    "reward_matches": []
+  },
+  {
+    "index": 40,
+    "type": "TextAsset",
+    "path_id": "-1012841184612948036",
+    "name": "PackData",
+    "reward_matches": [
+      "FTUE_Cabbage-pult",
+      "FTUE_Cattail",
+      "FTUE_Flourish",
+      "FTUE_Plants_1_Pack",
+      "FTUE_Plants_1_PackGroup",
+      "FTUE_Plants_2_Pack",
+      "FTUE_Plants_2_PackGroup",
+      "FTUE_Plants_3_Pack",
+      "FTUE_Plants_3_PackGroup",
+      "FTUE_Plants_4_Pack",
+      "FTUE_Plants_4_PackGroup",
+      "FTUE_Repeater",
+      "FTUE_Snowdrop",
+      "FTUE_Snowpea",
+      "FTUE_Spring_Bean",
+      "FTUE_Threepeater",
+      "FTUE_Torchwood",
+      "FTUE_Vanilla",
+      "FTUE_Weenie_Beanie",
+      "Node Reward Pack",
+      "Node Reward Pack Early"
+    ]
+  },
+  {
+    "index": 41,
+    "type": "MonoBehaviour",
+    "path_id": "-278596463170510644",
+    "name": "PremiumPack_After",
+    "reward_matches": []
+  },
+  {
+    "index": 42,
+    "type": "MonoBehaviour",
+    "path_id": "-95224121372550540",
+    "name": "DeckRec_BrainFreeze",
+    "reward_matches": []
+  },
+  {
+    "index": 43,
+    "type": "MonoBehaviour",
+    "path_id": "-26483095416926795",
+    "name": "HeroView_ZMech",
+    "reward_matches": []
+  },
+  {
+    "index": 44,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "store/store_data",
+    "reward_matches": []
+  },
+  {
+    "index": 45,
+    "type": "MonoBehaviour",
+    "path_id": "46489611825787998",
+    "name": "DeckRec_Impfinity",
+    "reward_matches": []
+  },
+  {
+    "index": 46,
+    "type": "MonoBehaviour",
+    "path_id": "187102954897288468",
+    "name": "HeroView_WallKnight",
+    "reward_matches": []
+  },
+  {
+    "index": 47,
+    "type": "MonoBehaviour",
+    "path_id": "191314568954338703",
+    "name": "TESTStarterSku2",
+    "reward_matches": []
+  },
+  {
+    "index": 48,
+    "type": "MonoBehaviour",
+    "path_id": "275952715470755879",
+    "name": "Ally_SolarFlare",
+    "reward_matches": []
+  },
+  {
+    "index": 49,
+    "type": "MonoBehaviour",
+    "path_id": "781163425052450980",
+    "name": "Ally_SuperBrainz",
+    "reward_matches": []
+  },
+  {
+    "index": 50,
+    "type": "MonoBehaviour",
+    "path_id": "960857875761063158",
+    "name": "HeroView_ElectricBoogaloo",
+    "reward_matches": []
+  },
+  {
+    "index": 51,
+    "type": "MonoBehaviour",
+    "path_id": "1001366195791736139",
+    "name": "DeckRec_SuperBrainz",
+    "reward_matches": []
+  },
+  {
+    "index": 52,
+    "type": "MonoBehaviour",
+    "path_id": "1168755123281905735",
+    "name": "HeroView_Spudow",
+    "reward_matches": []
+  },
+  {
+    "index": 53,
+    "type": "MonoBehaviour",
+    "path_id": "1480283678030296727",
+    "name": "DeckRec_ProfessorBrainstorm",
+    "reward_matches": []
+  },
+  {
+    "index": 54,
+    "type": "MonoBehaviour",
+    "path_id": "1904037783489482270",
+    "name": "HeroView_BrainFreeze",
+    "reward_matches": []
+  },
+  {
+    "index": 55,
+    "type": "MonoBehaviour",
+    "path_id": "1931924727728544474",
+    "name": "HeroView_Neptuna",
+    "reward_matches": []
+  },
+  {
+    "index": 56,
+    "type": "MonoBehaviour",
+    "path_id": "1996721488005805895",
+    "name": "LegendaryPack2",
+    "reward_matches": []
+  },
+  {
+    "index": 57,
+    "type": "MonoBehaviour",
+    "path_id": "2754629416077375175",
+    "name": "DeckRec_Smash",
+    "reward_matches": []
+  },
+  {
+    "index": 58,
+    "type": "MonoBehaviour",
+    "path_id": "2767567785069901856",
+    "name": "DeckRec_Spudow",
+    "reward_matches": []
+  },
+  {
+    "index": 59,
+    "type": "MonoBehaviour",
+    "path_id": "2799538940872153688",
+    "name": "DeckRec_ZMech",
+    "reward_matches": []
+  },
+  {
+    "index": 60,
+    "type": "MonoBehaviour",
+    "path_id": "3140385239093469799",
+    "name": "DeckRec_WallKnight",
+    "reward_matches": []
+  },
+  {
+    "index": 61,
+    "type": "MonoBehaviour",
+    "path_id": "3172780695782276231",
+    "name": "Ally_BrainFreeze",
+    "reward_matches": []
+  },
+  {
+    "index": 62,
+    "type": "MonoBehaviour",
+    "path_id": "3785851696877640823",
+    "name": "HeroView_Impfinity",
+    "reward_matches": []
+  },
+  {
+    "index": 63,
+    "type": "MonoBehaviour",
+    "path_id": "3838421341047227631",
+    "name": "DeckRec_BetaCarrotina",
+    "reward_matches": []
+  },
+  {
+    "index": 64,
+    "type": "MonoBehaviour",
+    "path_id": "4034422905305095206",
+    "name": "DeckRec_NightCap",
+    "reward_matches": []
+  },
+  {
+    "index": 65,
+    "type": "TextAsset",
+    "path_id": "4198198875949591392",
+    "name": "PackArtMap",
+    "reward_matches": [
+      "FTUE_Cabbage-pult",
+      "FTUE_Cattail",
+      "FTUE_Flourish",
+      "FTUE_Plants_1_Pack",
+      "FTUE_Plants_2_Pack",
+      "FTUE_Plants_3_Pack",
+      "FTUE_Plants_4_Pack",
+      "FTUE_Repeater",
+      "FTUE_Snowdrop",
+      "FTUE_Snowpea",
+      "FTUE_Spring_Bean",
+      "FTUE_Threepeater",
+      "FTUE_Torchwood",
+      "FTUE_Vanilla",
+      "FTUE_Weenie_Beanie",
+      "Node Reward Pack",
+      "Node Reward Pack Early"
+    ]
+  },
+  {
+    "index": 66,
+    "type": "MonoBehaviour",
+    "path_id": "4327863898995100148",
+    "name": "StarterPack2",
+    "reward_matches": []
+  },
+  {
+    "index": 67,
+    "type": "MonoBehaviour",
+    "path_id": "4476348214355487697",
+    "name": "DeckRec_SuperBrainz_HL",
+    "reward_matches": []
+  },
+  {
+    "index": 68,
+    "type": "MonoBehaviour",
+    "path_id": "4804701139215266898",
+    "name": "Ally_GrassKnuckles",
+    "reward_matches": []
+  },
+  {
+    "index": 69,
+    "type": "MonoBehaviour",
+    "path_id": "4972889178454726045",
+    "name": "DeckRec_GreenShadow_HL",
+    "reward_matches": []
+  },
+  {
+    "index": 70,
+    "type": "MonoBehaviour",
+    "path_id": "5147033166223547473",
+    "name": "DeckRec_SolarFlare",
+    "reward_matches": []
+  },
+  {
+    "index": 71,
+    "type": "MonoBehaviour",
+    "path_id": "5504565317184686158",
+    "name": "DeckRec_GalaxyMultipack",
+    "reward_matches": []
+  },
+  {
+    "index": 72,
+    "type": "MonoBehaviour",
+    "path_id": "5963740898525115962",
+    "name": "Ally_Citron",
+    "reward_matches": []
+  },
+  {
+    "index": 73,
+    "type": "MonoBehaviour",
+    "path_id": "6152522118642089477",
+    "name": "Ally_ProfessorBrainstorm",
+    "reward_matches": []
+  },
+  {
+    "index": 74,
+    "type": "MonoBehaviour",
+    "path_id": "6356916296860553890",
+    "name": "Ally_TheSmash",
+    "reward_matches": []
+  },
+  {
+    "index": 75,
+    "type": "MonoBehaviour",
+    "path_id": "6481109876424230035",
+    "name": "HeroView_Chompzilla",
+    "reward_matches": []
+  },
+  {
+    "index": 76,
+    "type": "MonoBehaviour",
+    "path_id": "6962993133952859714",
+    "name": "Ally_Spudow",
+    "reward_matches": []
+  },
+  {
+    "index": 77,
+    "type": "MonoBehaviour",
+    "path_id": "7002064976405203105",
+    "name": "HeroView_GrassKnuckles",
+    "reward_matches": []
+  },
+  {
+    "index": 78,
+    "type": "MonoBehaviour",
+    "path_id": "7192147629442456562",
+    "name": "DeckRec_CaptainCombustible",
+    "reward_matches": []
+  },
+  {
+    "index": 79,
+    "type": "MonoBehaviour",
+    "path_id": "7245883808448487507",
+    "name": "DeckRec_Set3Pack",
+    "reward_matches": []
+  },
+  {
+    "index": 80,
+    "type": "MonoBehaviour",
+    "path_id": "7619290424177748883",
+    "name": "DeckRec_GreenShadow",
+    "reward_matches": []
+  },
+  {
+    "index": 81,
+    "type": "MonoBehaviour",
+    "path_id": "7880493031546604573",
+    "name": "HeroView_Immorticia",
+    "reward_matches": []
+  },
+  {
+    "index": 82,
+    "type": "MonoBehaviour",
+    "path_id": "8114381777404502947",
+    "name": "Ally_Rustbolt",
+    "reward_matches": []
+  },
+  {
+    "index": 83,
+    "type": "MonoBehaviour",
+    "path_id": "8518544567339046611",
+    "name": "DeckRec_Set3Multipack",
+    "reward_matches": []
+  },
+  {
+    "index": 84,
+    "type": "MonoBehaviour",
+    "path_id": "8872230534295859424",
+    "name": "DeckRec_BasicPack",
+    "reward_matches": []
+  },
+  {
+    "index": 85,
+    "type": "TextAsset",
+    "path_id": "8935039409129101967",
+    "name": "Catalog",
+    "reward_matches": []
+  }
+]

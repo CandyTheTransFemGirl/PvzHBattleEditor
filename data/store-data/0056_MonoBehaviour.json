@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "LegendaryPack2",
+  "ExpirationType": 0,
+  "Heading": "LEH",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.42352941632270813,
+    "g": 0.8470588326454163,
+    "b": 0.9372549057006836,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.6235294342041016,
+    "g": 0.9176470637321472,
+    "b": 1.0,
+    "a": 1.0
+  },
+  "Image": "SL",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": ""
+    }
+  ],
+  "SpecialOfferText": "LG",
+  "Description": "LED",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "LEG",
+    "Duration": {
+      "Days": 7,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "SL",
+    "LocalNoteLocKey": "SL"
+  },
+  "HeroRequired": "",
+  "SkuId": "starterpack2_t5"
+}

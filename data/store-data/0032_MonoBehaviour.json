@@ -1,0 +1,47 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "HeroView_Citron",
+  "ExpirationType": 0,
+  "Heading": "STORE_HERO_CITRON_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.7921568751335144,
+    "g": 0.3529411852359772,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.886274516582489,
+    "g": 0.5803921818733215,
+    "b": 0.09019608050584793,
+    "a": 1.0
+  },
+  "Image": "H_Citron",
+  "ImageAdornments": [],
+  "SpecialOfferText": "HG",
+  "Description": "STORE_HERO_CITRON_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuId": "H_CV_Citron750"
+}

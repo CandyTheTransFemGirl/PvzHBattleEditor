@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "DeckRec_GreenShadow",
+  "ExpirationType": 0,
+  "Heading": "STORE_PREMIUM_GREENSHADOW_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.0,
+    "g": 0.4313725531101227,
+    "b": 0.12156862765550613,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.5686274766921997,
+    "g": 0.8078431487083435,
+    "b": 0.5921568870544434,
+    "a": 1.0
+  },
+  "Image": "P_GS",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": "STORE_POWERUPDECKS"
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "STORE_PREMIUM_GREENSHADOW_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "DR1_GreenS",
+    "DR11_GreenS"
+  ],
+  "SkuNames": [
+    "SIN",
+    "TEN"
+  ]
+}

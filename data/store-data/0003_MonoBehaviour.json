@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "Ally_ZMech",
+  "ExpirationType": 0,
+  "Heading": "ZMH",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.9607843160629272,
+    "g": 0.5490196347236633,
+    "b": 0.019607843831181526,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.9607843160629272,
+    "g": 0.5490196347236633,
+    "b": 0.019607843831181526,
+    "a": 1.0
+  },
+  "Image": "ZM",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": ""
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "ZMD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "ZM2",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "ZM",
+    "LocalNoteLocKey": "ZM"
+  },
+  "HeroRequired": "ZMech",
+  "SkuId": "ZM2"
+}

@@ -1,0 +1,47 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "HeroView_BrainFreeze",
+  "ExpirationType": 0,
+  "Heading": "STORE_HERO_BRAINFREEZE_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.21176470816135406,
+    "g": 0.5254902243614197,
+    "b": 0.7176470756530762,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.3686274588108063,
+    "g": 0.8352941274642944,
+    "b": 0.9529411792755127,
+    "a": 1.0
+  },
+  "Image": "H_BrainF",
+  "ImageAdornments": [],
+  "SpecialOfferText": "HG",
+  "Description": "STORE_HERO_BRAINFREEZE_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuId": "H_CV_BrainF750"
+}

@@ -1,0 +1,47 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "HeroView_WallKnight",
+  "ExpirationType": 0,
+  "Heading": "STORE_HERO_WALLKNIGHT_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.0,
+    "g": 0.20000000298023224,
+    "b": 0.3607843220233917,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.0117647061124444,
+    "g": 0.43529412150382996,
+    "b": 0.7098039388656616,
+    "a": 1.0
+  },
+  "Image": "H_WallK",
+  "ImageAdornments": [],
+  "SpecialOfferText": "HG",
+  "Description": "STORE_HERO_WALLKNIGHT_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuId": "H_CV_WallK750"
+}

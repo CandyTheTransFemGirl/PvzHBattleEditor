@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "LimitedTimeSlot1",
+  "ExpirationType": 0,
+  "Heading": "STORE_TRIBE_MUSHROOM_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.27843138575553894,
+    "g": 0.16470588743686676,
+    "b": 0.35686275362968445,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.5411764979362488,
+    "g": 0.46666666865348816,
+    "b": 0.7921568751335144,
+    "a": 1.0
+  },
+  "Image": "T_Mushroom",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": "STORE_LIMIT_TIME"
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "STORE_TRIBE_MUSHROOM_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuId": "T_Mushroom299"
+}

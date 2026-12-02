@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "Ally_TheSmash",
+  "ExpirationType": 0,
+  "Heading": "TSH",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.007843137718737125,
+    "g": 0.33725491166114807,
+    "b": 0.5960784554481506,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.007843137718737125,
+    "g": 0.33725491166114807,
+    "b": 0.5960784554481506,
+    "a": 1.0
+  },
+  "Image": "TS",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": ""
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "TSD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "TS2",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "TS",
+    "LocalNoteLocKey": "TS"
+  },
+  "HeroRequired": "Gargantuar",
+  "SkuId": "TS2"
+}

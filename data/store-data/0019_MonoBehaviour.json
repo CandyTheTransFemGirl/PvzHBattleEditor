@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "Ally_Immorticia",
+  "ExpirationType": 0,
+  "Heading": "IMH",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.5529412031173706,
+    "g": 0.019607843831181526,
+    "b": 0.30588236451148987,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.8784313797950745,
+    "g": 0.0784313753247261,
+    "b": 0.6549019813537598,
+    "a": 1.0
+  },
+  "Image": "IM",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": ""
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "IMD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "IM2",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "IM",
+    "LocalNoteLocKey": "IM"
+  },
+  "HeroRequired": "Witch",
+  "SkuId": "IM2"
+}

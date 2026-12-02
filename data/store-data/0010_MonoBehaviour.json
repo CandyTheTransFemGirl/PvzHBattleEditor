@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "Ally_CaptainCombustible",
+  "ExpirationType": 0,
+  "Heading": "CCH",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.1568627506494522,
+    "g": 0.5960784554481506,
+    "b": 0.6000000238418579,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 1.0,
+    "g": 0.9333333373069763,
+    "b": 0.9529411792755127,
+    "a": 1.0
+  },
+  "Image": "CC",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": ""
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "CCD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "CC2",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "CC",
+    "LocalNoteLocKey": "CC"
+  },
+  "HeroRequired": "Scortchwood",
+  "SkuId": "CC2"
+}

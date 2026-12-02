@@ -1,0 +1,54 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "BasicPack_Silver",
+  "ExpirationType": 0,
+  "Heading": "BAH",
+  "UseHeadingColor": 0,
+  "HeadingColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+  },
+  "UseBackgroundColor": 0,
+  "BackgroundColor": {
+    "r": 0.0,
+    "g": 0.0,
+    "b": 0.0,
+    "a": 0.0
+  },
+  "Image": "pack_dawnofthelawn",
+  "ImageAdornments": [],
+  "SpecialOfferText": "",
+  "Description": "BAD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "onebasicpack",
+    "onebasicpacksilver"
+  ],
+  "SkuNames": [
+    "SIN",
+    "SIN"
+  ]
+}

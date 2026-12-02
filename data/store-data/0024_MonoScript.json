@@ -1,0 +1,25 @@
+{
+  "m_Name": "ScriptableChoiceOffer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 10,
+    "bytes[1]": 155,
+    "bytes[2]": 205,
+    "bytes[3]": 200,
+    "bytes[4]": 169,
+    "bytes[5]": 119,
+    "bytes[6]": 107,
+    "bytes[7]": 109,
+    "bytes[8]": 51,
+    "bytes[9]": 90,
+    "bytes[10]": 32,
+    "bytes[11]": 7,
+    "bytes[12]": 181,
+    "bytes[13]": 72,
+    "bytes[14]": 240,
+    "bytes[15]": 119
+  },
+  "m_ClassName": "ScriptableChoiceOffer",
+  "m_Namespace": "PvZCards.Store",
+  "m_AssemblyName": "Assembly-CSharp"
+}

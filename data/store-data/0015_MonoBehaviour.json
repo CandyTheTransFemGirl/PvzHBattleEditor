@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "Ally_GreenShadow",
+  "ExpirationType": 0,
+  "Heading": "GSH",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.11764705926179886,
+    "g": 0.501960813999176,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.2823529541492462,
+    "g": 0.8078431487083435,
+    "b": 0.03921568766236305,
+    "a": 1.0
+  },
+  "Image": "GS",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": ""
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "GSD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "GS2",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "GS",
+    "LocalNoteLocKey": "GS"
+  },
+  "HeroRequired": "",
+  "SkuId": "GS2"
+}

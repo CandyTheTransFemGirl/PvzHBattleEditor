@@ -1,0 +1,47 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "HeroView_Impfinity",
+  "ExpirationType": 0,
+  "Heading": "STORE_HERO_IMPFINITY_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.6000000238418579,
+    "g": 0.4588235318660736,
+    "b": 0.0117647061124444,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.8745098114013672,
+    "g": 0.8784313797950745,
+    "b": 0.27450981736183167,
+    "a": 1.0
+  },
+  "Image": "H_Impf",
+  "ImageAdornments": [],
+  "SpecialOfferText": "HG",
+  "Description": "STORE_HERO_IMPFINITY_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuId": "H_CV_Impf750"
+}

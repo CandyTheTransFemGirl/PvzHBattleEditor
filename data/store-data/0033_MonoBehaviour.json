@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "Ally_Rose",
+  "ExpirationType": 0,
+  "Heading": "ROH",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.43529412150382996,
+    "g": 0.09803921729326248,
+    "b": 0.15294118225574493,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.9176470637321472,
+    "g": 0.05098039284348488,
+    "b": 0.30980393290519714,
+    "a": 1.0
+  },
+  "Image": "RO",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": ""
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "ROD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "RO2",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "RO",
+    "LocalNoteLocKey": "RO"
+  },
+  "HeroRequired": "Rose",
+  "SkuId": "RO2"
+}

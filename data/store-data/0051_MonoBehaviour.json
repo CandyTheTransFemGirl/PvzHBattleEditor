@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "DeckRec_SuperBrainz",
+  "ExpirationType": 0,
+  "Heading": "STORE_PREMIUM_SUPERBRAINZ_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.27843138575553894,
+    "g": 0.16470588743686676,
+    "b": 0.35686275362968445,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.6745098233222961,
+    "g": 0.6627451181411743,
+    "b": 0.7568627595901489,
+    "a": 1.0
+  },
+  "Image": "P_SB",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": "STORE_POWERUPDECKS"
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "STORE_PREMIUM_SUPERBRAINZ_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "DR1_SuperB",
+    "DR11_SuperB"
+  ],
+  "SkuNames": [
+    "SIN",
+    "TEN"
+  ]
+}

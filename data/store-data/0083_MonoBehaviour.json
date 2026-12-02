@@ -1,0 +1,54 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "DeckRec_Set3Multipack",
+  "ExpirationType": 0,
+  "Heading": "STORE_SET3MULTI_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.6470588445663452,
+    "g": 0.3019607961177826,
+    "b": 0.07058823853731155,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.9254902005195618,
+    "g": 0.6705882549285889,
+    "b": 0.27843138575553894,
+    "a": 1.0
+  },
+  "Image": "E_Set3Multipack",
+  "ImageAdornments": [],
+  "SpecialOfferText": "STORE_60PACK_GUARANTEE2",
+  "Description": "STORE_SET3MULTI_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "Set3pack23_t16",
+    "Set3pack60_t40"
+  ],
+  "SkuNames": [
+    "STORE_23PACKS",
+    "STORE_60PACKS"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "DeckRec_BasicPack",
+  "ExpirationType": 0,
+  "Heading": "BAH",
+  "UseHeadingColor": 0,
+  "HeadingColor": {
+    "r": 0.21176470816135406,
+    "g": 0.5254902243614197,
+    "b": 0.7176470756530762,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 0,
+  "BackgroundColor": {
+    "r": 0.572549045085907,
+    "g": 0.7764706015586853,
+    "b": 0.8235294222831726,
+    "a": 1.0
+  },
+  "Image": "pack_dawnofthelawn",
+  "ImageAdornments": [],
+  "SpecialOfferText": "",
+  "Description": "BAD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "onebasicpack",
+    "onebasicpacksilver"
+  ],
+  "SkuNames": [
+    "SIN",
+    "SIN"
+  ]
+}

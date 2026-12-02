@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "DeckRec_GalaxyPack",
+  "ExpirationType": 0,
+  "Heading": "STORE_COSMIC_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.019607843831181526,
+    "g": 0.1764705926179886,
+    "b": 0.6509804129600525,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.5686274766921997,
+    "g": 0.6509804129600525,
+    "b": 0.8352941274642944,
+    "a": 1.0
+  },
+  "Image": "pack_cosmic",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": "STORE_ALLNEW"
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "STORE_COSMIC_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "cosmicpack",
+    "cosmicpack11"
+  ],
+  "SkuNames": [
+    "SIN",
+    "TEN"
+  ]
+}

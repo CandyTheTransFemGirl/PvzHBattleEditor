@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "DeckRec_Set4Pack",
+  "ExpirationType": 0,
+  "Heading": "STORE_SET4_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.615686297416687,
+    "g": 0.0235294122248888,
+    "b": 0.062745101749897,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.9960784316062927,
+    "g": 0.7372549176216125,
+    "b": 0.054901961237192154,
+    "a": 1.0
+  },
+  "Image": "E_Set4Pack",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": "STORE_ALLNEW"
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "STORE_SET4_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "Set4pack",
+    "Set4pack11"
+  ],
+  "SkuNames": [
+    "SIN",
+    "TEN"
+  ]
+}

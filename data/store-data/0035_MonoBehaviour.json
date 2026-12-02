@@ -1,0 +1,54 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "TESTPremiumChoiceOffer2",
+  "ExpirationType": 0,
+  "Heading": "PRH",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 1.0,
+    "g": 0.8235294222831726,
+    "b": 0.0,
+    "a": 0.3921568691730499
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 1.0,
+    "g": 1.0,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "Image": "pack_doomandbloom",
+  "ImageAdornments": [],
+  "SpecialOfferText": "SG",
+  "Description": "PRD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "onegoldboosterearly",
+    "elevengoldboostersearly"
+  ],
+  "SkuNames": [
+    "SIN",
+    "TEN"
+  ]
+}

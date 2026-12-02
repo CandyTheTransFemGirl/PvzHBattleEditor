@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "DeckRec_Neptuna",
+  "ExpirationType": 0,
+  "Heading": "STORE_PREMIUM_NEPTUNA_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.0,
+    "g": 0.20000000298023224,
+    "b": 0.3607843220233917,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.29411765933036804,
+    "g": 0.5960784554481506,
+    "b": 0.7921568751335144,
+    "a": 1.0
+  },
+  "Image": "P_NE",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": "STORE_POWERUPDECKS"
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "STORE_PREMIUM_NEPTUNA_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "DR1_Neptuna",
+    "DR11_Neptuna"
+  ],
+  "SkuNames": [
+    "SIN",
+    "TEN"
+  ]
+}

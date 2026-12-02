@@ -1,0 +1,59 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4539239194876574931
+  },
+  "m_Name": "DeckRec_Citron",
+  "ExpirationType": 0,
+  "Heading": "STORE_PREMIUM_CITRON_HEADING",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.7921568751335144,
+    "g": 0.3529411852359772,
+    "b": 0.0,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.9607843160629272,
+    "g": 0.7176470756530762,
+    "b": 0.3333333432674408,
+    "a": 1.0
+  },
+  "Image": "P_CI",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": "STORE_POWERUPDECKS"
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "STORE_PREMIUM_CITRON_DESCRIPTION",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "",
+    "Duration": {
+      "Days": 0,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "",
+    "LocalNoteLocKey": ""
+  },
+  "HeroRequired": "",
+  "SkuIds": [
+    "DR1_Citron",
+    "DR11_Citron"
+  ],
+  "SkuNames": [
+    "SIN",
+    "TEN"
+  ]
+}

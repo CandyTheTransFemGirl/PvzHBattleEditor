@@ -1,0 +1,25 @@
+{
+  "m_Name": "ScriptableSkuOffer",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 254,
+    "bytes[1]": 168,
+    "bytes[2]": 225,
+    "bytes[3]": 156,
+    "bytes[4]": 54,
+    "bytes[5]": 217,
+    "bytes[6]": 129,
+    "bytes[7]": 24,
+    "bytes[8]": 179,
+    "bytes[9]": 54,
+    "bytes[10]": 159,
+    "bytes[11]": 196,
+    "bytes[12]": 60,
+    "bytes[13]": 101,
+    "bytes[14]": 211,
+    "bytes[15]": 85
+  },
+  "m_ClassName": "ScriptableSkuOffer",
+  "m_Namespace": "PvZCards.Store",
+  "m_AssemblyName": "Assembly-CSharp"
+}

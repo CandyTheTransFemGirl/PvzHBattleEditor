@@ -1,0 +1,1587 @@
+{
+  "m_Name": "store/store_data",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 46489611825787998
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8114381777404502947
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5291147624736087628
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6608372629655897977
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8518544567339046611
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1480283678030296727
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2799538940872153688
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7880493031546604573
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2179948643805329487
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5230208358670335968
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5147033166223547473
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4524514360264456104
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8871610417001813152
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1996721488005805895
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3785851696877640823
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3140385239093469799
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1168755123281905735
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7245883808448487507
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -278596463170510644
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3377219628056257422
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6481109876424230035
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7773592681349437563
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4730804159120485615
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4966178446654249070
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3084029404464365404
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4804701139215266898
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4379601584070043835
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3172780695782276231
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 275952715470755879
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6152522118642089477
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3384206323506722200
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8227925940170901611
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6356916296860553890
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7192147629442456562
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4875735916675318033
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 960857875761063158
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4292521504058402637
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1898746557711375769
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4205531490654681447
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8886946179209146604
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4034422905305095206
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7403518626336107509
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4327863898995100148
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1091330133899542920
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5957510646170763667
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2767567785069901856
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8872230534295859424
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -95224121372550540
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2754629416077375175
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5770860942733782474
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4972889178454726045
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4198198875949591392
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7773618741233801382
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1012841184612948036
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5533532648945119789
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1001366195791736139
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3838421341047227631
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8935039409129101967
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1430903548358125942
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7619290424177748883
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6189653906609271018
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3254911415352371369
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -26483095416926795
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4707283801285765734
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 781163425052450980
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1150507110257075227
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4792065147960983269
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1931924727728544474
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8407001751186126967
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4476348214355487697
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2673183140410206361
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7002064976405203105
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5470509392971914427
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6962993133952859714
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2938755212218901275
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 191314568954338703
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5783879973705112430
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1904037783489482270
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5504565317184686158
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6706523027108020064
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539239194876574931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8093031083180412647
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 187102954897288468
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7638752976162460754
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5963740898525115962
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/ship/dataassets/store/catalog.json",
+      {
+        "preloadIndex": 112,
+        "preloadSize": 1,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 8935039409129101967
+        }
+      }
+    ],
+    [
+      "assets/ship/dataassets/store/packartmap.json",
+      {
+        "preloadIndex": 102,
+        "preloadSize": 1,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4198198875949591392
+        }
+      }
+    ],
+    [
+      "assets/ship/dataassets/store/packdata.json",
+      {
+        "preloadIndex": 105,
+        "preloadSize": 1,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1012841184612948036
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_brainfreeze.asset",
+      {
+        "preloadIndex": 54,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3172780695782276231
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_captaincombustible.asset",
+      {
+        "preloadIndex": 6,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6608372629655897977
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_chompzilla.asset",
+      {
+        "preloadIndex": 44,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4730804159120485615
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_citron.asset",
+      {
+        "preloadIndex": 161,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 5963740898525115962
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_electricboogaloo.asset",
+      {
+        "preloadIndex": 24,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8871610417001813152
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_grassknuckles.asset",
+      {
+        "preloadIndex": 50,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4804701139215266898
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_greenshadow.asset",
+      {
+        "preloadIndex": 106,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5533532648945119789
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_immorticia.asset",
+      {
+        "preloadIndex": 46,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4966178446654249070
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_impfinity.asset",
+      {
+        "preloadIndex": 129,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4792065147960983269
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_neptuna.asset",
+      {
+        "preloadIndex": 157,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8093031083180412647
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_nightcap.asset",
+      {
+        "preloadIndex": 137,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2673183140410206361
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_professorbrainstorm.asset",
+      {
+        "preloadIndex": 58,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6152522118642089477
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_rose.asset",
+      {
+        "preloadIndex": 145,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2938755212218901275
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_rustbolt.asset",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 8114381777404502947
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_solarflare.asset",
+      {
+        "preloadIndex": 56,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 275952715470755879
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_spudow.asset",
+      {
+        "preloadIndex": 143,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6962993133952859714
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_superbrainz.asset",
+      {
+        "preloadIndex": 125,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 781163425052450980
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_thesmash.asset",
+      {
+        "preloadIndex": 64,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6356916296860553890
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_wallknight.asset",
+      {
+        "preloadIndex": 86,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1091330133899542920
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/ally_zmech.asset",
+      {
+        "preloadIndex": 62,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8227925940170901611
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/basicpack_silver.asset",
+      {
+        "preloadIndex": 127,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1150507110257075227
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_basicpack.asset",
+      {
+        "preloadIndex": 92,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 8872230534295859424
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_betacarrotina.asset",
+      {
+        "preloadIndex": 110,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3838421341047227631
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_brainfreeze.asset",
+      {
+        "preloadIndex": 94,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -95224121372550540
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_captaincombustible.asset",
+      {
+        "preloadIndex": 66,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7192147629442456562
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_chompzilla.asset",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5291147624736087628
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_citron.asset",
+      {
+        "preloadIndex": 82,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7403518626336107509
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_electricboogaloo.asset",
+      {
+        "preloadIndex": 141,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5470509392971914427
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_galaxymultipack.asset",
+      {
+        "preloadIndex": 153,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 5504565317184686158
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_galaxypack.asset",
+      {
+        "preloadIndex": 155,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6706523027108020064
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_grassknuckles.asset",
+      {
+        "preloadIndex": 98,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5770860942733782474
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_greenshadow.asset",
+      {
+        "preloadIndex": 115,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7619290424177748883
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_greenshadow_hl.asset",
+      {
+        "preloadIndex": 100,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4972889178454726045
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_hugegigantacus.asset",
+      {
+        "preloadIndex": 76,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4205531490654681447
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_immorticia.asset",
+      {
+        "preloadIndex": 38,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3377219628056257422
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_impfinity.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 46489611825787998
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_neptuna.asset",
+      {
+        "preloadIndex": 74,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1898746557711375769
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_nightcap.asset",
+      {
+        "preloadIndex": 80,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4034422905305095206
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_professorbrainstorm.asset",
+      {
+        "preloadIndex": 10,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1480283678030296727
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_rose.asset",
+      {
+        "preloadIndex": 123,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4707283801285765734
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_rustbolt.asset",
+      {
+        "preloadIndex": 119,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3254911415352371369
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_set3multipack.asset",
+      {
+        "preloadIndex": 8,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 8518544567339046611
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_set3pack.asset",
+      {
+        "preloadIndex": 34,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7245883808448487507
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_set4multipack.asset",
+      {
+        "preloadIndex": 133,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8407001751186126967
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_set4pack.asset",
+      {
+        "preloadIndex": 113,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1430903548358125942
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_smash.asset",
+      {
+        "preloadIndex": 96,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2754629416077375175
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_solarflare.asset",
+      {
+        "preloadIndex": 20,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 5147033166223547473
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_spudow.asset",
+      {
+        "preloadIndex": 90,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2767567785069901856
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_superbrainz.asset",
+      {
+        "preloadIndex": 108,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1001366195791736139
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_superbrainz_hl.asset",
+      {
+        "preloadIndex": 135,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4476348214355487697
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_wallknight.asset",
+      {
+        "preloadIndex": 30,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3140385239093469799
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/deckrec_zmech.asset",
+      {
+        "preloadIndex": 12,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2799538940872153688
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_brainfreeze.asset",
+      {
+        "preloadIndex": 151,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1904037783489482270
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_captaincombustible.asset",
+      {
+        "preloadIndex": 52,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4379601584070043835
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_chompzilla.asset",
+      {
+        "preloadIndex": 40,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6481109876424230035
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_citron.asset",
+      {
+        "preloadIndex": 48,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3084029404464365404
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_electricboogaloo.asset",
+      {
+        "preloadIndex": 70,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 960857875761063158
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_grassknuckles.asset",
+      {
+        "preloadIndex": 139,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7002064976405203105
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_immorticia.asset",
+      {
+        "preloadIndex": 14,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7880493031546604573
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_impfinity.asset",
+      {
+        "preloadIndex": 28,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3785851696877640823
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_neptuna.asset",
+      {
+        "preloadIndex": 131,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1931924727728544474
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_nightcap.asset",
+      {
+        "preloadIndex": 103,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7773618741233801382
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_professorbrainstorm.asset",
+      {
+        "preloadIndex": 60,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3384206323506722200
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_rose.asset",
+      {
+        "preloadIndex": 22,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4524514360264456104
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_rustbolt.asset",
+      {
+        "preloadIndex": 68,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4875735916675318033
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_smash.asset",
+      {
+        "preloadIndex": 88,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5957510646170763667
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_solarflare.asset",
+      {
+        "preloadIndex": 78,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8886946179209146604
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_spudow.asset",
+      {
+        "preloadIndex": 32,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1168755123281905735
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_wallknight.asset",
+      {
+        "preloadIndex": 159,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 187102954897288468
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/heroview_zmech.asset",
+      {
+        "preloadIndex": 121,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -26483095416926795
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/legendarypack.asset",
+      {
+        "preloadIndex": 149,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5783879973705112430
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/legendarypack2.asset",
+      {
+        "preloadIndex": 26,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1996721488005805895
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/limitedtimeslot1.asset",
+      {
+        "preloadIndex": 117,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6189653906609271018
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/limitedtimeslot2.asset",
+      {
+        "preloadIndex": 18,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5230208358670335968
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/premiumpack_after.asset",
+      {
+        "preloadIndex": 36,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -278596463170510644
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/premiumpack_early.asset",
+      {
+        "preloadIndex": 72,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4292521504058402637
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/starterpack.asset",
+      {
+        "preloadIndex": 42,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7773592681349437563
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/starterpack2.asset",
+      {
+        "preloadIndex": 84,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4327863898995100148
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/testpremiumchoiceoffer2.asset",
+      {
+        "preloadIndex": 16,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2179948643805329487
+        }
+      }
+    ],
+    [
+      "assets/ship/store/offers/teststartersku2.asset",
+      {
+        "preloadIndex": 147,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 191314568954338703
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "store/store_data",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

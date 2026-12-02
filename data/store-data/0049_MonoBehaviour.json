@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7638752976162460754
+  },
+  "m_Name": "Ally_SuperBrainz",
+  "ExpirationType": 0,
+  "Heading": "SBH",
+  "UseHeadingColor": 1,
+  "HeadingColor": {
+    "r": 0.21176470816135406,
+    "g": 0.125490203499794,
+    "b": 0.2862745225429535,
+    "a": 1.0
+  },
+  "UseBackgroundColor": 1,
+  "BackgroundColor": {
+    "r": 0.7411764860153198,
+    "g": 0.45098039507865906,
+    "b": 0.9529411792755127,
+    "a": 1.0
+  },
+  "Image": "SB",
+  "ImageAdornments": [
+    {
+      "Type": "angledBanner",
+      "Text": ""
+    }
+  ],
+  "SpecialOfferText": "",
+  "Description": "SBD",
+  "IsTutorial": 0,
+  "Promo": {
+    "Id": "SB2",
+    "Duration": {
+      "Days": 3,
+      "Hours": 0,
+      "Minutes": 0,
+      "Seconds": 0,
+      "Milliseconds": 0
+    },
+    "LocalNoteId": "SB",
+    "LocalNoteLocKey": "SB"
+  },
+  "HeroRequired": "CptBrainz",
+  "SkuId": "SB2"
+}
