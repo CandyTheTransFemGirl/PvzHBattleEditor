@@ -7,10 +7,10 @@
   },
   "modified": {
     "version": 8,
-    "size": 68471,
+    "size": 59384,
     "flags": 579,
     "metadata_codec": 3
   },
-  "sha256": "a7432cea97bf7d2654ff1d09041b85a5f81f93b4f97f1fba048c01623c6cc598",
+  "sha256": "6a45b135b90e8b3c24ac2f9228c26b3419915572fa348d1c2d95c1fec5ad1dee",
   "unchanged_objects": 85
 }
