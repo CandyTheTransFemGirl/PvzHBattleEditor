@@ -164,6 +164,48 @@ jobs:
               z.writestr('plant_1',pp)
               z.write('zombie_config_progression_1')
           (out/'verification-v6.json').write_text(json.dumps({'campaign_battles':len(routed),'random_pools':{str(f):len(p) for f,p in pools.items()},'sha256':hashlib.sha256(route_payload).hexdigest()},indent=2))
+          # V7: preserve the native launch faction (V6), but show the source campaign chapter.
+          # The underlying campaign tab remains native; changing its runtime faction is not supported by these assets.
+          files=('plant_1','zombie_config_progression_1')
+          worlds={filename:UnityPy.load(filename) for filename in files}
+          chapters={}
+          for filename,world in worlds.items():
+              for o in world.objects:
+                  if o.type.name!='MonoBehaviour': continue
+                  t=o.read_typetree()
+                  if re.fullmatch(r'Campaign_(Plant|Zombie)_\d+',t.get('m_Name','')):
+                      chapters[t['m_Name']]=(filename,o,t)
+          changes=[]
+          planned={filename:{} for filename in files}
+          for name,(filename,o,t) in chapters.items():
+              other=opposite(name)
+              if other not in chapters: continue
+              src=chapters[other][2]
+              v=copy.deepcopy(t)
+              for key in ('TitleKey','MapPrefabName','Representations'):
+                  v[key]=copy.deepcopy(src[key])
+              # The first zombie chapter uses a tutorial node rather than the ordinary first mission.
+              # Use the faction-matched swapped first mission instead, not an unswapped tutorial.
+              if name=='Campaign_Zombie_001':
+                  assert v['Nodes'][0]['NodeId']=='FTUE_Zombie_1'
+                  v['Nodes'][0]['NodeId']='PVE_Soft_Node_Zombie_001'
+                  assert v['Nodes'][0]['NodeId'] in routed
+              for node in v['Nodes']:
+                  target=node['NodeId']
+                  if target in routed:
+                      assert routed[target]['PlayerConfig']['Parameters']['Faction']==(0 if '_Plant_' in name else 1)
+              assert v['Id']==t['Id'] and v['NextProgression']==t['NextProgression']
+              o.save_typetree(v);planned[filename][o.path_id]=v
+              changes.append({'native':name,'display_source':other,'title':v['TitleKey'],'nodes':[n['NodeId'] for n in v['Nodes']]})
+          assert len(changes)==80,len(changes)
+          with zipfile.ZipFile(out/'POV-Swap-V7-Swapped-Chapters.zip','w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('data_assets_39',route_payload)
+              for filename,world in worlds.items():
+                  pp=next(iter(world.files.values())).save(packer='original')
+                  reread={o.path_id:o for o in UnityPy.load(pp).objects}
+                  for pid,t in planned[filename].items(): assert reread[pid].read_typetree()==t
+                  z.writestr(filename,pp)
+          (out/'verification-v7.json').write_text(json.dumps({'chapters':changes,'battle_count':len(routed),'native_launch_faction_preserved':True},indent=2))
           (out/'verification.json').write_text(json.dumps({'modified':len(expected),'unchanged':len(before)-len(expected),'sha256':hashlib.sha256(payload).hexdigest(),'missions':report},indent=2))
           PY
       - run: |
@@ -171,6 +213,6 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add data/pov-swap
           git diff --cached --quiet && exit 0
-          git commit -m "Publish POV Swap V6 faction-correct campaigns and random pools"
+          git commit -m "Publish POV Swap V7 swapped chapter presentation"
           git pull --rebase
           git push
