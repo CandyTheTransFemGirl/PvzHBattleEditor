@@ -1,0 +1,966 @@
+{
+  "chapters": [
+    {
+      "native": "Campaign_Plant_010",
+      "display_source": "Campaign_Zombie_010",
+      "title": "CAMPAIGN_ZOMBIE_010_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_046",
+        "PVE_Soft_Node_Plant_047",
+        "PVE_Soft_Node_Plant_048",
+        "PVE_Soft_Node_Plant_049",
+        "PVE_Soft_Node_Plant_050"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_028",
+      "display_source": "Campaign_Zombie_028",
+      "title": "CAMPAIGN_ZOMBIE_028_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_136",
+        "PVE_Soft_Node_Plant_137",
+        "PVE_Soft_Node_Plant_138",
+        "PVE_Soft_Node_Plant_139",
+        "PVE_Soft_Node_Plant_140"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_001",
+      "display_source": "Campaign_Zombie_001",
+      "title": "CAMPAIGN_ZOMBIE_001_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_001",
+        "PVE_Soft_Node_Plant_002",
+        "PVE_Soft_Node_Plant_003",
+        "PVE_Soft_Node_Plant_004",
+        "PVE_Soft_Node_Plant_005"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_002",
+      "display_source": "Campaign_Zombie_002",
+      "title": "CAMPAIGN_ZOMBIE_002_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_006",
+        "PVE_Soft_Node_Plant_007",
+        "PVE_Soft_Node_Plant_008",
+        "PVE_Soft_Node_Plant_009",
+        "PVE_Soft_Node_Plant_010"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_012",
+      "display_source": "Campaign_Zombie_012",
+      "title": "CAMPAIGN_ZOMBIE_012_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_056",
+        "PVE_Soft_Node_Plant_057",
+        "PVE_Soft_Node_Plant_058",
+        "PVE_Soft_Node_Plant_059",
+        "PVE_Soft_Node_Plant_060"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_006",
+      "display_source": "Campaign_Zombie_006",
+      "title": "CAMPAIGN_ZOMBIE_006_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_026",
+        "PVE_Soft_Node_Plant_027",
+        "PVE_Soft_Node_Plant_028",
+        "PVE_Soft_Node_Plant_029",
+        "PVE_Soft_Node_Plant_030"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_032",
+      "display_source": "Campaign_Zombie_032",
+      "title": "CAMPAIGN_ZOMBIE_032_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_156",
+        "PVE_Soft_Node_Plant_157",
+        "PVE_Soft_Node_Plant_158",
+        "PVE_Soft_Node_Plant_159",
+        "PVE_Soft_Node_Plant_160"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_035",
+      "display_source": "Campaign_Zombie_035",
+      "title": "CAMPAIGN_ZOMBIE_035_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_171",
+        "PVE_Soft_Node_Plant_172",
+        "PVE_Soft_Node_Plant_173",
+        "PVE_Soft_Node_Plant_174",
+        "PVE_Soft_Node_Plant_175"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_008",
+      "display_source": "Campaign_Zombie_008",
+      "title": "CAMPAIGN_ZOMBIE_008_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_036",
+        "PVE_Soft_Node_Plant_037",
+        "PVE_Soft_Node_Plant_038",
+        "PVE_Soft_Node_Plant_039",
+        "PVE_Soft_Node_Plant_040"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_011",
+      "display_source": "Campaign_Zombie_011",
+      "title": "CAMPAIGN_ZOMBIE_011_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_051",
+        "PVE_Soft_Node_Plant_052",
+        "PVE_Soft_Node_Plant_053",
+        "PVE_Soft_Node_Plant_054",
+        "PVE_Soft_Node_Plant_055"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_023",
+      "display_source": "Campaign_Zombie_023",
+      "title": "CAMPAIGN_ZOMBIE_023_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_111",
+        "PVE_Soft_Node_Plant_112",
+        "PVE_Soft_Node_Plant_113",
+        "PVE_Soft_Node_Plant_114",
+        "PVE_Soft_Node_Plant_115"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_040",
+      "display_source": "Campaign_Zombie_040",
+      "title": "CAMPAIGN_ZOMBIE_040_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_196",
+        "PVE_Soft_Node_Plant_197",
+        "PVE_Soft_Node_Plant_198",
+        "PVE_Soft_Node_Plant_199",
+        "PVE_Soft_Node_Plant_200"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_019",
+      "display_source": "Campaign_Zombie_019",
+      "title": "CAMPAIGN_ZOMBIE_019_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_091",
+        "PVE_Soft_Node_Plant_092",
+        "PVE_Soft_Node_Plant_093",
+        "PVE_Soft_Node_Plant_094",
+        "PVE_Soft_Node_Plant_095"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_003",
+      "display_source": "Campaign_Zombie_003",
+      "title": "CAMPAIGN_ZOMBIE_003_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_011",
+        "PVE_Soft_Node_Plant_012",
+        "PVE_Soft_Node_Plant_013",
+        "PVE_Soft_Node_Plant_014",
+        "PVE_Soft_Node_Plant_015"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_030",
+      "display_source": "Campaign_Zombie_030",
+      "title": "CAMPAIGN_ZOMBIE_030_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_146",
+        "PVE_Soft_Node_Plant_147",
+        "PVE_Soft_Node_Plant_148",
+        "PVE_Soft_Node_Plant_149",
+        "PVE_Soft_Node_Plant_150"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_029",
+      "display_source": "Campaign_Zombie_029",
+      "title": "CAMPAIGN_ZOMBIE_029_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_141",
+        "PVE_Soft_Node_Plant_142",
+        "PVE_Soft_Node_Plant_143",
+        "PVE_Soft_Node_Plant_144",
+        "PVE_Soft_Node_Plant_145"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_031",
+      "display_source": "Campaign_Zombie_031",
+      "title": "CAMPAIGN_ZOMBIE_031_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_151",
+        "PVE_Soft_Node_Plant_152",
+        "PVE_Soft_Node_Plant_153",
+        "PVE_Soft_Node_Plant_154",
+        "PVE_Soft_Node_Plant_155"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_016",
+      "display_source": "Campaign_Zombie_016",
+      "title": "CAMPAIGN_ZOMBIE_016_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_076",
+        "PVE_Soft_Node_Plant_077",
+        "PVE_Soft_Node_Plant_078",
+        "PVE_Soft_Node_Plant_079",
+        "PVE_Soft_Node_Plant_080"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_015",
+      "display_source": "Campaign_Zombie_015",
+      "title": "CAMPAIGN_ZOMBIE_015_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_071",
+        "PVE_Soft_Node_Plant_072",
+        "PVE_Soft_Node_Plant_073",
+        "PVE_Soft_Node_Plant_074",
+        "PVE_Soft_Node_Plant_075"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_004",
+      "display_source": "Campaign_Zombie_004",
+      "title": "CAMPAIGN_ZOMBIE_004_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_016",
+        "PVE_Soft_Node_Plant_017",
+        "PVE_Soft_Node_Plant_018",
+        "PVE_Soft_Node_Plant_019",
+        "PVE_Soft_Node_Plant_020"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_038",
+      "display_source": "Campaign_Zombie_038",
+      "title": "CAMPAIGN_ZOMBIE_038_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_186",
+        "PVE_Soft_Node_Plant_187",
+        "PVE_Soft_Node_Plant_188",
+        "PVE_Soft_Node_Plant_189",
+        "PVE_Soft_Node_Plant_190"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_017",
+      "display_source": "Campaign_Zombie_017",
+      "title": "CAMPAIGN_ZOMBIE_017_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_081",
+        "PVE_Soft_Node_Plant_082",
+        "PVE_Soft_Node_Plant_083",
+        "PVE_Soft_Node_Plant_084",
+        "PVE_Soft_Node_Plant_085"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_039",
+      "display_source": "Campaign_Zombie_039",
+      "title": "CAMPAIGN_ZOMBIE_039_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_191",
+        "PVE_Soft_Node_Plant_192",
+        "PVE_Soft_Node_Plant_193",
+        "PVE_Soft_Node_Plant_194",
+        "PVE_Soft_Node_Plant_195"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_005",
+      "display_source": "Campaign_Zombie_005",
+      "title": "CAMPAIGN_ZOMBIE_005_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_021",
+        "PVE_Soft_Node_Plant_022",
+        "PVE_Soft_Node_Plant_023",
+        "PVE_Soft_Node_Plant_024",
+        "PVE_Soft_Node_Plant_025"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_036",
+      "display_source": "Campaign_Zombie_036",
+      "title": "CAMPAIGN_ZOMBIE_036_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_176",
+        "PVE_Soft_Node_Plant_177",
+        "PVE_Soft_Node_Plant_178",
+        "PVE_Soft_Node_Plant_179",
+        "PVE_Soft_Node_Plant_180"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_033",
+      "display_source": "Campaign_Zombie_033",
+      "title": "CAMPAIGN_ZOMBIE_033_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_161",
+        "PVE_Soft_Node_Plant_162",
+        "PVE_Soft_Node_Plant_163",
+        "PVE_Soft_Node_Plant_164",
+        "PVE_Soft_Node_Plant_165"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_009",
+      "display_source": "Campaign_Zombie_009",
+      "title": "CAMPAIGN_ZOMBIE_009_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_041",
+        "PVE_Soft_Node_Plant_042",
+        "PVE_Soft_Node_Plant_043",
+        "PVE_Soft_Node_Plant_044",
+        "PVE_Soft_Node_Plant_045"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_007",
+      "display_source": "Campaign_Zombie_007",
+      "title": "CAMPAIGN_ZOMBIE_007_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_031",
+        "PVE_Soft_Node_Plant_032",
+        "PVE_Soft_Node_Plant_033",
+        "PVE_Soft_Node_Plant_034",
+        "PVE_Soft_Node_Plant_035"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_024",
+      "display_source": "Campaign_Zombie_024",
+      "title": "CAMPAIGN_ZOMBIE_024_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_116",
+        "PVE_Soft_Node_Plant_117",
+        "PVE_Soft_Node_Plant_118",
+        "PVE_Soft_Node_Plant_119",
+        "PVE_Soft_Node_Plant_120"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_021",
+      "display_source": "Campaign_Zombie_021",
+      "title": "CAMPAIGN_ZOMBIE_021_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_101",
+        "PVE_Soft_Node_Plant_102",
+        "PVE_Soft_Node_Plant_103",
+        "PVE_Soft_Node_Plant_104",
+        "PVE_Soft_Node_Plant_105"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_026",
+      "display_source": "Campaign_Zombie_026",
+      "title": "CAMPAIGN_ZOMBIE_026_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_126",
+        "PVE_Soft_Node_Plant_127",
+        "PVE_Soft_Node_Plant_128",
+        "PVE_Soft_Node_Plant_129",
+        "PVE_Soft_Node_Plant_130"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_020",
+      "display_source": "Campaign_Zombie_020",
+      "title": "CAMPAIGN_ZOMBIE_020_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_096",
+        "PVE_Soft_Node_Plant_097",
+        "PVE_Soft_Node_Plant_098",
+        "PVE_Soft_Node_Plant_099",
+        "PVE_Soft_Node_Plant_100"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_027",
+      "display_source": "Campaign_Zombie_027",
+      "title": "CAMPAIGN_ZOMBIE_027_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_131",
+        "PVE_Soft_Node_Plant_132",
+        "PVE_Soft_Node_Plant_133",
+        "PVE_Soft_Node_Plant_134",
+        "PVE_Soft_Node_Plant_135"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_034",
+      "display_source": "Campaign_Zombie_034",
+      "title": "CAMPAIGN_ZOMBIE_034_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_166",
+        "PVE_Soft_Node_Plant_167",
+        "PVE_Soft_Node_Plant_168",
+        "PVE_Soft_Node_Plant_169",
+        "PVE_Soft_Node_Plant_170"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_018",
+      "display_source": "Campaign_Zombie_018",
+      "title": "CAMPAIGN_ZOMBIE_018_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_086",
+        "PVE_Soft_Node_Plant_087",
+        "PVE_Soft_Node_Plant_088",
+        "PVE_Soft_Node_Plant_089",
+        "PVE_Soft_Node_Plant_090"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_037",
+      "display_source": "Campaign_Zombie_037",
+      "title": "CAMPAIGN_ZOMBIE_037_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_181",
+        "PVE_Soft_Node_Plant_182",
+        "PVE_Soft_Node_Plant_183",
+        "PVE_Soft_Node_Plant_184",
+        "PVE_Soft_Node_Plant_185"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_014",
+      "display_source": "Campaign_Zombie_014",
+      "title": "CAMPAIGN_ZOMBIE_014_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_066",
+        "PVE_Soft_Node_Plant_067",
+        "PVE_Soft_Node_Plant_068",
+        "PVE_Soft_Node_Plant_069",
+        "PVE_Soft_Node_Plant_070"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_013",
+      "display_source": "Campaign_Zombie_013",
+      "title": "CAMPAIGN_ZOMBIE_013_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_061",
+        "PVE_Soft_Node_Plant_062",
+        "PVE_Soft_Node_Plant_063",
+        "PVE_Soft_Node_Plant_064",
+        "PVE_Soft_Node_Plant_065"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_025",
+      "display_source": "Campaign_Zombie_025",
+      "title": "CAMPAIGN_ZOMBIE_025_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_121",
+        "PVE_Soft_Node_Plant_122",
+        "PVE_Soft_Node_Plant_123",
+        "PVE_Soft_Node_Plant_124",
+        "PVE_Soft_Node_Plant_125"
+      ]
+    },
+    {
+      "native": "Campaign_Plant_022",
+      "display_source": "Campaign_Zombie_022",
+      "title": "CAMPAIGN_ZOMBIE_022_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Plant_106",
+        "PVE_Soft_Node_Plant_107",
+        "PVE_Soft_Node_Plant_108",
+        "PVE_Soft_Node_Plant_109",
+        "PVE_Soft_Node_Plant_110"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_034",
+      "display_source": "Campaign_Plant_034",
+      "title": "CAMPAIGN_PLANT_034_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_166",
+        "PVE_Soft_Node_Zombie_167",
+        "PVE_Soft_Node_Zombie_168",
+        "PVE_Soft_Node_Zombie_169",
+        "PVE_Soft_Node_Zombie_170"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_039",
+      "display_source": "Campaign_Plant_039",
+      "title": "CAMPAIGN_PLANT_039_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_191",
+        "PVE_Soft_Node_Zombie_192",
+        "PVE_Soft_Node_Zombie_193",
+        "PVE_Soft_Node_Zombie_194",
+        "PVE_Soft_Node_Zombie_195"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_037",
+      "display_source": "Campaign_Plant_037",
+      "title": "CAMPAIGN_PLANT_037_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_181",
+        "PVE_Soft_Node_Zombie_182",
+        "PVE_Soft_Node_Zombie_183",
+        "PVE_Soft_Node_Zombie_184",
+        "PVE_Soft_Node_Zombie_185"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_030",
+      "display_source": "Campaign_Plant_030",
+      "title": "CAMPAIGN_PLANT_030_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_146",
+        "PVE_Soft_Node_Zombie_147",
+        "PVE_Soft_Node_Zombie_148",
+        "PVE_Soft_Node_Zombie_149",
+        "PVE_Soft_Node_Zombie_150"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_022",
+      "display_source": "Campaign_Plant_022",
+      "title": "CAMPAIGN_PLANT_022_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_106",
+        "PVE_Soft_Node_Zombie_107",
+        "PVE_Soft_Node_Zombie_108",
+        "PVE_Soft_Node_Zombie_109",
+        "PVE_Soft_Node_Zombie_110"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_033",
+      "display_source": "Campaign_Plant_033",
+      "title": "CAMPAIGN_PLANT_033_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_161",
+        "PVE_Soft_Node_Zombie_162",
+        "PVE_Soft_Node_Zombie_163",
+        "PVE_Soft_Node_Zombie_164",
+        "PVE_Soft_Node_Zombie_165"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_006",
+      "display_source": "Campaign_Plant_006",
+      "title": "CAMPAIGN_PLANT_006_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_026",
+        "PVE_Soft_Node_Zombie_027",
+        "PVE_Soft_Node_Zombie_028",
+        "PVE_Soft_Node_Zombie_029",
+        "PVE_Soft_Node_Zombie_030"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_040",
+      "display_source": "Campaign_Plant_040",
+      "title": "CAMPAIGN_PLANT_040_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_196",
+        "PVE_Soft_Node_Zombie_197",
+        "PVE_Soft_Node_Zombie_198",
+        "PVE_Soft_Node_Zombie_199",
+        "PVE_Soft_Node_Zombie_200"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_011",
+      "display_source": "Campaign_Plant_011",
+      "title": "CAMPAIGN_PLANT_011_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_051",
+        "PVE_Soft_Node_Zombie_052",
+        "PVE_Soft_Node_Zombie_053",
+        "PVE_Soft_Node_Zombie_054",
+        "PVE_Soft_Node_Zombie_055"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_027",
+      "display_source": "Campaign_Plant_027",
+      "title": "CAMPAIGN_PLANT_027_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_131",
+        "PVE_Soft_Node_Zombie_132",
+        "PVE_Soft_Node_Zombie_133",
+        "PVE_Soft_Node_Zombie_134",
+        "PVE_Soft_Node_Zombie_135"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_001",
+      "display_source": "Campaign_Plant_001",
+      "title": "CAMPAIGN_PLANT_001_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_001",
+        "PVE_Soft_Node_Zombie_002",
+        "PVE_Soft_Node_Zombie_003",
+        "PVE_Soft_Node_Zombie_004",
+        "PVE_Soft_Node_Zombie_005"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_010",
+      "display_source": "Campaign_Plant_010",
+      "title": "CAMPAIGN_PLANT_010_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_046",
+        "PVE_Soft_Node_Zombie_047",
+        "PVE_Soft_Node_Zombie_048",
+        "PVE_Soft_Node_Zombie_049",
+        "PVE_Soft_Node_Zombie_050"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_029",
+      "display_source": "Campaign_Plant_029",
+      "title": "CAMPAIGN_PLANT_029_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_141",
+        "PVE_Soft_Node_Zombie_142",
+        "PVE_Soft_Node_Zombie_143",
+        "PVE_Soft_Node_Zombie_144",
+        "PVE_Soft_Node_Zombie_145"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_031",
+      "display_source": "Campaign_Plant_031",
+      "title": "CAMPAIGN_PLANT_031_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_151",
+        "PVE_Soft_Node_Zombie_152",
+        "PVE_Soft_Node_Zombie_153",
+        "PVE_Soft_Node_Zombie_154",
+        "PVE_Soft_Node_Zombie_155"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_019",
+      "display_source": "Campaign_Plant_019",
+      "title": "CAMPAIGN_PLANT_019_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_091",
+        "PVE_Soft_Node_Zombie_092",
+        "PVE_Soft_Node_Zombie_093",
+        "PVE_Soft_Node_Zombie_094",
+        "PVE_Soft_Node_Zombie_095"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_014",
+      "display_source": "Campaign_Plant_014",
+      "title": "CAMPAIGN_PLANT_014_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_066",
+        "PVE_Soft_Node_Zombie_067",
+        "PVE_Soft_Node_Zombie_068",
+        "PVE_Soft_Node_Zombie_069",
+        "PVE_Soft_Node_Zombie_070"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_017",
+      "display_source": "Campaign_Plant_017",
+      "title": "CAMPAIGN_PLANT_017_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_081",
+        "PVE_Soft_Node_Zombie_082",
+        "PVE_Soft_Node_Zombie_083",
+        "PVE_Soft_Node_Zombie_084",
+        "PVE_Soft_Node_Zombie_085"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_016",
+      "display_source": "Campaign_Plant_016",
+      "title": "CAMPAIGN_PLANT_016_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_076",
+        "PVE_Soft_Node_Zombie_077",
+        "PVE_Soft_Node_Zombie_078",
+        "PVE_Soft_Node_Zombie_079",
+        "PVE_Soft_Node_Zombie_080"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_036",
+      "display_source": "Campaign_Plant_036",
+      "title": "CAMPAIGN_PLANT_036_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_176",
+        "PVE_Soft_Node_Zombie_177",
+        "PVE_Soft_Node_Zombie_178",
+        "PVE_Soft_Node_Zombie_179",
+        "PVE_Soft_Node_Zombie_180"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_003",
+      "display_source": "Campaign_Plant_003",
+      "title": "CAMPAIGN_PLANT_003_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_011",
+        "PVE_Soft_Node_Zombie_012",
+        "PVE_Soft_Node_Zombie_013",
+        "PVE_Soft_Node_Zombie_014",
+        "PVE_Soft_Node_Zombie_015"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_021",
+      "display_source": "Campaign_Plant_021",
+      "title": "CAMPAIGN_PLANT_021_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_101",
+        "PVE_Soft_Node_Zombie_102",
+        "PVE_Soft_Node_Zombie_103",
+        "PVE_Soft_Node_Zombie_104",
+        "PVE_Soft_Node_Zombie_105"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_035",
+      "display_source": "Campaign_Plant_035",
+      "title": "CAMPAIGN_PLANT_035_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_171",
+        "PVE_Soft_Node_Zombie_172",
+        "PVE_Soft_Node_Zombie_173",
+        "PVE_Soft_Node_Zombie_174",
+        "PVE_Soft_Node_Zombie_175"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_018",
+      "display_source": "Campaign_Plant_018",
+      "title": "CAMPAIGN_PLANT_018_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_086",
+        "PVE_Soft_Node_Zombie_087",
+        "PVE_Soft_Node_Zombie_088",
+        "PVE_Soft_Node_Zombie_089",
+        "PVE_Soft_Node_Zombie_090"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_025",
+      "display_source": "Campaign_Plant_025",
+      "title": "CAMPAIGN_PLANT_025_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_121",
+        "PVE_Soft_Node_Zombie_122",
+        "PVE_Soft_Node_Zombie_123",
+        "PVE_Soft_Node_Zombie_124",
+        "PVE_Soft_Node_Zombie_125"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_012",
+      "display_source": "Campaign_Plant_012",
+      "title": "CAMPAIGN_PLANT_012_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_056",
+        "PVE_Soft_Node_Zombie_057",
+        "PVE_Soft_Node_Zombie_058",
+        "PVE_Soft_Node_Zombie_059",
+        "PVE_Soft_Node_Zombie_060"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_008",
+      "display_source": "Campaign_Plant_008",
+      "title": "CAMPAIGN_PLANT_008_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_036",
+        "PVE_Soft_Node_Zombie_037",
+        "PVE_Soft_Node_Zombie_038",
+        "PVE_Soft_Node_Zombie_039",
+        "PVE_Soft_Node_Zombie_040"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_002",
+      "display_source": "Campaign_Plant_002",
+      "title": "CAMPAIGN_PLANT_002_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_006",
+        "PVE_Soft_Node_Zombie_007",
+        "PVE_Soft_Node_Zombie_008",
+        "PVE_Soft_Node_Zombie_009",
+        "PVE_Soft_Node_Zombie_010"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_026",
+      "display_source": "Campaign_Plant_026",
+      "title": "CAMPAIGN_PLANT_026_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_126",
+        "PVE_Soft_Node_Zombie_127",
+        "PVE_Soft_Node_Zombie_128",
+        "PVE_Soft_Node_Zombie_129",
+        "PVE_Soft_Node_Zombie_130"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_004",
+      "display_source": "Campaign_Plant_004",
+      "title": "CAMPAIGN_PLANT_004_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_016",
+        "PVE_Soft_Node_Zombie_017",
+        "PVE_Soft_Node_Zombie_018",
+        "PVE_Soft_Node_Zombie_019",
+        "PVE_Soft_Node_Zombie_020"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_009",
+      "display_source": "Campaign_Plant_009",
+      "title": "CAMPAIGN_PLANT_009_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_041",
+        "PVE_Soft_Node_Zombie_042",
+        "PVE_Soft_Node_Zombie_043",
+        "PVE_Soft_Node_Zombie_044",
+        "PVE_Soft_Node_Zombie_045"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_005",
+      "display_source": "Campaign_Plant_005",
+      "title": "CAMPAIGN_PLANT_005_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_021",
+        "PVE_Soft_Node_Zombie_022",
+        "PVE_Soft_Node_Zombie_023",
+        "PVE_Soft_Node_Zombie_024",
+        "PVE_Soft_Node_Zombie_025"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_032",
+      "display_source": "Campaign_Plant_032",
+      "title": "CAMPAIGN_PLANT_032_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_156",
+        "PVE_Soft_Node_Zombie_157",
+        "PVE_Soft_Node_Zombie_158",
+        "PVE_Soft_Node_Zombie_159",
+        "PVE_Soft_Node_Zombie_160"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_024",
+      "display_source": "Campaign_Plant_024",
+      "title": "CAMPAIGN_PLANT_024_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_116",
+        "PVE_Soft_Node_Zombie_117",
+        "PVE_Soft_Node_Zombie_118",
+        "PVE_Soft_Node_Zombie_119",
+        "PVE_Soft_Node_Zombie_120"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_013",
+      "display_source": "Campaign_Plant_013",
+      "title": "CAMPAIGN_PLANT_013_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_061",
+        "PVE_Soft_Node_Zombie_062",
+        "PVE_Soft_Node_Zombie_063",
+        "PVE_Soft_Node_Zombie_064",
+        "PVE_Soft_Node_Zombie_065"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_007",
+      "display_source": "Campaign_Plant_007",
+      "title": "CAMPAIGN_PLANT_007_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_031",
+        "PVE_Soft_Node_Zombie_032",
+        "PVE_Soft_Node_Zombie_033",
+        "PVE_Soft_Node_Zombie_034",
+        "PVE_Soft_Node_Zombie_035"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_038",
+      "display_source": "Campaign_Plant_038",
+      "title": "CAMPAIGN_PLANT_038_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_186",
+        "PVE_Soft_Node_Zombie_187",
+        "PVE_Soft_Node_Zombie_188",
+        "PVE_Soft_Node_Zombie_189",
+        "PVE_Soft_Node_Zombie_190"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_023",
+      "display_source": "Campaign_Plant_023",
+      "title": "CAMPAIGN_PLANT_023_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_111",
+        "PVE_Soft_Node_Zombie_112",
+        "PVE_Soft_Node_Zombie_113",
+        "PVE_Soft_Node_Zombie_114",
+        "PVE_Soft_Node_Zombie_115"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_015",
+      "display_source": "Campaign_Plant_015",
+      "title": "CAMPAIGN_PLANT_015_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_071",
+        "PVE_Soft_Node_Zombie_072",
+        "PVE_Soft_Node_Zombie_073",
+        "PVE_Soft_Node_Zombie_074",
+        "PVE_Soft_Node_Zombie_075"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_028",
+      "display_source": "Campaign_Plant_028",
+      "title": "CAMPAIGN_PLANT_028_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_136",
+        "PVE_Soft_Node_Zombie_137",
+        "PVE_Soft_Node_Zombie_138",
+        "PVE_Soft_Node_Zombie_139",
+        "PVE_Soft_Node_Zombie_140"
+      ]
+    },
+    {
+      "native": "Campaign_Zombie_020",
+      "display_source": "Campaign_Plant_020",
+      "title": "CAMPAIGN_PLANT_020_TITLE",
+      "nodes": [
+        "PVE_Soft_Node_Zombie_096",
+        "PVE_Soft_Node_Zombie_097",
+        "PVE_Soft_Node_Zombie_098",
+        "PVE_Soft_Node_Zombie_099",
+        "PVE_Soft_Node_Zombie_100"
+      ]
+    }
+  ],
+  "battle_count": 450,
+  "native_launch_faction_preserved": true
+}
