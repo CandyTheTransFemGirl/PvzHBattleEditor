@@ -1,0 +1,75 @@
+name: Verified POV Swap campaign
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/verified-pov-swap.yml
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - run: |
+          python - <<'PY'
+          import UnityPy,json,copy,re,pathlib,zipfile,hashlib
+          env=UnityPy.load('data_assets_39')
+          assets={}
+          for o in env.objects:
+              if o.type.name!='TextAsset': continue
+              t=o.read_typetree()
+              try: b=json.loads(t['m_Script'])
+              except (ValueError,TypeError): continue
+              if isinstance(b,dict) and re.fullmatch(r'PVE_(?:Soft_)?Node_(Plant|Zombie)_\d+',str(b.get('Id',''))) and 'PlayerConfig' in b:
+                  assert b['Id'] not in assets
+                  assets[b['Id']]=(o,t,b)
+          def opposite(i):
+              return i.replace('_Plant_','_Zombie_') if '_Plant_' in i else i.replace('_Zombie_','_Plant_')
+          before={o.path_id:o.get_raw_data() for o in env.objects}
+          expected={}; report=[]
+          for i,(o,t,src) in assets.items():
+              if opposite(i) not in assets: continue
+              pair=assets[opposite(i)][2]
+              b=copy.deepcopy(src)
+              p,q=b['PlayerConfig'],b['OpponentConfig']
+              enemy=pair['OpponentConfig']
+              b['PlayerConfig'],b['OpponentConfig']=q,p
+              q['HeroSelection']=p['HeroSelection']=0
+              p['HeroId']=enemy['HeroId'];p['DeckId']=enemy['DeckId']
+              b['SkipHeroSelect']=True
+              assert b['Id']==i and q['Parameters']['Faction']==1-src['PlayerConfig']['Parameters']['Faction']
+              assert p['Parameters']['Faction']==src['PlayerConfig']['Parameters']['Faction']
+              assert b['BoardConfig']==src['BoardConfig'] and b['GameEvents']==src['GameEvents']
+              assert q['HeroId']==src['OpponentConfig']['HeroId'] and q['DeckId']==src['OpponentConfig']['DeckId']
+              t['m_Script']=json.dumps(b,separators=(',',':'))
+              o.save_typetree(t)
+              expected[o.path_id]=(t['m_Name'],b)
+              report.append({'id':i,'player':q['HeroId'],'opponent':p['HeroId'],'faction':q['Parameters']['Faction'],'board':b['BoardConfig']['PlantsBoardName']})
+          assert len(expected)==450,len(expected)
+          payload=next(iter(env.files.values())).save(packer='original')
+          after={o.path_id:o for o in UnityPy.load(payload).objects}
+          assert set(after)==set(before)
+          for pid,o in after.items():
+              if pid in expected:
+                  name,b=expected[pid];t=o.read_typetree()
+                  assert t['m_Name']==name and json.loads(t['m_Script'])==b
+              else: assert o.get_raw_data()==before[pid],pid
+          out=pathlib.Path('data/pov-swap');out.mkdir(exist_ok=True)
+          with zipfile.ZipFile(out/'POV-Swap-V3-Original-Missions.zip','w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('data_assets_39',payload)
+              for p in ('plant_1','zombie_config_progression_1'): z.write(p,p)
+          (out/'verification.json').write_text(json.dumps({'modified':len(expected),'unchanged':len(before)-len(expected),'sha256':hashlib.sha256(payload).hexdigest(),'missions':report},indent=2))
+          PY
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/pov-swap
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish verified original-location POV Swap V3"
+          git pull --rebase
+          git push
