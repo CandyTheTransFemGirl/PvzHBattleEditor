@@ -134,6 +134,36 @@ jobs:
               z.writestr('data_assets_39',route_payload)
               for name,pp in progression_payloads.items(): z.writestr(name,pp)
           (out/'verification-v5.json').write_text(json.dumps({'modified':len(routed),'redirects':redirects,'sha256':hashlib.sha256(route_payload).hexdigest()},indent=2))
+          # V6: same faction routing as the working single exporter, with original campaign progression.
+          # The opposite campaign now contains the swapped content; no cross-faction launch references.
+          with zipfile.ZipFile(out/'POV-Swap-V6-Faction-Correct-Campaigns.zip','w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('data_assets_39',route_payload)
+              for filename in ('plant_1','zombie_config_progression_1'): z.write(filename,filename)
+          # Also expose all swapped battles through the proven faction-specific Random Battle pools.
+          # Use the original faction-matched battle IDs rather than repeating a single developer slot.
+          pe=UnityPy.load('plant_1')
+          pools={0:[],1:[]}
+          for target,b in sorted(routed.items()):
+              pools[b['PlayerConfig']['Parameters']['Faction']].append(target)
+          assert all(len(p)==225 for p in pools.values()),[len(p) for p in pools.values()]
+          planned={}
+          for o in pe.objects:
+              if o.type.name!='MonoBehaviour': continue
+              t=o.read_typetree()
+              name=t.get('m_Name')
+              if name not in ('Campaign_Plant_RandomBattles','Campaign_Zombie_RandomBattles'): continue
+              f=0 if name=='Campaign_Plant_RandomBattles' else 1
+              t['Nodes']=[{'NodeId':i} for i in pools[f]]
+              o.save_typetree(t);planned[o.path_id]=t
+          assert len(planned)==2
+          pp=next(iter(pe.files.values())).save(packer='original')
+          reread={o.path_id:o for o in UnityPy.load(pp).objects}
+          for pid,t in planned.items(): assert reread[pid].read_typetree()==t
+          with zipfile.ZipFile(out/'POV-Swap-V6-Random-Battle-Pools.zip','w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('data_assets_39',route_payload)
+              z.writestr('plant_1',pp)
+              z.write('zombie_config_progression_1')
+          (out/'verification-v6.json').write_text(json.dumps({'campaign_battles':len(routed),'random_pools':{str(f):len(p) for f,p in pools.items()},'sha256':hashlib.sha256(route_payload).hexdigest()},indent=2))
           (out/'verification.json').write_text(json.dumps({'modified':len(expected),'unchanged':len(before)-len(expected),'sha256':hashlib.sha256(payload).hexdigest(),'missions':report},indent=2))
           PY
       - run: |
@@ -141,6 +171,6 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add data/pov-swap
           git diff --cached --quiet && exit 0
-          git commit -m "Publish POV Swap V5 faction-routed campaign test"
+          git commit -m "Publish POV Swap V6 faction-correct campaigns and random pools"
           git pull --rebase
           git push
