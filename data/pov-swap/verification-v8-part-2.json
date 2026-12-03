@@ -1,0 +1,1318 @@
+[
+  {
+    "source": "PVE_Soft_Node_Zombie_107",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_107",
+    "player": "Spudow",
+    "faction": 0,
+    "opponent": "Professor"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_108",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_108",
+    "player": "Sunflower",
+    "faction": 0,
+    "opponent": "Witch"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_109",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_109",
+    "player": "NightCap",
+    "faction": 0,
+    "opponent": "Cyborg"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_110",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_110",
+    "player": "Sunflower",
+    "faction": 0,
+    "opponent": "Witch"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_111",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_111",
+    "player": "NightCap",
+    "faction": 0,
+    "opponent": "Cyborg"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_112",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_112",
+    "player": "Citron",
+    "faction": 0,
+    "opponent": "ZMech"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_113",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_113",
+    "player": "NightCap",
+    "faction": 0,
+    "opponent": "Cyborg"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_114",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_114",
+    "player": "Penelopea",
+    "faction": 0,
+    "opponent": "Gargantuar"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_115",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_115",
+    "player": "NightCap",
+    "faction": 0,
+    "opponent": "Cyborg"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_116",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_116",
+    "player": "Chomper",
+    "faction": 0,
+    "opponent": "BrainFreeze"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_117",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_117",
+    "player": "WallKnight",
+    "faction": 0,
+    "opponent": "Gargantuar"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_118",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_118",
+    "player": "Chomper",
+    "faction": 0,
+    "opponent": "BrainFreeze"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_119",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_119",
+    "player": "Rose",
+    "faction": 0,
+    "opponent": "Witch"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_120",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_120",
+    "player": "Chomper",
+    "faction": 0,
+    "opponent": "BrainFreeze"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_121",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_121",
+    "player": "Scortchwood",
+    "faction": 0,
+    "opponent": "Neptuna"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_122",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_122",
+    "player": "Penelopea",
+    "faction": 0,
+    "opponent": "CptBrainz"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_123",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_123",
+    "player": "Scortchwood",
+    "faction": 0,
+    "opponent": "Neptuna"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_124",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_124",
+    "player": "Grass_Knuckles",
+    "faction": 0,
+    "opponent": "BrainFreeze"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_125",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_125",
+    "player": "Scortchwood",
+    "faction": 0,
+    "opponent": "Neptuna"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_126",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_126",
+    "player": "Spudow",
+    "faction": 0,
+    "opponent": "Disco"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_127",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_127",
+    "player": "Sunflower",
+    "faction": 0,
+    "opponent": "Impfinity"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_128",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_128",
+    "player": "Spudow",
+    "faction": 0,
+    "opponent": "Disco"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_129",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_129",
+    "player": "Scortchwood",
+    "faction": 0,
+    "opponent": "ZMech"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_130",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_130",
+    "player": "Spudow",
+    "faction": 0,
+    "opponent": "Disco"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_131",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_131",
+    "player": "Grass_Knuckles",
+    "faction": 0,
+    "opponent": "Professor"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_132",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_132",
+    "player": "Scortchwood",
+    "faction": 0,
+    "opponent": "Witch"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_133",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_133",
+    "player": "Grass_Knuckles",
+    "faction": 0,
+    "opponent": "Professor"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_134",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_134",
+    "player": "Chomper",
+    "faction": 0,
+    "opponent": "CptBrainz"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_135",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_135",
+    "player": "Grass_Knuckles",
+    "faction": 0,
+    "opponent": "Professor"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_136",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_136",
+    "player": "Citron",
+    "faction": 0,
+    "opponent": "Gargantuar"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_137",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_137",
+    "player": "Grass_Knuckles",
+    "faction": 0,
+    "opponent": "BrainFreeze"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_138",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_138",
+    "player": "Citron",
+    "faction": 0,
+    "opponent": "Gargantuar"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_139",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_139",
+    "player": "WallKnight",
+    "faction": 0,
+    "opponent": "Disco"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_140",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_140",
+    "player": "Citron",
+    "faction": 0,
+    "opponent": "Gargantuar"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_141",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_141",
+    "player": "Penelopea",
+    "faction": 0,
+    "opponent": "CptBrainz"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_142",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_142",
+    "player": "NightCap",
+    "faction": 0,
+    "opponent": "Neptuna"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_143",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_143",
+    "player": "Penelopea",
+    "faction": 0,
+    "opponent": "CptBrainz"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_144",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_144",
+    "player": "Rose",
+    "faction": 0,
+    "opponent": "Impfinity"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_145",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_145",
+    "player": "Penelopea",
+    "faction": 0,
+    "opponent": "CptBrainz"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_146",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_146",
+    "player": "Rose",
+    "faction": 0,
+    "opponent": "ZMech"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_147",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_147",
+    "player": "Sunflower",
+    "faction": 0,
+    "opponent": "Cyborg"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_148",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_148",
+    "player": "Rose",
+    "faction": 0,
+    "opponent": "ZMech"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_149",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_149",
+    "player": "Chomper",
+    "faction": 0,
+    "opponent": "Neptuna"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_150",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_150",
+    "player": "Rose",
+    "faction": 0,
+    "opponent": "ZMech"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_151",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_151",
+    "player": "Penelopea",
+    "faction": 0,
+    "opponent": "Disco"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_152",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_152",
+    "player": "Chomper",
+    "faction": 0,
+    "opponent": "Witch"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_153",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_153",
+    "player": "Penelopea",
+    "faction": 0,
+    "opponent": "Disco"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_154",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_154",
+    "player": "Scortchwood",
+    "faction": 0,
+    "opponent": "Gargantuar"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_155",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_155",
+    "player": "Penelopea",
+    "faction": 0,
+    "opponent": "Disco"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_156",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_156",
+    "player": "WallKnight",
+    "faction": 0,
+    "opponent": "Impfinity"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_157",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_157",
+    "player": "Chomper",
+    "faction": 0,
+    "opponent": "Neptuna"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_158",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_158",
+    "player": "WallKnight",
+    "faction": 0,
+    "opponent": "Impfinity"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_159",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_159",
+    "player": "Sunflower",
+    "faction": 0,
+    "opponent": "BrainFreeze"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_160",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_160",
+    "player": "WallKnight",
+    "faction": 0,
+    "opponent": "Impfinity"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_161",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_161",
+    "player": "Spudow",
+    "faction": 0,
+    "opponent": "Neptuna"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_162",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_162",
+    "player": "WallKnight",
+    "faction": 0,
+    "opponent": "Gargantuar"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_163",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_163",
+    "player": "Spudow",
+    "faction": 0,
+    "opponent": "Neptuna"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_164",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_164",
+    "player": "Grass_Knuckles",
+    "faction": 0,
+    "opponent": "Cyborg"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_165",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_165",
+    "player": "Spudow",
+    "faction": 0,
+    "opponent": "Neptuna"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_166",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_166",
+    "player": "NightCap",
+    "faction": 0,
+    "opponent": "ZMech"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_167",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_167",
+    "player": "Scortchwood",
+    "faction": 0,
+    "opponent": "Professor"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_168",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_168",
+    "player": "NightCap",
+    "faction": 0,
+    "opponent": "ZMech"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_169",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_169",
+    "player": "Spudow",
+    "faction": 0,
+    "opponent": "Impfinity"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_170",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_170",
+    "player": "NightCap",
+    "faction": 0,
+    "opponent": "ZMech"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_171",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_171",
+    "player": "Rose",
+    "faction": 0,
+    "opponent": "CptBrainz"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_172",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_172",
+    "player": "Citron",
+    "faction": 0,
+    "opponent": "Cyborg"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_173",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_173",
+    "player": "Rose",
+    "faction": 0,
+    "opponent": "CptBrainz"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_174",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_174",
+    "player": "Penelopea",
+    "faction": 0,
+    "opponent": "Professor"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_175",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_175",
+    "player": "Rose",
+    "faction": 0,
+    "opponent": "CptBrainz"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_176",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_176",
+    "player": "Chomper",
+    "faction": 0,
+    "opponent": "Gargantuar"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_177",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_177",
+    "player": "Grass_Knuckles",
+    "faction": 0,
+    "opponent": "Neptuna"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_178",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_178",
+    "player": "Chomper",
+    "faction": 0,
+    "opponent": "Gargantuar"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_179",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_179",
+    "player": "Penelopea",
+    "faction": 0,
+    "opponent": "ZMech"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_180",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_180",
+    "player": "Chomper",
+    "faction": 0,
+    "opponent": "Gargantuar"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_181",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_181",
+    "player": "Scortchwood",
+    "faction": 0,
+    "opponent": "BrainFreeze"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_182",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_182",
+    "player": "NightCap",
+    "faction": 0,
+    "opponent": "Impfinity"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_183",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_183",
+    "player": "Scortchwood",
+    "faction": 0,
+    "opponent": "BrainFreeze"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_184",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_184",
+    "player": "Sunflower",
+    "faction": 0,
+    "opponent": "CptBrainz"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_185",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_185",
+    "player": "Scortchwood",
+    "faction": 0,
+    "opponent": "BrainFreeze"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_186",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_186",
+    "player": "Grass_Knuckles",
+    "faction": 0,
+    "opponent": "Witch"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_187",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_187",
+    "player": "Citron",
+    "faction": 0,
+    "opponent": "Disco"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_188",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_188",
+    "player": "Grass_Knuckles",
+    "faction": 0,
+    "opponent": "Witch"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_189",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_189",
+    "player": "Spudow",
+    "faction": 0,
+    "opponent": "BrainFreeze"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_190",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_190",
+    "player": "Grass_Knuckles",
+    "faction": 0,
+    "opponent": "Witch"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_191",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_191",
+    "player": "Sunflower",
+    "faction": 0,
+    "opponent": "Cyborg"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_192",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_192",
+    "player": "Rose",
+    "faction": 0,
+    "opponent": "CptBrainz"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_193",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_193",
+    "player": "Sunflower",
+    "faction": 0,
+    "opponent": "Cyborg"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_194",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_194",
+    "player": "WallKnight",
+    "faction": 0,
+    "opponent": "Witch"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_195",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_195",
+    "player": "Sunflower",
+    "faction": 0,
+    "opponent": "Cyborg"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_196",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_196",
+    "player": "Citron",
+    "faction": 0,
+    "opponent": "Professor"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_197",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_197",
+    "player": "NightCap",
+    "faction": 0,
+    "opponent": "Disco"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_198",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_198",
+    "player": "Citron",
+    "faction": 0,
+    "opponent": "Professor"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_199",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_199",
+    "player": "Rose",
+    "faction": 0,
+    "opponent": "ZMech"
+  },
+  {
+    "source": "PVE_Soft_Node_Zombie_200",
+    "node": "Plant Environment Test Node POV PVE_Soft_Node_Zombie_200",
+    "player": "Citron",
+    "faction": 0,
+    "opponent": "Professor"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_107",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_107",
+    "player": "Professor",
+    "faction": 1,
+    "opponent": "Spudow"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_108",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_108",
+    "player": "Witch",
+    "faction": 1,
+    "opponent": "Sunflower"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_109",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_109",
+    "player": "Cyborg",
+    "faction": 1,
+    "opponent": "NightCap"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_110",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_110",
+    "player": "Witch",
+    "faction": 1,
+    "opponent": "Sunflower"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_111",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_111",
+    "player": "Cyborg",
+    "faction": 1,
+    "opponent": "NightCap"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_112",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_112",
+    "player": "ZMech",
+    "faction": 1,
+    "opponent": "Citron"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_113",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_113",
+    "player": "Cyborg",
+    "faction": 1,
+    "opponent": "NightCap"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_114",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_114",
+    "player": "Gargantuar",
+    "faction": 1,
+    "opponent": "Penelopea"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_115",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_115",
+    "player": "Cyborg",
+    "faction": 1,
+    "opponent": "NightCap"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_116",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_116",
+    "player": "BrainFreeze",
+    "faction": 1,
+    "opponent": "Chomper"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_117",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_117",
+    "player": "Gargantuar",
+    "faction": 1,
+    "opponent": "WallKnight"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_118",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_118",
+    "player": "BrainFreeze",
+    "faction": 1,
+    "opponent": "Chomper"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_119",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_119",
+    "player": "Witch",
+    "faction": 1,
+    "opponent": "Rose"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_120",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_120",
+    "player": "BrainFreeze",
+    "faction": 1,
+    "opponent": "Chomper"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_121",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_121",
+    "player": "Neptuna",
+    "faction": 1,
+    "opponent": "Scortchwood"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_122",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_122",
+    "player": "CptBrainz",
+    "faction": 1,
+    "opponent": "Penelopea"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_123",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_123",
+    "player": "Neptuna",
+    "faction": 1,
+    "opponent": "Scortchwood"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_124",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_124",
+    "player": "BrainFreeze",
+    "faction": 1,
+    "opponent": "Grass_Knuckles"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_125",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_125",
+    "player": "Neptuna",
+    "faction": 1,
+    "opponent": "Scortchwood"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_126",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_126",
+    "player": "Disco",
+    "faction": 1,
+    "opponent": "Spudow"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_127",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_127",
+    "player": "Impfinity",
+    "faction": 1,
+    "opponent": "Sunflower"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_128",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_128",
+    "player": "Disco",
+    "faction": 1,
+    "opponent": "Spudow"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_129",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_129",
+    "player": "ZMech",
+    "faction": 1,
+    "opponent": "Scortchwood"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_130",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_130",
+    "player": "Disco",
+    "faction": 1,
+    "opponent": "Spudow"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_131",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_131",
+    "player": "Professor",
+    "faction": 1,
+    "opponent": "Grass_Knuckles"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_132",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_132",
+    "player": "Witch",
+    "faction": 1,
+    "opponent": "Scortchwood"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_133",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_133",
+    "player": "Professor",
+    "faction": 1,
+    "opponent": "Grass_Knuckles"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_134",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_134",
+    "player": "CptBrainz",
+    "faction": 1,
+    "opponent": "Chomper"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_135",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_135",
+    "player": "Professor",
+    "faction": 1,
+    "opponent": "Grass_Knuckles"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_136",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_136",
+    "player": "Gargantuar",
+    "faction": 1,
+    "opponent": "Citron"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_137",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_137",
+    "player": "BrainFreeze",
+    "faction": 1,
+    "opponent": "Grass_Knuckles"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_138",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_138",
+    "player": "Gargantuar",
+    "faction": 1,
+    "opponent": "Citron"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_139",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_139",
+    "player": "Disco",
+    "faction": 1,
+    "opponent": "WallKnight"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_140",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_140",
+    "player": "Gargantuar",
+    "faction": 1,
+    "opponent": "Citron"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_141",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_141",
+    "player": "CptBrainz",
+    "faction": 1,
+    "opponent": "Penelopea"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_142",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_142",
+    "player": "Neptuna",
+    "faction": 1,
+    "opponent": "NightCap"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_143",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_143",
+    "player": "CptBrainz",
+    "faction": 1,
+    "opponent": "Penelopea"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_144",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_144",
+    "player": "Impfinity",
+    "faction": 1,
+    "opponent": "Rose"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_145",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_145",
+    "player": "CptBrainz",
+    "faction": 1,
+    "opponent": "Penelopea"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_146",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_146",
+    "player": "ZMech",
+    "faction": 1,
+    "opponent": "Rose"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_147",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_147",
+    "player": "Cyborg",
+    "faction": 1,
+    "opponent": "Sunflower"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_148",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_148",
+    "player": "ZMech",
+    "faction": 1,
+    "opponent": "Rose"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_149",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_149",
+    "player": "Neptuna",
+    "faction": 1,
+    "opponent": "Chomper"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_150",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_150",
+    "player": "ZMech",
+    "faction": 1,
+    "opponent": "Rose"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_151",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_151",
+    "player": "Disco",
+    "faction": 1,
+    "opponent": "Penelopea"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_152",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_152",
+    "player": "Witch",
+    "faction": 1,
+    "opponent": "Chomper"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_153",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_153",
+    "player": "Disco",
+    "faction": 1,
+    "opponent": "Penelopea"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_154",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_154",
+    "player": "Gargantuar",
+    "faction": 1,
+    "opponent": "Scortchwood"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_155",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_155",
+    "player": "Disco",
+    "faction": 1,
+    "opponent": "Penelopea"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_156",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_156",
+    "player": "Impfinity",
+    "faction": 1,
+    "opponent": "WallKnight"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_157",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_157",
+    "player": "Neptuna",
+    "faction": 1,
+    "opponent": "Chomper"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_158",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_158",
+    "player": "Impfinity",
+    "faction": 1,
+    "opponent": "WallKnight"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_159",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_159",
+    "player": "BrainFreeze",
+    "faction": 1,
+    "opponent": "Sunflower"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_160",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_160",
+    "player": "Impfinity",
+    "faction": 1,
+    "opponent": "WallKnight"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_161",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_161",
+    "player": "Neptuna",
+    "faction": 1,
+    "opponent": "Spudow"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_162",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_162",
+    "player": "Gargantuar",
+    "faction": 1,
+    "opponent": "WallKnight"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_163",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_163",
+    "player": "Neptuna",
+    "faction": 1,
+    "opponent": "Spudow"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_164",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_164",
+    "player": "Cyborg",
+    "faction": 1,
+    "opponent": "Grass_Knuckles"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_165",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_165",
+    "player": "Neptuna",
+    "faction": 1,
+    "opponent": "Spudow"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_166",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_166",
+    "player": "ZMech",
+    "faction": 1,
+    "opponent": "NightCap"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_167",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_167",
+    "player": "Professor",
+    "faction": 1,
+    "opponent": "Scortchwood"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_168",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_168",
+    "player": "ZMech",
+    "faction": 1,
+    "opponent": "NightCap"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_169",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_169",
+    "player": "Impfinity",
+    "faction": 1,
+    "opponent": "Spudow"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_170",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_170",
+    "player": "ZMech",
+    "faction": 1,
+    "opponent": "NightCap"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_171",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_171",
+    "player": "CptBrainz",
+    "faction": 1,
+    "opponent": "Rose"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_172",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_172",
+    "player": "Cyborg",
+    "faction": 1,
+    "opponent": "Citron"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_173",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_173",
+    "player": "CptBrainz",
+    "faction": 1,
+    "opponent": "Rose"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_174",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_174",
+    "player": "Professor",
+    "faction": 1,
+    "opponent": "Penelopea"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_175",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_175",
+    "player": "CptBrainz",
+    "faction": 1,
+    "opponent": "Rose"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_176",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_176",
+    "player": "Gargantuar",
+    "faction": 1,
+    "opponent": "Chomper"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_177",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_177",
+    "player": "Neptuna",
+    "faction": 1,
+    "opponent": "Grass_Knuckles"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_178",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_178",
+    "player": "Gargantuar",
+    "faction": 1,
+    "opponent": "Chomper"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_179",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_179",
+    "player": "ZMech",
+    "faction": 1,
+    "opponent": "Penelopea"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_180",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_180",
+    "player": "Gargantuar",
+    "faction": 1,
+    "opponent": "Chomper"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_181",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_181",
+    "player": "BrainFreeze",
+    "faction": 1,
+    "opponent": "Scortchwood"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_182",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_182",
+    "player": "Impfinity",
+    "faction": 1,
+    "opponent": "NightCap"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_183",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_183",
+    "player": "BrainFreeze",
+    "faction": 1,
+    "opponent": "Scortchwood"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_184",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_184",
+    "player": "CptBrainz",
+    "faction": 1,
+    "opponent": "Sunflower"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_185",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_185",
+    "player": "BrainFreeze",
+    "faction": 1,
+    "opponent": "Scortchwood"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_186",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_186",
+    "player": "Witch",
+    "faction": 1,
+    "opponent": "Grass_Knuckles"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_187",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_187",
+    "player": "Disco",
+    "faction": 1,
+    "opponent": "Citron"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_188",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_188",
+    "player": "Witch",
+    "faction": 1,
+    "opponent": "Grass_Knuckles"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_189",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_189",
+    "player": "BrainFreeze",
+    "faction": 1,
+    "opponent": "Spudow"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_190",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_190",
+    "player": "Witch",
+    "faction": 1,
+    "opponent": "Grass_Knuckles"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_191",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_191",
+    "player": "Cyborg",
+    "faction": 1,
+    "opponent": "Sunflower"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_192",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_192",
+    "player": "CptBrainz",
+    "faction": 1,
+    "opponent": "Rose"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_193",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_193",
+    "player": "Cyborg",
+    "faction": 1,
+    "opponent": "Sunflower"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_194",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_194",
+    "player": "Witch",
+    "faction": 1,
+    "opponent": "WallKnight"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_195",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_195",
+    "player": "Cyborg",
+    "faction": 1,
+    "opponent": "Sunflower"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_196",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_196",
+    "player": "Professor",
+    "faction": 1,
+    "opponent": "Citron"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_197",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_197",
+    "player": "Disco",
+    "faction": 1,
+    "opponent": "NightCap"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_198",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_198",
+    "player": "Professor",
+    "faction": 1,
+    "opponent": "Citron"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_199",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_199",
+    "player": "ZMech",
+    "faction": 1,
+    "opponent": "Rose"
+  },
+  {
+    "source": "PVE_Soft_Node_Plant_200",
+    "node": "Zombie Environment Test Node POV PVE_Soft_Node_Plant_200",
+    "player": "Professor",
+    "faction": 1,
+    "opponent": "Citron"
+  }
+]
