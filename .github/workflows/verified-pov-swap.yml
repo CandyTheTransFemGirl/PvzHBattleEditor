@@ -52,7 +52,8 @@ jobs:
               report.append({'id':i,'player':q['HeroId'],'opponent':p['HeroId'],'faction':q['Parameters']['Faction'],'board':b['BoardConfig']['PlantsBoardName']})
           assert len(expected)==450,len(expected)
           payload=next(iter(env.files.values())).save(packer='original')
-          after={o.path_id:o for o in UnityPy.load(payload).objects}
+          verified_env=UnityPy.load(payload)
+          after={o.path_id:o for o in verified_env.objects}
           assert set(after)==set(before)
           for pid,o in after.items():
               if pid in expected:
@@ -62,6 +63,24 @@ jobs:
           out=pathlib.Path('data/pov-swap');out.mkdir(exist_ok=True)
           with zipfile.ZipFile(out/'POV-Swap-V3-Original-Missions.zip','w',zipfile.ZIP_DEFLATED) as z:
               z.writestr('data_assets_39',payload)
+              for p in ('plant_1','zombie_config_progression_1'): z.write(p,p)
+          # Diagnostic variant: retain original slot factions, changing only the two faction integers.
+          # Separate from V3 because the runtime may interpret these relative to campaign side.
+          for pid,(name,b) in expected.items():
+              o=after[pid];t=o.read_typetree();v=copy.deepcopy(b)
+              for key in ('PlayerConfig','OpponentConfig'):
+                  v[key]['Parameters']['Faction']=1-v[key]['Parameters']['Faction']
+              t['m_Script']=json.dumps(v,separators=(',',':'));o.save_typetree(t)
+          diagnostic=next(iter(verified_env.files.values())).save(packer='original')
+          assert diagnostic!=payload
+          reread={o.path_id:o for o in UnityPy.load(diagnostic).objects}
+          for pid,(name,b) in expected.items():
+              t=reread[pid].read_typetree();v=copy.deepcopy(b)
+              for key in ('PlayerConfig','OpponentConfig'):
+                  v[key]['Parameters']['Faction']=1-v[key]['Parameters']['Faction']
+              assert t['m_Name']==name and json.loads(t['m_Script'])==v
+          with zipfile.ZipFile(out/'POV-Swap-V4-Slot-Faction-Test.zip','w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('data_assets_39',diagnostic)
               for p in ('plant_1','zombie_config_progression_1'): z.write(p,p)
           (out/'verification.json').write_text(json.dumps({'modified':len(expected),'unchanged':len(before)-len(expected),'sha256':hashlib.sha256(payload).hexdigest(),'missions':report},indent=2))
           PY
