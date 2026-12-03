@@ -82,6 +82,58 @@ jobs:
           with zipfile.ZipFile(out/'POV-Swap-V4-Slot-Faction-Test.zip','w',zipfile.ZIP_DEFLATED) as z:
               z.writestr('data_assets_39',diagnostic)
               for p in ('plant_1','zombie_config_progression_1'): z.write(p,p)
+          # V5: use the existing faction-correct node identity, like the working single exporter.
+          # Redirect progression references so original campaign positions still launch their original swapped content.
+          route_env=UnityPy.load('data_assets_39')
+          route_objects={}
+          for o in route_env.objects:
+              if o.type.name!='TextAsset': continue
+              t=o.read_typetree()
+              try: b=json.loads(t['m_Script'])
+              except (ValueError,TypeError): continue
+              if isinstance(b,dict) and b.get('Id') in assets:
+                  route_objects[b['Id']]=(o,t)
+          routed={}
+          for pid,(name,b) in expected.items():
+              target=opposite(b['Id'])
+              v=copy.deepcopy(b);v['Id']=target
+              o,t=route_objects[target]
+              assert v['PlayerConfig']['Parameters']['Faction']==assets[target][2]['PlayerConfig']['Parameters']['Faction']
+              t['m_Script']=json.dumps(v,separators=(',',':'));o.save_typetree(t)
+              routed[target]=v
+          route_payload=next(iter(route_env.files.values())).save(packer='original')
+          check={}
+          for o in UnityPy.load(route_payload).objects:
+              if o.type.name!='TextAsset': continue
+              try: b=json.loads(o.read_typetree()['m_Script'])
+              except (ValueError,TypeError): continue
+              if isinstance(b,dict) and b.get('Id') in routed: check[b['Id']]=b
+          assert check==routed and len(check)==450
+          progression_payloads={}
+          redirects=[]
+          for filename in ('plant_1','zombie_config_progression_1'):
+              pe=UnityPy.load(filename);planned={}
+              for o in pe.objects:
+                  if o.type.name!='MonoBehaviour': continue
+                  t=o.read_typetree()
+                  if not isinstance(t.get('Nodes'),list): continue
+                  original=copy.deepcopy(t)
+                  for index,node in enumerate(t['Nodes']):
+                      old=node.get('NodeId')
+                      if old in routed:
+                          node['NodeId']=opposite(old)
+                          redirects.append({'bundle':filename,'campaign':t['m_Name'],'index':index,'original':old,'target':node['NodeId']})
+                  if t!=original:
+                      o.save_typetree(t);planned[o.path_id]=t
+              pp=next(iter(pe.files.values())).save(packer='original')
+              reread={o.path_id:o for o in UnityPy.load(pp).objects}
+              for pid,t in planned.items(): assert reread[pid].read_typetree()==t
+              progression_payloads[filename]=pp
+          assert redirects
+          with zipfile.ZipFile(out/'POV-Swap-V5-Faction-Routed.zip','w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('data_assets_39',route_payload)
+              for name,pp in progression_payloads.items(): z.writestr(name,pp)
+          (out/'verification-v5.json').write_text(json.dumps({'modified':len(routed),'redirects':redirects,'sha256':hashlib.sha256(route_payload).hexdigest()},indent=2))
           (out/'verification.json').write_text(json.dumps({'modified':len(expected),'unchanged':len(before)-len(expected),'sha256':hashlib.sha256(payload).hexdigest(),'missions':report},indent=2))
           PY
       - run: |
@@ -89,6 +141,6 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add data/pov-swap
           git diff --cached --quiet && exit 0
-          git commit -m "Publish verified original-location POV Swap V3"
+          git commit -m "Publish POV Swap V5 faction-routed campaign test"
           git pull --rebase
           git push
