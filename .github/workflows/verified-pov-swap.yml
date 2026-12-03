@@ -206,6 +206,78 @@ jobs:
                   for pid,t in planned[filename].items(): assert reread[pid].read_typetree()==t
                   z.writestr(filename,pp)
           (out/'verification-v7.json').write_text(json.dumps({'chapters':changes,'battle_count':len(routed),'native_launch_faction_preserved':True},indent=2))
+          # V8: reproduce the single exporter's native developer-slot launch for every swapped battle.
+          # Retain the 131-entry random pool size for compatibility, in two packs per faction.
+          # Each pack uses distinct registered developer node IDs and the native random progression.
+          from editor_server import named, SLOTS
+          for pack in range(2):
+              ee=UnityPy.load('data_assets_39')
+              pe=UnityPy.load('plant_1')
+              registered={}
+              manifest=[]
+              for f in (0,1):
+                  slot=('Plant' if f==0 else 'Zombie')+' Environment Test Node'
+                  old,base=named(ee,'TextAsset',slot)
+                  sf=old.assets_file
+                  pool=sorted((b for _,b in expected.values() if b['PlayerConfig']['Parameters']['Faction']==f),key=lambda b:b['Id'])
+                  selected=pool[pack*131:(pack+1)*131]
+                  assert selected
+                  nodes=[]
+                  for idx,b in enumerate(selected):
+                      key=slot+' POV '+b['Id']
+                      obj=copy.copy(old)
+                      obj.path_id=max([0,*sf.objects.keys()])+1
+                      sf.objects[obj.path_id]=obj
+                      t=copy.deepcopy(base);t['m_Name']=key
+                      v=copy.deepcopy(b);v['Id']=key
+                      t['m_Script']=json.dumps(v,separators=(',',':'));obj.save_typetree(t)
+                      added=0
+                      for bundle in ee.objects:
+                          if bundle.type.name!='AssetBundle': continue
+                          bt=registered.setdefault(bundle.path_id,bundle.read_typetree())
+                          for entry in list(bt['m_Container']):
+                              path,info=entry if isinstance(entry,(list,tuple)) else (entry['first'],entry['second'])
+                              if info['asset']['m_FileID']!=0 or info['asset']['m_PathID']!=old.path_id: continue
+                              newpath=re.sub(re.escape(slot),key.lower() if path==path.lower() else key,path,flags=re.I)
+                              assert newpath!=path
+                              ni=copy.deepcopy(info);ni['asset']['m_PathID']=obj.path_id
+                              start=info['preloadIndex']
+                              refs=copy.deepcopy(bt['m_PreloadTable'][start:start+info['preloadSize']])
+                              for ref in refs:
+                                  if ref['m_FileID']==0 and ref['m_PathID']==old.path_id: ref['m_PathID']=obj.path_id
+                              ni['preloadIndex']=len(bt['m_PreloadTable']);bt['m_PreloadTable'].extend(refs)
+                              bt['m_Container'].append((newpath,ni) if isinstance(entry,(list,tuple)) else {'first':newpath,'second':ni})
+                              added+=1
+                      assert added
+                      nodes.append({'NodeId':key})
+                      manifest.append({'source':b['Id'],'node':key,'player':v['PlayerConfig']['HeroId'],'faction':f,'opponent':v['OpponentConfig']['HeroId']})
+                  po,pt=named(pe,'MonoBehaviour',SLOTS[f][0])
+                  assert len(pt['Nodes'])==131
+                  pt['Nodes']=[copy.deepcopy(nodes[i%len(nodes)]) for i in range(131)]
+                  po.save_typetree(pt)
+              for bundle in ee.objects:
+                  if bundle.path_id in registered:
+                      bt=registered[bundle.path_id];bt['m_Container'].sort(key=lambda x:x[0] if isinstance(x,(list,tuple)) else x['first'])
+                      bundle.save_typetree(bt)
+              battle_bytes=next(iter(ee.files.values())).save(packer='original')
+              progress_bytes=next(iter(pe.files.values())).save(packer='original')
+              found={}
+              for obj in UnityPy.load(battle_bytes).objects:
+                  if obj.type.name!='TextAsset': continue
+                  t=obj.read_typetree()
+                  if ' Environment Test Node POV ' in t.get('m_Name',''):
+                      found[t['m_Name']]=json.loads(t['m_Script'])
+              assert len(found)==len(manifest)
+              for item in manifest:
+                  b=found[item['node']]
+                  assert b['Id']==item['node'] and b['PlayerConfig']['HeroId']==item['player'] and b['PlayerConfig']['Parameters']['Faction']==item['faction']
+              for f in (0,1):
+                  _,pt=named(UnityPy.load(progress_bytes),'MonoBehaviour',SLOTS[f][0])
+                  assert len(pt['Nodes'])==131 and all(found[n['NodeId']]['PlayerConfig']['Parameters']['Faction']==f for n in pt['Nodes'])
+              with zipfile.ZipFile(out/f'POV-Swap-V8-Single-Method-Part-{pack+1}.zip','w',zipfile.ZIP_DEFLATED) as z:
+                  z.writestr('data_assets_39',battle_bytes);z.writestr('plant_1',progress_bytes)
+                  z.write('zombie_config_progression_1')
+              (out/f'verification-v8-part-{pack+1}.json').write_text(json.dumps(manifest,indent=2))
           (out/'verification.json').write_text(json.dumps({'modified':len(expected),'unchanged':len(before)-len(expected),'sha256':hashlib.sha256(payload).hexdigest(),'missions':report},indent=2))
           PY
       - run: |
@@ -213,6 +285,6 @@ jobs:
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add data/pov-swap
           git diff --cached --quiet && exit 0
-          git commit -m "Publish POV Swap V7 swapped chapter presentation"
+          git commit -m "Publish POV Swap V8 developer-slot random battle packs"
           git pull --rebase
           git push
