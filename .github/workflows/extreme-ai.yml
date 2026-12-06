@@ -1,0 +1,32 @@
+name: Extreme AI
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/extreme-ai.yml'
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Inspect AI assets
+        run: |
+          python - <<'PY'
+          import UnityPy, pathlib, json
+          files=list(pathlib.Path('.').rglob('ai_1'))
+          if not files:
+              raise SystemExit('ai_1 bundle missing from repository')
+          for f in files:
+              env=UnityPy.load(str(f))
+              for obj in env.objects:
+                  if obj.type.name=='MonoBehaviour':
+                      try:
+                          t=obj.read_typetree()
+                          print(json.dumps(t,default=str))
+                      except Exception as e:
+                          print(e)
+          PY
