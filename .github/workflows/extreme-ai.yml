@@ -13,20 +13,50 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install UnityPy
-      - name: Inspect AI assets
+      - name: Build Extreme AI
         run: |
           python - <<'PY'
-          import UnityPy, pathlib, json
+          import UnityPy, pathlib, json, zipfile
           files=list(pathlib.Path('.').rglob('ai_1'))
-          if not files:
-              raise SystemExit('ai_1 bundle missing from repository')
-          for f in files:
-              env=UnityPy.load(str(f))
-              for obj in env.objects:
-                  if obj.type.name=='MonoBehaviour':
-                      try:
-                          t=obj.read_typetree()
-                          print(json.dumps(t,default=str))
-                      except Exception as e:
-                          print(e)
+          assert files, 'Missing ai_1'
+          env=UnityPy.load(str(files[0]))
+          changes={}
+          def patch(v):
+              if isinstance(v,dict):
+                  for k,x in list(v.items()):
+                      n=k.lower().replace('_','')
+                      target=None
+                      if isinstance(x,int) and not isinstance(x,bool):
+                          if 'simulationdepth' in n: target=20
+                          elif 'lookahead' in n or 'turnstosimulate' in n: target=10
+                          elif ('max' in n or 'num' in n) and ('scoredplays' in n or 'candidateplays' in n): target=999
+                          elif 'timeout' in n: target=600
+                      if target is not None:
+                          changes[k]=[x,target]
+                          v[k]=target
+                      elif isinstance(x,(dict,list)): patch(x)
+              elif isinstance(v,list):
+                  for x in v: patch(x)
+          for obj in env.objects:
+              if obj.type.name not in ('MonoBehaviour','TextAsset'): continue
+              try: t=obj.read_typetree()
+              except Exception: continue
+              if t.get('m_Name')!='AutoPlayLessSmartAiConfig': continue
+              if 'm_Script' in t and isinstance(t['m_Script'],str):
+                  data=json.loads(t['m_Script'])
+                  patch(data)
+                  t['m_Script']=json.dumps(data,separators=(',',':'))
+              else: patch(t)
+              obj.save_typetree(t)
+          assert changes, 'No matching autoplay configuration fields'
+          out=env.file.save(packer='lz4')
+          UnityPy.load(out)
+          with zipfile.ZipFile('Extreme-AI.zip','w',zipfile.ZIP_DEFLATED) as z:
+              z.writestr('ai_1',out)
+              z.writestr('changes.json',json.dumps(changes,indent=2))
+          print(changes)
           PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Extreme-AI
+          path: Extreme-AI.zip
