@@ -1,0 +1,228 @@
+{
+  "entity": {
+    "components": [
+      {
+        "$type": "PvZCards.Engine.Components.Card, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Guid": 95
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Burst, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.SunCost, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "SunCostValue": {
+            "BaseValue": 8
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Plants, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Rarity, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Value": "R4"
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Subtypes, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "subtypes": [
+            5
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Tags, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "tags": [
+            "damage",
+            "defense",
+            "destroy",
+            "randomplantcard",
+            "plantlegend"
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.EffectEntitiesDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "entities": [
+            {
+              "components": [
+                {
+                  "$type": "PvZCards.Engine.Components.EffectEntityGrouping, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "AbilityGroupId": 0
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.PlayTrigger, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {}
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.TriggerTargetFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "Query": {
+                      "$type": "PvZCards.Engine.Queries.SelfQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {}
+                    }
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.PrimaryTargetFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "SelectionType": "All",
+                    "NumTargets": 0,
+                    "TargetScopeType": "All",
+                    "TargetScopeSortValue": "None",
+                    "TargetScopeSortMethod": "None",
+                    "AdditionalTargetType": "None",
+                    "AdditionalTargetQuery": null,
+                    "OnlyApplyEffectsOnAdditionalTargets": false,
+                    "Query": {
+                      "$type": "PvZCards.Engine.Queries.CompositeAllQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {
+                        "queries": [
+                          {
+                            "$type": "PvZCards.Engine.Queries.HasComponentQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {
+                              "ComponentType": "PvZCards.Engine.Components.GrassTerrain, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                            }
+                          },
+                          {
+                            "$type": "PvZCards.Engine.Queries.HasComponentQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {
+                              "ComponentType": "PvZCards.Engine.Components.Lane, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.AttackInLaneEffectDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "DamageAmount": 6
+                  }
+                }
+              ]
+            },
+            {
+              "components": [
+                {
+                  "$type": "PvZCards.Engine.Components.EffectEntityGrouping, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "AbilityGroupId": 0
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.PlayTrigger, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {}
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.TriggerTargetFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "Query": {
+                      "$type": "PvZCards.Engine.Queries.SelfQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {}
+                    }
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.PrimaryTargetFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "SelectionType": "All",
+                    "NumTargets": 0,
+                    "TargetScopeType": "All",
+                    "TargetScopeSortValue": "None",
+                    "TargetScopeSortMethod": "None",
+                    "AdditionalTargetType": "None",
+                    "AdditionalTargetQuery": null,
+                    "OnlyApplyEffectsOnAdditionalTargets": false,
+                    "Query": {
+                      "$type": "PvZCards.Engine.Queries.CompositeAllQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {
+                        "queries": [
+                          {
+                            "$type": "PvZCards.Engine.Queries.OpenLaneQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {
+                              "PlayerFactionType": "PvZCards.Engine.Components.Plants, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                              "IsForTeamupCard": true
+                            }
+                          },
+                          {
+                            "$type": "PvZCards.Engine.Queries.HasComponentQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {
+                              "ComponentType": "PvZCards.Engine.Components.GrassTerrain, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                            }
+                          },
+                          {
+                            "$type": "PvZCards.Engine.Queries.HasComponentQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {
+                              "ComponentType": "PvZCards.Engine.Components.Lane, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.CreateCardEffectDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "CardGuid": 77,
+                    "ForceFaceDown": false
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "prefabName": "d1f9eaca-3a91-44cf-9cb2-dc2506cbec73",
+  "baseId": "BasePlantOneTimeEffect",
+  "color": "Guardian",
+  "set": "Gold",
+  "rarity": 3,
+  "setAndRarityKey": "Bloom_Legendary",
+  "craftingBuy": 4000,
+  "craftingSell": 1000,
+  "displayHealth": 0,
+  "displayAttack": 0,
+  "displaySunCost": 8,
+  "faction": "Plants",
+  "ignoreDeckLimit": false,
+  "isPower": false,
+  "isPrimaryPower": false,
+  "isFighter": false,
+  "isEnv": false,
+  "isAquatic": false,
+  "isTeamup": false,
+  "subtypes": [
+    "Nut"
+  ],
+  "tags": [
+    "damage",
+    "defense",
+    "destroy",
+    "randomplantcard",
+    "plantlegend"
+  ],
+  "subtype_affinities": [],
+  "subtype_affinity_weights": [],
+  "tag_affinities": [],
+  "tag_affinity_weights": [],
+  "card_affinities": [],
+  "card_affinity_weights": [],
+  "usable": true,
+  "special_abilities": []
+}

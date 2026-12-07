@@ -1,0 +1,115 @@
+{
+  "entity": {
+    "components": [
+      {
+        "$type": "PvZCards.Engine.Components.Card, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Guid": 5
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Attack, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "AttackValue": {
+            "BaseValue": 2
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Health, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "MaxHealth": {
+            "BaseValue": 2
+          },
+          "CurrentDamage": 0
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.SunCost, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "SunCostValue": {
+            "BaseValue": 2
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Zombies, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Rarity, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Value": "R0"
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Subtypes, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "subtypes": [
+            37
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Tags, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "tags": [
+            "defense",
+            "randomzombie",
+            "can be transmogrified",
+            "randomzombiefighter",
+            "2costzombie",
+            "weenie"
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Armor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "ArmorAmount": {
+            "BaseValue": 1
+          }
+        }
+      }
+    ]
+  },
+  "prefabName": "f1ce571d-1b77-4310-b922-91ab9c1a89c5",
+  "baseId": "BaseZombie",
+  "color": "Hearty",
+  "set": "Silver",
+  "rarity": 4,
+  "setAndRarityKey": "Dawn_Common",
+  "craftingBuy": 25,
+  "displayHealth": 2,
+  "displayAttack": 2,
+  "displaySunCost": 2,
+  "faction": "Zombies",
+  "ignoreDeckLimit": false,
+  "isPower": false,
+  "isPrimaryPower": false,
+  "isFighter": true,
+  "isEnv": false,
+  "isAquatic": false,
+  "isTeamup": false,
+  "subtypes": [
+    "Professional"
+  ],
+  "tags": [
+    "defense",
+    "randomzombie",
+    "can be transmogrified",
+    "randomzombiefighter",
+    "2costzombie",
+    "weenie"
+  ],
+  "subtype_affinities": [],
+  "subtype_affinity_weights": [],
+  "tag_affinities": [],
+  "tag_affinity_weights": [],
+  "card_affinities": [],
+  "card_affinity_weights": [],
+  "usable": true,
+  "special_abilities": [
+    "Armor"
+  ]
+}

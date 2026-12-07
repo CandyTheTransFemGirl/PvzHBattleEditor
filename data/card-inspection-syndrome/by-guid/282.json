@@ -1,0 +1,136 @@
+{
+  "entity": {
+    "components": [
+      {
+        "$type": "PvZCards.Engine.Components.Card, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Guid": 282
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Attack, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "AttackValue": {
+            "BaseValue": 2
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Health, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "MaxHealth": {
+            "BaseValue": 2
+          },
+          "CurrentDamage": 0
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.SunCost, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "SunCostValue": {
+            "BaseValue": 2
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Plants, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Rarity, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Value": "R1"
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Subtypes, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "subtypes": [
+            27
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Tags, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "tags": [
+            "notpineclone",
+            "anyplantfighter",
+            "randomplantcard",
+            "cost6orless"
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Teamup, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Counters": {
+            "IsPersistent": true,
+            "Counters": [
+              {
+                "SourceId": -1,
+                "Duration": 0,
+                "Value": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.CreateInFront, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Aquatic, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Counters": {
+            "IsPersistent": true,
+            "Counters": [
+              {
+                "SourceId": -1,
+                "Duration": 0,
+                "Value": 0
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "prefabName": "97c4f341-d028-45ba-97cc-e51fc2db3a4b",
+  "baseId": "Base",
+  "color": "Smarty",
+  "set": "Set3",
+  "rarity": 0,
+  "setAndRarityKey": "Colossal_Uncommon",
+  "craftingBuy": 50,
+  "craftingSell": 15,
+  "displayHealth": 2,
+  "displayAttack": 2,
+  "displaySunCost": 2,
+  "faction": "Plants",
+  "ignoreDeckLimit": false,
+  "isPower": false,
+  "isPrimaryPower": false,
+  "isFighter": true,
+  "isEnv": false,
+  "isAquatic": true,
+  "isTeamup": true,
+  "subtypes": [
+    "Fruit"
+  ],
+  "tags": [
+    "notpineclone",
+    "anyplantfighter",
+    "randomplantcard",
+    "cost6orless"
+  ],
+  "subtype_affinities": [],
+  "subtype_affinity_weights": [],
+  "tag_affinities": [],
+  "tag_affinity_weights": [],
+  "card_affinities": [],
+  "card_affinity_weights": [],
+  "usable": true,
+  "special_abilities": []
+}
