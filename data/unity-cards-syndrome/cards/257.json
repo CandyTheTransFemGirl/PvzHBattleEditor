@@ -1,0 +1,258 @@
+{
+  "entity": {
+    "components": [
+      {
+        "$type": "PvZCards.Engine.Components.Card, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Guid": 257
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Attack, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "AttackValue": {
+            "BaseValue": 6
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Health, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "MaxHealth": {
+            "BaseValue": 6
+          },
+          "CurrentDamage": 0
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.SunCost, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "SunCostValue": {
+            "BaseValue": 8
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Zombies, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {}
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Rarity, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Value": "R4"
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Subtypes, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "subtypes": [
+            12,
+            7
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Tags, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "tags": [
+            "randomzombie",
+            "fatty",
+            "aquatic",
+            "randomzombiefighter",
+            "zombielegend"
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Aquatic, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Counters": {
+            "IsPersistent": true,
+            "Counters": [
+              {
+                "SourceId": -1,
+                "Duration": 0,
+                "Value": 0
+              }
+            ]
+          }
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.EffectEntitiesDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "entities": [
+            {
+              "components": [
+                {
+                  "$type": "PvZCards.Engine.Components.EffectEntityGrouping, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "AbilityGroupId": 0
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.PlayTrigger, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {}
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.TriggerTargetFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "Query": {
+                      "$type": "PvZCards.Engine.Queries.CompositeAllQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {
+                        "queries": [
+                          {
+                            "$type": "PvZCards.Engine.Queries.SelfQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {}
+                          },
+                          {
+                            "$type": "PvZCards.Engine.Queries.WillTriggerEffectsQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {}
+                          },
+                          {
+                            "$type": "PvZCards.Engine.Queries.IsAliveQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {}
+                          }
+                        ]
+                      }
+                    }
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.PrimaryTargetFilter, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "SelectionType": "Random",
+                    "NumTargets": 2,
+                    "TargetScopeType": "All",
+                    "TargetScopeSortValue": "None",
+                    "TargetScopeSortMethod": "None",
+                    "AdditionalTargetType": "None",
+                    "AdditionalTargetQuery": null,
+                    "OnlyApplyEffectsOnAdditionalTargets": false,
+                    "Query": {
+                      "$type": "PvZCards.Engine.Queries.OpenLaneQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {
+                        "PlayerFactionType": "PvZCards.Engine.Components.Zombies, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                        "IsForTeamupCard": false
+                      }
+                    }
+                  }
+                },
+                {
+                  "$type": "PvZCards.Engine.Components.CreateCardFromSubsetEffectDescriptor, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                  "$data": {
+                    "ForceFaceDown": false,
+                    "SubsetQuery": {
+                      "$type": "PvZCards.Engine.Queries.CompositeAllQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                      "$data": {
+                        "queries": [
+                          {
+                            "$type": "PvZCards.Engine.Queries.SubtypeQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {
+                              "Subtype": 12
+                            }
+                          },
+                          {
+                            "$type": "PvZCards.Engine.Queries.FighterQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {}
+                          },
+                          {
+                            "$type": "PvZCards.Engine.Queries.NotQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {
+                              "Query": {
+                                "$type": "PvZCards.Engine.Queries.HasComponentQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                                "$data": {
+                                  "ComponentType": "PvZCards.Engine.Components.Superpower, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null"
+                                }
+                              }
+                            }
+                          },
+                          {
+                            "$type": "PvZCards.Engine.Queries.NotQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                            "$data": {
+                              "Query": {
+                                "$type": "PvZCards.Engine.Queries.CardGuidQuery, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+                                "$data": {
+                                  "Guid": 257
+                                }
+                              }
+                            }
+                          }
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "$type": "PvZCards.Engine.Components.Strikethrough, EngineLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "$data": {
+          "Counters": {
+            "IsPersistent": true,
+            "Counters": [
+              {
+                "SourceId": -1,
+                "Duration": 0,
+                "Value": 0
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "prefabName": "ff5915de-9512-442f-98d7-ee6e90b49201",
+  "baseId": "BaseZombie",
+  "color": "Sneaky",
+  "set": "Gold",
+  "rarity": 3,
+  "setAndRarityKey": "Bloom_Legendary",
+  "craftingBuy": 4000,
+  "craftingSell": 1000,
+  "displayHealth": 6,
+  "displayAttack": 6,
+  "displaySunCost": 8,
+  "faction": "Zombies",
+  "ignoreDeckLimit": false,
+  "isPower": false,
+  "isPrimaryPower": false,
+  "isFighter": true,
+  "isEnv": false,
+  "isAquatic": true,
+  "isTeamup": false,
+  "subtypes": [
+    "Pirate",
+    "Science"
+  ],
+  "tags": [
+    "randomzombie",
+    "fatty",
+    "aquatic",
+    "randomzombiefighter",
+    "zombielegend"
+  ],
+  "subtype_affinities": [
+    "Pirate",
+    "Science"
+  ],
+  "subtype_affinity_weights": [
+    1,
+    1
+  ],
+  "tag_affinities": [],
+  "tag_affinity_weights": [],
+  "card_affinities": [
+    242
+  ],
+  "card_affinity_weights": [
+    1.2
+  ],
+  "usable": true,
+  "special_abilities": [
+    "Strikethrough"
+  ]
+}
