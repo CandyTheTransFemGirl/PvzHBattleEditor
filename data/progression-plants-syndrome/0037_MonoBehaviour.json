@@ -1,0 +1,415 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Zombie_RandomBattles",
+  "TitleKey": "N/A",
+  "Nodes": [
+    {
+      "NodeId": "Patrol_Node_BetaCarrotina_01"
+    },
+    {
+      "NodeId": "Patrol_Node_BetaCarrotina_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_01"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_01"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_05"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_01"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_02"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_03"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_04"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_05"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_01"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_02"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_03"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_04"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_05"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_01"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_02"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_03"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_04"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_01"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_01"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_05"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_01"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_02"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_03"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_04"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_01"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_02"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_05"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_01"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_02"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_03"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_04"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_05"
+    },
+    {
+      "NodeId": "Patrol_Node_BetaCarrotina_06"
+    },
+    {
+      "NodeId": "Patrol_Node_BetaCarrotina_07"
+    },
+    {
+      "NodeId": "Patrol_Node_BetaCarrotina_08"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_06"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_07"
+    },
+    {
+      "NodeId": "Patrol_Node_Chompzilla_08"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_06"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_07"
+    },
+    {
+      "NodeId": "Patrol_Node_Citron_08"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_03"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_04"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_05"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_06"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_07"
+    },
+    {
+      "NodeId": "Patrol_Node_CptCombust_08"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_03"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_04"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_05"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_06"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_07"
+    },
+    {
+      "NodeId": "Patrol_Node_GrassKnuckles_08"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_03"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_04"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_05"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_06"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_07"
+    },
+    {
+      "NodeId": "Patrol_Node_GreenShadow_08"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_06"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_07"
+    },
+    {
+      "NodeId": "Patrol_Node_Nightcap_08"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_06"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_07"
+    },
+    {
+      "NodeId": "Patrol_Node_Rose_08"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_03"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_04"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_05"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_06"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_07"
+    },
+    {
+      "NodeId": "Patrol_Node_SolarFlare_08"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_03"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_04"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_05"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_06"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_07"
+    },
+    {
+      "NodeId": "Patrol_Node_Spudow_08"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_03"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_04"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_05"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_06"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_07"
+    },
+    {
+      "NodeId": "Patrol_Node_WallKnight_08"
+    },
+    {
+      "NodeId": "botd_week10_day6"
+    },
+    {
+      "NodeId": "botd_week10_day6"
+    },
+    {
+      "NodeId": "botd_week10_day6"
+    },
+    {
+      "NodeId": "botd_week10_day6"
+    },
+    {
+      "NodeId": "botd_week31_day6"
+    },
+    {
+      "NodeId": "botd_week31_day6"
+    },
+    {
+      "NodeId": "botd_week31_day6"
+    },
+    {
+      "NodeId": "botd_week31_day6"
+    },
+    {
+      "NodeId": "botd_week43_day6"
+    },
+    {
+      "NodeId": "botd_week43_day6"
+    },
+    {
+      "NodeId": "botd_week43_day6"
+    },
+    {
+      "NodeId": "botd_week43_day6"
+    },
+    {
+      "NodeId": "botd_week46_day6"
+    },
+    {
+      "NodeId": "botd_week46_day6"
+    },
+    {
+      "NodeId": "botd_week46_day6"
+    },
+    {
+      "NodeId": "botd_week46_day6"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "Id": 1001,
+  "MapPrefabName": ""
+}

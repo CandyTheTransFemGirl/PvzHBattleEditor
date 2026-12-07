@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Plant_039",
+  "TitleKey": "CAMPAIGN_PLANT_039_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Plant_191"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_192"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_193"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_194"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_195"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -4093027291540645688
+  },
+  "Id": 132,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_Junkyard"
+}

@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Plant_034",
+  "TitleKey": "CAMPAIGN_PLANT_034_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Plant_166"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_167"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_168"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_169"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_170"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -5924326389168927315
+  },
+  "Id": 126,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_Zmech"
+}

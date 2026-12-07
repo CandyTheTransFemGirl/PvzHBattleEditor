@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Plant_014",
+  "TitleKey": "CAMPAIGN_PLANT_014_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Plant_066"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_067"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_068"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_069"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_070"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -1979847542908686140
+  },
+  "Id": 111,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_Neptuna"
+}

@@ -1,0 +1,37 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -4300813716382453642
+  },
+  "m_Name": "Campaign_Plant_029",
+  "TitleKey": "CAMPAIGN_PLANT_029_TITLE",
+  "Nodes": [
+    {
+      "NodeId": "PVE_Soft_Node_Plant_141"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_142"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_143"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_144"
+    },
+    {
+      "NodeId": "PVE_Soft_Node_Plant_145"
+    }
+  ],
+  "Representations": [],
+  "NextProgression": {
+    "m_FileID": 0,
+    "m_PathID": -3539317037996690516
+  },
+  "Id": 121,
+  "MapPrefabName": "Prefabs/ProgressionBackgrounds/PlantProgressionBackground_Zombopolis"
+}
