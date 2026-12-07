@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - card_data_1
+      - card_data_1_syndrome
       - .github/workflows/inspect-cards.yml
 permissions:
   contents: write
@@ -24,9 +25,11 @@ jobs:
       - run: pip install UnityPy
       - name: Inspect original card records
         run: |
-          python - <<'PY'
-          import UnityPy, json, pathlib, collections
-          out=pathlib.Path('data/card-inspection')
+          for source in card_data_1 card_data_1_syndrome; do
+          CARD_SOURCE="$source" python - <<'PY'
+          import UnityPy, json, pathlib, collections, os
+          source=os.environ['CARD_SOURCE']
+          out=pathlib.Path('data/card-inspection' if source=='card_data_1' else 'data/card-inspection-syndrome')
           out.mkdir(parents=True,exist_ok=True)
           roots=[]
           def scan(x):
@@ -39,13 +42,13 @@ jobs:
                       v=json.loads(x)
                       if isinstance(v,(dict,list)): roots.append(v)
                   except ValueError: pass
-          for obj in UnityPy.load('card_data_1').objects:
+          for obj in UnityPy.load(source).objects:
               if obj.type.name=='TextAsset': scan(obj.read_typetree())
           if not roots: raise RuntimeError('No embedded card JSON found')
           if len(roots)!=1 or not isinstance(roots[0],dict):
               raise RuntimeError('Expected one GUID-keyed card dictionary')
           records=roots[0]
-          index=json.loads(pathlib.Path('card-guids.json').read_text())['byGuid']
+          index=json.loads(pathlib.Path('card-guids.json').read_text())['byGuid'] if source=='card_data_1' else {guid:{} for guid in records}
           dest=out/'by-guid'
           dest.mkdir(exist_ok=True)
           matched=[]
@@ -64,6 +67,7 @@ jobs:
           (out/'guid-index.json').write_text(json.dumps({'matched':matched,'missing':missing,'unmapped':unmatched,'total':len(records),'lossless_verified':True},indent=2))
           print('Matched:',len(matched),'Missing:',len(missing),'Unmapped:',len(unmatched),'Total:',len(records))
           PY
+          done
       - name: Build battle dropdown catalogue
         run: |
           python - <<'PY'
@@ -106,7 +110,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/card-inspection data/editor-options.json
+          git add data/card-inspection data/card-inspection-syndrome data/editor-options.json
           git diff --cached --quiet || git commit -m "Publish decoded card schema and samples"
           for attempt in 1 2 3 4 5; do
             git fetch origin "$GITHUB_REF_NAME"
