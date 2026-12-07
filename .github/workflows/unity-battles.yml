@@ -65,6 +65,18 @@ jobs:
                   (out/(stem+'.json')).write_text(json.dumps(tree,default=encode,ensure_ascii=True,indent=2))
                   if found:
                       (out/(stem+'.embedded.json')).write_text(json.dumps(found,ensure_ascii=True,indent=2))
+                  if source=='card_data_1_syndrome' and entry['name']=='cards' and found:
+                      cards=found[0]
+                      split=out/'cards'
+                      split.mkdir(exist_ok=True)
+                      catalog=[]
+                      for cid,card in sorted(cards.items(),key=lambda kv:int(kv[0])):
+                          (split/(cid+'.json')).write_text(json.dumps(card,ensure_ascii=True,indent=2))
+                          components={c['$type'].split(',')[0].split('.')[-1]:c.get('$data',{}) for c in card.get('entity',{}).get('components',[])}
+                          def stat(component,key):
+                              return components.get(component,{}).get(key,{}).get('BaseValue')
+                          catalog.append({'id':int(cid),'attack':stat('Attack','AttackValue'),'health':stat('Health','MaxHealth'),'sun':stat('SunCost','SunCostValue'),'brains':stat('BrainCost','BrainCostValue'),'components':list(components)})
+                      (out/'card-index.json').write_text(json.dumps(catalog,indent=2))
               except Exception as e:
                   entry['error']=str(e)
                   try:
