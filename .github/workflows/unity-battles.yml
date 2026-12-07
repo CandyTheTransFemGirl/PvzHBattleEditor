@@ -5,6 +5,7 @@ on:
     paths:
       - data_assets_39
       - data_assets_39_syndrome
+      - en_14_syndrome
       - card_data_1
       - card_data_1_syndrome
       - recipe_decks_1
@@ -31,12 +32,12 @@ jobs:
       - run: pip install UnityPy
       - name: Extract serialized assets
         run: |
-          for source in data_assets_39 data_assets_39_syndrome card_data_1 card_data_1_syndrome recipe_decks_1 plant_1 plant_1_syndrome zombie_config_progression_1; do
+          for source in data_assets_39 data_assets_39_syndrome en_14_syndrome card_data_1 card_data_1_syndrome recipe_decks_1 plant_1 plant_1_syndrome zombie_config_progression_1; do
           ASSET_SOURCE="$source" python - <<'PY'
           import UnityPy, pathlib, json, re, base64
           import os
           source=os.environ.get('ASSET_SOURCE','data_assets_39')
-          out=pathlib.Path({'data_assets_39':'data/unity-battles','data_assets_39_syndrome':'data/unity-battles-syndrome','card_data_1':'data/unity-cards','card_data_1_syndrome':'data/unity-cards-syndrome','recipe_decks_1':'data/unity-decks','plant_1':'data/progression-plants','plant_1_syndrome':'data/progression-plants-syndrome','zombie_config_progression_1':'data/progression-zombies'}[source])
+          out=pathlib.Path({'data_assets_39':'data/unity-battles','data_assets_39_syndrome':'data/unity-battles-syndrome','en_14_syndrome':'data/localization-syndrome','card_data_1':'data/unity-cards','card_data_1_syndrome':'data/unity-cards-syndrome','recipe_decks_1':'data/unity-decks','plant_1':'data/progression-plants','plant_1_syndrome':'data/progression-plants-syndrome','zombie_config_progression_1':'data/progression-zombies'}[source])
           out.mkdir(parents=True,exist_ok=True)
           env=UnityPy.load(source)
           report=[]
@@ -92,7 +93,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/unity-battles data/unity-battles-syndrome data/unity-cards data/unity-cards-syndrome data/unity-decks data/progression-plants data/progression-plants-syndrome data/progression-zombies
+          git add data/unity-battles data/unity-battles-syndrome data/localization-syndrome data/unity-cards data/unity-cards-syndrome data/unity-decks data/progression-plants data/progression-plants-syndrome data/progression-zombies
           git diff --cached --quiet || git commit -m "Publish UnityPy battle, card and deck extraction"
           for attempt in 1 2 3 4 5; do
             git fetch origin "$GITHUB_REF_NAME"
