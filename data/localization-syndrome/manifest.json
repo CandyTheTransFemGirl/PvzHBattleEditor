@@ -1,0 +1,16 @@
+[
+  {
+    "index": 0,
+    "path_id": 1,
+    "type": "AssetBundle",
+    "name": "loc/en",
+    "embedded_json_count": 0
+  },
+  {
+    "index": 1,
+    "path_id": 4618124338103959975,
+    "type": "TextAsset",
+    "name": "LocalizedStrings",
+    "embedded_json_count": 0
+  }
+]

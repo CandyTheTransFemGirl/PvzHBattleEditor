@@ -1,0 +1,37 @@
+{
+  "m_Name": "loc/en",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4618124338103959975
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/ship/dataassets/locale/en/localizedstrings.csv",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 1,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4618124338103959975
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "loc/en",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}
