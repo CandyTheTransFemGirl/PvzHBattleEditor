@@ -62,6 +62,26 @@
       "end": "2027-01-05T05:10",
       "enabled": true,
       "multi": true
+    },
+    {
+      "id": "special_mxeom9gw_vry9e8",
+      "name": "Beta-Carrotina Pack",
+      "template": "Hero_BetaCarrotina_Pack",
+      "price": 100,
+      "start": "2026-12-08T12:34",
+      "end": "2026-12-25T20:30",
+      "enabled": true,
+      "multi": true
+    },
+    {
+      "id": "special_mxeon3p2_b5p4oq",
+      "name": "Huge Gigantacus Pack",
+      "template": "Hero_HugeGigantacus_Pack",
+      "price": 100,
+      "start": "2026-12-08T10:35",
+      "end": "2026-12-25T08:35",
+      "enabled": true,
+      "multi": true
     }
   ],
   "decks": []
