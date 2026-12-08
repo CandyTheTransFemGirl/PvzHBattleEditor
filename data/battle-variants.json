@@ -1,18 +1,20 @@
 {
-  "version": 1,
+  "version": 2,
   "difficulties": {
     "easy": {
       "label": "Easy",
       "enemyHealthScale": 0.7,
       "allyHealthScale": 1.25,
       "enemyStartingResourceDelta": -1,
-      "ai": "easy"
+      "ai": "easy",
+      "reward": 0.75
     },
     "normal": {
       "label": "Normal",
       "enemyHealthScale": 1,
       "allyHealthScale": 1,
-      "enemyStartingResourceDelta": 0
+      "enemyStartingResourceDelta": 0,
+      "reward": 1
     },
     "hard": {
       "label": "Hard",
@@ -20,7 +22,8 @@
       "allyHealthScale": 1,
       "enemyStartingResourceDelta": 1,
       "enemyStartingCardsDelta": 1,
-      "ai": "hard"
+      "ai": "hard",
+      "reward": 1.25
     },
     "nightmare": {
       "label": "Nightmare",
@@ -29,7 +32,30 @@
       "enemyStartingResourceDelta": 2,
       "enemyStartingCardsDelta": 2,
       "enemyDrawDelta": 1,
-      "ai": "master"
+      "ai": "master",
+      "reward": 1.5
+    },
+    "impossible": {
+      "label": "Impossible",
+      "enemyHealthScale": 2,
+      "allyHealthScale": 1,
+      "enemyStartingResourceDelta": 2,
+      "enemyStartingCardsDelta": 2,
+      "enemyDrawDelta": 1,
+      "ai": "master",
+      "reward": 2,
+      "aiConfig": {
+        "masterCandidates": 20,
+        "masterSamples": 4,
+        "noise": 0,
+        "passChance": 0,
+        "aggression": 1.4,
+        "killReward": 1.5,
+        "comboWeight": 3,
+        "abilityWeight": 2.4,
+        "heroLifeWeight": 1,
+        "futureComboWeight": 1.3
+      }
     }
   },
   "modes": {
@@ -39,6 +65,97 @@
     "duo": "Duo battles — two themed heroes on each side",
     "blitz": "Both teams start with 10 resources",
     "sudden": "Both teams start at 5 health; no block meters",
-    "marathon": "Both teams start at double health and draw two extra cards initially"
-  }
+    "marathon": "Both teams start at double health and draw two extra cards initially",
+    "autoplay": "AI controls both sides",
+    "sandbox": "Infinite enemy health and live board editing",
+    "chaos": "Random faction cards on draws",
+    "god": "Free cards and abundant resources",
+    "takeover": "Spectate or take control of either side"
+  },
+  "extraModes": [
+    "autoplay",
+    "sandbox",
+    "chaos",
+    "god",
+    "takeover"
+  ],
+  "modifiers": {
+    "fragile": {
+      "label": "Fragile hero",
+      "description": "Half allied starting health",
+      "reward": 1.35
+    },
+    "enemyArmor": {
+      "label": "Armored opposition",
+      "description": "Enemy fighters enter with +1 Armor",
+      "reward": 1.3
+    },
+    "enemyRush": {
+      "label": "Enemy head start",
+      "description": "Enemy starts with +1 resource",
+      "reward": 1.25
+    },
+    "noBlock": {
+      "label": "No allied blocks",
+      "description": "Allied block meters disabled",
+      "reward": 1.25
+    },
+    "smallHand": {
+      "label": "Limited hand",
+      "description": "Allied hand limit reduced to 5",
+      "reward": 1.2
+    },
+    "extraDraw": {
+      "label": "Extra draw",
+      "description": "Allied heroes draw one additional card per turn",
+      "reward": 0.7
+    },
+    "extraSun": {
+      "label": "Resource boost",
+      "description": "Allied heroes start with +2 resources",
+      "reward": 0.65
+    },
+    "fortified": {
+      "label": "Fortified hero",
+      "description": "Allied starting health +50%",
+      "reward": 0.7
+    },
+    "freeCards": {
+      "label": "Free cards",
+      "description": "Allied cards cost zero; no progress",
+      "reward": 0
+    },
+    "invincible": {
+      "label": "Invincible allies",
+      "description": "Allied heroes cannot take damage; no progress",
+      "reward": 0
+    }
+  },
+  "impossibleRules": [
+    {
+      "id": "reinforcement",
+      "label": "Reinforcements",
+      "description": "Every third turn, enemy summons a class-legal cheap fighter"
+    },
+    {
+      "id": "growth",
+      "label": "Escalation",
+      "description": "Every second turn, enemy fighters gain +1/+1"
+    },
+    {
+      "id": "supply",
+      "label": "Supply drop",
+      "description": "Every third turn, enemy draws two extra cards and gains one resource"
+    },
+    {
+      "id": "lastStand",
+      "label": "Last stand",
+      "description": "At half health, enemy gains 3 resources and draws 3 cards"
+    },
+    {
+      "id": "fortress",
+      "label": "Fortress",
+      "description": "Enemy fighters enter with one extra Armor"
+    }
+  ]
 }
