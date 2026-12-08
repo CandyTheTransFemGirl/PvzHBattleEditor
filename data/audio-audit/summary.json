@@ -1,0 +1,80 @@
+{
+  "banks": {
+    "global_data_1": {
+      "version": 132,
+      "chunks": {
+        "BKHD": 24,
+        "HIRC": 3086646
+      },
+      "hirc_declared": 44874,
+      "hirc_parsed_end": 3086646
+    },
+    "global_gameplay_1": {
+      "version": 132,
+      "chunks": {
+        "BKHD": 20,
+        "DIDX": 1908,
+        "DATA": 924775
+      }
+    },
+    "global_menu_1": {
+      "version": 132,
+      "chunks": {
+        "BKHD": 20,
+        "DIDX": 1092,
+        "DATA": 363889
+      }
+    },
+    "global_persistent_1": {
+      "version": 132,
+      "chunks": {
+        "BKHD": 20,
+        "DIDX": 65412,
+        "DATA": 8092569
+      }
+    },
+    "init_1": {
+      "version": 132,
+      "chunks": {
+        "BKHD": 32,
+        "INIT": 365,
+        "STMG": 3666,
+        "HIRC": 13462,
+        "ENVS": 168,
+        "PLAT": 12
+      },
+      "hirc_declared": 173,
+      "hirc_parsed_end": 13462
+    }
+  },
+  "failed_examined": 4453,
+  "classifications": {
+    "non-RIFF or short header": 4453
+  },
+  "codecs": {
+    "None": 4453
+  },
+  "failed_with_candidate_refs": 4453,
+  "hirc_types": {
+    "14": 1,
+    "19": 104,
+    "20": 299,
+    "16": 16,
+    "17": 717,
+    "2": 13211,
+    "1": 567,
+    "9": 745,
+    "7": 1218,
+    "5": 5342,
+    "11": 4183,
+    "10": 721,
+    "6": 513,
+    "12": 32,
+    "13": 188,
+    "3": 10551,
+    "4": 6546,
+    "21": 2,
+    "8": 82,
+    "18": 9
+  }
+}
