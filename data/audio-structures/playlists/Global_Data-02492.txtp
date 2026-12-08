@@ -1,0 +1,1598 @@
+  ?176962264.wem #i #b 10.32  #v -5.0dB
+   826473903.wem #i #p 1.68 #b 1.44 #P 7.2
+   826473903.wem #i #p 3.12 #b 1.44 #P 5.76
+   826473903.wem #i #p 4.56 #b 1.44 #P 4.32
+   826473903.wem #i #p 6.0 #b 1.44 #P 2.88
+   826473903.wem #i #p 7.44 #b 1.44 #P 1.44
+   826473903.wem #i #p 8.88 #b 1.44
+   826473903.wem #i #p 10.32 #b 0.00010416666666666667
+  group = -L7 #@layer-v  ##fade
+  ?975358393.wem #i #b 10.32  #v -5.0dB
+  ?875984925.wem #i #b 10.32  #v -5.0dB
+  ?59812588.wem #i #b 10.32  #v -5.0dB
+  ?368757845.wem #i #b 10.32  #v -5.0dB
+  ?539099248.wem #i #b 10.32  #v -5.0dB
+   257087125.wem #i #p 1.68 #b 2.88 #P 5.76
+   257087125.wem #E #p 4.56 #B 5.732875 #r 2.8528746928746895 #P 2.8799996928746894
+   257087125.wem #E #p 7.44 #B 5.73287469287469 #r 2.8528746928746895
+   257087125.wem #i #p 10.31999999999999 #b 2.8528746928747006 #r 2.8528746928746895
+  group = -L4  #v -8.0dB #@layer-v  ##fade
+   852049063.wem #i #p 1.68 #b 1.44 #P 7.2
+   852049063.wem #i #p 3.12 #b 1.44 #P 5.76
+   852049063.wem #i #p 4.56 #b 1.44 #P 4.32
+   852049063.wem #i #p 6.0 #b 1.44 #P 2.88
+   852049063.wem #i #p 6.0 #b 1.44 #P 2.88
+   852049063.wem #i #p 7.44 #b 1.44 #P 1.44
+   852049063.wem #i #p 8.88 #b 1.44
+   852049063.wem #i #p 8.88 #b 1.44
+   852049063.wem #i #p 10.32 #b 0.00010416666666666667
+  group = -L9  #v -8.0dB #@layer-v  ##fade
+ group = -L9 #@layer-v
+  ?447049769.wem #i #b 10.32 #r 1.68  #v -5.0dB
+   826473903.wem #i #b 1.44 #P 7.2
+   826473903.wem #i #p 1.44 #b 1.44 #P 5.76
+   826473903.wem #i #p 2.88 #b 1.44 #P 4.32
+   826473903.wem #i #p 4.32 #b 1.44 #P 2.88
+   826473903.wem #i #p 5.76 #b 1.44 #P 1.44
+   826473903.wem #i #p 7.2 #b 1.44
+  group = -L6 #@layer-v  ##fade
+  ?416498764.wem #i #p 3.35999999999999 #b 10.32 #r 5.03999999999999  #v -5.0dB
+  ?778843508.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?962919663.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?328118446.wem #i #b 10.32 #r 1.68  #v -5.0dB
+   852049063.wem #i #b 1.44 #P 7.2
+   852049063.wem #i #p 1.44 #b 1.44 #P 5.76
+   852049063.wem #i #p 2.88 #b 1.44 #P 4.32
+   852049063.wem #i #p 4.32 #b 1.44 #P 2.88
+   852049063.wem #i #p 4.32 #b 1.44 #P 2.88
+   852049063.wem #i #p 5.76 #b 1.44 #P 1.44
+   852049063.wem #i #p 7.2 #b 1.44
+   852049063.wem #i #p 7.2 #b 1.44
+  group = -L8  #v -8.0dB #@layer-v  ##fade
+  ?769434040.wem #i #b 10.32 #r 1.68  #v -5.0dB
+   257087125.wem #i #b 2.88 #P 5.76
+   257087125.wem #E #p 2.88 #B 5.732875 #r 2.8528746928746895 #P 2.8799996928746894
+   257087125.wem #E #p 5.76 #B 5.73287469287469 #r 2.8528746928746895
+  group = -L3  #v -8.0dB #@layer-v  ##fade
+  ?578173938.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?330490079.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?208283464.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?191078296.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?260592663.wem #i #b 10.32 #r 1.68  #v -5.0dB
+ group = -L14 #@layer-v
+  ?176962264.wem #i #b 10.32 #r 1.68  #v -5.0dB
+   826473903.wem #i #b 1.44 #P 7.2
+   826473903.wem #i #p 1.44 #b 1.44 #P 5.76
+   826473903.wem #i #p 2.88 #b 1.44 #P 4.32
+   826473903.wem #i #p 4.32 #b 1.44 #P 2.88
+   826473903.wem #i #p 5.76 #b 1.44 #P 1.44
+   826473903.wem #i #p 7.2 #b 1.44
+   826473903.wem #i #p 8.64 #b 0.00010416666666666667
+  group = -L7 #@layer-v  ##fade
+  ?975358393.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?875984925.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?59812588.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?368757845.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?539099248.wem #i #b 10.32 #r 1.68  #v -5.0dB
+   257087125.wem #i #b 2.88 #P 5.76
+   257087125.wem #E #p 2.88 #B 5.732875 #r 2.8528746928746895 #P 2.8799996928746894
+   257087125.wem #E #p 5.76 #B 5.73287469287469 #r 2.8528746928746895
+   257087125.wem #i #p 8.63999999999999 #b 2.8528746928747006 #r 2.8528746928746895
+  group = -L4  #v -8.0dB #@layer-v  ##fade
+   852049063.wem #i #b 1.44 #P 7.2
+   852049063.wem #i #p 1.44 #b 1.44 #P 5.76
+   852049063.wem #i #p 2.88 #b 1.44 #P 4.32
+   852049063.wem #i #p 4.32 #b 1.44 #P 2.88
+   852049063.wem #i #p 4.32 #b 1.44 #P 2.88
+   852049063.wem #i #p 5.76 #b 1.44 #P 1.44
+   852049063.wem #i #p 7.2 #b 1.44
+   852049063.wem #i #p 7.2 #b 1.44
+   852049063.wem #i #p 8.64 #b 0.00010416666666666667
+  group = -L9  #v -8.0dB #@layer-v  ##fade
+ group = -L9 #@layer-v
+   257087125.wem #i #b 2.88 #P 5.76
+   257087125.wem #E #p 2.88 #B 5.732875 #r 2.8528746928746895 #P 2.8799996928746894
+   257087125.wem #E #p 5.76 #B 5.73287469287469 #r 2.8528746928746895
+  group = -L3  #v -8.0dB #@layer-v  ##fade
+  ?116612359.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?1020643172.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?526229293.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?901568139.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?239658832.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?957825835.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?847874738.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?644727056.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?1039057527.wem #i #b 10.32 #r 1.68  #v -5.0dB
+   826473903.wem #i #b 1.44 #P 7.2
+   826473903.wem #i #p 1.44 #b 1.44 #P 5.76
+   826473903.wem #i #p 2.88 #b 1.44 #P 4.32
+   826473903.wem #i #p 4.32 #b 1.44 #P 2.88
+   826473903.wem #i #p 5.76 #b 1.44 #P 1.44
+   826473903.wem #i #p 7.2 #b 1.44
+  group = -L6 #@layer-v  ##fade
+  ?481366877.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?750417179.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?790871923.wem #i #b 10.32 #r 1.68  #v -5.0dB
+  ?91371582.wem #i #b 10.32 #r 1.68  #v -5.0dB
+   852049063.wem #i #b 1.44 #P 7.2
+   852049063.wem #i #p 1.44 #b 1.44 #P 5.76
+   852049063.wem #i #p 2.88 #b 1.44 #P 4.32
+   852049063.wem #i #p 4.32 #b 1.44 #P 2.88
+   852049063.wem #i #p 5.76 #b 1.44 #P 1.44
+   852049063.wem #i #p 7.2 #b 1.44
+  group = -L6  #v -8.0dB #@layer-v  ##fade
+  ?971043603.wem #i #b 10.32 #r 1.68  #v -5.0dB
+ group = -L17 #@layer-v #@loop
+group = -S4  ##loop
+
+
+
+# AUTOGENERATED WITH WWISER v20260808
+#
+# Global_Data-02492.txtp
+# * full name: Global_Data-26197-musicranseq {s} {!}.txtp
+# * master volume: auto (-4.0dB)
+# - /tmp/banks/Global_Data.bnk
+#
+# PATH
+#   CAkMusicRanSeqCntr[26197] 499959055
+#   > any to any: post-exit ~ pre-entry
+#
+#     AkMusicRanSeqPlaylistItem[0] 1000839053
+#     * eRSType: 0x00 [ContinuousSequence]
+#     * Loop: 1
+#
+#       AkMusicRanSeqPlaylistItem[0] 391859614
+#       * eRSType: -1 [None]
+#       * Loop: 1
+#
+#         CAkMusicSegment[26181] 528780560
+#         * fDuration: 11760.0
+#         * AkMusicMarkerWwise: 1680.0
+#         * AkMusicMarkerWwise: 10320.0
+#
+#           CAkMusicTrack[26172] 104167441
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 176962264
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 176962264
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26173] 157698697
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 826473903
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 826473903
+#             * fPlayAt: 3120.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 826473903
+#             * fPlayAt: 4560.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[3]
+#             * sourceID: 826473903
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[4]
+#             * sourceID: 826473903
+#             * fPlayAt: 7440.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[5]
+#             * sourceID: 826473903
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[6]
+#             * sourceID: 826473903
+#             * fPlayAt: 10320.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#           CAkMusicTrack[26174] 285911494
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 975358393
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 975358393
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26175] 405256261
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 875984925
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 875984925
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26176] 435553226
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 59812588
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 59812588
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26177] 477141997
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 368757845
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 368757845
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26178] 480251944
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 539099248
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 539099248
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26179] 985695767
+#           * [Loop]: 0
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 257087125
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: 0.0
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 257087125
+#             * fPlayAt: 4587.12530712531
+#             * fBeginTrimOffset: -27.1253071253103
+#             * fEndTrimOffset: -27.125
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 257087125
+#             * fPlayAt: 7467.12530712531
+#             * fBeginTrimOffset: -27.1253071253103
+#             * fEndTrimOffset: -27.125
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[3]
+#             * sourceID: 257087125
+#             * fPlayAt: 10347.1253071253
+#             * fBeginTrimOffset: -27.1253071253103
+#             * fEndTrimOffset: -1467.125
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#           CAkMusicTrack[26180] 997997299
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 852049063
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 852049063
+#             * fPlayAt: 3120.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 852049063
+#             * fPlayAt: 4560.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[3]
+#             * sourceID: 852049063
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[4]
+#             * sourceID: 852049063
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[5]
+#             * sourceID: 852049063
+#             * fPlayAt: 7440.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[6]
+#             * sourceID: 852049063
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[7]
+#             * sourceID: 852049063
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[8]
+#             * sourceID: 852049063
+#             * fPlayAt: 10320.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#       AkMusicRanSeqPlaylistItem[1] 922874290
+#       * eRSType: -1 [None]
+#       * Loop: 1
+#
+#         CAkMusicSegment[26196] 871136004
+#         * fDuration: 11519.9999999997
+#         * AkMusicMarkerWwise: 1680.0
+#         * AkMusicMarkerWwise: 10320.0
+#
+#           CAkMusicTrack[26182] 124810106
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 447049769
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 447049769
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26183] 159273083
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 826473903
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 826473903
+#             * fPlayAt: 3120.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 826473903
+#             * fPlayAt: 4560.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[3]
+#             * sourceID: 826473903
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[4]
+#             * sourceID: 826473903
+#             * fPlayAt: 7440.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[5]
+#             * sourceID: 826473903
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#           CAkMusicTrack[26184] 219947845
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 416498764
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 5039.99999999999
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 416498764
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26185] 251676597
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 778843508
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 778843508
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26186] 482543691
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 962919663
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 962919663
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26187] 594764290
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 328118446
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 328118446
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26188] 682458651
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 852049063
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 852049063
+#             * fPlayAt: 3120.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 852049063
+#             * fPlayAt: 4560.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[3]
+#             * sourceID: 852049063
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[4]
+#             * sourceID: 852049063
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[5]
+#             * sourceID: 852049063
+#             * fPlayAt: 7440.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[6]
+#             * sourceID: 852049063
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[7]
+#             * sourceID: 852049063
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#           CAkMusicTrack[26189] 767201757
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 769434040
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 769434040
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26190] 843404035
+#           * [Loop]: 0
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 257087125
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: 0.0
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 257087125
+#             * fPlayAt: 4587.12530712531
+#             * fBeginTrimOffset: -27.1253071253103
+#             * fEndTrimOffset: -27.125
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 257087125
+#             * fPlayAt: 7467.12530712531
+#             * fBeginTrimOffset: -27.1253071253103
+#             * fEndTrimOffset: -27.125
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#           CAkMusicTrack[26191] 850820059
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 578173938
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 578173938
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26192] 872650661
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 330490079
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 330490079
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26193] 951141358
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 208283464
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 208283464
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26194] 1054863764
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 191078296
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 191078296
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26195] 1068461527
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 260592663
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 260592663
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#       AkMusicRanSeqPlaylistItem[2] 332679879
+#       * eRSType: -1 [None]
+#       * Loop: 1
+#
+#         CAkMusicSegment[26181] 528780560
+#         * fDuration: 11760.0
+#         * AkMusicMarkerWwise: 1680.0
+#         * AkMusicMarkerWwise: 10320.0
+#
+#           CAkMusicTrack[26172] 104167441
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 176962264
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 176962264
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26173] 157698697
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 826473903
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 826473903
+#             * fPlayAt: 3120.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 826473903
+#             * fPlayAt: 4560.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[3]
+#             * sourceID: 826473903
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[4]
+#             * sourceID: 826473903
+#             * fPlayAt: 7440.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[5]
+#             * sourceID: 826473903
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[6]
+#             * sourceID: 826473903
+#             * fPlayAt: 10320.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#           CAkMusicTrack[26174] 285911494
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 975358393
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 975358393
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26175] 405256261
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 875984925
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 875984925
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26176] 435553226
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 59812588
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 59812588
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26177] 477141997
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 368757845
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 368757845
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26178] 480251944
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 539099248
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 539099248
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26179] 985695767
+#           * [Loop]: 0
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 257087125
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: 0.0
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 257087125
+#             * fPlayAt: 4587.12530712531
+#             * fBeginTrimOffset: -27.1253071253103
+#             * fEndTrimOffset: -27.125
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 257087125
+#             * fPlayAt: 7467.12530712531
+#             * fBeginTrimOffset: -27.1253071253103
+#             * fEndTrimOffset: -27.125
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[3]
+#             * sourceID: 257087125
+#             * fPlayAt: 10347.1253071253
+#             * fBeginTrimOffset: -27.1253071253103
+#             * fEndTrimOffset: -1467.125
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#           CAkMusicTrack[26180] 997997299
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 852049063
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 852049063
+#             * fPlayAt: 3120.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 852049063
+#             * fPlayAt: 4560.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[3]
+#             * sourceID: 852049063
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[4]
+#             * sourceID: 852049063
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[5]
+#             * sourceID: 852049063
+#             * fPlayAt: 7440.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[6]
+#             * sourceID: 852049063
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[7]
+#             * sourceID: 852049063
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[8]
+#             * sourceID: 852049063
+#             * fPlayAt: 10320.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#       AkMusicRanSeqPlaylistItem[3] 919675141
+#       * eRSType: -1 [None]
+#       * Loop: 0
+#
+#         CAkMusicSegment[26171] 163448204
+#         * fDuration: 11519.9999999997
+#         * AkMusicMarkerWwise: 1680.0
+#         * AkMusicMarkerWwise: 10320.0
+#
+#           CAkMusicTrack[26154] 19290881
+#           * [Loop]: 0
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 257087125
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: 0.0
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 257087125
+#             * fPlayAt: 4587.12530712531
+#             * fBeginTrimOffset: -27.1253071253103
+#             * fEndTrimOffset: -27.125
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 257087125
+#             * fPlayAt: 7467.12530712531
+#             * fBeginTrimOffset: -27.1253071253103
+#             * fEndTrimOffset: -27.125
+#             * fSrcDuration: 2880.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 257087125
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#           CAkMusicTrack[26155] 50093466
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 116612359
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 116612359
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26156] 213890856
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 1020643172
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 1020643172
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26157] 230054075
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 526229293
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 526229293
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26158] 252655245
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 901568139
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 901568139
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26159] 358436508
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 239658832
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 239658832
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26160] 375203142
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 957825835
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 957825835
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26161] 378495953
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 847874738
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 847874738
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26162] 445472450
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 644727056
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 644727056
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26163] 485515085
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 1039057527
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 1039057527
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26164] 528024838
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 826473903
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 826473903
+#             * fPlayAt: 3120.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 826473903
+#             * fPlayAt: 4560.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[3]
+#             * sourceID: 826473903
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[4]
+#             * sourceID: 826473903
+#             * fPlayAt: 7440.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[5]
+#             * sourceID: 826473903
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 826473903
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#           CAkMusicTrack[26165] 636453142
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 481366877
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 481366877
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26166] 799147164
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 750417179
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 750417179
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26167] 833772766
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 790871923
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 790871923
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26168] 870957845
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 91371582
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 91371582
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#           CAkMusicTrack[26169] 897312782
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 852049063
+#             * fPlayAt: 1680.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[1]
+#             * sourceID: 852049063
+#             * fPlayAt: 3120.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[2]
+#             * sourceID: 852049063
+#             * fPlayAt: 4560.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[3]
+#             * sourceID: 852049063
+#             * fPlayAt: 6000.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[4]
+#             * sourceID: 852049063
+#             * fPlayAt: 7440.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#             AkTrackSrcInfo[5]
+#             * sourceID: 852049063
+#             * fPlayAt: 8880.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -480.0
+#             * fSrcDuration: 1920.0
+#             * StreamType: 0x02 [Streaming]
+#
+#               Source 852049063
+#               * ulPluginID: 0x00040001 [VORBIS]
+#
+#           CAkMusicTrack[26170] 946610624
+#           * eTrackType: 0x00 [Normal]
+#           * numSubTrack: 1
+#
+#             AkTrackSrcInfo[0]
+#             * sourceID: 971043603
+#             * fPlayAt: 0.0
+#             * fBeginTrimOffset: 0.0
+#             * fEndTrimOffset: -1028160.0
+#             * fSrcDuration: 1039680.0
+#             * StreamType: 0x00 [Data/bnk]
+#
+#               Source 971043603
+#               * ulPluginID: 0x00100001 [MIDI]
+#
+#
+# STATECHUNKS
+# - ulStateGroupID: (1550060925=58138747) <[LPF]: 20.0, [HPF]: 20.0, [BusVolume]: -6.0>
+# - ulStateGroupID: (2246348016=1093597886) <[LPF]: 30.0, [HPF]: 20.0, [BusVolume]: -3.0>
+# - ulStateGroupID: (2246348016=1189762416) <[LPF]: 30.0, [HPF]: 20.0, [BusVolume]: -3.0>
+# - ulStateGroupID: (2246348016=2234938985) <[LPF]: 30.0, [HPF]: 20.0, [BusVolume]: -3.0>
+# - ulStateGroupID: (2246348016=4140304027) <[LPF]: 30.0, [HPF]: 20.0, [BusVolume]: -3.0>
+# - ulStateGroupID: (2749655911=1651971902) <[LPF]: 25.0, [HPF]: 15.0, [BusVolume]: -6.0>
+# - ulStateGroupID: (3076881750=1651971902) <[LPF]: 35.0, [BusVolume]: -4.0>
+# - ulStateGroupID: (3490423594=1651971902) <[LPF]: 25.0, [BusVolume]: -6.0>
+#
+# GAMEVARS
+# - RTPCID: {488676603=-96.0,0.0} <[Volume]: 0.036575332563070426,-4.999999888090177> (default -96.0: 0.036575332563070426)
+# - RTPCID: {1747067104=0.0,500.0} <[BusVolume]: 0.0,-3.874229800142655> (default 0.0: 0.0)
+# - RTPCID: {2128699304=0.0,200.0} <[Volume]: -96.3,0.0> (default 0.0: -96.3)
+# - RTPCID: {2128699304=0.0,200.0} <[Volume]: -96.3,-96.3> (default 0.0: -96.3)
+# - RTPCID: {2128699304=0.0,200.0} <[Volume]: 0.0,-96.3> (default 0.0: 0.0)
+# - RTPCID: {2456457394=-96.0,0.0} <[Volume]: 0.036575332563070426,-5.999999974182799> (default -96.0: 0.036575332563070426)
+# - RTPCID: {3131952431=0.0,100.0} <[BusVolume]: -96.3,0.0> (default 100.0: 0.0)
