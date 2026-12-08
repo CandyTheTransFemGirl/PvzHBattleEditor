@@ -45,6 +45,17 @@
     "openedRewards": [],
     "welcome": false
   },
-  "specialPacks": [],
+  "specialPacks": [
+    {
+      "id": "special_mxenhgde_rbuata",
+      "name": "Feastivus Pack",
+      "template": "Event_Feastivus_Rare",
+      "price": 100,
+      "start": "2026-12-01T01:00",
+      "end": "2027-01-05T05:10",
+      "enabled": true,
+      "multi": true
+    }
+  ],
   "decks": []
 }
