@@ -65,6 +65,68 @@ for p in root.iterdir():
             except Exception:pass
         rawscanned.append({"bundle":p.name,"objects":n})
     except Exception as e:rawscanned.append({"bundle":p.name,"error":str(e)})
+
+# Inspect every uploaded autotagged bundle in memory, preserving original paths.
+import zipfile
+archive=root/"autotagged.zip"
+inventory=[]
+animation_events=[]
+exact_strings=collections.defaultdict(set)
+card_db=json.loads((root/"card-guids.json").read_text())["byGuid"]
+prefabs={str(x.get("internalName","")).lower():{"guid":x.get("guid"),"name":x.get("localizedName")} for x in card_db.values() if x.get("internalName")}
+def inspect_strings(raw,source,entry):
+    for m in re.finditer(rb"[A-Za-z][A-Za-z0-9_./:\-]{2,199}",raw):
+        name=m[0].decode("ascii")
+        check(name,source,"autotagged serialized string")
+        if name.lower().startswith(("play_","stop_","pause_","resume_")):
+            exact_strings[name].add(source)
+        if name.lower() in prefabs:
+            entry["cards"].append(prefabs[name.lower()])
+def scan_bundle(data,name):
+    entry={"file":name,"size":len(data),"types":{},"objects":[],"cards":[],"errors":[]}
+    try:
+        env=UnityPy.load(data)
+        for obj in env.objects:
+            kind=obj.type.name
+            entry["types"][kind]=entry["types"].get(kind,0)+1
+            source="autotagged.zip:"+name+":"+str(obj.path_id)
+            try:
+                raw=obj.get_raw_data()
+                if kind not in ("Texture2D","Sprite","Mesh","AudioClip","VideoClip"):
+                    inspect_strings(raw,source,entry)
+                if kind in ("GameObject","AnimationClip","MonoBehaviour","AnimatorController","AnimatorOverrideController","TextAsset","AssetBundle","MonoScript"):
+                    try:
+                        tree=obj.read_typetree()
+                        name2=str(tree.get("m_Name",""))
+                        row={"id":obj.path_id,"type":kind,"name":name2}
+                        if kind=="AnimationClip":
+                            row["events"]=tree.get("m_Events",[])
+                            for e in row["events"]:
+                                animation_events.append({"source":source,"clip":name2,"event":e})
+                        if kind=="MonoBehaviour":
+                            row["script"]=tree.get("m_Script")
+                        if name2 or row.get("events"):
+                            entry["objects"].append(row)
+                        if name2.lower() in prefabs:entry["cards"].append(prefabs[name2.lower()])
+                        walk(tree,source)
+                    except Exception as exc:
+                        if kind in ("AnimationClip","MonoBehaviour"):
+                            entry["errors"].append({"id":obj.path_id,"type":kind,"error":str(exc)[:250]})
+            except Exception as exc:
+                entry["errors"].append({"id":obj.path_id,"type":kind,"error":str(exc)[:250]})
+    except Exception as exc:entry["error"]=str(exc)
+    entry["cards"]=list({str(x["guid"]):x for x in entry["cards"]}.values())
+    inventory.append(entry)
+if archive.exists():
+    with zipfile.ZipFile(archive) as z:
+        for info in z.infolist():
+            if info.is_dir() or info.file_size==0:continue
+            scan_bundle(z.read(info),info.filename)
+(out/"autotagged-inventory.json").write_text(json.dumps(inventory,indent=2,default=str))
+(out/"autotagged-animation-events.json").write_text(json.dumps(animation_events,indent=2,default=str))
+(out/"autotagged-event-strings.json").write_text(json.dumps([{"name":k,"hash":fnv(k),"matches_event":fnv(k) in events,"sources":sorted(v)} for k,v in sorted(exact_strings.items())],indent=2))
+(out/"autotagged-summary.json").write_text(json.dumps({"files":len(inventory),"parsed":sum("error" not in x for x in inventory),"objects":sum(sum(x["types"].values()) for x in inventory),"animation_events":len(animation_events),"event_like_strings":len(exact_strings),"card_prefab_matches":len({str(c["guid"]) for x in inventory for c in x["cards"]}),"matched_events_from_archive":sum(any(any(src.startswith("autotagged.zip:") for src in v["sources"]) for v in names.values()) for names in hits.values()),"types":dict(collections.Counter({k:sum(x["types"].get(k,0) for x in inventory) for k in {k for x in inventory for k in x["types"]}}))},indent=2))
+
 # Candidate hashes are hypotheses, not recovered source strings.
 cards=json.loads((root/"card-guids.json").read_text())["byGuid"]
 heroes=json.loads((root/"heroes.json").read_text())["heroes"]
