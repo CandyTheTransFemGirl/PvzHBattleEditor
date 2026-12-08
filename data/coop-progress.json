@@ -23,7 +23,96 @@
       "zombie": false
     },
     "plantProgress": 0,
-    "zombieProgress": 0
+    "zombieProgress": 0,
+    "dev": {
+      "featured": {
+        "591": [
+          [
+            "Solar",
+            "Smarty"
+          ],
+          [
+            "Brainy",
+            "Beastly"
+          ]
+        ]
+      },
+      "challenges": {},
+      "packTemplates": {},
+      "calendars": [
+        {
+          "id": "calendar_1796734668073",
+          "name": "Feastivus Gifts",
+          "start": "2026-12-08T11:55",
+          "enabled": true,
+          "days": [
+            {
+              "gems": 50,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "pack": []
+            },
+            {
+              "gems": 50,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "pack": []
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": 409,
+              "pack": []
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "pack": [
+                "DailyLoginRewardPack_1"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "pack": [
+                "DailyLoginRewardPack_2"
+              ]
+            },
+            {
+              "gems": 100,
+              "sparks": 35,
+              "tickets": 10,
+              "cardId": -1,
+              "pack": []
+            },
+            {
+              "gems": 100,
+              "sparks": 0,
+              "tickets": 50,
+              "cardId": -1,
+              "pack": [
+                "One_BananasaurusRex"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "daily": {
+      "weeks": {},
+      "tickets": 0,
+      "gems": 0,
+      "sparks": 0,
+      "pending": [],
+      "overrides": {}
+    }
   },
   "quests": {
     "Penelopea": {
