@@ -70,7 +70,8 @@
     "sandbox": "Infinite enemy health and live board editing",
     "chaos": "Random faction cards on draws",
     "god": "Free cards and abundant resources",
-    "takeover": "Spectate or take control of either side"
+    "takeover": "Spectate or take control of either side",
+    "coop": "Co-op — ChatGPT and human versus original opponent"
   },
   "extraModes": [
     "autoplay",
