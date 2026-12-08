@@ -710,15 +710,3387 @@
   "shop": {
     "spent": 0,
     "cards": {
-      "29": 1,
+      "1": 1,
+      "2": 1,
+      "4": 4,
+      "6": 1,
+      "18": 1,
+      "21": 2,
+      "24": 1,
+      "29": 2,
+      "31": 3,
+      "33": 3,
+      "39": 4,
+      "43": 4,
+      "49": 4,
+      "53": 1,
+      "54": 1,
+      "57": 4,
+      "58": 1,
+      "64": 2,
+      "66": 2,
+      "70": 6,
+      "76": 1,
+      "78": 2,
+      "79": 2,
+      "88": 1,
+      "98": 3,
+      "99": 1,
       "103": 1,
+      "104": 4,
+      "105": 3,
+      "106": 3,
+      "110": 1,
+      "116": 3,
+      "119": 3,
+      "124": 2,
+      "126": 1,
+      "128": 2,
+      "129": 1,
+      "130": 1,
       "132": 1,
-      "140": 1,
+      "134": 1,
+      "138": 4,
+      "139": 1,
+      "140": 3,
+      "141": 1,
+      "148": 2,
+      "150": 1,
+      "152": 2,
       "153": 1,
-      "154": 1
+      "154": 2,
+      "159": 1,
+      "161": 2,
+      "169": 4,
+      "175": 3,
+      "176": 7,
+      "182": 1,
+      "186": 1,
+      "191": 6,
+      "193": 5,
+      "195": 3,
+      "196": 2,
+      "198": 1,
+      "204": 1,
+      "206": 2,
+      "207": 1,
+      "209": 1,
+      "213": 2,
+      "221": 1,
+      "222": 1,
+      "227": 1,
+      "228": 3,
+      "237": 2,
+      "238": 3,
+      "240": 2,
+      "241": 2,
+      "242": 1,
+      "251": 2,
+      "252": 1,
+      "253": 1,
+      "281": 7,
+      "282": 9,
+      "284": 1,
+      "285": 2,
+      "286": 1,
+      "293": 2,
+      "296": 2,
+      "298": 1,
+      "299": 1,
+      "300": 1,
+      "306": 3,
+      "307": 1,
+      "312": 4,
+      "313": 3,
+      "316": 1,
+      "322": 2,
+      "324": 1,
+      "330": 2,
+      "332": 14,
+      "340": 1,
+      "342": 9,
+      "344": 6,
+      "353": 3,
+      "398": 7,
+      "399": 3,
+      "404": 9,
+      "406": 16,
+      "407": 7,
+      "414": 2,
+      "415": 3,
+      "416": 1,
+      "417": 7,
+      "418": 2,
+      "425": 10,
+      "427": 1,
+      "428": 1,
+      "429": 1,
+      "430": 3,
+      "431": 5,
+      "433": 5,
+      "441": 7,
+      "442": 6,
+      "444": 1,
+      "446": 3,
+      "455": 6,
+      "456": 5,
+      "458": 2,
+      "461": 1,
+      "465": 2,
+      "467": 3,
+      "468": 1,
+      "469": 8,
+      "473": 7,
+      "483": 4,
+      "486": 2,
+      "487": 7,
+      "489": 6,
+      "496": 6,
+      "497": 7,
+      "498": 7,
+      "499": 5,
+      "500": 5,
+      "504": 1,
+      "511": 4,
+      "512": 3,
+      "514": 1,
+      "516": 5,
+      "519": 1,
+      "524": 7,
+      "525": 5,
+      "526": 2,
+      "527": 4,
+      "528": 1,
+      "538": 2,
+      "539": 3,
+      "540": 1,
+      "541": 8,
+      "543": 1,
+      "544": 1,
+      "557": 11,
+      "558": 7,
+      "560": 12,
+      "569": 11,
+      "594": 8,
+      "595": 2,
+      "596": 11,
+      "600": 1,
+      "601": 14,
+      "602": 3,
+      "604": 1,
+      "605": 1,
+      "606": 4,
+      "608": 1,
+      "609": 9,
+      "610": 2,
+      "612": 2,
+      "613": 6,
+      "618": 2,
+      "619": 1,
+      "620": 1,
+      "622": 6,
+      "624": 12,
+      "625": 2,
+      "628": 7,
+      "629": 2,
+      "632": 1,
+      "633": 11,
+      "636": 1,
+      "645": 4,
+      "646": 3,
+      "649": 4,
+      "651": 1,
+      "653": 13,
+      "655": 5,
+      "656": 1,
+      "657": 1,
+      "658": 9,
+      "659": 5,
+      "663": 1,
+      "664": 2,
+      "666": 1,
+      "670": 8,
+      "671": 11,
+      "672": 2,
+      "673": 1,
+      "675": 2,
+      "676": 2,
+      "677": 1,
+      "680": 2,
+      "684": 3,
+      "685": 10,
+      "686": 1,
+      "691": 5
     },
     "openedRewards": [],
-    "welcome": true
+    "welcome": true,
+    "challengeRewards": {
+      "CoolPuzzle-2026-12-08": {
+        "battle": "CoolPuzzle",
+        "turn": 1,
+        "packs": 120,
+        "totals": {
+          "DoomAndBloom": {
+            "Uncommon": 135,
+            "Rare": 30,
+            "Super-Rare": 9,
+            "Legendary": 6,
+            "Hero": 0
+          },
+          "cosmicpack": {
+            "Uncommon": 144,
+            "Rare": 30,
+            "Super-Rare": 4,
+            "Legendary": 2,
+            "Hero": 0
+          },
+          "Set3pack": {
+            "Uncommon": 141,
+            "Rare": 30,
+            "Super-Rare": 4,
+            "Legendary": 5,
+            "Hero": 0
+          },
+          "Set4pack": {
+            "Uncommon": 138,
+            "Rare": 30,
+            "Super-Rare": 10,
+            "Legendary": 2,
+            "Hero": 0
+          }
+        },
+        "rolls": {
+          "DoomAndBloom": [
+            [
+              {
+                "card": 104,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 213,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 286,
+                "rarity": "Rare"
+              },
+              {
+                "card": 57,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 154,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 138,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 242,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 106,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 24,
+                "rarity": "Rare"
+              },
+              {
+                "card": 39,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 285,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 193,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 306,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 70,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 159,
+                "rarity": "Rare"
+              },
+              {
+                "card": 196,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 21,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 213,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 206,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 140,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 251,
+                "rarity": "Rare"
+              },
+              {
+                "card": 70,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 66,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 49,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 70,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 238,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 195,
+                "rarity": "Rare"
+              },
+              {
+                "card": 306,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 139,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 191,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 300,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 104,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 76,
+                "rarity": "Rare"
+              },
+              {
+                "card": 237,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 140,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 193,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 99,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 49,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 161,
+                "rarity": "Rare"
+              },
+              {
+                "card": 6,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 182,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 222,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 330,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 124,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 128,
+                "rarity": "Rare"
+              },
+              {
+                "card": 2,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 169,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 313,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 175,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 31,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 198,
+                "rarity": "Rare"
+              },
+              {
+                "card": 191,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 106,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 238,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 298,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 138,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 195,
+                "rarity": "Rare"
+              },
+              {
+                "card": 64,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 126,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 104,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 228,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 353,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 195,
+                "rarity": "Rare"
+              },
+              {
+                "card": 119,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 106,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 191,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 116,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 228,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 296,
+                "rarity": "Rare"
+              },
+              {
+                "card": 54,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 66,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 124,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 129,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 240,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 324,
+                "rarity": "Rare"
+              },
+              {
+                "card": 141,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 175,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 33,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 169,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 78,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 296,
+                "rarity": "Rare"
+              },
+              {
+                "card": 98,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 193,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 33,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 39,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 4,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 128,
+                "rarity": "Rare"
+              },
+              {
+                "card": 228,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 29,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 49,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 138,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 70,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 251,
+                "rarity": "Rare"
+              },
+              {
+                "card": 150,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 322,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 186,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 306,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 33,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 207,
+                "rarity": "Rare"
+              },
+              {
+                "card": 57,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 237,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 49,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 43,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 313,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 18,
+                "rarity": "Rare"
+              },
+              {
+                "card": 221,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 196,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 4,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 169,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 105,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 293,
+                "rarity": "Rare"
+              },
+              {
+                "card": 253,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 322,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 193,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 4,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 152,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 53,
+                "rarity": "Rare"
+              },
+              {
+                "card": 21,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 39,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 88,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 105,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 57,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 227,
+                "rarity": "Rare"
+              },
+              {
+                "card": 209,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 119,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 43,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 353,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 138,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 307,
+                "rarity": "Rare"
+              },
+              {
+                "card": 316,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 70,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 39,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 130,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 79,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 293,
+                "rarity": "Rare"
+              },
+              {
+                "card": 1,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 57,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 191,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 105,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 240,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 340,
+                "rarity": "Rare"
+              },
+              {
+                "card": 134,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 110,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 119,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 43,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 4,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 148,
+                "rarity": "Rare"
+              },
+              {
+                "card": 43,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 330,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 285,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 104,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 116,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 161,
+                "rarity": "Rare"
+              },
+              {
+                "card": 191,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 79,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 64,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 70,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 238,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 299,
+                "rarity": "Rare"
+              },
+              {
+                "card": 353,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 78,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 58,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 191,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 98,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 241,
+                "rarity": "Rare"
+              },
+              {
+                "card": 206,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 116,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 152,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 31,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 169,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 148,
+                "rarity": "Rare"
+              },
+              {
+                "card": 284,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 31,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 193,
+                "rarity": "Uncommon"
+              }
+            ],
+            [
+              {
+                "card": 313,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 175,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 241,
+                "rarity": "Rare"
+              },
+              {
+                "card": 204,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 252,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 98,
+                "rarity": "Uncommon"
+              }
+            ]
+          ],
+          "cosmicpack": [
+            [
+              {
+                "card": 497,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 398,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 524,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 487,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 511,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 528,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 398,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 442,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 455,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 446,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 489,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 486,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 483,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 539,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 487,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 541,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 441,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 444,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 512,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 483,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 415,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 524,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 541,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 500,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 497,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 487,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 441,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 417,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 417,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 500,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 483,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 498,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 489,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 455,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 398,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 500,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 541,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 433,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 525,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 525,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 456,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 500,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 496,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 398,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 525,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 442,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 468,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 527,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 516,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 511,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 458,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 399,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 433,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 527,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 469,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 467,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 524,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 469,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 489,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 416,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 516,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 525,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 417,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 498,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 519,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 514,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 441,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 442,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 496,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 455,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 414,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 465,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 446,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 511,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 541,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 398,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 461,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 465,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 399,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 455,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 541,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 442,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 414,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 499,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 487,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 541,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 524,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 498,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 496,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 429,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 469,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 442,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 497,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 538,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 489,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 499,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 525,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 487,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 539,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 469,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 458,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 499,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 456,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 516,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 511,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 541,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 487,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 499,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 441,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 516,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 441,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 467,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 512,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 527,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 469,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 442,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 497,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 433,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 433,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 499,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 512,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 498,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 489,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 417,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 483,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 418,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 441,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 497,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 469,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 469,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 524,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 527,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 498,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 516,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 498,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 544,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 498,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 430,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 489,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 497,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 524,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 456,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 455,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 430,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 526,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 398,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 541,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 415,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 487,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 418,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 467,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 398,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 441,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 524,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 526,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 540,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 446,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 455,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 433,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 496,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 427,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 486,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 497,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 469,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 539,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 417,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 456,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 430,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 417,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 538,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 415,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 496,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 417,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 500,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 456,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 399,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 496,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 504,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 428,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 543,
+                "rarity": "Rare"
+              }
+            ]
+          ],
+          "Set3pack": [
+            [
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 628,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 609,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 610,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 628,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 620,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 613,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 342,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 594,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 600,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 606,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 628,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 594,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 176,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 625,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 342,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 342,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 602,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 622,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 622,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 609,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 282,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 407,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 612,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 606,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 344,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 344,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 282,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 609,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 618,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 594,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 609,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 606,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 176,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 613,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 609,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 609,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 594,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 282,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 622,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 342,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 312,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 407,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 622,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 312,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 342,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 613,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 342,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 282,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 632,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 282,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 636,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 609,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 595,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 594,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 407,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 282,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 602,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 176,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 628,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 613,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 609,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 176,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 344,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 622,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 407,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 342,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 407,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 312,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 610,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 594,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 176,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 628,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 602,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 605,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 595,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 594,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 612,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 625,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 282,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 176,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 604,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 622,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 342,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 344,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 613,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 628,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 342,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 407,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 344,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 629,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 282,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 594,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 344,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 633,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 613,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 407,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 624,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 608,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 619,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 618,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 312,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 406,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 609,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 176,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 629,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 601,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 282,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 557,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 596,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 628,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 606,
+                "rarity": "Rare"
+              }
+            ]
+          ],
+          "Set4pack": [
+            [
+              {
+                "card": 658,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 473,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 670,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 646,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 659,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 425,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 558,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 473,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 431,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 649,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 404,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 425,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 670,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 685,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 655,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 431,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 658,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 680,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 691,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 404,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 684,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 281,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 685,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 675,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 658,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 473,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 686,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 675,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 670,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 658,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 658,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 670,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 664,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 281,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 670,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 685,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 676,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 659,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 473,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 425,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 404,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 645,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 685,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 425,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 404,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 666,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 425,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 404,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 655,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 425,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 281,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 404,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 673,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 655,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 425,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 649,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 658,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 670,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 645,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 473,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 431,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 677,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 659,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 281,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 558,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 657,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 685,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 672,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 404,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 658,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 664,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 281,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 425,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 685,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 680,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 560,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 658,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 425,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 649,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 670,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 558,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 685,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 281,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 645,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 558,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 656,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 649,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 658,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 651,
+                "rarity": "Legendary"
+              },
+              {
+                "card": 676,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 655,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 558,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 281,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 404,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 691,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 684,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 685,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 473,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 685,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 645,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 569,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 691,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 473,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 655,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 670,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 653,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 646,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 659,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 558,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 425,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 685,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 691,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 332,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 684,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 431,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 404,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 663,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 672,
+                "rarity": "Rare"
+              }
+            ],
+            [
+              {
+                "card": 558,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 671,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 691,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 431,
+                "rarity": "Uncommon"
+              },
+              {
+                "card": 646,
+                "rarity": "Super-Rare"
+              },
+              {
+                "card": 659,
+                "rarity": "Rare"
+              }
+            ]
+          ]
+        }
+      }
+    }
   },
   "specialPacks": [
     {
