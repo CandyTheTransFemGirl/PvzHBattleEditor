@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "campaign": {
+    "cleared": [
+      "PVE_Soft_Node_Plant_001",
+      "PVE_Soft_Node_Plant_002",
+      "PVE_Soft_Node_Plant_003",
+      "PVE_Soft_Node_Plant_004",
+      "PVE_Soft_Node_Plant_005",
+      "PVE_Soft_Node_Plant_006",
+      "PVE_Soft_Node_Zombie_001",
+      "PVE_Soft_Node_Zombie_002"
+    ],
+    "unlocked": [
+      "Penelopea",
+      "Sunflower",
+      "WallKnight",
+      "CptBrainz",
+      "Impfinity"
+    ],
+    "claimed": {
+      "plant": false,
+      "zombie": false
+    },
+    "plantProgress": 0,
+    "zombieProgress": 0
+  },
+  "quests": {
+    "Penelopea": {
+      "index": 1,
+      "count": 2
+    },
+    "Sunflower": {
+      "index": 0,
+      "count": 1
+    },
+    "CptBrainz": {
+      "index": 0,
+      "count": 1
+    }
+  },
+  "shop": {
+    "spent": 0,
+    "cards": {},
+    "openedRewards": [],
+    "welcome": false
+  },
+  "specialPacks": [],
+  "decks": []
+}
