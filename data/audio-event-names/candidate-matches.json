@@ -1,0 +1,190 @@
+[
+  {
+    "event_id": 269047500,
+    "candidates": [
+      {
+        "candidate": "Play_SFX_UI_mayflower_Idle",
+        "kind": "card",
+        "card_or_hero": "Mayflower",
+        "guid": 410,
+        "playlists": [
+          {
+            "playlist": "Global_Data-04143.txtp",
+            "media": [
+              "848505940"
+            ]
+          }
+        ]
+      },
+      {
+        "candidate": "Play_SFX_UI_Mayflower_Idle",
+        "kind": "card",
+        "card_or_hero": "Mayflower",
+        "guid": 410,
+        "playlists": [
+          {
+            "playlist": "Global_Data-04143.txtp",
+            "media": [
+              "848505940"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 490878470,
+    "candidates": [
+      {
+        "candidate": "Play_Unit_db202cfa_68ff_4a36_9c7a_87a6228a5f02_Enter",
+        "kind": "card",
+        "card_or_hero": "Vitamin Z",
+        "guid": 59,
+        "playlists": []
+      }
+    ]
+  },
+  {
+    "event_id": 794775993,
+    "candidates": [
+      {
+        "candidate": "Play_CardViewer_Quickdraw Con Man_Heal",
+        "kind": "card",
+        "card_or_hero": "Quickdraw Con Man",
+        "guid": 623,
+        "playlists": [
+          {
+            "playlist": "Global_Data-04952.txtp",
+            "media": [
+              "686158741"
+            ]
+          }
+        ]
+      },
+      {
+        "candidate": "Play_CardViewer_quickdraw con man_Heal",
+        "kind": "card",
+        "card_or_hero": "Quickdraw Con Man",
+        "guid": 623,
+        "playlists": [
+          {
+            "playlist": "Global_Data-04952.txtp",
+            "media": [
+              "686158741"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1400729892,
+    "candidates": [
+      {
+        "candidate": "Play_Superpower_Espresso-Fiesta_Shoot",
+        "kind": "card",
+        "card_or_hero": "Espresso Fiesta",
+        "guid": 284,
+        "playlists": []
+      },
+      {
+        "candidate": "Play_Superpower_espresso-fiesta_Shoot",
+        "kind": "card",
+        "card_or_hero": "Espresso Fiesta",
+        "guid": 284,
+        "playlists": []
+      }
+    ]
+  },
+  {
+    "event_id": 1698737071,
+    "candidates": [
+      {
+        "candidate": "Play_Plant_9d127a5d-f8bb-4b6a-a143-19aab4e6c013_Music",
+        "kind": "card",
+        "card_or_hero": "Brain Vendor",
+        "guid": 175,
+        "playlists": [
+          {
+            "playlist": "Global_Data-06246.txtp",
+            "media": [
+              "543918021"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2281850494,
+    "candidates": [
+      {
+        "candidate": "Play_FX_55ad35c5c28b40adb4f4728fd956f9cf_Heal",
+        "kind": "card",
+        "card_or_hero": "Squirrel Herder",
+        "guid": 307,
+        "playlists": [
+          {
+            "playlist": "Global_Data-07052.txtp",
+            "media": [
+              "797699895"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3226512002,
+    "candidates": [
+      {
+        "candidate": "Play_SFX_Card_TransformationLab_EnterBoard",
+        "kind": "card",
+        "card_or_hero": "Transformation Station",
+        "guid": 503,
+        "playlists": []
+      }
+    ]
+  },
+  {
+    "event_id": 3524767237,
+    "candidates": [
+      {
+        "candidate": "Play_UI_dad1fd87-a967-4ec1-bd0b-4e170a0e4ce8_Explode",
+        "kind": "card",
+        "card_or_hero": "Heroic Health",
+        "guid": 56,
+        "playlists": [
+          {
+            "playlist": "Global_Data-09050.txtp",
+            "media": [
+              "302258532",
+              "793386185"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3552610479,
+    "candidates": [
+      {
+        "candidate": "Stop_48435dcd 67eb 4da6 8ab5 92cafb76b3f7_Select",
+        "kind": "card",
+        "card_or_hero": "Poppin' Poppies",
+        "guid": 82,
+        "playlists": [
+          {
+            "playlist": "Global_Data-09082.txtp",
+            "media": [
+              "1023837403",
+              "946175471",
+              "381303158"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -54,5 +54,21 @@
         ]
       }
     ]
+  },
+  {
+    "event_id": 3310689500,
+    "names": [
+      {
+        "name": "Play_UI_Quest_PopUp_Appear",
+        "sources": [
+          "data/decoded-ui-audio-recipes/quests_ui_1/0020_AnimationClip.json",
+          "data/decoded-ui-audio-recipes/quests_ui_1/0002_AnimationClip.json",
+          "quests_ui_1:-8325679616135020813",
+          "quests_ui_1:3341783126264685705"
+        ],
+        "kind": "json value"
+      }
+    ],
+    "playlists": []
   }
 ]
