@@ -1,0 +1,119 @@
+name: Decode recipe, audio and UI bundles
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - recipe_definitions_1
+      - ftue_streaming_banks_1
+      - global_data_1
+      - global_gameplay_1
+      - global_menu_1
+      - global_persistent_1
+      - init_1
+      - streaming_banks_1
+      - deck_editor_1
+      - inbox_2
+      - pvp_seasons_1
+      - pvp_tier_0_1
+      - pvp_tier_1_1
+      - pvp_tier_2_1
+      - pvp_tier_3_1
+      - pvp_tier_4_1
+      - pvp_tier_5_1
+      - pvp_tier_6_1
+      - pvpframes_1
+      - quests_ui_1
+      - .github/workflows/decode-ui-audio-recipes.yml
+permissions:
+  contents: write
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install UnityPy
+      - name: Extract with existing UnityPy decoder
+        run: |
+          python - <<'PY'
+          import UnityPy, json, pathlib, re, base64, hashlib
+          for name in ["recipe_definitions_1","ftue_streaming_banks_1","global_data_1","global_gameplay_1","global_menu_1","global_persistent_1","init_1","streaming_banks_1","deck_editor_1","inbox_2","pvp_seasons_1","pvp_tier_0_1","pvp_tier_1_1","pvp_tier_2_1","pvp_tier_3_1","pvp_tier_4_1","pvp_tier_5_1","pvp_tier_6_1","pvpframes_1","quests_ui_1"]:
+              out=pathlib.Path('data/decoded-ui-audio-recipes')/name
+              out.mkdir(parents=True,exist_ok=True)
+              env=UnityPy.load(name)
+              rows=[]
+              def fallback(x):
+                  if isinstance(x,(bytes,bytearray)):
+                      return {'base64':base64.b64encode(x).decode()}
+                  return str(x)
+              for i,obj in enumerate(env.objects):
+                  stem=f'{i:04d}_{obj.type.name}'
+                  row={'index':i,'type':obj.type.name,'path_id':str(obj.path_id)}
+                  try:
+                      t=obj.read_typetree()
+                      row['name']=t.get('m_Name','')
+                      # Keep binary-heavy objects compact; extract usable media separately.
+                      def compact(x):
+                          if isinstance(x,(bytes,bytearray)) and len(x)>65536:
+                              return {'byte_length':len(x),'sha256':hashlib.sha256(x).hexdigest()}
+                          if isinstance(x,dict): return {k:compact(v) for k,v in x.items()}
+                          if isinstance(x,list):
+                              if len(x)>65536 and all(isinstance(v,int) and 0<=v<=255 for v in x[:100]):
+                                  try:
+                                      b=bytes(x)
+                                      return {'byte_length':len(b),'sha256':hashlib.sha256(b).hexdigest()}
+                                  except ValueError: pass
+                              return [compact(v) for v in x]
+                          return x
+                      tree=compact(t)
+                      (out/(stem+'.json')).write_text(json.dumps(tree,indent=2,default=fallback),encoding='utf-8')
+                      if obj.type.name in ('Texture2D','Sprite','AudioClip'):
+                          try:
+                              asset=obj.read()
+                              if obj.type.name in ('Texture2D','Sprite'):
+                                  asset.image.save(out/(stem+'.png'))
+                                  row['media']=[stem+'.png']
+                              else:
+                                  row['media']=[]
+                                  for j,(filename,content) in enumerate(asset.samples.items()):
+                                      safe=pathlib.Path(filename).name
+                                      path=out/(stem+'_'+str(j)+'_'+safe)
+                                      path.write_bytes(content)
+                                      row['media'].append(path.name)
+                          except Exception as exc:
+                              row['media_error']=str(exc)[:500]
+                      if obj.type.name=='TextAsset':
+                          raw=t.get('m_Script','')
+                          if isinstance(raw,str):
+                              raw=raw.encode('utf-8',errors='surrogateescape')
+                          if isinstance(raw,(bytes,bytearray)):
+                              ext='.bnk' if raw.startswith(b'BKHD') else '.wem' if raw.startswith(b'RIFF') else '.txt' if b'\x00' not in raw[:4096] else '.bin'
+                              (out/(stem+ext)).write_bytes(raw)
+                              row['payload']=stem+ext
+                              try:
+                                  parsed=json.loads(raw)
+                                  (out/(stem+'.embedded.json')).write_text(json.dumps(parsed,indent=2),encoding='utf-8')
+                              except (ValueError,UnicodeError): pass
+                      s=json.dumps(tree,default=fallback)
+                      row['reward_matches']=sorted(set(re.findall(r'(?i)hero|unlock|reward|quest|starter|win',s)))[:100]
+                  except Exception as e:
+                      row['error']=repr(e)
+                      raw=obj.get_raw_data()
+                      if len(raw)<95*1024*1024: (out/(stem+'.raw.bin')).write_bytes(raw)
+                      else: row['raw_size']=len(raw)
+                  rows.append(row)
+              (out/'manifest.json').write_text(json.dumps(rows,indent=2),encoding='utf-8')
+              print(json.dumps(rows,indent=2))
+          PY
+      - name: Publish decoded assets
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          find data/decoded-ui-audio-recipes -type f -size +95M -print -delete
+          git add data/decoded-ui-audio-recipes
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish recipe, audio and UI bundle extraction"
+          git pull --rebase
+          git push
