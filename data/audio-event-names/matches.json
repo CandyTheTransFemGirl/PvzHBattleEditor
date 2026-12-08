@@ -1,0 +1,58 @@
+[
+  {
+    "event_id": 166554182,
+    "names": [
+      {
+        "name": "Play_UI_QuestScreen_Start",
+        "sources": [
+          "data/decoded-ui-audio-recipes/quests_ui_1/0028_AnimationClip.json",
+          "quests_ui_1:6857781580783082870"
+        ],
+        "kind": "json value"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04012.txtp",
+        "media": [
+          "364875137",
+          "53715929",
+          "534846987",
+          "267507523",
+          "188955285",
+          "654226943",
+          "614125830",
+          "24114613",
+          "32061392",
+          "126143272",
+          "192512750",
+          "9129890",
+          "567735674"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 203130158,
+    "names": [
+      {
+        "name": "Play_UI_Quest_PopUp_Disappear",
+        "sources": [
+          "data/decoded-ui-audio-recipes/quests_ui_1/0012_AnimationClip.json",
+          "data/decoded-ui-audio-recipes/quests_ui_1/0026_AnimationClip.json",
+          "quests_ui_1:-2585841884313581594",
+          "quests_ui_1:4616060213133902941"
+        ],
+        "kind": "json value"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04053.txtp",
+        "media": [
+          "788071165"
+        ]
+      }
+    ]
+  }
+]

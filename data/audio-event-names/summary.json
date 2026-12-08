@@ -1,0 +1,163 @@
+{
+  "event_ids": 4109,
+  "matched": 2,
+  "json_files": 15709,
+  "bundles": [
+    {
+      "bundle": "achievement_mapping_1",
+      "objects": 3
+    },
+    {
+      "bundle": "pacing_1",
+      "objects": 5
+    },
+    {
+      "bundle": "plant_1",
+      "objects": 45
+    },
+    {
+      "bundle": "card_data_1",
+      "objects": 2
+    },
+    {
+      "bundle": "global_gameplay_1",
+      "objects": 2
+    },
+    {
+      "bundle": "pvp_tier_3_1",
+      "objects": 28
+    },
+    {
+      "bundle": "pvp_seasons_1",
+      "objects": 242
+    },
+    {
+      "bundle": "materials_1",
+      "objects": 22
+    },
+    {
+      "bundle": "player_parameters_1",
+      "objects": 3
+    },
+    {
+      "bundle": "data_assets_39_syndrome",
+      "objects": 2408
+    },
+    {
+      "bundle": "store_data_11",
+      "objects": 86
+    },
+    {
+      "bundle": "plant_1_syndrome",
+      "objects": 45
+    },
+    {
+      "bundle": "global_menu_1",
+      "objects": 2
+    },
+    {
+      "bundle": "ai_1",
+      "objects": 7
+    },
+    {
+      "bundle": "streaming_banks_1",
+      "objects": 633
+    },
+    {
+      "bundle": "quests_ui_1",
+      "objects": 32
+    },
+    {
+      "bundle": "data_assets_39",
+      "objects": 2408
+    },
+    {
+      "bundle": "en_14_syndrome",
+      "objects": 2
+    },
+    {
+      "bundle": "inbox_2",
+      "objects": 133
+    },
+    {
+      "bundle": "card_data_1_syndrome",
+      "objects": 2
+    },
+    {
+      "bundle": "ftue_streaming_banks_1",
+      "objects": 376
+    },
+    {
+      "bundle": "zombie_config_progression_1",
+      "objects": 42
+    },
+    {
+      "bundle": "pvp_tier_1_1",
+      "objects": 12
+    },
+    {
+      "bundle": "pvp_tier_2_1",
+      "objects": 28
+    },
+    {
+      "bundle": "init_1",
+      "objects": 2
+    },
+    {
+      "bundle": "bootstrap_3",
+      "objects": 1428
+    },
+    {
+      "bundle": "cheat_1",
+      "objects": 5
+    },
+    {
+      "bundle": "quests_config_1",
+      "objects": 3
+    },
+    {
+      "bundle": "global_persistent_1",
+      "objects": 2
+    },
+    {
+      "bundle": "recipe_definitions_1",
+      "objects": 144
+    },
+    {
+      "bundle": "global_data_1",
+      "objects": 2
+    },
+    {
+      "bundle": "pvpframes_1",
+      "objects": 4
+    },
+    {
+      "bundle": "pvp_tier_6_1",
+      "objects": 8
+    },
+    {
+      "bundle": "pvp_tier_4_1",
+      "objects": 24
+    },
+    {
+      "bundle": "en_14",
+      "objects": 2
+    },
+    {
+      "bundle": "deck_editor_1",
+      "objects": 54
+    },
+    {
+      "bundle": "pvp_tier_0_1",
+      "objects": 6
+    },
+    {
+      "bundle": "recipe_decks_1",
+      "objects": 109
+    },
+    {
+      "bundle": "pvp_tier_5_1",
+      "objects": 28
+    }
+  ]
+}
