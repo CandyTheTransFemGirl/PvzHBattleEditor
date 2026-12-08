@@ -102,6 +102,335 @@
               ]
             }
           ]
+        },
+        {
+          "id": "calendar_1796749606731",
+          "name": "Advent Calendar",
+          "start": "2026-12-01T06:00:00.000Z",
+          "enabled": true,
+          "eventId": null,
+          "days": [
+            {
+              "gems": 75,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 25,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "Squad_Peashooter"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 35,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 90,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 40,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 0,
+              "sparks": 25,
+              "tickets": 10,
+              "cardId": 409,
+              "eventCard": false,
+              "cardCount": 2,
+              "pack": []
+            },
+            {
+              "gems": 30,
+              "sparks": 10,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 15,
+              "sparks": 0,
+              "tickets": 25,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "WeeklyEvent_Rewind"
+              ]
+            },
+            {
+              "gems": 10,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 15,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 30,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 12,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 0,
+              "sparks": 69,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 12,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "DailyLoginRewardPack_2"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "Event_Feastivus_JollyHolly"
+              ]
+            },
+            {
+              "gems": 30,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": []
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "One_MirrorNut"
+              ]
+            },
+            {
+              "gems": 20,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "Event_TeamUp"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "DoomAndBloom_Plant"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "Event_Imp"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "DoomAndBloom"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "Squad_Peashooter"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "One_SupernovaGargantuar"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "DoomAndBloom_Early"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "Event_Feastivus_Rare"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "T_Armored"
+              ]
+            },
+            {
+              "gems": 95,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "Event_TeamUp_PoppinPoppies",
+                "Event_NewYear"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "DoomAndBloom_Plant"
+              ]
+            },
+            {
+              "gems": 0,
+              "sparks": 0,
+              "tickets": 0,
+              "cardId": -1,
+              "eventCard": false,
+              "cardCount": 1,
+              "pack": [
+                "Event_Fruitcake",
+                "One_Teleport"
+              ]
+            },
+            {
+              "gems": 1800,
+              "sparks": 9000,
+              "tickets": 500,
+              "cardId": 464,
+              "eventCard": false,
+              "cardCount": 4,
+              "pack": [
+                "DoomAndBloom_Legendary",
+                "Event_Gargantuar_Zombot1000",
+                "One_SupernovaGargantuar",
+                "One_ShootingStarfruit"
+              ]
+            }
+          ]
         }
       ]
     },
