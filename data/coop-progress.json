@@ -432,7 +432,237 @@
             }
           ]
         }
-      ]
+      ],
+      "monthlyHeroes": {
+        "2026-12": {
+          "hero": "BrainFreeze",
+          "enabled": true,
+          "objectives": [
+            {
+              "metric": "damage",
+              "target": 60,
+              "reward": {
+                "gems": 0,
+                "sparks": 100,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "turns",
+              "target": 5,
+              "reward": {
+                "gems": 75,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "cards",
+              "target": 30,
+              "reward": {
+                "gems": 150,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "games",
+              "target": 20,
+              "reward": {
+                "gems": 25,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "games",
+              "target": 3,
+              "reward": {
+                "gems": 0,
+                "sparks": 50,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "powers",
+              "target": 5,
+              "reward": {
+                "gems": 0,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": [
+                  "DoomAndBloom"
+                ]
+              }
+            },
+            {
+              "metric": "wins",
+              "target": 10,
+              "reward": {
+                "gems": 50,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "complete",
+              "target": 7,
+              "reward": {
+                "gems": 0,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": [
+                  "Hero_BrainFreeze_Pack"
+                ]
+              }
+            }
+          ]
+        },
+        "2027-01": {
+          "hero": "Scortchwood",
+          "enabled": true,
+          "objectives": [
+            {
+              "metric": "games",
+              "target": 3,
+              "reward": {
+                "gems": 0,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": [
+                  "DoomAndBloom"
+                ]
+              }
+            },
+            {
+              "metric": "powers",
+              "target": 5,
+              "reward": {
+                "gems": 75,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "games",
+              "target": 20,
+              "reward": {
+                "gems": 25,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "turns",
+              "target": 5,
+              "reward": {
+                "gems": 150,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "damage",
+              "target": 60,
+              "reward": {
+                "gems": 50,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "wins",
+              "target": 10,
+              "reward": {
+                "gems": 0,
+                "sparks": 50,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "cards",
+              "target": 30,
+              "reward": {
+                "gems": 0,
+                "sparks": 100,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": []
+              }
+            },
+            {
+              "metric": "complete",
+              "target": 7,
+              "reward": {
+                "gems": 0,
+                "sparks": 0,
+                "tickets": 0,
+                "cardId": -1,
+                "eventCard": false,
+                "cardCount": 1,
+                "pack": [
+                  "Hero_CaptainCombustible_Pack"
+                ]
+              }
+            }
+          ]
+        }
+      }
     },
     "daily": {
       "weeks": {},
