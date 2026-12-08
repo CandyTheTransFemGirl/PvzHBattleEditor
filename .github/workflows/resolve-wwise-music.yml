@@ -1,0 +1,77 @@
+name: Resolve Wwise music structures
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/resolve-wwise-music.yml
+permissions:
+  contents: write
+jobs:
+  music:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Set up bank parser
+        run: |
+          git clone --depth 1 https://github.com/bnnm/wwiser.git /tmp/wwiser
+          mkdir -p /tmp/banks data/audio-structures
+      - name: Stage original banks and media
+        run: |
+          python3 - <<'PY'
+          import pathlib,json,shutil,struct
+          root=pathlib.Path("data/decoded-ui-audio-recipes")
+          dest=pathlib.Path("/tmp/banks")
+          for folder in root.iterdir():
+              for x in json.loads((folder/"manifest.json").read_text()):
+                  p=folder/x.get("payload","")
+                  if not p.is_file():continue
+                  if p.suffix==".bnk":
+                      shutil.copyfile(p,dest/(x["name"]+".bnk"))
+                  elif p.suffix==".wem":
+                      shutil.copyfile(p,dest/pathlib.Path(x["name"]).name)
+          for p in dest.glob("*.bnk"):
+              b=p.read_bytes();pos=0;ch={}
+              while pos+8<=len(b):
+                  tag,n=struct.unpack_from("<4sI",b,pos);pos+=8
+                  if pos+n>len(b):break
+                  ch[tag]=b[pos:pos+n];pos+=n
+              idx=ch.get(b"DIDX",b"");data=ch.get(b"DATA",b"")
+              for i in range(0,len(idx)-11,12):
+                  mid,off,n=struct.unpack_from("<III",idx,i)
+                  if off+n>len(data):continue
+                  raw=data[off:off+n]
+                  if raw[:4] in (b"RIFF",b"RIFX"):
+                      target=dest/(str(mid)+".wem")
+                      if not target.exists():target.write_bytes(raw)
+          PY
+      - name: Parse bank hierarchy
+        run: |
+          python3 /tmp/wwiser/wwiser.py -d xml -dn "$PWD/data/audio-structures/banks" /tmp/banks/*.bnk
+          python3 /tmp/wwiser/wwiser.py -d none -g -gbs -go "$PWD/data/audio-structures/playlists" -gw . -te -gf CAkMusicSegment CAkMusicRanSeqCntr CAkMusicSwitchCntr CAkEvent -- /tmp/banks/*.bnk
+      - name: Index parsed structures
+        if: always()
+        run: |
+          python3 - <<'PY'
+          import pathlib,json,re,collections
+          out=pathlib.Path("data/audio-structures")
+          report=[]
+          for p in out.rglob("*.txtp"):
+              s=p.read_text(errors="replace")
+              ids=list(dict.fromkeys(re.findall(r"(?<!\d)(\d+)\.wem\b",s,re.I)))
+              report.append({"playlist":p.relative_to(out).as_posix(),"media_ids":ids,"lines":len(s.splitlines())})
+          (out/"playlist-index.json").write_text(json.dumps(report,indent=2))
+          print("playlists:",len(report))
+          PY
+          find data/audio-structures -type f -size +95M -print -delete
+      - name: Publish parsed structures
+        if: always()
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/audio-structures
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish parsed Wwise music hierarchy and playlist definitions"
+          git pull --rebase
+          git push
