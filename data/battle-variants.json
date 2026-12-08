@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "difficulties": {
     "easy": {
       "label": "Easy",
@@ -71,14 +71,22 @@
     "chaos": "Random faction cards on draws",
     "god": "Free cards and abundant resources",
     "takeover": "Spectate or take control of either side",
-    "coop": "Co-op — ChatGPT and human versus original opponent"
+    "coop": "Co-op — ChatGPT and human versus original opponent",
+    "interference": "Bobette spectates and interferes with a limited point budget",
+    "interferenceFull": "Bobette spectates with unlimited interference",
+    "versusInterference": "Bobette controls the enemy and has limited interference",
+    "versusInterferenceFull": "Bobette controls the enemy with unlimited interference"
   },
   "extraModes": [
     "autoplay",
     "sandbox",
     "chaos",
     "god",
-    "takeover"
+    "takeover",
+    "interference",
+    "interferenceFull",
+    "versusInterference",
+    "versusInterferenceFull"
   ],
   "modifiers": {
     "fragile": {
