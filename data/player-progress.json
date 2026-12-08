@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "campaign": {
+    "cleared": [],
+    "unlocked": [
+      "Penelopea",
+      "Sunflower",
+      "CptBrainz"
+    ],
+    "claimed": {
+      "plant": false,
+      "zombie": false
+    },
+    "plantProgress": 0,
+    "zombieProgress": 0,
+    "daily": {
+      "weeks": {},
+      "tickets": 0,
+      "gems": 0,
+      "sparks": 0,
+      "pending": []
+    }
+  },
+  "quests": {},
+  "shop": {
+    "spent": 0,
+    "cards": {},
+    "openedRewards": [],
+    "welcome": false
+  },
+  "specialPacks": [],
+  "decks": []
+}
