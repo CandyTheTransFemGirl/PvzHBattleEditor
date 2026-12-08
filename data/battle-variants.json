@@ -45,16 +45,23 @@
       "ai": "master",
       "reward": 2,
       "aiConfig": {
-        "masterCandidates": 20,
-        "masterSamples": 4,
+        "masterCandidates": 24,
+        "masterSamples": 5,
         "noise": 0,
         "passChance": 0,
-        "aggression": 1.4,
-        "killReward": 1.5,
-        "comboWeight": 3,
-        "abilityWeight": 2.4,
-        "heroLifeWeight": 1,
-        "futureComboWeight": 1.3
+        "aggression": 2,
+        "killReward": 2.8,
+        "comboWeight": 4,
+        "abilityWeight": 3,
+        "heroLifeWeight": 3,
+        "futureComboWeight": 1.8,
+        "defenseWeight": 2.8,
+        "lethalWeight": 100,
+        "resourceWeight": 1.3,
+        "keywordWeight": 1.7,
+        "engineWeight": 2,
+        "suicidePenalty": 3,
+        "minimumScore": 0
       }
     }
   },
