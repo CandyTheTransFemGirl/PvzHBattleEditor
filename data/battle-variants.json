@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "difficulties": {
+    "easy": {
+      "label": "Easy",
+      "enemyHealthScale": 0.7,
+      "allyHealthScale": 1.25,
+      "enemyStartingResourceDelta": -1,
+      "ai": "easy"
+    },
+    "normal": {
+      "label": "Normal",
+      "enemyHealthScale": 1,
+      "allyHealthScale": 1,
+      "enemyStartingResourceDelta": 0
+    },
+    "hard": {
+      "label": "Hard",
+      "enemyHealthScale": 1.25,
+      "allyHealthScale": 1,
+      "enemyStartingResourceDelta": 1,
+      "enemyStartingCardsDelta": 1,
+      "ai": "hard"
+    },
+    "nightmare": {
+      "label": "Nightmare",
+      "enemyHealthScale": 1.75,
+      "allyHealthScale": 1,
+      "enemyStartingResourceDelta": 2,
+      "enemyStartingCardsDelta": 2,
+      "enemyDrawDelta": 1,
+      "ai": "master"
+    }
+  },
+  "modes": {
+    "classic": "Original battle",
+    "randomizer": "Random heroes and class-legal decks; original terrain and non-card scripts",
+    "versus": "VS Bobette — human controls original enemy",
+    "duo": "Duo battles — two themed heroes on each side",
+    "blitz": "Both teams start with 10 resources",
+    "sudden": "Both teams start at 5 health; no block meters",
+    "marathon": "Both teams start at double health and draw two extra cards initially"
+  }
+}
