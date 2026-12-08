@@ -1,0 +1,25 @@
+name: Audit Wwise media and event references
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/audit-wwise-audio.yml
+      - audit_wwise_audio.py
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python3 audit_wwise_audio.py
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/audio-audit
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish Wwise failed media classification and candidate event graph"
+          git pull --rebase
+          git push
