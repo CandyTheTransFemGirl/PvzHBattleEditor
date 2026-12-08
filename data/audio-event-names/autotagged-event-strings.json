@@ -1,0 +1,2149 @@
+[
+  {
+    "name": "Play_AutoGUI_CollectButton_Appear",
+    "hash": 4135032269,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c55e62fe440a81f44a5fca6b870e347d_1:-6106976132209084979"
+    ]
+  },
+  {
+    "name": "Play_AutoGUI_PackOpening_Pack_Appear",
+    "hash": 51961040,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/fff326009a7854d469094456704622ae_1:3730524433758035228"
+    ]
+  },
+  {
+    "name": "Play_AutoGUI_PackOpening_Pack_Fall",
+    "hash": 188734644,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/fff326009a7854d469094456704622ae_1:3730524433758035228"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Cattail_Attack",
+    "hash": 2634223824,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:3682030183596277220",
+      "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:7062040406758389709"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Cattail_Idle",
+    "hash": 3479054010,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:-7320024883993523929"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Cattail_damage",
+    "hash": 3697505271,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:-5143651803157094684"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Cattail_die",
+    "hash": 1243205806,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:8716592191314810566"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Cattail_enter",
+    "hash": 4019099062,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:1162499274511163080"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Character_special",
+    "hash": 1780710098,
+    "matches_event": false,
+    "sources": [
+      "autotagged.zip:autotagged/c9a02cf9d63ea3841899d3d6cc9f0ad0_1:-4923705905004966315"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Peashooter_Attack",
+    "hash": 396513622,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-348074924712587590",
+      "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-6695129446054181057"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Peashooter_Damage",
+    "hash": 828179073,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:3398972976681270446"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Peashooter_Die",
+    "hash": 3123054088,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:8317895557480891326"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Peashooter_Enter",
+    "hash": 3236361152,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-4451406446238157506"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Peashooter_Idle",
+    "hash": 2524104704,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-242698885114217723"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Repeater_damage",
+    "hash": 1770504759,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:7193926920846220782"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Repeater_die",
+    "hash": 42951918,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:8483933876317856465"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Repeater_enter",
+    "hash": 3371150838,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:-8574471207435117656"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_Repeater_idle",
+    "hash": 1928392954,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:-6777753613088447594"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_ThreePeater_Attack",
+    "hash": 1379120651,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:-7993936064568113971",
+      "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:7786497272949969073"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_ThreePeater_Damage",
+    "hash": 3953414124,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:3721069952855146915"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_ThreePeater_Die",
+    "hash": 444334015,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:-6681003986098572333"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_ThreePeater_Enter",
+    "hash": 1709872979,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:-7206976168663764253"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_ThreePeater_Idle",
+    "hash": 3134661701,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:2771455518006099887",
+      "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:6830958647457364066"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_growshroom_attack",
+    "hash": 2650205627,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:2842550732853352894"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_growshroom_damage",
+    "hash": 4223307484,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-5211183796240917505"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_growshroom_die",
+    "hash": 2650042831,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-6372548429807835026"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_growshroom_enter",
+    "hash": 3470225827,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-7269458010717592723"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_growshroom_idle",
+    "hash": 34662581,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-5632180078300463990"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Plant_growshroom_special",
+    "hash": 3377861588,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-7799469170628612214"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_DrumMajorZombie_attack",
+    "hash": 2447225368,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:446188240935536036",
+      "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:5843730558208698102"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_DrumMajorZombie_damage",
+    "hash": 1344599039,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:4560363516142655474"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_DrumMajorZombie_die",
+    "hash": 423863078,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:7686579978151159020"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_DrumMajorZombie_enter",
+    "hash": 923511214,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:1453672003389791569"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_DrumMajorZombie_idle",
+    "hash": 2869587122,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:-1993957331058674799"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_ImpThrowingGargantuar_Special",
+    "hash": 3038513522,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/246160cc047ce5c4290d2dae2bc8a991_1:2363821180684984107"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_Imp_Idle",
+    "hash": 610102319,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-31437728944379797"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_Imp_attack",
+    "hash": 3295996637,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-1663971635714071802",
+      "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:7690745180981058003"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_Imp_damage",
+    "hash": 356069002,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:3809470994439305991"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_Imp_die",
+    "hash": 628688461,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-5167930500450245662"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_Imp_enter",
+    "hash": 476748281,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-1755019342589466650"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_KiteScientist_attack",
+    "hash": 1414327124,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-6852569421882461486"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_KiteScientist_damage",
+    "hash": 1029744011,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:6505198326559798541"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_KiteScientist_die",
+    "hash": 4286407770,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:8120202502822783791"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_KiteScientist_enter",
+    "hash": 2584721986,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-8161203061052841474"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_KiteScientist_idle",
+    "hash": 2728388422,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-4921286037358766490"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_KiteScientist_special",
+    "hash": 3265736953,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-6813841742884660287"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_Swabbie_Attack",
+    "hash": 1586372704,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-3858522691198075703",
+      "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-6214382524423520623"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_Swabbie_Damage",
+    "hash": 3692215879,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-3457385229920233197"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_Swabbie_Die",
+    "hash": 4158616862,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:5325155997139174766"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_Swabbie_Enter",
+    "hash": 2518489062,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-3185357395368695787"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_Swabbie_Idle",
+    "hash": 3478952714,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:5094386550028062230"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_Attack",
+    "hash": 396293265,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:-5181832198718993058"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_Special",
+    "hash": 1909530998,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:8706630076750676448"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_damage",
+    "hash": 226171326,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:4614636916304327671"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_die",
+    "hash": 1289743657,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:7634699069462386726"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_enter",
+    "hash": 1949945173,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:-9058462830772604799"
+    ]
+  },
+  {
+    "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_idle",
+    "hash": 3235359659,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:-6749318622715133872"
+    ]
+  },
+  {
+    "name": "Play_Card_SignaturePower_Plant_Penelopea_PrecisionBlast",
+    "hash": 4201768217,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/e9320284da8dcd547a96a21ae1dbdba6_1:-4279330176930302517"
+    ]
+  },
+  {
+    "name": "Play_Card_SignaturePower_Zombie_Cyborg_ShrinkRay",
+    "hash": 885932782,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/3711adc2dde3f234ca997737c4eca8f9_1:6272761128555185417"
+    ]
+  },
+  {
+    "name": "Play_Card_SignaturePower_Zombie_Cyborg_ShrinkRay_Idle",
+    "hash": 1392002543,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/3711adc2dde3f234ca997737c4eca8f9_1:-7416180350616766278"
+    ]
+  },
+  {
+    "name": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway",
+    "hash": 516216560,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a764ab95ff0ccc040bd1983b0591b2cb_1:4615003585737510919"
+    ]
+  },
+  {
+    "name": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway_Idle",
+    "hash": 673879081,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/ae3553f0bb0d15940af69072e860bd57_1:6293074978492253870"
+    ]
+  },
+  {
+    "name": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway_Streak",
+    "hash": 1933691705,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c52a1ad1388309542a5e0f80ca6820e7_1:-3954976516835376556",
+      "autotagged.zip:autotagged/c52a1ad1388309542a5e0f80ca6820e7_1:7333018075207094694"
+    ]
+  },
+  {
+    "name": "Play_Card_Superpower_Plant_BigChill_Attack",
+    "hash": 2478605139,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/cc1a0350652d1184cb2f6b801d7020c2_1:1125155734424849147"
+    ]
+  },
+  {
+    "name": "Play_Card_Superpower_Plant_BigChill_Idle",
+    "hash": 2663139773,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/cc1a0350652d1184cb2f6b801d7020c2_1:8117539480425604130"
+    ]
+  },
+  {
+    "name": "Play_Card_Superpower_Plant_Embiggen_Attack",
+    "hash": 3892170053,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/485b948168a4cc64bbfdddbe1d9131af_1:2149668950076083366"
+    ]
+  },
+  {
+    "name": "Play_Card_Superpower_Plant_Embiggen_Attack_End",
+    "hash": 3769953511,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/485b948168a4cc64bbfdddbe1d9131af_1:2149668950076083366"
+    ]
+  },
+  {
+    "name": "Play_Card_Superpower_Plant_Embiggen_Idle",
+    "hash": 3010029575,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/485b948168a4cc64bbfdddbe1d9131af_1:8662879502360231971"
+    ]
+  },
+  {
+    "name": "Play_Card_Superpower_Zombie_CutDownToSize_Attack",
+    "hash": 1695136672,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/1427271c8e9ff5d4ebf5d91e5fdbf97e_1:20462599378624972"
+    ]
+  },
+  {
+    "name": "Play_Card_Superpower_Zombie_CutDownToSize_Idle",
+    "hash": 2821144138,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/1427271c8e9ff5d4ebf5d91e5fdbf97e_1:-8083073763218841858"
+    ]
+  },
+  {
+    "name": "Play_Card_Superpower_Zombie_Telepathy_Idle",
+    "hash": 2996318072,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a49855f28e0a1a640aa9689e6a259af1_1:3587272702841763404",
+      "autotagged.zip:autotagged/a49855f28e0a1a640aa9689e6a259af1_1:629485571432929223"
+    ]
+  },
+  {
+    "name": "Play_Card_Trick_Plant_Fertilize_Attack",
+    "hash": 2080118586,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/cb18a43009ace1e419f1f641c77f8656_1:-6940233275244259126"
+    ]
+  },
+  {
+    "name": "Play_Card_Trick_Plant_Fertilize_Idle",
+    "hash": 3625611580,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/cb18a43009ace1e419f1f641c77f8656_1:-9207179266936274574"
+    ]
+  },
+  {
+    "name": "Play_Card_Trick_Template",
+    "hash": 326442145,
+    "matches_event": false,
+    "sources": [
+      "autotagged.zip:autotagged/c1419b440eb8af04e949730bf22d047a_1:-4387984839149180845"
+    ]
+  },
+  {
+    "name": "Play_Chat_IncomingMessage",
+    "hash": 2724121520,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/334f55099051c48f2b46126d064773fd_1:801991745416367416"
+    ]
+  },
+  {
+    "name": "Play_Chat_OutgoingMessage",
+    "hash": 1709284934,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/334f55099051c48f2b46126d064773fd_1:801991745416367416"
+    ]
+  },
+  {
+    "name": "Play_Chat_SystemMessage",
+    "hash": 1791740489,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/334f55099051c48f2b46126d064773fd_1:801991745416367416"
+    ]
+  },
+  {
+    "name": "Play_Crafting_Card_Buy",
+    "hash": 2805171512,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:-8653061989579824574",
+      "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:5533334077620535454"
+    ]
+  },
+  {
+    "name": "Play_Crafting_Card_Sell",
+    "hash": 538745404,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:-3320896360212149254",
+      "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:4888215699139481153"
+    ]
+  },
+  {
+    "name": "Play_Crafting_Container_Intro",
+    "hash": 4169915683,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:5936442074337449721"
+    ]
+  },
+  {
+    "name": "Play_Crafting_Container_Outro",
+    "hash": 2282731872,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:8428274229570586541"
+    ]
+  },
+  {
+    "name": "Play_DeckEditor_CardInfoTapped",
+    "hash": 3870501105,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c55e62fe440a81f44a5fca6b870e347d_1:8562417725984614144"
+    ]
+  },
+  {
+    "name": "Play_DeckEditor_CardTapped",
+    "hash": 3522723817,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c55e62fe440a81f44a5fca6b870e347d_1:8562417725984614144"
+    ]
+  },
+  {
+    "name": "Play_DeckEditor_ScrollToFocus",
+    "hash": 1271695743,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c55e62fe440a81f44a5fca6b870e347d_1:8562417725984614144"
+    ]
+  },
+  {
+    "name": "Play_FX_Gravestone_Enter_Rise",
+    "hash": 1351674,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-4909661019065367264"
+    ]
+  },
+  {
+    "name": "Play_FX_Gravestone_Enter_Rumble",
+    "hash": 592150286,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-4909661019065367264"
+    ]
+  },
+  {
+    "name": "Play_FX_Gravestone_Exit_Break",
+    "hash": 1310033344,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-6980787405005678462"
+    ]
+  },
+  {
+    "name": "Play_FX_Gravestone_Exit_Rumble",
+    "hash": 462277108,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-6980787405005678462"
+    ]
+  },
+  {
+    "name": "Play_FX_SuperBlock_Zombies_Enter_Appear",
+    "hash": 1617913972,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:1298622369546284110",
+      "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5278932832955649843"
+    ]
+  },
+  {
+    "name": "Play_FX_SuperBlock_Zombies_Enter_Whoosh",
+    "hash": 1030039849,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:1298622369546284110",
+      "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5278932832955649843"
+    ]
+  },
+  {
+    "name": "Play_FX_SuperBlock_Zombies_Exit_Disappear",
+    "hash": 3660070652,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:4884580535354125372",
+      "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5469507307827183616"
+    ]
+  },
+  {
+    "name": "Play_FX_SuperBlock_Zombies_Exit_Whoosh",
+    "hash": 1436175259,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:4884580535354125372",
+      "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5469507307827183616"
+    ]
+  },
+  {
+    "name": "Play_FX_SuperBlock_Zombies_Hit",
+    "hash": 469346861,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:-6110038483081973194",
+      "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:6871079974135200521"
+    ]
+  },
+  {
+    "name": "Play_Fx_Buff",
+    "hash": 2678290500,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/f0d1cb15fab2da645be36656d919fcd7_1:-6422815558464870990"
+    ]
+  },
+  {
+    "name": "Play_Fx_DeathPoof_Explode",
+    "hash": 1095827277,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c97e9d304b0668a488578db8b5a5f9da_1:-5300310252627307591"
+    ]
+  },
+  {
+    "name": "Play_Fx_Debuff",
+    "hash": 3056554765,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/316407b4dc19c2946b10abef6af8eb8d_1:1553986048703154822"
+    ]
+  },
+  {
+    "name": "Play_Fx_Freeze_Enter",
+    "hash": 3702665313,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/235f11e08bea3c843b643a60b23aea9b_1:-1119418723457175853"
+    ]
+  },
+  {
+    "name": "Play_Fx_Freeze_Exit",
+    "hash": 947118973,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/235f11e08bea3c843b643a60b23aea9b_1:-753560608999865410"
+    ]
+  },
+  {
+    "name": "Play_GUI_SettingScreen_MusicVolume_SliderChange",
+    "hash": 2588528008,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a74afa99834d2a8438c6fb7fff1b3328_2:8319371544111019237"
+    ]
+  },
+  {
+    "name": "Play_GUI_SettingScreen_SFXVolume_SliderChange",
+    "hash": 2916598144,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a74afa99834d2a8438c6fb7fff1b3328_2:816332765906044257"
+    ]
+  },
+  {
+    "name": "Play_GUI_SettingsScreen_NotificationsToggle",
+    "hash": 107880156,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a74afa99834d2a8438c6fb7fff1b3328_2:1360404836744722380",
+      "autotagged.zip:autotagged/a74afa99834d2a8438c6fb7fff1b3328_2:7788324200618798107"
+    ]
+  },
+  {
+    "name": "Play_HeroNarrative_WallKnight_Pg1_Panel0",
+    "hash": 2274440906,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502"
+    ]
+  },
+  {
+    "name": "Play_HeroNarrative_WallKnight_Pg1_Panel1",
+    "hash": 2274440907,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502"
+    ]
+  },
+  {
+    "name": "Play_HeroNarrative_WallKnight_Pg1_Panel2",
+    "hash": 2274440904,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502"
+    ]
+  },
+  {
+    "name": "Play_HeroNarrative_WallKnight_Pg1_Panel3",
+    "hash": 2274440905,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Attack_Start",
+    "hash": 1280445594,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-1464282411977278534"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Block",
+    "hash": 3655597326,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-4554974259097010788"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Celebrate",
+    "hash": 2812273670,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a7cf65fb0864c9449b32b423b339055a_1:-8706436975516374069"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Damage_01",
+    "hash": 560792958,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:7236453009333610301"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Damage_02",
+    "hash": 560792957,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-8195822304275706698"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Enter_SFX",
+    "hash": 2574704507,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6349444625793600257"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Enter_VO_Jump",
+    "hash": 362096962,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6349444625793600257"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Enter_VO_Stand",
+    "hash": 2982013686,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6349444625793600257"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Idle_02",
+    "hash": 704225894,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-2859858458604232335"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Idle_03_VO_End",
+    "hash": 4265572489,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6146116246296874525"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Idle_03_VO_Intro",
+    "hash": 1114987128,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6146116246296874525"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Idle_KO",
+    "hash": 3573095658,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:57606745368783376"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Idle_Tense",
+    "hash": 2998623549,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-7162001050529246985"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Idle_Think",
+    "hash": 393680372,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:7134517781433046053"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Lose",
+    "hash": 3866895296,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6514898989943778601"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Nod",
+    "hash": 1748203686,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-7358007867807770825"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Power_Activated",
+    "hash": 2120801146,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:6071980994408366475"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Take",
+    "hash": 356581626,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:5991524860586868128"
+    ]
+  },
+  {
+    "name": "Play_Hero_Plant_Penelopea_Win",
+    "hash": 1315678219,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-424338742387094210"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Attack_End",
+    "hash": 2732686098,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Attack_Start",
+    "hash": 2280410609,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Block_End",
+    "hash": 1599788005,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8254977313004188852"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Block_Start",
+    "hash": 650415726,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8254977313004188852"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Celebrate",
+    "hash": 524599823,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8947349409238384067"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Enter",
+    "hash": 982795962,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:6648251322629341353"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Idle_01",
+    "hash": 1129929388,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-2834217041763645924",
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:5174064521389690544"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Idle_Think",
+    "hash": 1202359619,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:4492854491929386331"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Lose_End",
+    "hash": 1810895965,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:6056750255626252697"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Lose_Start",
+    "hash": 1321402518,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:6056750255626252697"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Take",
+    "hash": 2966566889,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-1423050320591939433"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_Win",
+    "hash": 2740938690,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-4827572532629664860"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_damage_01",
+    "hash": 1006724199,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-5721421838840521365"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_damage_02",
+    "hash": 1006724196,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-5193354256419534656"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_idle_02",
+    "hash": 1129929391,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:3843208727410881547"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_idle_KO",
+    "hash": 2287585107,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:3252642943622605494"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_idle_tense",
+    "hash": 369221178,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:5416492805724779844"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_nod",
+    "hash": 3240177219,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:795208188210237696"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_ElectricBoogaloo_power_activated",
+    "hash": 1563800639,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-5782279742770218323"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Attack_End",
+    "hash": 3414850650,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-6916969746448483247"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Attack_Start",
+    "hash": 3127327817,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-6916969746448483247"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Celebrate",
+    "hash": 2062485383,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:4048057555171529971"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Damage_01",
+    "hash": 19336239,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:8480242515331795340"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Enter",
+    "hash": 242079698,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-5976557597798354227"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Idle_01",
+    "hash": 1487424900,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-1034807257804718873"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Idle_02",
+    "hash": 1487424903,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-4346697480795121349"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Idle_Think",
+    "hash": 436448523,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-5968304540784594901"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Power_Activated",
+    "hash": 2476845495,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-7320581332862174707"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Take",
+    "hash": 1314508625,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-1687131943843526718"
+    ]
+  },
+  {
+    "name": "Play_Hero_Zombie_SuperBrainz_Win",
+    "hash": 1260450602,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-2079178045519584227"
+    ]
+  },
+  {
+    "name": "Play_NameEntry_DuplicateName",
+    "hash": 2259398706,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d23b26347561b47ed956c3c698f9fcc2_1:1739921032801681232"
+    ]
+  },
+  {
+    "name": "Play_NameEntry_InvalidName",
+    "hash": 559221948,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d23b26347561b47ed956c3c698f9fcc2_1:1739921032801681232"
+    ]
+  },
+  {
+    "name": "Play_NameEntry_NotConnected",
+    "hash": 609814096,
+    "matches_event": false,
+    "sources": [
+      "autotagged.zip:autotagged/d23b26347561b47ed956c3c698f9fcc2_1:1739921032801681232"
+    ]
+  },
+  {
+    "name": "Play_PackOpening_PackMesh_Open",
+    "hash": 1975967233,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/ef5b2c713a6b1df41adbc8c14fc19b8e_1:5772322850504215752"
+    ]
+  },
+  {
+    "name": "Play_Projectile_GreenShadow_Impact",
+    "hash": 1591630324,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/563ae741208dbc04e884b4119135f5e0_1:-4528090848317998919"
+    ]
+  },
+  {
+    "name": "Play_Projectile_GreenShadow_Shoot",
+    "hash": 2947426535,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/563ae741208dbc04e884b4119135f5e0_1:3222025054296535235"
+    ]
+  },
+  {
+    "name": "Play_Projectile_Lightning_Impact",
+    "hash": 2915851329,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/4887623ad9330d94688602731fb1a2ba_1:9133879516248604557"
+    ]
+  },
+  {
+    "name": "Play_Projectile_cactus_Enter",
+    "hash": 1823430748,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0041d3c61bb71437e986bf6b613f7981_1:3766751114006463906"
+    ]
+  },
+  {
+    "name": "Play_Projectile_meleeStandard_Enter",
+    "hash": 626288602,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/7288d6017b6daaf48b75acfe0fe1945e_1:-6422170666729621031"
+    ]
+  },
+  {
+    "name": "Play_Projectile_mud_enter",
+    "hash": 4040611719,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/12685b5042ef5e2459c4d38e6a6b87b4_1:382924959188992627"
+    ]
+  },
+  {
+    "name": "Play_ScheduledEvent_RewardCollectTweenEnd",
+    "hash": 3695905545,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:4926671309036298020"
+    ]
+  },
+  {
+    "name": "Play_ScheduledEvent_RewardCollectTweenStart",
+    "hash": 1181503786,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:4926671309036298020"
+    ]
+  },
+  {
+    "name": "Play_ScheduledEvent_RewardDisplayTweenEnd",
+    "hash": 2832730301,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:4926671309036298020"
+    ]
+  },
+  {
+    "name": "Play_ScheduledEvent_RewardDisplayTweenStart",
+    "hash": 3597159670,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:4926671309036298020"
+    ]
+  },
+  {
+    "name": "Play_UI_BlockMeterCharge_",
+    "hash": 2348847332,
+    "matches_event": false,
+    "sources": [
+      "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-3636503550345616460",
+      "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:4124491748885073929",
+      "autotagged.zip:autotagged/feb24a301f08eae4cb995486ad20c070_1:-2948804765637486431"
+    ]
+  },
+  {
+    "name": "Play_UI_CardInspectionAbilityTooltip_Hide",
+    "hash": 1414687463,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/f8c519c022fd38b4e8861e971f3400c0_1:-6364580313506513850"
+    ]
+  },
+  {
+    "name": "Play_UI_CardInspectionAbilityTooltip_Show",
+    "hash": 1090962876,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/f8c519c022fd38b4e8861e971f3400c0_1:297948686809805674"
+    ]
+  },
+  {
+    "name": "Play_UI_CardInspectionPanel_Hide",
+    "hash": 2314936350,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:-6838574262192047633"
+    ]
+  },
+  {
+    "name": "Play_UI_CardInspectionPanel_Reveal",
+    "hash": 577566549,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:1311904937852809542"
+    ]
+  },
+  {
+    "name": "Play_UI_CrazyDave_ArrowLoop",
+    "hash": 2039149536,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a8b64520fd1d4cb44a989e58c8c02ad4_1:1651562013873572626"
+    ]
+  },
+  {
+    "name": "Play_UI_CrazyDave_HideSpeechBubble",
+    "hash": 1283974891,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:-5366166829687322707"
+    ]
+  },
+  {
+    "name": "Play_UI_CrazyDave_Intro",
+    "hash": 43197959,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:-5297355514354044484"
+    ]
+  },
+  {
+    "name": "Play_UI_CrazyDave_Outro",
+    "hash": 1272414812,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:7072291430411382371"
+    ]
+  },
+  {
+    "name": "Play_UI_CrazyDave_ShowBackground",
+    "hash": 1035067532,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a8b64520fd1d4cb44a989e58c8c02ad4_1:3393110908326381435"
+    ]
+  },
+  {
+    "name": "Play_UI_CrazyDave_ShowSpeechBubble",
+    "hash": 1562292816,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:6710066750306911369"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_BrainCounter_Decrement",
+    "hash": 1998403118,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/f1782cc01e347064bac9aea84daa0f33_1:4461914983212678031"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_BrainCounter_Enter",
+    "hash": 2602071927,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/653d83f0db23a704ca6cbfee6d5fa1b8_1:1557742047428579471",
+      "autotagged.zip:autotagged/653d83f0db23a704ca6cbfee6d5fa1b8_1:2901343808213435332"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_BrainCounter_FailedToSpend",
+    "hash": 3905395985,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/f1782cc01e347064bac9aea84daa0f33_1:-1090601282805644398"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_BrainCounter_Increment",
+    "hash": 615544466,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/f1782cc01e347064bac9aea84daa0f33_1:7206584884832832518"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_Card_OneTimeEffect_Exit",
+    "hash": 148466238,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0989973a0b614164780930a0023bde0d_1:-5630865410163741413"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_Card_Spin",
+    "hash": 776291749,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c9c901749690b72459384123ea03f2ae_1:-1661146720313104673"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_Card_TargetHighlight_Disable",
+    "hash": 2724991883,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/36129c1db772965459a35a56acd4fa18_1:-1398608480898507546"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_Card_TargetHighlight_Enable",
+    "hash": 3056823192,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/36129c1db772965459a35a56acd4fa18_1:304773610889348802"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_CombatTutorial_Outro",
+    "hash": 79497966,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:-709914998684617792",
+      "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:5636685610082278784"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_CombatTutorial_PlantAttack",
+    "hash": 418652376,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:3237983332738295878"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_CombatTutorial_Tip_Fade",
+    "hash": 3712747065,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:-6543866603259499034",
+      "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:3237983332738295878",
+      "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:6598122458625137441"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_CombatTutorial_TookDamage",
+    "hash": 2123139239,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:-6543866603259499034"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_CombatTutorial_ZombieHealth",
+    "hash": 1637134829,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:6598122458625137441"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_FloatingText_HugeWave",
+    "hash": 3504668736,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/751bc584fc7114abc904306b92aeab87_1:6677909855323082456"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_FloatingText_PlayNowOrLater_Enter",
+    "hash": 313670876,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/827ab6a268a38e1468485142c770c884_1:8211265278986223954"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_FloatingText_PlayNowOrLater_Exit",
+    "hash": 2839417662,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/827ab6a268a38e1468485142c770c884_1:-5291293428809942377"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_FloatingText_PlayNowOrLater_Idle_Loop_Start",
+    "hash": 1594220084,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/827ab6a268a38e1468485142c770c884_1:-2786685958208723351"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_FloatingText_TextHint_Appear",
+    "hash": 948415796,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-1837119518815215396",
+      "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-7975012760158969465",
+      "autotagged.zip:autotagged/e985dba4652bcc942b43aaa14d1762c8_1:-1630337451256297914"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_FloatingText_TextHint_Disappear",
+    "hash": 3438081510,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-7535109793696880401",
+      "autotagged.zip:autotagged/e985dba4652bcc942b43aaa14d1762c8_1:3545418045635530226"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_LaneCombatOverlay_Arrow_Enter",
+    "hash": 2522931703,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-2470768799138075425",
+      "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-4316742359541244199",
+      "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-5062141261015593152",
+      "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:1749139051864731612",
+      "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:4894401750965235700",
+      "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:7690771863327799790"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_LaneCombatOverlay_Arrow_Exit",
+    "hash": 2942676543,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-5514458770071024513",
+      "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:1491275143970611068",
+      "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:6334220660256118178",
+      "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:7126924475546654351"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_Lane_DirtRoll_Idle",
+    "hash": 89584172,
+    "matches_event": false,
+    "sources": [
+      "autotagged.zip:autotagged/198193b5baf0f0a45889cee42dbb6577_1:5383676969853393245"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_Lane_DirtRoll_Start_Loop",
+    "hash": 2089208167,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/198193b5baf0f0a45889cee42dbb6577_1:-4219748514510909026"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_Lane_DirtRoll_Stop_Loop",
+    "hash": 4109432967,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/198193b5baf0f0a45889cee42dbb6577_1:-4219748514510909026"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_Lane_Square_Enter",
+    "hash": 3629802791,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/b9cfa740d04899c44a3e3609d064417f_1:-6373336363298923238"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_Lane_Square_Exit",
+    "hash": 1804209615,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/b9cfa740d04899c44a3e3609d064417f_1:9083240282591589044"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_LifeCounter_Shield_01_use",
+    "hash": 2741898516,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:-3418715057188148458"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_LifeCounter_Shield_02_use",
+    "hash": 854649591,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:3780256341527127032",
+      "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:5457136690452787712"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_LifeCounter_Shield_03_use",
+    "hash": 1890745998,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:-8251373713108776584",
+      "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:2623666372261003345"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_OneLane_Arrow_Idle",
+    "hash": 2025689889,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c676e2528f6135548980837ab3438bde_1:925363412400113388"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_PhaseIndicator_Enter",
+    "hash": 1448259675,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/b4b0f86dde58b984a93a73ac090433a3_1:-3830171431119692796"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_SunCounter_Enter",
+    "hash": 1800269581,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/45580a51d9fcbbb4b8fd4717a6dd0324_1:-6795621663051222448",
+      "autotagged.zip:autotagged/45580a51d9fcbbb4b8fd4717a6dd0324_1:-9005792449250371909"
+    ]
+  },
+  {
+    "name": "Play_UI_Game_TwoLane_Arrow_Idle",
+    "hash": 1854652515,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/cff13743d98b91547ba4c7e35503dc15_1:194503232861107069"
+    ]
+  },
+  {
+    "name": "Play_UI_MulliganButton_Outro",
+    "hash": 4203967064,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-1175871779229277630"
+    ]
+  },
+  {
+    "name": "Play_UI_PVP_CountdownTimer_Opponent_Increment",
+    "hash": 826887772,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/scene_827ab6a268a38e1468485142c770c884_34:577"
+    ]
+  },
+  {
+    "name": "Play_UI_PVP_CountdownTimer_Player_Increment",
+    "hash": 2778261004,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/16196bc55f6b6524d8e95466ff2d752c_1:-4491031267448126558",
+      "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-98257490164531743",
+      "autotagged.zip:autotagged/scene_580870c0e5b04334db5e9d56e38459bd_31:260",
+      "autotagged.zip:autotagged/scene_827ab6a268a38e1468485142c770c884_34:635"
+    ]
+  },
+  {
+    "name": "Play_UI_PackOpening_PackOpeningCards_RevealHero",
+    "hash": 40328203,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/708a0b164d143384e8aa45e25916b01f_1:-4036671945718843544"
+    ]
+  },
+  {
+    "name": "Play_UI_PackOpening_PackOpeningCards_ShownHero",
+    "hash": 1102871643,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/708a0b164d143384e8aa45e25916b01f_1:5605683980411958669"
+    ]
+  },
+  {
+    "name": "Play_UI_PlantHQButton_Idle",
+    "hash": 3273045876,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910"
+    ]
+  },
+  {
+    "name": "Play_UI_PlantHQButton_LenseFlare",
+    "hash": 716974425,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910"
+    ]
+  },
+  {
+    "name": "Play_UI_PlantHQButton_RadarMove_1",
+    "hash": 3441072065,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910"
+    ]
+  },
+  {
+    "name": "Play_UI_PlantHQButton_RadarMove_2",
+    "hash": 3441072066,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910"
+    ]
+  },
+  {
+    "name": "Play_UI_PlantHQButton_RadarMove_3",
+    "hash": 3441072067,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910"
+    ]
+  },
+  {
+    "name": "Play_UI_PlantHQButton_Unlock",
+    "hash": 2076966450,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-2419668847790242318"
+    ]
+  },
+  {
+    "name": "Play_UI_Quest_HasNew",
+    "hash": 3182116808,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/1846501583d2442b4b45c7583a1cda0e_6:-4465406056699178713"
+    ]
+  },
+  {
+    "name": "Play_UI_RewardCounter_Gems",
+    "hash": 3647005781,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/1846501583d2442b4b45c7583a1cda0e_6:-7652307785229263171"
+    ]
+  },
+  {
+    "name": "Play_UI_Reward_Pack_Appear_Multiple",
+    "hash": 391676665,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/974ba6d1e86b4d0499576106a769a62f_1:8223146933005840753"
+    ]
+  },
+  {
+    "name": "Play_UI_ScheduledEvent_Anim_BoostIcon_Deplete",
+    "hash": 1860068017,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:1531521009455568512"
+    ]
+  },
+  {
+    "name": "Play_UI_ScheduledEvent_Anim_BoostIcon_Refill",
+    "hash": 449615046,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:1270664877209212091"
+    ]
+  },
+  {
+    "name": "Play_UI_ScheduledEvent_Anim_RewardCard_Collect",
+    "hash": 3273026123,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:4698937161610166381",
+      "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:-1604703632575430410"
+    ]
+  },
+  {
+    "name": "Play_UI_ScheduledEvent_Anim_RewardCard_Display",
+    "hash": 2445143383,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:2436378354621696297",
+      "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:779716881911040220"
+    ]
+  },
+  {
+    "name": "Play_UI_ScheduledEvent_Anim_RewardCard_PopIn",
+    "hash": 3558095093,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:-1636114592923850225"
+    ]
+  },
+  {
+    "name": "Play_UI_SuperBlock_Meter_Appear",
+    "hash": 1263986715,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+      "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+      "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187"
+    ]
+  },
+  {
+    "name": "Play_UI_SuperBlock_Meter_Plant_PopUp_Beep_DoubleCharge",
+    "hash": 1014552241,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187"
+    ]
+  },
+  {
+    "name": "Play_UI_SuperBlock_Meter_Plant_PopUp_Beep_MiniCharge",
+    "hash": 2346469383,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274"
+    ]
+  },
+  {
+    "name": "Play_UI_SuperBlock_Meter_Whoosh_Out",
+    "hash": 2120725231,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+      "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+      "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187"
+    ]
+  },
+  {
+    "name": "Play_UI_SuperBlock_Meter_Zombie_PopUp_Beep_DoubleCharge",
+    "hash": 4102252176,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655"
+    ]
+  },
+  {
+    "name": "Play_UI_SuperBlock_SpinnyWheel_Spin",
+    "hash": 1263023553,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+      "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+      "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187"
+    ]
+  },
+  {
+    "name": "Play_UI_VersusScreen_Close",
+    "hash": 2566916020,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/8158a4859550e33449f56acb236a5107_1:5810252774453086033"
+    ]
+  },
+  {
+    "name": "Play_UI_VersusScreen_Swirl",
+    "hash": 2396497749,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/8158a4859550e33449f56acb236a5107_1:5810252774453086033"
+    ]
+  },
+  {
+    "name": "Play_UI_ZombieHQButton_Unlock",
+    "hash": 892233727,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:2155423209799338354"
+    ]
+  },
+  {
+    "name": "Play_projectile_MeleeAttack",
+    "hash": 951145094,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/6685493486bf172469c9e1426dbb28da_1:-7976485225720703311"
+    ]
+  },
+  {
+    "name": "Play_projectile_Strikethrough_Enter",
+    "hash": 3702477752,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c9c11292fe1de1146857337a40059483_1:-5032958843818916826"
+    ]
+  },
+  {
+    "name": "Play_projectile_cabbagepult_enter",
+    "hash": 3635313713,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/968cde21230d2db4a83201d8cf0dc4bf_1:-6515102620218484463"
+    ]
+  },
+  {
+    "name": "Play_projectile_cabbagepult_impact",
+    "hash": 765794415,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/968cde21230d2db4a83201d8cf0dc4bf_1:3752851421933737612"
+    ]
+  },
+  {
+    "name": "Play_projectile_cabbagepult_shoot",
+    "hash": 1928943798,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/968cde21230d2db4a83201d8cf0dc4bf_1:-1493036964308819447"
+    ]
+  },
+  {
+    "name": "Play_projectile_cactus_impact",
+    "hash": 219542088,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0041d3c61bb71437e986bf6b613f7981_1:-9216951015526546168"
+    ]
+  },
+  {
+    "name": "Play_projectile_cactus_shoot",
+    "hash": 4144733851,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/0041d3c61bb71437e986bf6b613f7981_1:4791920041042208514"
+    ]
+  },
+  {
+    "name": "Play_projectile_groundpound_enter",
+    "hash": 699118956,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/724e6276fa5904c43933f256f9a1a925_1:-6644480334347897978"
+    ]
+  },
+  {
+    "name": "Play_projectile_groundpound_impact",
+    "hash": 1393896312,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/724e6276fa5904c43933f256f9a1a925_1:-1586476827068421085"
+    ]
+  },
+  {
+    "name": "Play_projectile_groundpound_shoot",
+    "hash": 1295179371,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/724e6276fa5904c43933f256f9a1a925_1:-1804078835405597444"
+    ]
+  },
+  {
+    "name": "Play_projectile_lightning_shoot",
+    "hash": 2311846532,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/d05b0cba6ac31d84e812b823912b820c_1:-6414116208695885012"
+    ]
+  },
+  {
+    "name": "Play_projectile_meleeStandard_impact",
+    "hash": 727419294,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/7288d6017b6daaf48b75acfe0fe1945e_1:6899458254194538629"
+    ]
+  },
+  {
+    "name": "Play_projectile_meleeStandard_shoot",
+    "hash": 2173199021,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/7288d6017b6daaf48b75acfe0fe1945e_1:4280752533129308353"
+    ]
+  },
+  {
+    "name": "Play_projectile_mud_impact",
+    "hash": 2583445,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/12685b5042ef5e2459c4d38e6a6b87b4_1:-1463860741488258462"
+    ]
+  },
+  {
+    "name": "Play_projectile_mud_shoot",
+    "hash": 2424231864,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/12685b5042ef5e2459c4d38e6a6b87b4_1:2066458882775386395"
+    ]
+  },
+  {
+    "name": "Play_projectile_repeater_enter",
+    "hash": 3000215657,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c75aa890666925144a38dc460b1cde37_1:-2661523577820186905"
+    ]
+  },
+  {
+    "name": "Play_projectile_repeater_impact",
+    "hash": 1881767,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c75aa890666925144a38dc460b1cde37_1:-1415152589983192252"
+    ]
+  },
+  {
+    "name": "Play_projectile_repeater_shoot",
+    "hash": 3669577806,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/c75aa890666925144a38dc460b1cde37_1:6611357861997230881"
+    ]
+  },
+  {
+    "name": "Play_text",
+    "hash": 3036508647,
+    "matches_event": false,
+    "sources": [
+      "autotagged.zip:autotagged/scene_827ab6a268a38e1468485142c770c884_34:187"
+    ]
+  },
+  {
+    "name": "Play_text_anim",
+    "hash": 1856462125,
+    "matches_event": false,
+    "sources": [
+      "autotagged.zip:autotagged/scene_827ab6a268a38e1468485142c770c884_34:188"
+    ]
+  },
+  {
+    "name": "Play_versus_screen_interstitial",
+    "hash": 1112493188,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/8158a4859550e33449f56acb236a5107_1:5810252774453086033"
+    ]
+  },
+  {
+    "name": "Stop_UI_SuperBlock_SpinnyWheel_Spin",
+    "hash": 295332291,
+    "matches_event": true,
+    "sources": [
+      "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+      "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+      "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187"
+    ]
+  }
+]

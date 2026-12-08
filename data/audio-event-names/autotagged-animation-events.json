@@ -1,0 +1,6146 @@
+[
+  {
+    "source": "autotagged.zip:autotagged/0041d3c61bb71437e986bf6b613f7981_1:-9216951015526546168",
+    "clip": "projectile_cactus_impact",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_cactus_impact",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0041d3c61bb71437e986bf6b613f7981_1:3766751114006463906",
+    "clip": "projectile_cactus_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Projectile_cactus_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0041d3c61bb71437e986bf6b613f7981_1:4791920041042208514",
+    "clip": "projectile_cactus_shoot",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_cactus_shoot",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502",
+    "clip": "PvZH_Adv_WallKnight_Page01",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_HeroNarrative_WallKnight_Pg1_Panel0",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502",
+    "clip": "PvZH_Adv_WallKnight_Page01",
+    "event": {
+      "time": 3.633333444595337,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_HeroNarrative_WallKnight_Pg1_Panel1",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502",
+    "clip": "PvZH_Adv_WallKnight_Page01",
+    "event": {
+      "time": 5.300000190734863,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_HeroNarrative_WallKnight_Pg1_Panel2",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502",
+    "clip": "PvZH_Adv_WallKnight_Page01",
+    "event": {
+      "time": 7.300000190734863,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_HeroNarrative_WallKnight_Pg1_Panel3",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502",
+    "clip": "PvZH_Adv_WallKnight_Page01",
+    "event": {
+      "time": 7.5,
+      "functionName": "AllowDismiss",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8947349409238384067",
+    "clip": "DiscoZ_celebrate",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Celebrate",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8947349409238384067",
+    "clip": "DiscoZ_celebrate",
+    "event": {
+      "time": 0.5666666626930237,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8947349409238384067",
+    "clip": "DiscoZ_celebrate",
+    "event": {
+      "time": 1.100000023841858,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8947349409238384067",
+    "clip": "DiscoZ_celebrate",
+    "event": {
+      "time": 1.600000023841858,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8947349409238384067",
+    "clip": "DiscoZ_celebrate",
+    "event": {
+      "time": 1.9666666984558105,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8254977313004188852",
+    "clip": "DiscoZ_block_on_board",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Block_Start",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8254977313004188852",
+    "clip": "DiscoZ_block_on_board",
+    "event": {
+      "time": 1.5333333015441895,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Block_End",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-5782279742770218323",
+    "clip": "DiscoZ_power_activated",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_power_activated",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-5721421838840521365",
+    "clip": "DiscoZ_damage",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_damage_01",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-5193354256419534656",
+    "clip": "DiscoZ_damage_02",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_damage_02",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-4827572532629664860",
+    "clip": "DiscoZ_win",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Win",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-4827572532629664860",
+    "clip": "DiscoZ_win",
+    "event": {
+      "time": 0.5666666626930237,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-4827572532629664860",
+    "clip": "DiscoZ_win",
+    "event": {
+      "time": 1.0666667222976685,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-4827572532629664860",
+    "clip": "DiscoZ_win",
+    "event": {
+      "time": 1.600000023841858,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-4827572532629664860",
+    "clip": "DiscoZ_win",
+    "event": {
+      "time": 1.9666666984558105,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-2834217041763645924",
+    "clip": "DiscoZ_idle_02",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Idle_01",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-2834217041763645924",
+    "clip": "DiscoZ_idle_02",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-1423050320591939433",
+    "clip": "DiscoZ_take_01",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Take",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-1423050320591939433",
+    "clip": "DiscoZ_take_01",
+    "event": {
+      "time": 0.5666666626930237,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-1423050320591939433",
+    "clip": "DiscoZ_take_01",
+    "event": {
+      "time": 1.2000000476837158,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:795208188210237696",
+    "clip": "DiscoZ_nod",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_nod",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572",
+    "clip": "DiscoZ_attack_on_board",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Attack_Start",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572",
+    "clip": "DiscoZ_attack_on_board",
+    "event": {
+      "time": 1.399999976158142,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Attack_End",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572",
+    "clip": "DiscoZ_attack_on_board",
+    "event": {
+      "time": 2.5,
+      "functionName": "ShakeScreen",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572",
+    "clip": "DiscoZ_attack_on_board",
+    "event": {
+      "time": 3.0,
+      "functionName": "ShakeScreen",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 2,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572",
+    "clip": "DiscoZ_attack_on_board",
+    "event": {
+      "time": 3.5,
+      "functionName": "ShakeScreen",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572",
+    "clip": "DiscoZ_attack_on_board",
+    "event": {
+      "time": 4.0,
+      "functionName": "ShakeScreen",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 1,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572",
+    "clip": "DiscoZ_attack_on_board",
+    "event": {
+      "time": 4.5,
+      "functionName": "ShakeScreen",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572",
+    "clip": "DiscoZ_attack_on_board",
+    "event": {
+      "time": 5.0,
+      "functionName": "ShakeScreen",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 2,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:3252642943622605494",
+    "clip": "DiscoZ_KO_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_idle_KO",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:3843208727410881547",
+    "clip": "DiscoZ_idle_03",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_idle_02",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:3843208727410881547",
+    "clip": "DiscoZ_idle_03",
+    "event": {
+      "time": 0.4000000059604645,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:3843208727410881547",
+    "clip": "DiscoZ_idle_03",
+    "event": {
+      "time": 0.7333333492279053,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:4492854491929386331",
+    "clip": "DiscoZ_idle_think",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Idle_Think",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:4492854491929386331",
+    "clip": "DiscoZ_idle_think",
+    "event": {
+      "time": 2.4666666984558105,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:4492854491929386331",
+    "clip": "DiscoZ_idle_think",
+    "event": {
+      "time": 2.5333333015441895,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:5174064521389690544",
+    "clip": "DiscoZ_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Idle_01",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:5174064521389690544",
+    "clip": "DiscoZ_idle",
+    "event": {
+      "time": 0.6333333253860474,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:5416492805724779844",
+    "clip": "DiscoZ_idle_tense",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_idle_tense",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:5416492805724779844",
+    "clip": "DiscoZ_idle_tense",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:6056750255626252697",
+    "clip": "DiscoZ_lose",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Lose_Start",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:6056750255626252697",
+    "clip": "DiscoZ_lose",
+    "event": {
+      "time": 1.4666666984558105,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Lose_End",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:6648251322629341353",
+    "clip": "DiscoZ_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_ElectricBoogaloo_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:6648251322629341353",
+    "clip": "DiscoZ_enter",
+    "event": {
+      "time": 1.2000000476837158,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:-5366166829687322707",
+    "clip": "HideSpeechBubble",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_CrazyDave_HideSpeechBubble",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:-5297355514354044484",
+    "clip": "CrazyDaveIntro",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_CrazyDave_Intro",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:6710066750306911369",
+    "clip": "ShowSpeechBubble",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_CrazyDave_ShowSpeechBubble",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:7072291430411382371",
+    "clip": "CrazyDaveOuttro",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_CrazyDave_Outro",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-7799469170628612214",
+    "clip": "growshroom_special",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_growshroom_special",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-7799469170628612214",
+    "clip": "growshroom_special",
+    "event": {
+      "time": 0.7333333492279053,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 1,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-7799469170628612214",
+    "clip": "growshroom_special",
+    "event": {
+      "time": 0.7333333492279053,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 3,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-7799469170628612214",
+    "clip": "growshroom_special",
+    "event": {
+      "time": 1.5666667222976685,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 11,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-7269458010717592723",
+    "clip": "growshroom_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_growshroom_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-6372548429807835026",
+    "clip": "growshroom_die",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_growshroom_die",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-5632180078300463990",
+    "clip": "growshroom_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_growshroom_idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-5211183796240917505",
+    "clip": "growshroom_damage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_growshroom_damage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:2842550732853352894",
+    "clip": "growshroom_attack",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_growshroom_attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:2842550732853352894",
+    "clip": "growshroom_attack",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:-1993957331058674799",
+    "clip": "DrumMajorZombie_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_DrumMajorZombie_idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:446188240935536036",
+    "clip": "DrumMajorZombie_attack_down",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_DrumMajorZombie_attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:446188240935536036",
+    "clip": "DrumMajorZombie_attack_down",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:1453672003389791569",
+    "clip": "DrumMajorZombie_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_DrumMajorZombie_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:4560363516142655474",
+    "clip": "DrumMajorZombie_damage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_DrumMajorZombie_damage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:5843730558208698102",
+    "clip": "DrumMajorZombie_attack_up",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_DrumMajorZombie_attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:5843730558208698102",
+    "clip": "DrumMajorZombie_attack_up",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:7686579978151159020",
+    "clip": "DrumMajorZombie_die",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_DrumMajorZombie_die",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-8195822304275706698",
+    "clip": "Penelopea_damage_02",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Damage_02",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-7358007867807770825",
+    "clip": "Penelopea_nod",
+    "event": {
+      "time": 0.4000000059604645,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Nod",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-7162001050529246985",
+    "clip": "Penelopea_idle_tense",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Idle_Tense",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6514898989943778601",
+    "clip": "Penelopea_lose",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Lose",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6349444625793600257",
+    "clip": "Penelopea_enter",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Enter_SFX",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6349444625793600257",
+    "clip": "Penelopea_enter",
+    "event": {
+      "time": 0.13333334028720856,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Enter_VO_Jump",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6349444625793600257",
+    "clip": "Penelopea_enter",
+    "event": {
+      "time": 1.5,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Enter_VO_Stand",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6146116246296874525",
+    "clip": "Penelopea_idle_03",
+    "event": {
+      "time": 0.13333334028720856,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Idle_03_VO_Intro",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6146116246296874525",
+    "clip": "Penelopea_idle_03",
+    "event": {
+      "time": 1.3333333730697632,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Idle_03_VO_End",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-4554974259097010788",
+    "clip": "Penelopea_block",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Block",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-2859858458604232335",
+    "clip": "Penelopea_idle_02",
+    "event": {
+      "time": 0.30000001192092896,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Idle_02",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-1464282411977278534",
+    "clip": "Penelopea_attack",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Attack_Start",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-1464282411977278534",
+    "clip": "Penelopea_attack",
+    "event": {
+      "time": 1.7666666507720947,
+      "functionName": "ShakeScreen",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 2,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-424338742387094210",
+    "clip": "Penelopea_win",
+    "event": {
+      "time": 0.10000000149011612,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Win",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:57606745368783376",
+    "clip": "Penelopea_KO_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Idle_KO",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:5991524860586868128",
+    "clip": "Penelopea_take_01",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Take",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:6071980994408366475",
+    "clip": "Penelopea_power_activated",
+    "event": {
+      "time": 0.10000000149011612,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Power_Activated",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:7134517781433046053",
+    "clip": "Penelopea_idle_think",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Idle_Think",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:7236453009333610301",
+    "clip": "Penelopea_damage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Damage_01",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/0989973a0b614164780930a0023bde0d_1:-5630865410163741413",
+    "clip": "OnBoard_OneTime_death",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_Card_OneTimeEffect_Exit",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:-8574471207435117656",
+    "clip": "Repeater_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Repeater_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:-6777753613088447594",
+    "clip": "Repeater_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Repeater_idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:7193926920846220782",
+    "clip": "Repeater_damage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Repeater_damage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:8483933876317856465",
+    "clip": "Repeater_die",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Repeater_die",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12685b5042ef5e2459c4d38e6a6b87b4_1:-1463860741488258462",
+    "clip": "projectile_mud_impact",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_mud_impact",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12685b5042ef5e2459c4d38e6a6b87b4_1:382924959188992627",
+    "clip": "projectile_mud_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Projectile_mud_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12685b5042ef5e2459c4d38e6a6b87b4_1:2066458882775386395",
+    "clip": "projectile_mud_shoot",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_mud_shoot",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-8161203061052841474",
+    "clip": "KiteScientist_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_KiteScientist_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-6852569421882461486",
+    "clip": "KiteScientist_attack",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_KiteScientist_attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-6852569421882461486",
+    "clip": "KiteScientist_attack",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-6813841742884660287",
+    "clip": "KiteScientist_special",
+    "event": {
+      "time": 0.699999988079071,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_KiteScientist_special",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-6813841742884660287",
+    "clip": "KiteScientist_special",
+    "event": {
+      "time": 0.699999988079071,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 15,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-4921286037358766490",
+    "clip": "KiteScientist_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_KiteScientist_idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:6505198326559798541",
+    "clip": "KiteScientist_damage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_KiteScientist_damage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:8120202502822783791",
+    "clip": "KiteScientist_die",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_KiteScientist_die",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/1427271c8e9ff5d4ebf5d91e5fdbf97e_1:-8083073763218841858",
+    "clip": "Ability_CutDown_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Superpower_Zombie_CutDownToSize_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/1427271c8e9ff5d4ebf5d91e5fdbf97e_1:20462599378624972",
+    "clip": "Ability_CutDown",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Superpower_Zombie_CutDownToSize_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/1427271c8e9ff5d4ebf5d91e5fdbf97e_1:20462599378624972",
+    "clip": "Ability_CutDown",
+    "event": {
+      "time": 1.0,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 14,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/1846501583d2442b4b45c7583a1cda0e_6:-4465406056699178713",
+    "clip": "HasNew",
+    "event": {
+      "time": 0.6666666865348816,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Quest_HasNew",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-8022712949560037108",
+    "clip": "HQPoof_explode",
+    "event": {
+      "time": 2.0,
+      "functionName": "OnAnimationComplete",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 0.46666666865348816,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 1.355555534362793,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 2.2444443702697754,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 2.555555582046509,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_LenseFlare",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 3.133333444595337,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 3.777777671813965,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_RadarMove_1",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 4.02222204208374,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 4.644444465637207,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_RadarMove_2",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 4.911110877990723,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 5.666666507720947,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_RadarMove_3",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 5.800000190734863,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 6.688889026641846,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 6.844444274902344,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_LenseFlare",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 7.577777862548828,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910",
+    "clip": "PlantHqStayUnlocked",
+    "event": {
+      "time": 8.466666221618652,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-2419668847790242318",
+    "clip": "PlantHqUnlocking",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PlantHQButton_Unlock",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-2419668847790242318",
+    "clip": "PlantHqUnlocking",
+    "event": {
+      "time": 2.5,
+      "functionName": "OnPlantHeadquartersUnlocked",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:2136829797529943974",
+    "clip": "WaitingForPlantHQUnlock",
+    "event": {
+      "time": 1.6666666269302368,
+      "functionName": "OnWaitBeforeUnlockDelayComplete",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:2155423209799338354",
+    "clip": "ZombieHqUnlocking",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_ZombieHQButton_Unlock",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:2155423209799338354",
+    "clip": "ZombieHqUnlocking",
+    "event": {
+      "time": 2.5,
+      "functionName": "OnZombieHeadquartersUnlocked",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:6974142596838830749",
+    "clip": "WaitingForZombieHqUnlock",
+    "event": {
+      "time": 1.6666666269302368,
+      "functionName": "OnWaitBeforeUnlockDelayComplete",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/198193b5baf0f0a45889cee42dbb6577_1:-4219748514510909026",
+    "clip": "Lane_dirtroll",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_Lane_DirtRoll_Start_Loop",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/198193b5baf0f0a45889cee42dbb6577_1:-4219748514510909026",
+    "clip": "Lane_dirtroll",
+    "event": {
+      "time": 1.2666666507720947,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_Lane_DirtRoll_Stop_Loop",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/198193b5baf0f0a45889cee42dbb6577_1:5383676969853393245",
+    "clip": "Lane_dirtroll_Idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_Lane_DirtRoll_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-6695129446054181057",
+    "clip": "Peashooter_attack_down",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Peashooter_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-6695129446054181057",
+    "clip": "Peashooter_attack_down",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-4451406446238157506",
+    "clip": "Peashooter_enter",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Peashooter_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-348074924712587590",
+    "clip": "Peashooter_attack_up",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Peashooter_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-348074924712587590",
+    "clip": "Peashooter_attack_up",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-242698885114217723",
+    "clip": "Peashooter_idle",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Peashooter_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:3398972976681270446",
+    "clip": "Peashooter_damage",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Peashooter_Damage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:8317895557480891326",
+    "clip": "Peashooter_die",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Peashooter_Die",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/235f11e08bea3c843b643a60b23aea9b_1:-1119418723457175853",
+    "clip": "Attack_Freeze_Enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Fx_Freeze_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/235f11e08bea3c843b643a60b23aea9b_1:-753560608999865410",
+    "clip": "Attack_Freeze_Exit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Fx_Freeze_Exit",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/246160cc047ce5c4290d2dae2bc8a991_1:2363821180684984107",
+    "clip": "ImpThrowingGargantaur_special_up",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_ImpThrowingGargantuar_Special",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/246160cc047ce5c4290d2dae2bc8a991_1:2363821180684984107",
+    "clip": "ImpThrowingGargantaur_special_up",
+    "event": {
+      "time": 1.2999999523162842,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 5,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:-7993936064568113971",
+    "clip": "Treepeater_attack_up",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_ThreePeater_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:-7993936064568113971",
+    "clip": "Treepeater_attack_up",
+    "event": {
+      "time": 0.800000011920929,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:-7206976168663764253",
+    "clip": "Treepeater_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_ThreePeater_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:-6681003986098572333",
+    "clip": "Treepeater_die",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_ThreePeater_Die",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:2771455518006099887",
+    "clip": "Treepeater_inhand",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_ThreePeater_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:3721069952855146915",
+    "clip": "Treepeater_damage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_ThreePeater_Damage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:6830958647457364066",
+    "clip": "Treepeater_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_ThreePeater_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:7786497272949969073",
+    "clip": "Treepeater_attack_down",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_ThreePeater_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:7786497272949969073",
+    "clip": "Treepeater_attack_down",
+    "event": {
+      "time": 0.8666666746139526,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/316407b4dc19c2946b10abef6af8eb8d_1:1553986048703154822",
+    "clip": "superpower_debuff",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Fx_Debuff",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/316407b4dc19c2946b10abef6af8eb8d_1:1553986048703154822",
+    "clip": "superpower_debuff",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Fx_Debuff",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:-1636114592923850225",
+    "clip": "RewardCard_PopIn",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_ScheduledEvent_Anim_RewardCard_PopIn",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:1270664877209212091",
+    "clip": "BoostIcon_Refill",
+    "event": {
+      "time": 0.05000000074505806,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_ScheduledEvent_Anim_BoostIcon_Refill",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:1531521009455568512",
+    "clip": "BoostIcon_Deplete",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_ScheduledEvent_Anim_BoostIcon_Deplete",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:1531521009455568512",
+    "clip": "BoostIcon_Deplete",
+    "event": {
+      "time": 0.6833333373069763,
+      "functionName": "TriggerVisuallyDepleted",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:2436378354621696297",
+    "clip": "RewardCard_Display",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_ScheduledEvent_Anim_RewardCard_Display",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:2436378354621696297",
+    "clip": "RewardCard_Display",
+    "event": {
+      "time": 0.9833333492279053,
+      "functionName": "AnimCallback_DisplayDone",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:4698937161610166381",
+    "clip": "RewardCard_Collect",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_ScheduledEvent_Anim_RewardCard_Collect",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:4698937161610166381",
+    "clip": "RewardCard_Collect",
+    "event": {
+      "time": 0.4833333194255829,
+      "functionName": "AnimCallback_CollectDone",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3711adc2dde3f234ca997737c4eca8f9_1:-7416180350616766278",
+    "clip": "Cyborg_idle 1",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_SignaturePower_Zombie_Cyborg_ShrinkRay_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3711adc2dde3f234ca997737c4eca8f9_1:6272761128555185417",
+    "clip": "Cyborg_attack",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_SignaturePower_Zombie_Cyborg_ShrinkRay",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/3711adc2dde3f234ca997737c4eca8f9_1:6272761128555185417",
+    "clip": "Cyborg_attack",
+    "event": {
+      "time": 3.1666667461395264,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+    "clip": "Charge Zombie Double",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlaySharedAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+    "clip": "Charge Zombie Double",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_Meter_Appear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+    "clip": "Charge Zombie Double",
+    "event": {
+      "time": 0.05000000074505806,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_SpinnyWheel_Spin",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+    "clip": "Charge Zombie Double",
+    "event": {
+      "time": 0.38333332538604736,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Stop_UI_SuperBlock_SpinnyWheel_Spin",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+    "clip": "Charge Zombie Double",
+    "event": {
+      "time": 0.5,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_Meter_Zombie_PopUp_Beep_DoubleCharge",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+    "clip": "Charge Zombie Double",
+    "event": {
+      "time": 0.8833333253860474,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_Meter_Whoosh_Out",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/45580a51d9fcbbb4b8fd4717a6dd0324_1:-9005792449250371909",
+    "clip": "Sun_collection_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_SunCounter_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/45580a51d9fcbbb4b8fd4717a6dd0324_1:-6795621663051222448",
+    "clip": "Sun_collection_enter_opponent",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_SunCounter_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/485b948168a4cc64bbfdddbe1d9131af_1:2149668950076083366",
+    "clip": "Ability_Embiggen",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Superpower_Plant_Embiggen_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/485b948168a4cc64bbfdddbe1d9131af_1:2149668950076083366",
+    "clip": "Ability_Embiggen",
+    "event": {
+      "time": 0.36666667461395264,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Superpower_Plant_Embiggen_Attack_End",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/485b948168a4cc64bbfdddbe1d9131af_1:2149668950076083366",
+    "clip": "Ability_Embiggen",
+    "event": {
+      "time": 0.699999988079071,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 1,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/485b948168a4cc64bbfdddbe1d9131af_1:8662879502360231971",
+    "clip": "Idle_Embiggen",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Superpower_Plant_Embiggen_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/4887623ad9330d94688602731fb1a2ba_1:9133879516248604557",
+    "clip": "projectile_lightning_impact",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Projectile_Lightning_Impact",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/563ae741208dbc04e884b4119135f5e0_1:-4528090848317998919",
+    "clip": "projectile_penelopea_impact",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Projectile_GreenShadow_Impact",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/563ae741208dbc04e884b4119135f5e0_1:3222025054296535235",
+    "clip": "projectile_penelopea_shoot",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Projectile_GreenShadow_Shoot",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/563ae741208dbc04e884b4119135f5e0_1:7529462087874558377",
+    "clip": "projectile_penelopea_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-7975012760158969465",
+    "clip": "MessageIntro",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_FloatingText_TextHint_Appear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-7535109793696880401",
+    "clip": "MessageOuttro",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_FloatingText_TextHint_Disappear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-1837119518815215396",
+    "clip": "ButtonIntro",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_FloatingText_TextHint_Appear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-1175871779229277630",
+    "clip": "ButtonOuttro",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_MulliganButton_Outro",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-5167930500450245662",
+    "clip": "Imp_die",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Imp_die",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-1755019342589466650",
+    "clip": "Imp_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Imp_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-1663971635714071802",
+    "clip": "Imp_attack_up",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Imp_attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-1663971635714071802",
+    "clip": "Imp_attack_up",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-31437728944379797",
+    "clip": "Imp_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Imp_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:3809470994439305991",
+    "clip": "Imp_damage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Imp_damage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:7690745180981058003",
+    "clip": "Imp_attack_down",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Imp_attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:7690745180981058003",
+    "clip": "Imp_attack_down",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/653d83f0db23a704ca6cbfee6d5fa1b8_1:1557742047428579471",
+    "clip": "Brain_collection_enter_opponent",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_BrainCounter_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/653d83f0db23a704ca6cbfee6d5fa1b8_1:2901343808213435332",
+    "clip": "Brain_collection_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_BrainCounter_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/6685493486bf172469c9e1426dbb28da_1:-7976485225720703311",
+    "clip": "melee_attack",
+    "event": {
+      "time": 0.06666667014360428,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_MeleeAttack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/7017c7df908a6a049bf51fd1944f7e83_1:3473135274223250026",
+    "clip": "Ability_One",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/708a0b164d143384e8aa45e25916b01f_1:-4036671945718843544",
+    "clip": "CardCollectionHeroIconView_Reveal",
+    "event": {
+      "time": 0.23333333432674408,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PackOpening_PackOpeningCards_RevealHero",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/708a0b164d143384e8aa45e25916b01f_1:5605683980411958669",
+    "clip": "CardCollectionHeroIconView_Shown",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_PackOpening_PackOpeningCards_ShownHero",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/724e6276fa5904c43933f256f9a1a925_1:-6644480334347897978",
+    "clip": "projectile_groundpound_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_groundpound_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/724e6276fa5904c43933f256f9a1a925_1:-1804078835405597444",
+    "clip": "projectile_groundpound_shoot",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_groundpound_shoot",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/724e6276fa5904c43933f256f9a1a925_1:-1586476827068421085",
+    "clip": "projectile_groundpound_impact",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_groundpound_impact",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/7288d6017b6daaf48b75acfe0fe1945e_1:-6422170666729621031",
+    "clip": "projectile_meleestandard_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Projectile_meleeStandard_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/7288d6017b6daaf48b75acfe0fe1945e_1:4280752533129308353",
+    "clip": "projectile_meleeStandard_shoot",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_meleeStandard_shoot",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/7288d6017b6daaf48b75acfe0fe1945e_1:6899458254194538629",
+    "clip": "projectile_meleestandard_impact",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_meleeStandard_impact",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/751bc584fc7114abc904306b92aeab87_1:6677909855323082456",
+    "clip": "Fight",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_FloatingText_HugeWave",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:-7320024883993523929",
+    "clip": "Cattail_idle",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Cattail_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:-5143651803157094684",
+    "clip": "Cattail_damage",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Cattail_damage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:1162499274511163080",
+    "clip": "Cattail_enter",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Cattail_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:3682030183596277220",
+    "clip": "Cattail_attack_down",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Cattail_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:3682030183596277220",
+    "clip": "Cattail_attack_down",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:7062040406758389709",
+    "clip": "Cattail_attack_up",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Cattail_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:7062040406758389709",
+    "clip": "Cattail_attack_up",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:8716592191314810566",
+    "clip": "Cattail_die",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Cattail_die",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/8158a4859550e33449f56acb236a5107_1:5810252774453086033",
+    "clip": "versus_screen_interstitial",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_versus_screen_interstitial",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/8158a4859550e33449f56acb236a5107_1:5810252774453086033",
+    "clip": "versus_screen_interstitial",
+    "event": {
+      "time": 0.7666666507720947,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_VersusScreen_Close",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/8158a4859550e33449f56acb236a5107_1:5810252774453086033",
+    "clip": "versus_screen_interstitial",
+    "event": {
+      "time": 1.4333332777023315,
+      "functionName": "FullScreenCovered",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/8158a4859550e33449f56acb236a5107_1:5810252774453086033",
+    "clip": "versus_screen_interstitial",
+    "event": {
+      "time": 3.433333396911621,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_VersusScreen_Swirl",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/827ab6a268a38e1468485142c770c884_1:-5291293428809942377",
+    "clip": "PlayNowOrLaterExit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_FloatingText_PlayNowOrLater_Exit",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/827ab6a268a38e1468485142c770c884_1:-2786685958208723351",
+    "clip": "PlayNowOrLaterIdle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_FloatingText_PlayNowOrLater_Idle_Loop_Start",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/827ab6a268a38e1468485142c770c884_1:8211265278986223954",
+    "clip": "PlayNowOrLaterEnter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_FloatingText_PlayNowOrLater_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/968cde21230d2db4a83201d8cf0dc4bf_1:-6515102620218484463",
+    "clip": "projectile_cabbagepult_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_cabbagepult_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/968cde21230d2db4a83201d8cf0dc4bf_1:-1493036964308819447",
+    "clip": "projectile_cabbagepult_shoot",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_cabbagepult_shoot",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/968cde21230d2db4a83201d8cf0dc4bf_1:3752851421933737612",
+    "clip": "projectile_cabbage_impact",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_cabbagepult_impact",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/974ba6d1e86b4d0499576106a769a62f_1:8223146933005840753",
+    "clip": "Intro",
+    "event": {
+      "time": 0.13333334028720856,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Reward_Pack_Appear_Multiple",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-7320581332862174707",
+    "clip": "CptBrainz_power_activiated",
+    "event": {
+      "time": 0.06666667014360428,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Power_Activated",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-6916969746448483247",
+    "clip": "CptBrainz_attack",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Attack_Start",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-6916969746448483247",
+    "clip": "CptBrainz_attack",
+    "event": {
+      "time": 5.0,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Attack_End",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-5976557597798354227",
+    "clip": "CptBrainz_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-5976557597798354227",
+    "clip": "CptBrainz_enter",
+    "event": {
+      "time": 0.36666667461395264,
+      "functionName": "ShakeScreen",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 1,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-5968304540784594901",
+    "clip": "CptBrainz_idle_think",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Idle_Think",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-4346697480795121349",
+    "clip": "CptBrainz_idle_02",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Idle_02",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-2079178045519584227",
+    "clip": "CptBrainz_win",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Win",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-1687131943843526718",
+    "clip": "CptBrainz_take_01",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Take",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-1034807257804718873",
+    "clip": "CptBrainz_idle_01",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Idle_01",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:4048057555171529971",
+    "clip": "CptBrainz_celebrate",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Celebrate",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:8480242515331795340",
+    "clip": "CptBrainz_damage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Zombie_SuperBrainz_Damage_01",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:-8653061989579824574",
+    "clip": "CardInspectionFrame_Buy",
+    "event": {
+      "time": 0.5,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Crafting_Card_Buy",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:-6838574262192047633",
+    "clip": "CardInspectionFrame_Hide",
+    "event": {
+      "time": 0.06666667014360428,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_CardInspectionPanel_Hide",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:-3320896360212149254",
+    "clip": "CardInspectionFrame_Sell",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Crafting_Card_Sell",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:1311904937852809542",
+    "clip": "CardInspectionFrame_Reveal",
+    "event": {
+      "time": 0.06666667014360428,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_CardInspectionPanel_Reveal",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-6214382524423520623",
+    "clip": "Pirate_imp_attack_up",
+    "event": {
+      "time": 0.10000000149011612,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Swabbie_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-6214382524423520623",
+    "clip": "Pirate_imp_attack_up",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-3858522691198075703",
+    "clip": "Pirate_imp_attack_down",
+    "event": {
+      "time": 0.10000000149011612,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Swabbie_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-3858522691198075703",
+    "clip": "Pirate_imp_attack_down",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-3457385229920233197",
+    "clip": "Pirate_imp_damage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Swabbie_Damage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-3185357395368695787",
+    "clip": "Pirate_imp_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Swabbie_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:5094386550028062230",
+    "clip": "Pirate_imp_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Swabbie_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:5325155997139174766",
+    "clip": "Pirate_imp_die",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_Swabbie_Die",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a3bc8898db578af44832140bb4420af1_1:-4436111355991463203",
+    "clip": "Intro",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a49855f28e0a1a640aa9689e6a259af1_1:629485571432929223",
+    "clip": "Ability_Epiphany",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Superpower_Zombie_Telepathy_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a49855f28e0a1a640aa9689e6a259af1_1:629485571432929223",
+    "clip": "Ability_Epiphany",
+    "event": {
+      "time": 0.8333333134651184,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 15,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a49855f28e0a1a640aa9689e6a259af1_1:3587272702841763404",
+    "clip": "Ability_Epiphany idle",
+    "event": {
+      "time": 0.06666667014360428,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Superpower_Zombie_Telepathy_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a764ab95ff0ccc040bd1983b0591b2cb_1:4615003585737510919",
+    "clip": "CptBrainz_attack",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-5514458770071024513",
+    "clip": "Arrow_back_front_exit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-5514458770071024513",
+    "clip": "Arrow_back_front_exit",
+    "event": {
+      "time": 0.10000000149011612,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LaneCombatOverlay_Arrow_Exit",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-5062141261015593152",
+    "clip": "Arrow_back_hero_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LaneCombatOverlay_Arrow_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-4316742359541244199",
+    "clip": "Arrow_front_back_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LaneCombatOverlay_Arrow_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-4316742359541244199",
+    "clip": "Arrow_front_back_enter",
+    "event": {
+      "time": 0.10000000149011612,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-2470768799138075425",
+    "clip": "Arrow_back_back_teamup_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LaneCombatOverlay_Arrow_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-2470768799138075425",
+    "clip": "Arrow_back_back_teamup_enter",
+    "event": {
+      "time": 0.06666667014360428,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:1491275143970611068",
+    "clip": "Arrow_back_back_teamup_exit",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:1491275143970611068",
+    "clip": "Arrow_back_back_teamup_exit",
+    "event": {
+      "time": 0.13333334028720856,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LaneCombatOverlay_Arrow_Exit",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:1749139051864731612",
+    "clip": "Arrow_front_hero_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LaneCombatOverlay_Arrow_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:4894401750965235700",
+    "clip": "Arrow_back_front_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LaneCombatOverlay_Arrow_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:4894401750965235700",
+    "clip": "Arrow_back_front_enter",
+    "event": {
+      "time": 0.10000000149011612,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:6334220660256118178",
+    "clip": "Arrow_back_back_exit",
+    "event": {
+      "time": 0.10000000149011612,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LaneCombatOverlay_Arrow_Exit",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:7126924475546654351",
+    "clip": "Arrow_front_back_exit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:7126924475546654351",
+    "clip": "Arrow_front_back_exit",
+    "event": {
+      "time": 0.10000000149011612,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LaneCombatOverlay_Arrow_Exit",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:7690771863327799790",
+    "clip": "Arrow_back_back_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LaneCombatOverlay_Arrow_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a7cf65fb0864c9449b32b423b339055a_1:-8706436975516374069",
+    "clip": "Penelopea_celebrate",
+    "event": {
+      "time": 0.10000000149011612,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Hero_Plant_Penelopea_Celebrate",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a8b64520fd1d4cb44a989e58c8c02ad4_1:1651562013873572626",
+    "clip": "ArrowLoop",
+    "event": {
+      "time": 0.0833333358168602,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_CrazyDave_ArrowLoop",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/a8b64520fd1d4cb44a989e58c8c02ad4_1:3393110908326381435",
+    "clip": "ShowBackground",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_CrazyDave_ShowBackground",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+    "clip": "Charge",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlaySharedAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+    "clip": "Charge",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_Meter_Appear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+    "clip": "Charge",
+    "event": {
+      "time": 0.05000000074505806,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_SpinnyWheel_Spin",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+    "clip": "Charge",
+    "event": {
+      "time": 0.38333332538604736,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Stop_UI_SuperBlock_SpinnyWheel_Spin",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+    "clip": "Charge",
+    "event": {
+      "time": 0.5,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_Meter_Plant_PopUp_Beep_MiniCharge",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+    "clip": "Charge",
+    "event": {
+      "time": 0.8833333253860474,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_Meter_Whoosh_Out",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/ae3553f0bb0d15940af69072e860bd57_1:6293074978492253870",
+    "clip": "CptBrainz_idle_red",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-6980787405005678462",
+    "clip": "gravestone_exit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_Gravestone_Exit_Rumble",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-6980787405005678462",
+    "clip": "gravestone_exit",
+    "event": {
+      "time": 0.3333333432674408,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_Gravestone_Exit_Break",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-6980787405005678462",
+    "clip": "gravestone_exit",
+    "event": {
+      "time": 0.8333333134651184,
+      "functionName": "StartReveal",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-4909661019065367264",
+    "clip": "gravestone_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_Gravestone_Enter_Rumble",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-4909661019065367264",
+    "clip": "gravestone_enter",
+    "event": {
+      "time": 0.5,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_Gravestone_Enter_Rise",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:4888215699139481153",
+    "clip": "Sell",
+    "event": {
+      "time": 0.46666666865348816,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Crafting_Card_Sell",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:5533334077620535454",
+    "clip": "Buy",
+    "event": {
+      "time": 0.06666667014360428,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Crafting_Card_Buy",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:5936442074337449721",
+    "clip": "Intro",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Crafting_Container_Intro",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:8428274229570586541",
+    "clip": "Outro",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Crafting_Container_Outro",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/b4b0f86dde58b984a93a73ac090433a3_1:-3830171431119692796",
+    "clip": "UI_Intro",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_PhaseIndicator_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/b9cfa740d04899c44a3e3609d064417f_1:-6373336363298923238",
+    "clip": "Lane_square_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_Lane_Square_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/b9cfa740d04899c44a3e3609d064417f_1:9083240282591589044",
+    "clip": "Lane_square_exit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_Lane_Square_Exit",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:-6110038483081973194",
+    "clip": "SuperBlock_zombie_up_hit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_SuperBlock_Zombies_Hit",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:1298622369546284110",
+    "clip": "SuperBlock_zombie_up_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_SuperBlock_Zombies_Enter_Whoosh",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:1298622369546284110",
+    "clip": "SuperBlock_zombie_up_enter",
+    "event": {
+      "time": 0.30000001192092896,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_SuperBlock_Zombies_Enter_Appear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:4884580535354125372",
+    "clip": "SuperBlock_zombie_up_exit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_SuperBlock_Zombies_Exit_Whoosh",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:4884580535354125372",
+    "clip": "SuperBlock_zombie_up_exit",
+    "event": {
+      "time": 0.30000001192092896,
+      "functionName": "ShowCard",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:4884580535354125372",
+    "clip": "SuperBlock_zombie_up_exit",
+    "event": {
+      "time": 0.36666667461395264,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_SuperBlock_Zombies_Exit_Disappear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5278932832955649843",
+    "clip": "SuperBlock_zombie_down_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_SuperBlock_Zombies_Enter_Whoosh",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5278932832955649843",
+    "clip": "SuperBlock_zombie_down_enter",
+    "event": {
+      "time": 0.30000001192092896,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_SuperBlock_Zombies_Enter_Appear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5469507307827183616",
+    "clip": "SuperBlock_zombie_down_exit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_SuperBlock_Zombies_Exit_Whoosh",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5469507307827183616",
+    "clip": "SuperBlock_zombie_down_exit",
+    "event": {
+      "time": 0.30000001192092896,
+      "functionName": "ShowCard",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5469507307827183616",
+    "clip": "SuperBlock_zombie_down_exit",
+    "event": {
+      "time": 0.36666667461395264,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_SuperBlock_Zombies_Exit_Disappear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:6871079974135200521",
+    "clip": "SuperBlock_zombie_down_hit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_FX_SuperBlock_Zombies_Hit",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c1419b440eb8af04e949730bf22d047a_1:-4387984839149180845",
+    "clip": "Template_Ability",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Trick_Template",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c52a1ad1388309542a5e0f80ca6820e7_1:-3954976516835376556",
+    "clip": "Cpt_Brainz_streak_L",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway_Streak",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c52a1ad1388309542a5e0f80ca6820e7_1:7333018075207094694",
+    "clip": "Cpt_Brainz_streak_R",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway_Streak",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c52a1ad1388309542a5e0f80ca6820e7_1:7333018075207094694",
+    "clip": "Cpt_Brainz_streak_R",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway_Streak",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c676e2528f6135548980837ab3438bde_1:925363412400113388",
+    "clip": "Oneland_arrow_idle",
+    "event": {
+      "time": 0.1666666716337204,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_OneLane_Arrow_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c75aa890666925144a38dc460b1cde37_1:-2661523577820186905",
+    "clip": "projectile_repeater_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_repeater_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c75aa890666925144a38dc460b1cde37_1:-1415152589983192252",
+    "clip": "projectile_repeater_impact",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_repeater_impact",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c75aa890666925144a38dc460b1cde37_1:6611357861997230881",
+    "clip": "projectile_repeater_shoot",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_repeater_shoot",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c97e9d304b0668a488578db8b5a5f9da_1:-5300310252627307591",
+    "clip": "OnBoard_death",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Fx_DeathPoof_Explode",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c97e9d304b0668a488578db8b5a5f9da_1:610839646440442601",
+    "clip": "OnBoard_heart_debuff",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c97e9d304b0668a488578db8b5a5f9da_1:3427278039784457332",
+    "clip": "OnBoard_heart_buff",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c97e9d304b0668a488578db8b5a5f9da_1:4261031717944301702",
+    "clip": "OnBoard_attack_buff",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c97e9d304b0668a488578db8b5a5f9da_1:8796109387400365800",
+    "clip": "OnBoard_attack_debuff",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c9a02cf9d63ea3841899d3d6cc9f0ad0_1:-4923705905004966315",
+    "clip": "Character_special",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Plant_Character_special",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c9c11292fe1de1146857337a40059483_1:-5032958843818916826",
+    "clip": "Attack_Strikethrough_Enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_Strikethrough_Enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/c9c901749690b72459384123ea03f2ae_1:-1661146720313104673",
+    "clip": "Card_spin_exit",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_Card_Spin",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/cb18a43009ace1e419f1f641c77f8656_1:-9207179266936274574",
+    "clip": "Fertilize_idle",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Trick_Plant_Fertilize_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/cb18a43009ace1e419f1f641c77f8656_1:-6940233275244259126",
+    "clip": "Fertilize_attack",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Trick_Plant_Fertilize_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/cb18a43009ace1e419f1f641c77f8656_1:-6940233275244259126",
+    "clip": "Fertilize_attack",
+    "event": {
+      "time": 0.7666666507720947,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 1,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/cc1a0350652d1184cb2f6b801d7020c2_1:1125155734424849147",
+    "clip": "Ability_BigChill",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Superpower_Plant_BigChill_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/cc1a0350652d1184cb2f6b801d7020c2_1:1125155734424849147",
+    "clip": "Ability_BigChill",
+    "event": {
+      "time": 1.1666666269302368,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 8,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/cc1a0350652d1184cb2f6b801d7020c2_1:1125155734424849147",
+    "clip": "Ability_BigChill",
+    "event": {
+      "time": 2.1666667461395264,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 15,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/cc1a0350652d1184cb2f6b801d7020c2_1:8117539480425604130",
+    "clip": "Idle_BigChill",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Superpower_Plant_BigChill_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/cff13743d98b91547ba4c7e35503dc15_1:194503232861107069",
+    "clip": "Twoland_arrow_idle",
+    "event": {
+      "time": 0.1666666716337204,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_TwoLane_Arrow_Idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:-6543866603259499034",
+    "clip": "TookDamage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_CombatTutorial_TookDamage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:-6543866603259499034",
+    "clip": "TookDamage",
+    "event": {
+      "time": 1.0,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_CombatTutorial_Tip_Fade",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:-709914998684617792",
+    "clip": "FirstSequenceOuttro",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_CombatTutorial_Outro",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:3237983332738295878",
+    "clip": "PlantAttack",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_CombatTutorial_PlantAttack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:3237983332738295878",
+    "clip": "PlantAttack",
+    "event": {
+      "time": 0.5333333611488342,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_CombatTutorial_Tip_Fade",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:5636685610082278784",
+    "clip": "SecondSequenceOuttro",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_CombatTutorial_Outro",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:6598122458625137441",
+    "clip": "ZombieHealth",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_CombatTutorial_ZombieHealth",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:6598122458625137441",
+    "clip": "ZombieHealth",
+    "event": {
+      "time": 0.949999988079071,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_CombatTutorial_Tip_Fade",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d05b0cba6ac31d84e812b823912b820c_1:-6414116208695885012",
+    "clip": "projectile_lightning_shoot",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_projectile_lightning_shoot",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:-9058462830772604799",
+    "clip": "PirateCaptain_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_enter",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:-6749318622715133872",
+    "clip": "PirateCaptain_idle",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_idle",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:-5181832198718993058",
+    "clip": "PirateCaptain_attack",
+    "event": {
+      "time": 0.3333333432674408,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_Attack",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:-5181832198718993058",
+    "clip": "PirateCaptain_attack",
+    "event": {
+      "time": 0.4000000059604645,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:4614636916304327671",
+    "clip": "PirateCaptain_damage",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_damage",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:7634699069462386726",
+    "clip": "PirateCaptain_die",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_die",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:8706630076750676448",
+    "clip": "PirateCaptain_special",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_Special",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:8706630076750676448",
+    "clip": "PirateCaptain_special",
+    "event": {
+      "time": 0.4000000059604645,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:-8251373713108776584",
+    "clip": "LifeShield_03_use",
+    "event": {
+      "time": 0.1666666716337204,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LifeCounter_Shield_03_use",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:-3418715057188148458",
+    "clip": "LifeShield_01_use",
+    "event": {
+      "time": 0.1666666716337204,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LifeCounter_Shield_01_use",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:2623666372261003345",
+    "clip": "LifeShield_0_noshield",
+    "event": {
+      "time": 0.1666666716337204,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LifeCounter_Shield_03_use",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:3780256341527127032",
+    "clip": "LifeDamage",
+    "event": {
+      "time": 0.06666667014360428,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LifeCounter_Shield_02_use",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:5457136690452787712",
+    "clip": "LifeShield_02_use",
+    "event": {
+      "time": 0.1666666716337204,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_LifeCounter_Shield_02_use",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/da925909e7628fc40be2b761203a4a76_1:-380900410700512174",
+    "clip": "projectile_enter",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187",
+    "clip": "Charge 2",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlaySharedAnimationFrameEvent",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187",
+    "clip": "Charge 2",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_Meter_Appear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187",
+    "clip": "Charge 2",
+    "event": {
+      "time": 0.05000000074505806,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_SpinnyWheel_Spin",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187",
+    "clip": "Charge 2",
+    "event": {
+      "time": 0.38333332538604736,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Stop_UI_SuperBlock_SpinnyWheel_Spin",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187",
+    "clip": "Charge 2",
+    "event": {
+      "time": 0.5,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_Meter_Plant_PopUp_Beep_DoubleCharge",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187",
+    "clip": "Charge 2",
+    "event": {
+      "time": 0.8833333253860474,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_SuperBlock_Meter_Whoosh_Out",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/e9320284da8dcd547a96a21ae1dbdba6_1:-4279330176930302517",
+    "clip": "Penelopea_attack_red",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Card_SignaturePower_Plant_Penelopea_PrecisionBlast",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/e9320284da8dcd547a96a21ae1dbdba6_1:-4279330176930302517",
+    "clip": "Penelopea_attack_red",
+    "event": {
+      "time": 2.0,
+      "functionName": "TriggerAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/e985dba4652bcc942b43aaa14d1762c8_1:-1630337451256297914",
+    "clip": "Intro",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_FloatingText_TextHint_Appear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/e985dba4652bcc942b43aaa14d1762c8_1:3545418045635530226",
+    "clip": "Outtro",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_FloatingText_TextHint_Disappear",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/ef5b2c713a6b1df41adbc8c14fc19b8e_1:5772322850504215752",
+    "clip": "PackOpen",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_PackOpening_PackMesh_Open",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/ef5b2c713a6b1df41adbc8c14fc19b8e_1:5772322850504215752",
+    "clip": "PackOpen",
+    "event": {
+      "time": 0.13333334028720856,
+      "functionName": "ShakeScreen",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/ef5b2c713a6b1df41adbc8c14fc19b8e_1:5772322850504215752",
+    "clip": "PackOpen",
+    "event": {
+      "time": 1.4444444179534912,
+      "functionName": "ShakeScreen",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 2,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/ef5b2c713a6b1df41adbc8c14fc19b8e_1:5772322850504215752",
+    "clip": "PackOpen",
+    "event": {
+      "time": 2.0,
+      "functionName": "TriggerBreakApart",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f0d1cb15fab2da645be36656d919fcd7_1:-6422815558464870990",
+    "clip": "superpower_attack",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Fx_Buff",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f0d1cb15fab2da645be36656d919fcd7_1:-6422815558464870990",
+    "clip": "superpower_attack",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_Fx_Buff",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f1782cc01e347064bac9aea84daa0f33_1:-1090601282805644398",
+    "clip": "Brain_FailedToSpend",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_BrainCounter_FailedToSpend",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f1782cc01e347064bac9aea84daa0f33_1:4461914983212678031",
+    "clip": "Brain_Decrement",
+    "event": {
+      "time": 0.0,
+      "functionName": "DoIncrementAnimation",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f1782cc01e347064bac9aea84daa0f33_1:4461914983212678031",
+    "clip": "Brain_Decrement",
+    "event": {
+      "time": 0.03333333507180214,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_BrainCounter_Decrement",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f1782cc01e347064bac9aea84daa0f33_1:7206584884832832518",
+    "clip": "Brain_Increment",
+    "event": {
+      "time": 0.0333000011742115,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_Game_BrainCounter_Increment",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:-1604703632575430410",
+    "clip": "RewardCard_Collect_EventHub",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_ScheduledEvent_Anim_RewardCard_Collect",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:-1604703632575430410",
+    "clip": "RewardCard_Collect_EventHub",
+    "event": {
+      "time": 0.4833333194255829,
+      "functionName": "AnimCallback_CollectDone",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:779716881911040220",
+    "clip": "RewardCard_Display_EventHub",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_ScheduledEvent_Anim_RewardCard_Display",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:779716881911040220",
+    "clip": "RewardCard_Display_EventHub",
+    "event": {
+      "time": 0.9833333492279053,
+      "functionName": "AnimCallback_DisplayDone",
+      "data": "",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f8c519c022fd38b4e8861e971f3400c0_1:-6364580313506513850",
+    "clip": "CardInspectionAbilityToolTip_Hide",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_CardInspectionAbilityTooltip_Hide",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  },
+  {
+    "source": "autotagged.zip:autotagged/f8c519c022fd38b4e8861e971f3400c0_1:297948686809805674",
+    "clip": "CardInspectionAbilityToolTip_Show",
+    "event": {
+      "time": 0.01666666753590107,
+      "functionName": "PlayAnimationFrameEvent",
+      "data": "Play_UI_CardInspectionAbilityTooltip_Show",
+      "objectReferenceParameter": {
+        "m_FileID": 0,
+        "m_PathID": 0
+      },
+      "floatParameter": 0.0,
+      "intParameter": 0,
+      "messageOptions": 0
+    }
+  }
+]

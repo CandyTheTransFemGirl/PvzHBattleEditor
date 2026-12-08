@@ -1,5 +1,270 @@
 [
   {
+    "event_id": 1351674,
+    "names": [
+      {
+        "name": "Play_FX_Gravestone_Enter_Rise",
+        "sources": [
+          "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-4909661019065367264"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03757.txtp",
+        "media": [
+          "49948838",
+          "148769026",
+          "549809105",
+          "601668712"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1881767,
+    "names": [
+      {
+        "name": "Play_projectile_repeater_impact",
+        "sources": [
+          "autotagged.zip:autotagged/c75aa890666925144a38dc460b1cde37_1:-1415152589983192252"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03758.txtp",
+        "media": [
+          "384975981",
+          "793386185"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2583445,
+    "names": [
+      {
+        "name": "Play_projectile_mud_impact",
+        "sources": [
+          "autotagged.zip:autotagged/12685b5042ef5e2459c4d38e6a6b87b4_1:-1463860741488258462"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03761.txtp",
+        "media": [
+          "50130803",
+          "384975981"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 19336239,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Damage_01",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:8480242515331795340"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03794.txtp",
+        "media": [
+          "822706684",
+          "37601943",
+          "57334696",
+          "208604936",
+          "904853385"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 34662581,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_growshroom_idle",
+        "sources": [
+          "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-5632180078300463990"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03815.txtp",
+        "media": [
+          "612214198"
+        ]
+      },
+      {
+        "playlist": "Global_Data-03814.txtp",
+        "media": [
+          "612214198"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 40328203,
+    "names": [
+      {
+        "name": "Play_UI_PackOpening_PackOpeningCards_RevealHero",
+        "sources": [
+          "autotagged.zip:autotagged/708a0b164d143384e8aa45e25916b01f_1:-4036671945718843544"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03821.txtp",
+        "media": [
+          "902783161",
+          "581772035",
+          "696210071",
+          "409906386",
+          "443221554",
+          "920557981",
+          "847164034",
+          "235502729",
+          "289530353"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 42951918,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Repeater_die",
+        "sources": [
+          "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:8483933876317856465"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03824.txtp",
+        "media": [
+          "113010095"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 43197959,
+    "names": [
+      {
+        "name": "Play_UI_CrazyDave_Intro",
+        "sources": [
+          "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:-5297355514354044484"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03825.txtp",
+        "media": []
+      }
+    ]
+  },
+  {
+    "event_id": 51961040,
+    "names": [
+      {
+        "name": "Play_AutoGUI_PackOpening_Pack_Appear",
+        "sources": [
+          "autotagged.zip:autotagged/fff326009a7854d469094456704622ae_1:3730524433758035228"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03839.txtp",
+        "media": [
+          "946183780"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 79497966,
+    "names": [
+      {
+        "name": "Play_UI_Game_CombatTutorial_Outro",
+        "sources": [
+          "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:-709914998684617792",
+          "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:5636685610082278784"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03878.txtp",
+        "media": [
+          "945213179"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 107880156,
+    "names": [
+      {
+        "name": "Play_GUI_SettingsScreen_NotificationsToggle",
+        "sources": [
+          "autotagged.zip:autotagged/a74afa99834d2a8438c6fb7fff1b3328_2:1360404836744722380",
+          "autotagged.zip:autotagged/a74afa99834d2a8438c6fb7fff1b3328_2:7788324200618798107"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03923.txtp",
+        "media": [
+          "458631684"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 148466238,
+    "names": [
+      {
+        "name": "Play_UI_Game_Card_OneTimeEffect_Exit",
+        "sources": [
+          "autotagged.zip:autotagged/0989973a0b614164780930a0023bde0d_1:-5630865410163741413"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-03981.txtp",
+        "media": [
+          "175047855",
+          "108635014",
+          "223534624"
+        ]
+      }
+    ]
+  },
+  {
     "event_id": 166554182,
     "names": [
       {
@@ -33,6 +298,33 @@
     ]
   },
   {
+    "event_id": 188734644,
+    "names": [
+      {
+        "name": "Play_AutoGUI_PackOpening_Pack_Fall",
+        "sources": [
+          "autotagged.zip:autotagged/fff326009a7854d469094456704622ae_1:3730524433758035228"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04036.txtp",
+        "media": [
+          "952665292",
+          "562436794",
+          "782191534",
+          "824007194",
+          "969667151",
+          "574624559",
+          "262008266",
+          "1071928683"
+        ]
+      }
+    ]
+  },
+  {
     "event_id": 203130158,
     "names": [
       {
@@ -56,6 +348,3936 @@
     ]
   },
   {
+    "event_id": 219542088,
+    "names": [
+      {
+        "name": "Play_projectile_cactus_impact",
+        "sources": [
+          "autotagged.zip:autotagged/0041d3c61bb71437e986bf6b613f7981_1:-9216951015526546168"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04073.txtp",
+        "media": [
+          "302258532",
+          "384975981"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 226171326,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_damage",
+        "sources": [
+          "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:4614636916304327671"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04088.txtp",
+        "media": [
+          "418425032",
+          "1039505419",
+          "802852361"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 242079698,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-5976557597798354227"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04110.txtp",
+        "media": [
+          "154850490",
+          "404113",
+          "642496627"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 295332291,
+    "names": [
+      {
+        "name": "Stop_UI_SuperBlock_SpinnyWheel_Spin",
+        "sources": [
+          "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+          "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+          "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 313670876,
+    "names": [
+      {
+        "name": "Play_UI_Game_FloatingText_PlayNowOrLater_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/827ab6a268a38e1468485142c770c884_1:8211265278986223954"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04217.txtp",
+        "media": [
+          "56792076",
+          "439093359",
+          "648215121"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 356069002,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_Imp_damage",
+        "sources": [
+          "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:3809470994439305991"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04276.txtp",
+        "media": [
+          "590570618",
+          "907711897",
+          "400629339"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 356581626,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Take",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:5991524860586868128"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04277.txtp",
+        "media": [
+          "45181230",
+          "524479318",
+          "392895861",
+          "460858869",
+          "54585469",
+          "885155042"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 362096962,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Enter_VO_Jump",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6349444625793600257"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04281.txtp",
+        "media": [
+          "809844861",
+          "42442052",
+          "458779789"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 369221178,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_idle_tense",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:5416492805724779844"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04295.txtp",
+        "media": [
+          "108217029",
+          "998967821",
+          "485759977",
+          "779353332",
+          "195702635",
+          "529604361",
+          "484626072",
+          "41392150"
+        ]
+      },
+      {
+        "playlist": "Global_Data-04296.txtp",
+        "media": [
+          "108217029",
+          "998967821",
+          "485759977",
+          "779353332",
+          "195702635",
+          "529604361",
+          "484626072",
+          "41392150"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 391676665,
+    "names": [
+      {
+        "name": "Play_UI_Reward_Pack_Appear_Multiple",
+        "sources": [
+          "autotagged.zip:autotagged/974ba6d1e86b4d0499576106a769a62f_1:8223146933005840753"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 393680372,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Idle_Think",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:7134517781433046053"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04334.txtp",
+        "media": [
+          "23629640",
+          "816731697",
+          "588817514",
+          "64115316",
+          "366774024",
+          "562506678"
+        ]
+      },
+      {
+        "playlist": "Global_Data-04333.txtp",
+        "media": [
+          "64115316",
+          "366774024",
+          "562506678",
+          "23629640",
+          "816731697",
+          "588817514"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 396293265,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_Attack",
+        "sources": [
+          "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:-5181832198718993058"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04339.txtp",
+        "media": [
+          "892570688",
+          "45938151",
+          "54314561"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 396513622,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Peashooter_Attack",
+        "sources": [
+          "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-6695129446054181057",
+          "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-348074924712587590"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 418652376,
+    "names": [
+      {
+        "name": "Play_UI_Game_CombatTutorial_PlantAttack",
+        "sources": [
+          "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:3237983332738295878"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 423863078,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_DrumMajorZombie_die",
+        "sources": [
+          "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:7686579978151159020"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04378.txtp",
+        "media": [
+          "1003736845"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 436448523,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Idle_Think",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-5968304540784594901"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04392.txtp",
+        "media": [
+          "237672097",
+          "583691427",
+          "107420657"
+        ]
+      },
+      {
+        "playlist": "Global_Data-04393.txtp",
+        "media": [
+          "237672097",
+          "583691427",
+          "107420657"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 444334015,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_ThreePeater_Die",
+        "sources": [
+          "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:-6681003986098572333"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04402.txtp",
+        "media": [
+          "732927507"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 449615046,
+    "names": [
+      {
+        "name": "Play_UI_ScheduledEvent_Anim_BoostIcon_Refill",
+        "sources": [
+          "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:1270664877209212091"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04408.txtp",
+        "media": [
+          "829310029",
+          "1008963419"
+        ]
+      },
+      {
+        "playlist": "Global_Data-04409.txtp",
+        "media": [
+          "829310029",
+          "1008963419"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 462277108,
+    "names": [
+      {
+        "name": "Play_FX_Gravestone_Exit_Rumble",
+        "sources": [
+          "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-6980787405005678462"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04421.txtp",
+        "media": [
+          "51513762",
+          "121516651",
+          "459870605"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 469346861,
+    "names": [
+      {
+        "name": "Play_FX_SuperBlock_Zombies_Hit",
+        "sources": [
+          "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:-6110038483081973194",
+          "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:6871079974135200521"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04427.txtp",
+        "media": [
+          "371665413",
+          "708595354"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 476748281,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_Imp_enter",
+        "sources": [
+          "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-1755019342589466650"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04430.txtp",
+        "media": [
+          "212898586"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 516216560,
+    "names": [
+      {
+        "name": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway",
+        "sources": [
+          "autotagged.zip:autotagged/a764ab95ff0ccc040bd1983b0591b2cb_1:4615003585737510919"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04489.txtp",
+        "media": [
+          "867905334",
+          "31149803",
+          "706566861",
+          "69747718",
+          "296785385",
+          "453409298",
+          "476147090",
+          "572966174",
+          "600023706",
+          "637334043",
+          "770031779",
+          "794927618",
+          "901111460",
+          "1043770926"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 524599823,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Celebrate",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8947349409238384067"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04508.txtp",
+        "media": [
+          "110691960",
+          "277223408",
+          "46895805"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 538745404,
+    "names": [
+      {
+        "name": "Play_Crafting_Card_Sell",
+        "sources": [
+          "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:-3320896360212149254",
+          "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:4888215699139481153"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04527.txtp",
+        "media": [
+          "743177062"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 559221948,
+    "names": [
+      {
+        "name": "Play_NameEntry_InvalidName",
+        "sources": [
+          "autotagged.zip:autotagged/d23b26347561b47ed956c3c698f9fcc2_1:1739921032801681232"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 560792957,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Damage_02",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-8195822304275706698"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04559.txtp",
+        "media": [
+          "321044648",
+          "472641299",
+          "181563560",
+          "558091900",
+          "947153988",
+          "893150502",
+          "872245571",
+          "583209799",
+          "949614519",
+          "739888337"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 560792958,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Damage_01",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:7236453009333610301"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04560.txtp",
+        "media": [
+          "472641299",
+          "603948536",
+          "181563560",
+          "558091900",
+          "321044648",
+          "931933968",
+          "1066771757",
+          "544421133",
+          "925325036",
+          "784922686"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 577566549,
+    "names": [
+      {
+        "name": "Play_UI_CardInspectionPanel_Reveal",
+        "sources": [
+          "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:1311904937852809542"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04594.txtp",
+        "media": [
+          "196343655",
+          "247107017"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 592150286,
+    "names": [
+      {
+        "name": "Play_FX_Gravestone_Enter_Rumble",
+        "sources": [
+          "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-4909661019065367264"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04614.txtp",
+        "media": [
+          "60597428",
+          "81624317"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 610102319,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_Imp_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-31437728944379797"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04646.txtp",
+        "media": [
+          "266176549"
+        ]
+      },
+      {
+        "playlist": "Global_Data-04647.txtp",
+        "media": [
+          "266176549"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 615544466,
+    "names": [
+      {
+        "name": "Play_UI_Game_BrainCounter_Increment",
+        "sources": [
+          "autotagged.zip:autotagged/f1782cc01e347064bac9aea84daa0f33_1:7206584884832832518"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04650.txtp",
+        "media": [
+          "74849631"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 626288602,
+    "names": [
+      {
+        "name": "Play_Projectile_meleeStandard_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/7288d6017b6daaf48b75acfe0fe1945e_1:-6422170666729621031"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 628688461,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_Imp_die",
+        "sources": [
+          "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-5167930500450245662"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04678.txtp",
+        "media": [
+          "595165934"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 650415726,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Block_Start",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8254977313004188852"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04723.txtp",
+        "media": [
+          "1047371238",
+          "233188173",
+          "900719352"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 673879081,
+    "names": [
+      {
+        "name": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/ae3553f0bb0d15940af69072e860bd57_1:6293074978492253870"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04756.txtp",
+        "media": [
+          "151493579",
+          "96556148",
+          "387056226",
+          "372582173",
+          "692772719"
+        ]
+      },
+      {
+        "playlist": "Global_Data-04757.txtp",
+        "media": [
+          "151493579",
+          "96556148",
+          "387056226",
+          "372582173",
+          "692772719"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 699118956,
+    "names": [
+      {
+        "name": "Play_projectile_groundpound_enter",
+        "sources": [
+          "autotagged.zip:autotagged/724e6276fa5904c43933f256f9a1a925_1:-6644480334347897978"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 704225894,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Idle_02",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-2859858458604232335"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04808.txtp",
+        "media": [
+          "921666606",
+          "303603870",
+          "1055893935"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 716974425,
+    "names": [
+      {
+        "name": "Play_UI_PlantHQButton_LenseFlare",
+        "sources": [
+          "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 727419294,
+    "names": [
+      {
+        "name": "Play_projectile_meleeStandard_impact",
+        "sources": [
+          "autotagged.zip:autotagged/7288d6017b6daaf48b75acfe0fe1945e_1:6899458254194538629"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04851.txtp",
+        "media": [
+          "793386185"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 765794415,
+    "names": [
+      {
+        "name": "Play_projectile_cabbagepult_impact",
+        "sources": [
+          "autotagged.zip:autotagged/968cde21230d2db4a83201d8cf0dc4bf_1:3752851421933737612"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 776291749,
+    "names": [
+      {
+        "name": "Play_UI_Game_Card_Spin",
+        "sources": [
+          "autotagged.zip:autotagged/c9c901749690b72459384123ea03f2ae_1:-1661146720313104673"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04921.txtp",
+        "media": [
+          "236595667",
+          "625334124"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 826887772,
+    "names": [
+      {
+        "name": "Play_UI_PVP_CountdownTimer_Opponent_Increment",
+        "sources": [
+          "autotagged.zip:autotagged/scene_827ab6a268a38e1468485142c770c884_34:577"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04989.txtp",
+        "media": [
+          "175817107",
+          "489625010"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 828179073,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Peashooter_Damage",
+        "sources": [
+          "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:3398972976681270446"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-04993.txtp",
+        "media": [
+          "136379985",
+          "620300591"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 854649591,
+    "names": [
+      {
+        "name": "Play_UI_Game_LifeCounter_Shield_02_use",
+        "sources": [
+          "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:3780256341527127032",
+          "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:5457136690452787712"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05019.txtp",
+        "media": [
+          "469351501"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 885932782,
+    "names": [
+      {
+        "name": "Play_Card_SignaturePower_Zombie_Cyborg_ShrinkRay",
+        "sources": [
+          "autotagged.zip:autotagged/3711adc2dde3f234ca997737c4eca8f9_1:6272761128555185417"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05059.txtp",
+        "media": [
+          "714621054",
+          "917743857",
+          "417418774",
+          "25558220",
+          "108514808",
+          "528147247",
+          "760762439",
+          "825187851",
+          "931455862",
+          "931755136",
+          "956586590"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 892233727,
+    "names": [
+      {
+        "name": "Play_UI_ZombieHQButton_Unlock",
+        "sources": [
+          "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:2155423209799338354"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05069.txtp",
+        "media": [
+          "316982699"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 923511214,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_DrumMajorZombie_enter",
+        "sources": [
+          "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:1453672003389791569"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05104.txtp",
+        "media": [
+          "561947729"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 947118973,
+    "names": [
+      {
+        "name": "Play_Fx_Freeze_Exit",
+        "sources": [
+          "autotagged.zip:autotagged/235f11e08bea3c843b643a60b23aea9b_1:-753560608999865410"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05137.txtp",
+        "media": [
+          "473190154",
+          "452546410",
+          "634003653"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 948415796,
+    "names": [
+      {
+        "name": "Play_UI_Game_FloatingText_TextHint_Appear",
+        "sources": [
+          "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-7975012760158969465",
+          "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-1837119518815215396",
+          "autotagged.zip:autotagged/e985dba4652bcc942b43aaa14d1762c8_1:-1630337451256297914"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 951145094,
+    "names": [
+      {
+        "name": "Play_projectile_MeleeAttack",
+        "sources": [
+          "autotagged.zip:autotagged/6685493486bf172469c9e1426dbb28da_1:-7976485225720703311"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05146.txtp",
+        "media": [
+          "77787819",
+          "405882181",
+          "75657817"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 982795962,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:6648251322629341353"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05187.txtp",
+        "media": [
+          "455842716",
+          "1049135645",
+          "352383980"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1006724196,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_damage_02",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-5193354256419534656"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05229.txtp",
+        "media": [
+          "589082310",
+          "897888848",
+          "1036734831",
+          "939694556",
+          "165043523"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1006724199,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_damage_01",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-5721421838840521365"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05230.txtp",
+        "media": [
+          "300312885",
+          "827437123",
+          "1040358135",
+          "509455408",
+          "273476475"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1014552241,
+    "names": [
+      {
+        "name": "Play_UI_SuperBlock_Meter_Plant_PopUp_Beep_DoubleCharge",
+        "sources": [
+          "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1029744011,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_KiteScientist_damage",
+        "sources": [
+          "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:6505198326559798541"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05262.txtp",
+        "media": [
+          "88698041",
+          "32031817",
+          "980090580"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1030039849,
+    "names": [
+      {
+        "name": "Play_FX_SuperBlock_Zombies_Enter_Whoosh",
+        "sources": [
+          "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:1298622369546284110",
+          "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5278932832955649843"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05263.txtp",
+        "media": [
+          "651821206",
+          "804088518",
+          "73703079",
+          "20525461",
+          "223762415",
+          "185452198"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1035067532,
+    "names": [
+      {
+        "name": "Play_UI_CrazyDave_ShowBackground",
+        "sources": [
+          "autotagged.zip:autotagged/a8b64520fd1d4cb44a989e58c8c02ad4_1:3393110908326381435"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1090962876,
+    "names": [
+      {
+        "name": "Play_UI_CardInspectionAbilityTooltip_Show",
+        "sources": [
+          "autotagged.zip:autotagged/f8c519c022fd38b4e8861e971f3400c0_1:297948686809805674"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1095827277,
+    "names": [
+      {
+        "name": "Play_Fx_DeathPoof_Explode",
+        "sources": [
+          "autotagged.zip:autotagged/c97e9d304b0668a488578db8b5a5f9da_1:-5300310252627307591"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05360.txtp",
+        "media": [
+          "307328441",
+          "412760277"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1102871643,
+    "names": [
+      {
+        "name": "Play_UI_PackOpening_PackOpeningCards_ShownHero",
+        "sources": [
+          "autotagged.zip:autotagged/708a0b164d143384e8aa45e25916b01f_1:5605683980411958669"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1112493188,
+    "names": [
+      {
+        "name": "Play_versus_screen_interstitial",
+        "sources": [
+          "autotagged.zip:autotagged/8158a4859550e33449f56acb236a5107_1:5810252774453086033"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05384.txtp",
+        "media": [
+          "316768904",
+          "108602024",
+          "1024191794",
+          "736425202",
+          "1032659856",
+          "899598896"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1114987128,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Idle_03_VO_Intro",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6146116246296874525"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05389.txtp",
+        "media": [
+          "261282735",
+          "801482390",
+          "93269651",
+          "732406126",
+          "660571919"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1129929388,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Idle_01",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-2834217041763645924",
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:5174064521389690544"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05409.txtp",
+        "media": [
+          "667238601",
+          "1173307",
+          "198246112",
+          "255265726",
+          "48035786"
+        ]
+      },
+      {
+        "playlist": "Global_Data-05408.txtp",
+        "media": [
+          "667238601",
+          "1173307",
+          "198246112",
+          "255265726",
+          "48035786"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1129929391,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_idle_02",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:3843208727410881547"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05411.txtp",
+        "media": [
+          "29208875",
+          "170305650",
+          "415979911",
+          "219520338",
+          "665128987",
+          "608131037",
+          "233846796",
+          "769206747",
+          "340199552",
+          "1030349339"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1181503786,
+    "names": [
+      {
+        "name": "Play_ScheduledEvent_RewardCollectTweenStart",
+        "sources": [
+          "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:4926671309036298020"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05476.txtp",
+        "media": [
+          "50026381",
+          "70080798",
+          "214832257",
+          "634635720",
+          "625334124",
+          "268370762",
+          "260796502"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1202359619,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Idle_Think",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:4492854491929386331"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05502.txtp",
+        "media": [
+          "163556372",
+          "497203890",
+          "937639004"
+        ]
+      },
+      {
+        "playlist": "Global_Data-05501.txtp",
+        "media": [
+          "163556372",
+          "497203890",
+          "937639004"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1243205806,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Cattail_die",
+        "sources": [
+          "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:8716592191314810566"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05550.txtp",
+        "media": [
+          "821828877"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1260450602,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Win",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-2079178045519584227"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05585.txtp",
+        "media": [
+          "240932549",
+          "216564661",
+          "202619258"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1263023553,
+    "names": [
+      {
+        "name": "Play_UI_SuperBlock_SpinnyWheel_Spin",
+        "sources": [
+          "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+          "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+          "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05591.txtp",
+        "media": [
+          "346170625",
+          "844113394"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1263986715,
+    "names": [
+      {
+        "name": "Play_UI_SuperBlock_Meter_Appear",
+        "sources": [
+          "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+          "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+          "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05595.txtp",
+        "media": [
+          "611373215"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1271695743,
+    "names": [
+      {
+        "name": "Play_DeckEditor_ScrollToFocus",
+        "sources": [
+          "autotagged.zip:autotagged/c55e62fe440a81f44a5fca6b870e347d_1:8562417725984614144"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05604.txtp",
+        "media": [
+          "119289316",
+          "105723125",
+          "261105260",
+          "635635737"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1272414812,
+    "names": [
+      {
+        "name": "Play_UI_CrazyDave_Outro",
+        "sources": [
+          "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:7072291430411382371"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1280445594,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Attack_Start",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-1464282411977278534"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05614.txtp",
+        "media": [
+          "952639496",
+          "501218356",
+          "389270016"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1283974891,
+    "names": [
+      {
+        "name": "Play_UI_CrazyDave_HideSpeechBubble",
+        "sources": [
+          "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:-5366166829687322707"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1289743657,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_die",
+        "sources": [
+          "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:7634699069462386726"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05626.txtp",
+        "media": [
+          "439611988"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1295179371,
+    "names": [
+      {
+        "name": "Play_projectile_groundpound_shoot",
+        "sources": [
+          "autotagged.zip:autotagged/724e6276fa5904c43933f256f9a1a925_1:-1804078835405597444"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1310033344,
+    "names": [
+      {
+        "name": "Play_FX_Gravestone_Exit_Break",
+        "sources": [
+          "autotagged.zip:autotagged/af86189a2fa56f64f9bd61252b494760_1:-6980787405005678462"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05664.txtp",
+        "media": [
+          "78572957",
+          "650898231"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1314508625,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Take",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-1687131943843526718"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05669.txtp",
+        "media": [
+          "447418353",
+          "225662637",
+          "234036212"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1315678219,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Win",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-424338742387094210"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05670.txtp",
+        "media": [
+          "200273050",
+          "592958493",
+          "137070883"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1321402518,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Lose_Start",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:6056750255626252697"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05678.txtp",
+        "media": [
+          "240573275",
+          "544851655",
+          "1064833091"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1344599039,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_DrumMajorZombie_damage",
+        "sources": [
+          "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:4560363516142655474"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05725.txtp",
+        "media": [
+          "188628942",
+          "370603336",
+          "850560919"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1379120651,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_ThreePeater_Attack",
+        "sources": [
+          "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:-7993936064568113971",
+          "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:7786497272949969073"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05765.txtp",
+        "media": [
+          "563499400",
+          "656990213",
+          "466730448"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1392002543,
+    "names": [
+      {
+        "name": "Play_Card_SignaturePower_Zombie_Cyborg_ShrinkRay_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/3711adc2dde3f234ca997737c4eca8f9_1:-7416180350616766278"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1393896312,
+    "names": [
+      {
+        "name": "Play_projectile_groundpound_impact",
+        "sources": [
+          "autotagged.zip:autotagged/724e6276fa5904c43933f256f9a1a925_1:-1586476827068421085"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05782.txtp",
+        "media": [
+          "680997486"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1414327124,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_KiteScientist_attack",
+        "sources": [
+          "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-6852569421882461486"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05818.txtp",
+        "media": [
+          "122085821",
+          "528134152",
+          "110523436"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1414687463,
+    "names": [
+      {
+        "name": "Play_UI_CardInspectionAbilityTooltip_Hide",
+        "sources": [
+          "autotagged.zip:autotagged/f8c519c022fd38b4e8861e971f3400c0_1:-6364580313506513850"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1436175259,
+    "names": [
+      {
+        "name": "Play_FX_SuperBlock_Zombies_Exit_Whoosh",
+        "sources": [
+          "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:4884580535354125372",
+          "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5469507307827183616"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1448259675,
+    "names": [
+      {
+        "name": "Play_UI_Game_PhaseIndicator_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/b4b0f86dde58b984a93a73ac090433a3_1:-3830171431119692796"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1487424900,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Idle_01",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-1034807257804718873"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1487424903,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Idle_02",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-4346697480795121349"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-05931.txtp",
+        "media": [
+          "773274040",
+          "1016618972",
+          "514613536"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1562292816,
+    "names": [
+      {
+        "name": "Play_UI_CrazyDave_ShowSpeechBubble",
+        "sources": [
+          "autotagged.zip:autotagged/06486671a180f2a488f43c3abae7c02c_1:6710066750306911369"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06017.txtp",
+        "media": [
+          "732996035",
+          "31227238",
+          "214832257",
+          "331570510"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1563800639,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_power_activated",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-5782279742770218323"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06038.txtp",
+        "media": [
+          "796573042",
+          "741329060",
+          "960869757"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1586372704,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_Swabbie_Attack",
+        "sources": [
+          "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-6214382524423520623",
+          "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-3858522691198075703"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06083.txtp",
+        "media": [
+          "226828073",
+          "694282869",
+          "630909590"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1591630324,
+    "names": [
+      {
+        "name": "Play_Projectile_GreenShadow_Impact",
+        "sources": [
+          "autotagged.zip:autotagged/563ae741208dbc04e884b4119135f5e0_1:-4528090848317998919"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06093.txtp",
+        "media": [
+          "941285542",
+          "1021925868",
+          "638259709"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1594220084,
+    "names": [
+      {
+        "name": "Play_UI_Game_FloatingText_PlayNowOrLater_Idle_Loop_Start",
+        "sources": [
+          "autotagged.zip:autotagged/827ab6a268a38e1468485142c770c884_1:-2786685958208723351"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06098.txtp",
+        "media": [
+          "256283982"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1599788005,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Block_End",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-8254977313004188852"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06110.txtp",
+        "media": [
+          "27858374",
+          "554677013",
+          "800999600"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1617913972,
+    "names": [
+      {
+        "name": "Play_FX_SuperBlock_Zombies_Enter_Appear",
+        "sources": [
+          "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:1298622369546284110",
+          "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5278932832955649843"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06138.txtp",
+        "media": [
+          "94491800",
+          "494433537",
+          "691946152"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1637134829,
+    "names": [
+      {
+        "name": "Play_UI_Game_CombatTutorial_ZombieHealth",
+        "sources": [
+          "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:6598122458625137441"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1695136672,
+    "names": [
+      {
+        "name": "Play_Card_Superpower_Zombie_CutDownToSize_Attack",
+        "sources": [
+          "autotagged.zip:autotagged/1427271c8e9ff5d4ebf5d91e5fdbf97e_1:20462599378624972"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06240.txtp",
+        "media": [
+          "824591995"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1709284934,
+    "names": [
+      {
+        "name": "Play_Chat_OutgoingMessage",
+        "sources": [
+          "autotagged.zip:autotagged/334f55099051c48f2b46126d064773fd_1:801991745416367416"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1709872979,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_ThreePeater_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:-7206976168663764253"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06262.txtp",
+        "media": [
+          "615212803"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1748203686,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Nod",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-7358007867807770825"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06306.txtp",
+        "media": [
+          "371255178",
+          "519775227",
+          "330938224"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1770504759,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Repeater_damage",
+        "sources": [
+          "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:7193926920846220782"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06337.txtp",
+        "media": [
+          "965259369",
+          "507500351",
+          "943103241"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1791740489,
+    "names": [
+      {
+        "name": "Play_Chat_SystemMessage",
+        "sources": [
+          "autotagged.zip:autotagged/334f55099051c48f2b46126d064773fd_1:801991745416367416"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1800269581,
+    "names": [
+      {
+        "name": "Play_UI_Game_SunCounter_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/45580a51d9fcbbb4b8fd4717a6dd0324_1:-9005792449250371909",
+          "autotagged.zip:autotagged/45580a51d9fcbbb4b8fd4717a6dd0324_1:-6795621663051222448"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06368.txtp",
+        "media": [
+          "58554194",
+          "895328566",
+          "56792076"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1804209615,
+    "names": [
+      {
+        "name": "Play_UI_Game_Lane_Square_Exit",
+        "sources": [
+          "autotagged.zip:autotagged/b9cfa740d04899c44a3e3609d064417f_1:9083240282591589044"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06371.txtp",
+        "media": [
+          "204731577"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1810895965,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Lose_End",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:6056750255626252697"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06384.txtp",
+        "media": [
+          "210988320",
+          "257245903",
+          "306759770"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1823430748,
+    "names": [
+      {
+        "name": "Play_Projectile_cactus_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/0041d3c61bb71437e986bf6b613f7981_1:3766751114006463906"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1854652515,
+    "names": [
+      {
+        "name": "Play_UI_Game_TwoLane_Arrow_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/cff13743d98b91547ba4c7e35503dc15_1:194503232861107069"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06436.txtp",
+        "media": [
+          "659924441"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1860068017,
+    "names": [
+      {
+        "name": "Play_UI_ScheduledEvent_Anim_BoostIcon_Deplete",
+        "sources": [
+          "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:1531521009455568512"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06443.txtp",
+        "media": [
+          "847164034",
+          "235502729",
+          "289530353",
+          "659750621",
+          "1008963419"
+        ]
+      },
+      {
+        "playlist": "Global_Data-06442.txtp",
+        "media": [
+          "847164034",
+          "235502729",
+          "289530353",
+          "659750621",
+          "1008963419"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1890745998,
+    "names": [
+      {
+        "name": "Play_UI_Game_LifeCounter_Shield_03_use",
+        "sources": [
+          "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:-8251373713108776584",
+          "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:2623666372261003345"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06490.txtp",
+        "media": [
+          "248150261",
+          "155582050",
+          "687530576"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1909530998,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_Special",
+        "sources": [
+          "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:8706630076750676448"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06518.txtp",
+        "media": [
+          "636450276"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1928392954,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Repeater_idle",
+        "sources": [
+          "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:-6777753613088447594"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1928943798,
+    "names": [
+      {
+        "name": "Play_projectile_cabbagepult_shoot",
+        "sources": [
+          "autotagged.zip:autotagged/968cde21230d2db4a83201d8cf0dc4bf_1:-1493036964308819447"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 1933691705,
+    "names": [
+      {
+        "name": "Play_Card_SignaturePower_Zombie_SuperBrainz_CarriedAway_Streak",
+        "sources": [
+          "autotagged.zip:autotagged/c52a1ad1388309542a5e0f80ca6820e7_1:-3954976516835376556",
+          "autotagged.zip:autotagged/c52a1ad1388309542a5e0f80ca6820e7_1:7333018075207094694"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06545.txtp",
+        "media": [
+          "847167430",
+          "698210845",
+          "905705733"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1949945173,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_enter",
+        "sources": [
+          "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:-9058462830772604799"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06586.txtp",
+        "media": [
+          "613182124"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1975967233,
+    "names": [
+      {
+        "name": "Play_PackOpening_PackMesh_Open",
+        "sources": [
+          "autotagged.zip:autotagged/ef5b2c713a6b1df41adbc8c14fc19b8e_1:5772322850504215752"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06611.txtp",
+        "media": [
+          "582865929",
+          "656293615",
+          "420168340",
+          "323267265",
+          "1055681975",
+          "1059071067",
+          "782395043",
+          "574624559",
+          "262008266",
+          "1071928683",
+          "803231190",
+          "86186330",
+          "407442627"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 1998403118,
+    "names": [
+      {
+        "name": "Play_UI_Game_BrainCounter_Decrement",
+        "sources": [
+          "autotagged.zip:autotagged/f1782cc01e347064bac9aea84daa0f33_1:4461914983212678031"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06643.txtp",
+        "media": [
+          "420562696"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2025689889,
+    "names": [
+      {
+        "name": "Play_UI_Game_OneLane_Arrow_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/c676e2528f6135548980837ab3438bde_1:925363412400113388"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06680.txtp",
+        "media": [
+          "659924441"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2039149536,
+    "names": [
+      {
+        "name": "Play_UI_CrazyDave_ArrowLoop",
+        "sources": [
+          "autotagged.zip:autotagged/a8b64520fd1d4cb44a989e58c8c02ad4_1:1651562013873572626"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2062485383,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Celebrate",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:4048057555171529971"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2076966450,
+    "names": [
+      {
+        "name": "Play_UI_PlantHQButton_Unlock",
+        "sources": [
+          "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-2419668847790242318"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2080118586,
+    "names": [
+      {
+        "name": "Play_Card_Trick_Plant_Fertilize_Attack",
+        "sources": [
+          "autotagged.zip:autotagged/cb18a43009ace1e419f1f641c77f8656_1:-6940233275244259126"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06755.txtp",
+        "media": [
+          "76050479"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2084451029,
+    "names": [
+      {
+        "name": "ScreenLoaded_PackOpening_CardsReveal",
+        "sources": [
+          "autotagged.zip:autotagged/c55e62fe440a81f44a5fca6b870e347d_1:-7966317151611872806"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2089208167,
+    "names": [
+      {
+        "name": "Play_UI_Game_Lane_DirtRoll_Start_Loop",
+        "sources": [
+          "autotagged.zip:autotagged/198193b5baf0f0a45889cee42dbb6577_1:-4219748514510909026"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06776.txtp",
+        "media": [
+          "705373186",
+          "957581382"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2120725231,
+    "names": [
+      {
+        "name": "Play_UI_SuperBlock_Meter_Whoosh_Out",
+        "sources": [
+          "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655",
+          "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274",
+          "autotagged.zip:autotagged/dd1e036689a6b4d1a9e6b72d2e2dbc5d_1:896287375645119187"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06819.txtp",
+        "media": [
+          "895328566"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2120801146,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Power_Activated",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:6071980994408366475"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-06820.txtp",
+        "media": [
+          "16216601",
+          "311902689",
+          "338178969"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2123139239,
+    "names": [
+      {
+        "name": "Play_UI_Game_CombatTutorial_TookDamage",
+        "sources": [
+          "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:-6543866603259499034"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2173199021,
+    "names": [
+      {
+        "name": "Play_projectile_meleeStandard_shoot",
+        "sources": [
+          "autotagged.zip:autotagged/7288d6017b6daaf48b75acfe0fe1945e_1:4280752533129308353"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2259398706,
+    "names": [
+      {
+        "name": "Play_NameEntry_DuplicateName",
+        "sources": [
+          "autotagged.zip:autotagged/d23b26347561b47ed956c3c698f9fcc2_1:1739921032801681232"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2274440904,
+    "names": [
+      {
+        "name": "Play_HeroNarrative_WallKnight_Pg1_Panel2",
+        "sources": [
+          "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07035.txtp",
+        "media": [
+          "63844450",
+          "88601413"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2274440905,
+    "names": [
+      {
+        "name": "Play_HeroNarrative_WallKnight_Pg1_Panel3",
+        "sources": [
+          "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07036.txtp",
+        "media": [
+          "410742053",
+          "455673180",
+          "603819882"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2274440906,
+    "names": [
+      {
+        "name": "Play_HeroNarrative_WallKnight_Pg1_Panel0",
+        "sources": [
+          "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2274440907,
+    "names": [
+      {
+        "name": "Play_HeroNarrative_WallKnight_Pg1_Panel1",
+        "sources": [
+          "autotagged.zip:autotagged/028202637ec1c824084a1c17523e5b5f_1:-1227181407641786502"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07038.txtp",
+        "media": [
+          "59986324",
+          "219309898"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2280410609,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Attack_Start",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07050.txtp",
+        "media": [
+          "35504028",
+          "971894272",
+          "134911389"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2282731872,
+    "names": [
+      {
+        "name": "Play_Crafting_Container_Outro",
+        "sources": [
+          "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:8428274229570586541"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07058.txtp",
+        "media": [
+          "48306010",
+          "426780210"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2287585107,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_idle_KO",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:3252642943622605494"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07063.txtp",
+        "media": [
+          "39817625",
+          "290669835",
+          "467847663",
+          "459122058",
+          "577659952",
+          "137384759"
+        ]
+      },
+      {
+        "playlist": "Global_Data-07062.txtp",
+        "media": [
+          "39817625",
+          "290669835",
+          "467847663",
+          "459122058",
+          "577659952",
+          "137384759"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2311846532,
+    "names": [
+      {
+        "name": "Play_projectile_lightning_shoot",
+        "sources": [
+          "autotagged.zip:autotagged/d05b0cba6ac31d84e812b823912b820c_1:-6414116208695885012"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2314936350,
+    "names": [
+      {
+        "name": "Play_UI_CardInspectionPanel_Hide",
+        "sources": [
+          "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:-6838574262192047633"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2346469383,
+    "names": [
+      {
+        "name": "Play_UI_SuperBlock_Meter_Plant_PopUp_Beep_MiniCharge",
+        "sources": [
+          "autotagged.zip:autotagged/adb980b8526960d49b1dd7de365324dc_1:-439024702354766274"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2396497749,
+    "names": [
+      {
+        "name": "Play_UI_VersusScreen_Swirl",
+        "sources": [
+          "autotagged.zip:autotagged/8158a4859550e33449f56acb236a5107_1:5810252774453086033"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07253.txtp",
+        "media": [
+          "212994883",
+          "1040018333"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2424231864,
+    "names": [
+      {
+        "name": "Play_projectile_mud_shoot",
+        "sources": [
+          "autotagged.zip:autotagged/12685b5042ef5e2459c4d38e6a6b87b4_1:2066458882775386395"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2445143383,
+    "names": [
+      {
+        "name": "Play_UI_ScheduledEvent_Anim_RewardCard_Display",
+        "sources": [
+          "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:2436378354621696297",
+          "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:779716881911040220"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2447225368,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_DrumMajorZombie_attack",
+        "sources": [
+          "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:446188240935536036",
+          "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:5843730558208698102"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07314.txtp",
+        "media": [
+          "782010091",
+          "415160420",
+          "792250927"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2476845495,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Power_Activated",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-7320581332862174707"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07402.txtp",
+        "media": [
+          "304341299",
+          "649568677",
+          "908163530"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2478605139,
+    "names": [
+      {
+        "name": "Play_Card_Superpower_Plant_BigChill_Attack",
+        "sources": [
+          "autotagged.zip:autotagged/cc1a0350652d1184cb2f6b801d7020c2_1:1125155734424849147"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07404.txtp",
+        "media": [
+          "268214407"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2518489062,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_Swabbie_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-3185357395368695787"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07457.txtp",
+        "media": [
+          "559144846"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2522931703,
+    "names": [
+      {
+        "name": "Play_UI_Game_LaneCombatOverlay_Arrow_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-5062141261015593152",
+          "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-4316742359541244199",
+          "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-2470768799138075425",
+          "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:1749139051864731612",
+          "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:4894401750965235700",
+          "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:7690771863327799790"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07460.txtp",
+        "media": [
+          "71609263"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2524104704,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Peashooter_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-242698885114217723"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2566916020,
+    "names": [
+      {
+        "name": "Play_UI_VersusScreen_Close",
+        "sources": [
+          "autotagged.zip:autotagged/8158a4859550e33449f56acb236a5107_1:5810252774453086033"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2574704507,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Enter_SFX",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6349444625793600257"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07525.txtp",
+        "media": [
+          "893112131"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2584721986,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_KiteScientist_enter",
+        "sources": [
+          "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-8161203061052841474"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07543.txtp",
+        "media": [
+          "429970824"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2588528008,
+    "names": [
+      {
+        "name": "Play_GUI_SettingScreen_MusicVolume_SliderChange",
+        "sources": [
+          "autotagged.zip:autotagged/a74afa99834d2a8438c6fb7fff1b3328_2:8319371544111019237"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07548.txtp",
+        "media": [
+          "454216926"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2602071927,
+    "names": [
+      {
+        "name": "Play_UI_Game_BrainCounter_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/653d83f0db23a704ca6cbfee6d5fa1b8_1:1557742047428579471",
+          "autotagged.zip:autotagged/653d83f0db23a704ca6cbfee6d5fa1b8_1:2901343808213435332"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07563.txtp",
+        "media": [
+          "889066946"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2634223824,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Cattail_Attack",
+        "sources": [
+          "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:3682030183596277220",
+          "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:7062040406758389709"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07593.txtp",
+        "media": [
+          "933241356",
+          "1071536108",
+          "686212784"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2650042831,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_growshroom_die",
+        "sources": [
+          "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-6372548429807835026"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2650205627,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_growshroom_attack",
+        "sources": [
+          "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:2842550732853352894"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07603.txtp",
+        "media": [
+          "647989952",
+          "485932503",
+          "682522907"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2663139773,
+    "names": [
+      {
+        "name": "Play_Card_Superpower_Plant_BigChill_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/cc1a0350652d1184cb2f6b801d7020c2_1:8117539480425604130"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2678290500,
+    "names": [
+      {
+        "name": "Play_Fx_Buff",
+        "sources": [
+          "autotagged.zip:autotagged/f0d1cb15fab2da645be36656d919fcd7_1:-6422815558464870990"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07633.txtp",
+        "media": [
+          "307328441",
+          "372232958"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2724121520,
+    "names": [
+      {
+        "name": "Play_Chat_IncomingMessage",
+        "sources": [
+          "autotagged.zip:autotagged/334f55099051c48f2b46126d064773fd_1:801991745416367416"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2724991883,
+    "names": [
+      {
+        "name": "Play_UI_Game_Card_TargetHighlight_Disable",
+        "sources": [
+          "autotagged.zip:autotagged/36129c1db772965459a35a56acd4fa18_1:-1398608480898507546"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07684.txtp",
+        "media": [
+          "746233682"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2728388422,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_KiteScientist_idle",
+        "sources": [
+          "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-4921286037358766490"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07697.txtp",
+        "media": [
+          "90999546"
+        ]
+      },
+      {
+        "playlist": "Global_Data-07696.txtp",
+        "media": [
+          "90999546"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2732686098,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Attack_End",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:2167543941211389572"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07707.txtp",
+        "media": [
+          "848505940",
+          "795963979",
+          "302089006"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2740938690,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Win",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-4827572532629664860"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07721.txtp",
+        "media": [
+          "110691960",
+          "277223408",
+          "1021156930"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2741898516,
+    "names": [
+      {
+        "name": "Play_UI_Game_LifeCounter_Shield_01_use",
+        "sources": [
+          "autotagged.zip:autotagged/d8af73319f46f25419484aa29b236e3b_1:-3418715057188148458"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2778261004,
+    "names": [
+      {
+        "name": "Play_UI_PVP_CountdownTimer_Player_Increment",
+        "sources": [
+          "autotagged.zip:autotagged/16196bc55f6b6524d8e95466ff2d752c_1:-4491031267448126558",
+          "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-98257490164531743",
+          "autotagged.zip:autotagged/scene_580870c0e5b04334db5e9d56e38459bd_31:260",
+          "autotagged.zip:autotagged/scene_827ab6a268a38e1468485142c770c884_34:635"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07752.txtp",
+        "media": [
+          "175817107",
+          "489625010"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2805171512,
+    "names": [
+      {
+        "name": "Play_Crafting_Card_Buy",
+        "sources": [
+          "autotagged.zip:autotagged/99243c22e52b9c7418fe3b43c8b024d2_1:-8653061989579824574",
+          "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:5533334077620535454"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07792.txtp",
+        "media": [
+          "35581719"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2812273670,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Celebrate",
+        "sources": [
+          "autotagged.zip:autotagged/a7cf65fb0864c9449b32b423b339055a_1:-8706436975516374069"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07805.txtp",
+        "media": [
+          "86733489",
+          "721237225",
+          "233699894"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2821144138,
+    "names": [
+      {
+        "name": "Play_Card_Superpower_Zombie_CutDownToSize_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/1427271c8e9ff5d4ebf5d91e5fdbf97e_1:-8083073763218841858"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07820.txtp",
+        "media": [
+          "157265072"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2832730301,
+    "names": [
+      {
+        "name": "Play_ScheduledEvent_RewardDisplayTweenEnd",
+        "sources": [
+          "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:4926671309036298020"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2839417662,
+    "names": [
+      {
+        "name": "Play_UI_Game_FloatingText_PlayNowOrLater_Exit",
+        "sources": [
+          "autotagged.zip:autotagged/827ab6a268a38e1468485142c770c884_1:-5291293428809942377"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2869587122,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_DrumMajorZombie_idle",
+        "sources": [
+          "autotagged.zip:autotagged/0679c6a8e80612c4bb72cf9031c201c8_1:-1993957331058674799"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07884.txtp",
+        "media": [
+          "607657194",
+          "671477159"
+        ]
+      },
+      {
+        "playlist": "Global_Data-07885.txtp",
+        "media": [
+          "607657194",
+          "671477159"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2915851329,
+    "names": [
+      {
+        "name": "Play_Projectile_Lightning_Impact",
+        "sources": [
+          "autotagged.zip:autotagged/4887623ad9330d94688602731fb1a2ba_1:9133879516248604557"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07944.txtp",
+        "media": [
+          "99215022",
+          "278908998",
+          "580007790"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2916598144,
+    "names": [
+      {
+        "name": "Play_GUI_SettingScreen_SFXVolume_SliderChange",
+        "sources": [
+          "autotagged.zip:autotagged/a74afa99834d2a8438c6fb7fff1b3328_2:816332765906044257"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-07949.txtp",
+        "media": [
+          "154960464"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2942676543,
+    "names": [
+      {
+        "name": "Play_UI_Game_LaneCombatOverlay_Arrow_Exit",
+        "sources": [
+          "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:-5514458770071024513",
+          "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:1491275143970611068",
+          "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:6334220660256118178",
+          "autotagged.zip:autotagged/a79ef720e08fcaa43b1191c583a82ee9_1:7126924475546654351"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08276.txtp",
+        "media": [
+          "678815502"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2947426535,
+    "names": [
+      {
+        "name": "Play_Projectile_GreenShadow_Shoot",
+        "sources": [
+          "autotagged.zip:autotagged/563ae741208dbc04e884b4119135f5e0_1:3222025054296535235"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 2966566889,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_Take",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:-1423050320591939433"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08305.txtp",
+        "media": [
+          "726939338",
+          "472751963",
+          "638723459"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2982013686,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Enter_VO_Stand",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6349444625793600257"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08325.txtp",
+        "media": [
+          "47140729",
+          "93852026",
+          "1047160544"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2996318072,
+    "names": [
+      {
+        "name": "Play_Card_Superpower_Zombie_Telepathy_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/a49855f28e0a1a640aa9689e6a259af1_1:629485571432929223",
+          "autotagged.zip:autotagged/a49855f28e0a1a640aa9689e6a259af1_1:3587272702841763404"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08343.txtp",
+        "media": [
+          "646291133"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 2998623549,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Idle_Tense",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-7162001050529246985"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3000215657,
+    "names": [
+      {
+        "name": "Play_projectile_repeater_enter",
+        "sources": [
+          "autotagged.zip:autotagged/c75aa890666925144a38dc460b1cde37_1:-2661523577820186905"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3010029575,
+    "names": [
+      {
+        "name": "Play_Card_Superpower_Plant_Embiggen_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/485b948168a4cc64bbfdddbe1d9131af_1:8662879502360231971"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08354.txtp",
+        "media": [
+          "770058579"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3038513522,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_ImpThrowingGargantuar_Special",
+        "sources": [
+          "autotagged.zip:autotagged/246160cc047ce5c4290d2dae2bc8a991_1:2363821180684984107"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08394.txtp",
+        "media": [
+          "743330420"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3056554765,
+    "names": [
+      {
+        "name": "Play_Fx_Debuff",
+        "sources": [
+          "autotagged.zip:autotagged/316407b4dc19c2946b10abef6af8eb8d_1:1553986048703154822"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08417.txtp",
+        "media": [
+          "707920754"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3056823192,
+    "names": [
+      {
+        "name": "Play_UI_Game_Card_TargetHighlight_Enable",
+        "sources": [
+          "autotagged.zip:autotagged/36129c1db772965459a35a56acd4fa18_1:304773610889348802"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3123054088,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Peashooter_Die",
+        "sources": [
+          "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:8317895557480891326"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08502.txtp",
+        "media": [
+          "655700775"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3127327817,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Attack_Start",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-6916969746448483247"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08516.txtp",
+        "media": [
+          "886539625",
+          "447668810",
+          "399184113"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3134661701,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_ThreePeater_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:2771455518006099887",
+          "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:6830958647457364066"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3182116808,
+    "names": [
+      {
+        "name": "Play_UI_Quest_HasNew",
+        "sources": [
+          "autotagged.zip:autotagged/1846501583d2442b4b45c7583a1cda0e_6:-4465406056699178713"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3235359659,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_SwashbucklerZombie_idle",
+        "sources": [
+          "autotagged.zip:autotagged/d2371251026562a4382fdfbfe2c88af6_1:-6749318622715133872"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08665.txtp",
+        "media": [
+          "640475177"
+        ]
+      },
+      {
+        "playlist": "Global_Data-08664.txtp",
+        "media": [
+          "640475177"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3236361152,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Peashooter_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/21747336d2e3835479ce908562b17e4e_1:-4451406446238157506"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08666.txtp",
+        "media": [
+          "343673214"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3240177219,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_ElectricBoogaloo_nod",
+        "sources": [
+          "autotagged.zip:autotagged/0590779080651374aadb8fea63c6808e_1:795208188210237696"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08672.txtp",
+        "media": [
+          "727673749",
+          "661426479",
+          "206590487"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3265736953,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_KiteScientist_special",
+        "sources": [
+          "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:-6813841742884660287"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08705.txtp",
+        "media": [
+          "353146585"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3273026123,
+    "names": [
+      {
+        "name": "Play_UI_ScheduledEvent_Anim_RewardCard_Collect",
+        "sources": [
+          "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:4698937161610166381",
+          "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:-1604703632575430410"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3273045876,
+    "names": [
+      {
+        "name": "Play_UI_PlantHQButton_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3295996637,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_Imp_attack",
+        "sources": [
+          "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:-1663971635714071802",
+          "autotagged.zip:autotagged/611408b144228bb4f8356c02906d584c_1:7690745180981058003"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08741.txtp",
+        "media": [
+          "107712385",
+          "540049283",
+          "894402667"
+        ]
+      }
+    ]
+  },
+  {
     "event_id": 3310689500,
     "names": [
       {
@@ -70,5 +4292,869 @@
       }
     ],
     "playlists": []
+  },
+  {
+    "event_id": 3371150838,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Repeater_enter",
+        "sources": [
+          "autotagged.zip:autotagged/114728014fe60b644be4ac2a9cd2ce8b_1:-8574471207435117656"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08850.txtp",
+        "media": [
+          "944151018"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3377861588,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_growshroom_special",
+        "sources": [
+          "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-7799469170628612214"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08860.txtp",
+        "media": [
+          "1071797824"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3414850650,
+    "names": [
+      {
+        "name": "Play_Hero_Zombie_SuperBrainz_Attack_End",
+        "sources": [
+          "autotagged.zip:autotagged/9778ac503ae94194194e6017f14d9e7c_1:-6916969746448483247"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08917.txtp",
+        "media": [
+          "898242522",
+          "446545368",
+          "886196920"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3438081510,
+    "names": [
+      {
+        "name": "Play_UI_Game_FloatingText_TextHint_Disappear",
+        "sources": [
+          "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-7535109793696880401",
+          "autotagged.zip:autotagged/e985dba4652bcc942b43aaa14d1762c8_1:3545418045635530226"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3441072065,
+    "names": [
+      {
+        "name": "Play_UI_PlantHQButton_RadarMove_1",
+        "sources": [
+          "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3441072066,
+    "names": [
+      {
+        "name": "Play_UI_PlantHQButton_RadarMove_2",
+        "sources": [
+          "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3441072067,
+    "names": [
+      {
+        "name": "Play_UI_PlantHQButton_RadarMove_3",
+        "sources": [
+          "autotagged.zip:autotagged/19280c869b623624998ed52454f61275_1:-5458262123267234910"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3470225827,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_growshroom_enter",
+        "sources": [
+          "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-7269458010717592723"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-08987.txtp",
+        "media": [
+          "276787694"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3478952714,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_Swabbie_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:5094386550028062230"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09001.txtp",
+        "media": [
+          "88076306"
+        ]
+      },
+      {
+        "playlist": "Global_Data-09000.txtp",
+        "media": [
+          "88076306"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3479054010,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Cattail_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:-7320024883993523929"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3504668736,
+    "names": [
+      {
+        "name": "Play_UI_Game_FloatingText_HugeWave",
+        "sources": [
+          "autotagged.zip:autotagged/751bc584fc7114abc904306b92aeab87_1:6677909855323082456"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3522723817,
+    "names": [
+      {
+        "name": "Play_DeckEditor_CardTapped",
+        "sources": [
+          "autotagged.zip:autotagged/c55e62fe440a81f44a5fca6b870e347d_1:8562417725984614144"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09047.txtp",
+        "media": [
+          "119289316",
+          "105723125",
+          "261105260",
+          "635635737",
+          "544452135"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3558095093,
+    "names": [
+      {
+        "name": "Play_UI_ScheduledEvent_Anim_RewardCard_PopIn",
+        "sources": [
+          "autotagged.zip:autotagged/3607fa99dfcfbcf4abe7c0586dcf7355_2:-1636114592923850225"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3573095658,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Idle_KO",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:57606745368783376"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09124.txtp",
+        "media": [
+          "395137775",
+          "258624766",
+          "498618560",
+          "39817625"
+        ]
+      },
+      {
+        "playlist": "Global_Data-09123.txtp",
+        "media": [
+          "395137775",
+          "258624766",
+          "498618560",
+          "39817625"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3597159670,
+    "names": [
+      {
+        "name": "Play_ScheduledEvent_RewardDisplayTweenStart",
+        "sources": [
+          "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:4926671309036298020"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3625611580,
+    "names": [
+      {
+        "name": "Play_Card_Trick_Plant_Fertilize_Idle",
+        "sources": [
+          "autotagged.zip:autotagged/cb18a43009ace1e419f1f641c77f8656_1:-9207179266936274574"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3629802791,
+    "names": [
+      {
+        "name": "Play_UI_Game_Lane_Square_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/b9cfa740d04899c44a3e3609d064417f_1:-6373336363298923238"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3635313713,
+    "names": [
+      {
+        "name": "Play_projectile_cabbagepult_enter",
+        "sources": [
+          "autotagged.zip:autotagged/968cde21230d2db4a83201d8cf0dc4bf_1:-6515102620218484463"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3647005781,
+    "names": [
+      {
+        "name": "Play_UI_RewardCounter_Gems",
+        "sources": [
+          "autotagged.zip:autotagged/1846501583d2442b4b45c7583a1cda0e_6:-7652307785229263171"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3655597326,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Block",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-4554974259097010788"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09248.txtp",
+        "media": [
+          "596183604",
+          "497763461",
+          "219112649",
+          "57673827",
+          "1060109209",
+          "640149487"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3660070652,
+    "names": [
+      {
+        "name": "Play_FX_SuperBlock_Zombies_Exit_Disappear",
+        "sources": [
+          "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:4884580535354125372",
+          "autotagged.zip:autotagged/beaa9ca07c0c6d54f8cff9dc5de3f6ca_1:5469507307827183616"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3669577806,
+    "names": [
+      {
+        "name": "Play_projectile_repeater_shoot",
+        "sources": [
+          "autotagged.zip:autotagged/c75aa890666925144a38dc460b1cde37_1:6611357861997230881"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3692215879,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_Swabbie_Damage",
+        "sources": [
+          "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:-3457385229920233197"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09309.txtp",
+        "media": [
+          "246317755",
+          "444332168",
+          "255244637"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3695905545,
+    "names": [
+      {
+        "name": "Play_ScheduledEvent_RewardCollectTweenEnd",
+        "sources": [
+          "autotagged.zip:autotagged/f6c5c0b4df17a5e459ad00a33408397e_3:4926671309036298020"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09317.txtp",
+        "media": [
+          "19653698",
+          "991540676",
+          "852417740"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3697505271,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Cattail_damage",
+        "sources": [
+          "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:-5143651803157094684"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09321.txtp",
+        "media": [
+          "870682659",
+          "604098476",
+          "569474417"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3702477752,
+    "names": [
+      {
+        "name": "Play_projectile_Strikethrough_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/c9c11292fe1de1146857337a40059483_1:-5032958843818916826"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09331.txtp",
+        "media": [
+          "275185276"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3702665313,
+    "names": [
+      {
+        "name": "Play_Fx_Freeze_Enter",
+        "sources": [
+          "autotagged.zip:autotagged/235f11e08bea3c843b643a60b23aea9b_1:-1119418723457175853"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09332.txtp",
+        "media": [
+          "305616500",
+          "135973234",
+          "83125596",
+          "473190154",
+          "452546410",
+          "634003653"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3712747065,
+    "names": [
+      {
+        "name": "Play_UI_Game_CombatTutorial_Tip_Fade",
+        "sources": [
+          "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:-6543866603259499034",
+          "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:3237983332738295878",
+          "autotagged.zip:autotagged/d0009940935fa4faa8e081c356a1625c_1:6598122458625137441"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09339.txtp",
+        "media": [
+          "941741024"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3769953511,
+    "names": [
+      {
+        "name": "Play_Card_Superpower_Plant_Embiggen_Attack_End",
+        "sources": [
+          "autotagged.zip:autotagged/485b948168a4cc64bbfdddbe1d9131af_1:2149668950076083366"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3866895296,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Lose",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6514898989943778601"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09550.txtp",
+        "media": [
+          "498618560"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3870501105,
+    "names": [
+      {
+        "name": "Play_DeckEditor_CardInfoTapped",
+        "sources": [
+          "autotagged.zip:autotagged/c55e62fe440a81f44a5fca6b870e347d_1:8562417725984614144"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 3892170053,
+    "names": [
+      {
+        "name": "Play_Card_Superpower_Plant_Embiggen_Attack",
+        "sources": [
+          "autotagged.zip:autotagged/485b948168a4cc64bbfdddbe1d9131af_1:2149668950076083366"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09583.txtp",
+        "media": [
+          "422439236"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3905395985,
+    "names": [
+      {
+        "name": "Play_UI_Game_BrainCounter_FailedToSpend",
+        "sources": [
+          "autotagged.zip:autotagged/f1782cc01e347064bac9aea84daa0f33_1:-1090601282805644398"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09597.txtp",
+        "media": [
+          "793216048"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 3953414124,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_ThreePeater_Damage",
+        "sources": [
+          "autotagged.zip:autotagged/2834c400cb93efa43b155068831b4fc6_1:3721069952855146915"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09660.txtp",
+        "media": [
+          "27168656",
+          "753131966",
+          "221742072"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 4019099062,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_Cattail_enter",
+        "sources": [
+          "autotagged.zip:autotagged/814041a0e0e3e2c43bd3e0ec5e6bd088_1:1162499274511163080"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09752.txtp",
+        "media": [
+          "921365805",
+          "335770833",
+          "372138691",
+          "107495414"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 4040611719,
+    "names": [
+      {
+        "name": "Play_Projectile_mud_enter",
+        "sources": [
+          "autotagged.zip:autotagged/12685b5042ef5e2459c4d38e6a6b87b4_1:382924959188992627"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 4102252176,
+    "names": [
+      {
+        "name": "Play_UI_SuperBlock_Meter_Zombie_PopUp_Beep_DoubleCharge",
+        "sources": [
+          "autotagged.zip:autotagged/450c6ee44eb6d3247adc1b2dd8bfddbe_1:-5437500339251822655"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 4109432967,
+    "names": [
+      {
+        "name": "Play_UI_Game_Lane_DirtRoll_Stop_Loop",
+        "sources": [
+          "autotagged.zip:autotagged/198193b5baf0f0a45889cee42dbb6577_1:-4219748514510909026"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09909.txtp",
+        "media": [
+          "405338059"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 4135032269,
+    "names": [
+      {
+        "name": "Play_AutoGUI_CollectButton_Appear",
+        "sources": [
+          "autotagged.zip:autotagged/c55e62fe440a81f44a5fca6b870e347d_1:-6106976132209084979"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 4144733851,
+    "names": [
+      {
+        "name": "Play_projectile_cactus_shoot",
+        "sources": [
+          "autotagged.zip:autotagged/0041d3c61bb71437e986bf6b613f7981_1:4791920041042208514"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 4158616862,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_Swabbie_Die",
+        "sources": [
+          "autotagged.zip:autotagged/a297cc00076e342fe9348d8493293dc1_1:5325155997139174766"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-09987.txtp",
+        "media": [
+          "244101180"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 4169915683,
+    "names": [
+      {
+        "name": "Play_Crafting_Container_Intro",
+        "sources": [
+          "autotagged.zip:autotagged/afb170a1d9f5c41fa8414d1d5ca8b12b_1:5936442074337449721"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-10005.txtp",
+        "media": [
+          "502925720"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 4201768217,
+    "names": [
+      {
+        "name": "Play_Card_SignaturePower_Plant_Penelopea_PrecisionBlast",
+        "sources": [
+          "autotagged.zip:autotagged/e9320284da8dcd547a96a21ae1dbdba6_1:-4279330176930302517"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-10053.txtp",
+        "media": [
+          "276123996",
+          "693541229",
+          "936628269",
+          "900119384",
+          "145349717",
+          "182757195",
+          "247974919",
+          "249891854",
+          "317489333",
+          "329443714",
+          "515972623",
+          "543698314",
+          "618348523",
+          "670722662",
+          "721953387"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 4203967064,
+    "names": [
+      {
+        "name": "Play_UI_MulliganButton_Outro",
+        "sources": [
+          "autotagged.zip:autotagged/59878d8c30f5cee43bca153f6f438eaa_1:-1175871779229277630"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-10056.txtp",
+        "media": [
+          "50026381",
+          "70080798",
+          "659434364",
+          "711847748",
+          "1004335579"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 4223307484,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Plant_growshroom_damage",
+        "sources": [
+          "autotagged.zip:autotagged/0669a6621c6482145914625f569440d7_1:-5211183796240917505"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": []
+  },
+  {
+    "event_id": 4265572489,
+    "names": [
+      {
+        "name": "Play_Hero_Plant_Penelopea_Idle_03_VO_End",
+        "sources": [
+          "autotagged.zip:autotagged/08198873e62e9c04a9e2f44c375a2140_1:-6146116246296874525"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-10143.txtp",
+        "media": [
+          "57325619",
+          "737607170",
+          "767413744",
+          "1012154709",
+          "300546755"
+        ]
+      }
+    ]
+  },
+  {
+    "event_id": 4286407770,
+    "names": [
+      {
+        "name": "Play_Card_Sidekick_Zombie_KiteScientist_die",
+        "sources": [
+          "autotagged.zip:autotagged/12688fc075e12784f94d93b7b5c4b7d1_1:8120202502822783791"
+        ],
+        "kind": "autotagged serialized string"
+      }
+    ],
+    "playlists": [
+      {
+        "playlist": "Global_Data-10171.txtp",
+        "media": [
+          "558372496"
+        ]
+      }
+    ]
   }
 ]

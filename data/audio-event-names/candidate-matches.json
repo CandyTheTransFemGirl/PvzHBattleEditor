@@ -3,7 +3,7 @@
     "event_id": 269047500,
     "candidates": [
       {
-        "candidate": "Play_SFX_UI_mayflower_Idle",
+        "candidate": "Play_SFX_UI_Mayflower_Idle",
         "kind": "card",
         "card_or_hero": "Mayflower",
         "guid": 410,
@@ -17,7 +17,7 @@
         ]
       },
       {
-        "candidate": "Play_SFX_UI_Mayflower_Idle",
+        "candidate": "Play_SFX_UI_mayflower_Idle",
         "kind": "card",
         "card_or_hero": "Mayflower",
         "guid": 410,
@@ -81,14 +81,14 @@
     "event_id": 1400729892,
     "candidates": [
       {
-        "candidate": "Play_Superpower_Espresso-Fiesta_Shoot",
+        "candidate": "Play_Superpower_espresso-fiesta_Shoot",
         "kind": "card",
         "card_or_hero": "Espresso Fiesta",
         "guid": 284,
         "playlists": []
       },
       {
-        "candidate": "Play_Superpower_espresso-fiesta_Shoot",
+        "candidate": "Play_Superpower_Espresso-Fiesta_Shoot",
         "kind": "card",
         "card_or_hero": "Espresso Fiesta",
         "guid": 284,
