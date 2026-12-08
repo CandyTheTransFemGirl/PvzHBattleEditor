@@ -1,0 +1,1862 @@
+{
+  "version": 1,
+  "mode": "generate-from-original-deck",
+  "scheduleEntries": 3675,
+  "nodes": {
+    "botd_test_node_1": {
+      "asset": 1835,
+      "showcase": 411,
+      "recipe": ""
+    },
+    "botd_test_node_2": {
+      "asset": 2187,
+      "showcase": 411,
+      "recipe": ""
+    },
+    "botd_test_node_3": {
+      "asset": 1677,
+      "showcase": 411,
+      "recipe": ""
+    },
+    "botd_test_node_4": {
+      "asset": 2305,
+      "showcase": 411,
+      "recipe": ""
+    },
+    "botd_test_node_5": {
+      "asset": 413,
+      "showcase": 411,
+      "recipe": ""
+    },
+    "botd_test_node_6": {
+      "asset": 1529,
+      "showcase": 411,
+      "recipe": ""
+    },
+    "botd_test_node_7": {
+      "asset": 942,
+      "showcase": 411,
+      "recipe": ""
+    },
+    "botd_week1_day1": {
+      "asset": 1895,
+      "showcase": 423,
+      "recipe": ""
+    },
+    "botd_week1_day2": {
+      "asset": 582,
+      "showcase": 310,
+      "recipe": ""
+    },
+    "botd_week1_day3": {
+      "asset": 1618,
+      "showcase": 452,
+      "recipe": ""
+    },
+    "botd_week1_day4": {
+      "asset": 2139,
+      "showcase": 439,
+      "recipe": ""
+    },
+    "botd_week1_day5": {
+      "asset": 1504,
+      "showcase": 423,
+      "recipe": ""
+    },
+    "botd_week1_day6": {
+      "asset": 767,
+      "showcase": 23,
+      "recipe": ""
+    },
+    "botd_week1_day7": {
+      "asset": 599,
+      "showcase": 452,
+      "recipe": ""
+    },
+    "botd_week2_day1": {
+      "asset": 1505,
+      "showcase": 472,
+      "recipe": ""
+    },
+    "botd_week2_day2": {
+      "asset": 1664,
+      "showcase": 156,
+      "recipe": ""
+    },
+    "botd_week2_day3": {
+      "asset": 2389,
+      "showcase": 547,
+      "recipe": ""
+    },
+    "botd_week2_day4": {
+      "asset": 179,
+      "showcase": 201,
+      "recipe": ""
+    },
+    "botd_week2_day5": {
+      "asset": 732,
+      "showcase": 472,
+      "recipe": ""
+    },
+    "botd_week2_day6": {
+      "asset": 152,
+      "showcase": 216,
+      "recipe": ""
+    },
+    "botd_week2_day7": {
+      "asset": 325,
+      "showcase": 547,
+      "recipe": ""
+    },
+    "botd_week3_day1": {
+      "asset": 2310,
+      "showcase": 426,
+      "recipe": ""
+    },
+    "botd_week3_day2": {
+      "asset": 1218,
+      "showcase": 163,
+      "recipe": ""
+    },
+    "botd_week3_day3": {
+      "asset": 593,
+      "showcase": 423,
+      "recipe": ""
+    },
+    "botd_week3_day4": {
+      "asset": 2194,
+      "showcase": 151,
+      "recipe": ""
+    },
+    "botd_week3_day5": {
+      "asset": 2300,
+      "showcase": 426,
+      "recipe": ""
+    },
+    "botd_week3_day6": {
+      "asset": 752,
+      "showcase": 61,
+      "recipe": ""
+    },
+    "botd_week3_day7": {
+      "asset": 2137,
+      "showcase": 423,
+      "recipe": ""
+    },
+    "botd_week4_day1": {
+      "asset": 1728,
+      "showcase": 492,
+      "recipe": ""
+    },
+    "botd_week4_day2": {
+      "asset": 2255,
+      "showcase": 181,
+      "recipe": ""
+    },
+    "botd_week4_day3": {
+      "asset": 798,
+      "showcase": 472,
+      "recipe": ""
+    },
+    "botd_week4_day4": {
+      "asset": 207,
+      "showcase": 520,
+      "recipe": ""
+    },
+    "botd_week4_day5": {
+      "asset": 1630,
+      "showcase": 492,
+      "recipe": ""
+    },
+    "botd_week4_day6": {
+      "asset": 1567,
+      "showcase": 200,
+      "recipe": ""
+    },
+    "botd_week4_day7": {
+      "asset": 795,
+      "showcase": 472,
+      "recipe": ""
+    },
+    "botd_week5_day1": {
+      "asset": 1674,
+      "showcase": 548,
+      "recipe": ""
+    },
+    "botd_week5_day2": {
+      "asset": 166,
+      "showcase": 424,
+      "recipe": ""
+    },
+    "botd_week5_day3": {
+      "asset": 1847,
+      "showcase": 426,
+      "recipe": ""
+    },
+    "botd_week5_day4": {
+      "asset": 1486,
+      "showcase": 221,
+      "recipe": ""
+    },
+    "botd_week5_day5": {
+      "asset": 1922,
+      "showcase": 548,
+      "recipe": ""
+    },
+    "botd_week5_day6": {
+      "asset": 1622,
+      "showcase": 131,
+      "recipe": ""
+    },
+    "botd_week5_day7": {
+      "asset": 1149,
+      "showcase": 426,
+      "recipe": ""
+    },
+    "botd_week6_day1": {
+      "asset": 800,
+      "showcase": 479,
+      "recipe": ""
+    },
+    "botd_week6_day2": {
+      "asset": 1726,
+      "showcase": 327,
+      "recipe": ""
+    },
+    "botd_week6_day3": {
+      "asset": 1781,
+      "showcase": 492,
+      "recipe": ""
+    },
+    "botd_week6_day4": {
+      "asset": 1373,
+      "showcase": 247,
+      "recipe": ""
+    },
+    "botd_week6_day5": {
+      "asset": 213,
+      "showcase": 479,
+      "recipe": ""
+    },
+    "botd_week6_day6": {
+      "asset": 996,
+      "showcase": 199,
+      "recipe": ""
+    },
+    "botd_week6_day7": {
+      "asset": 67,
+      "showcase": 492,
+      "recipe": ""
+    },
+    "botd_week7_day1": {
+      "asset": 987,
+      "showcase": 438,
+      "recipe": ""
+    },
+    "botd_week7_day2": {
+      "asset": 1499,
+      "showcase": 226,
+      "recipe": ""
+    },
+    "botd_week7_day3": {
+      "asset": 159,
+      "showcase": 548,
+      "recipe": ""
+    },
+    "botd_week7_day4": {
+      "asset": 1528,
+      "showcase": 104,
+      "recipe": ""
+    },
+    "botd_week7_day5": {
+      "asset": 1698,
+      "showcase": 438,
+      "recipe": ""
+    },
+    "botd_week7_day6": {
+      "asset": 343,
+      "showcase": 94,
+      "recipe": ""
+    },
+    "botd_week7_day7": {
+      "asset": 1679,
+      "showcase": 548,
+      "recipe": ""
+    },
+    "botd_week8_day1": {
+      "asset": 456,
+      "showcase": 530,
+      "recipe": ""
+    },
+    "botd_week8_day2": {
+      "asset": 747,
+      "showcase": 108,
+      "recipe": ""
+    },
+    "botd_week8_day3": {
+      "asset": 1993,
+      "showcase": 479,
+      "recipe": ""
+    },
+    "botd_week8_day4": {
+      "asset": 1113,
+      "showcase": 181,
+      "recipe": ""
+    },
+    "botd_week8_day5": {
+      "asset": 1422,
+      "showcase": 530,
+      "recipe": ""
+    },
+    "botd_week8_day6": {
+      "asset": 751,
+      "showcase": 242,
+      "recipe": ""
+    },
+    "botd_week8_day7": {
+      "asset": 487,
+      "showcase": 479,
+      "recipe": ""
+    },
+    "botd_week9_day1": {
+      "asset": 1333,
+      "showcase": 435,
+      "recipe": ""
+    },
+    "botd_week9_day2": {
+      "asset": 1778,
+      "showcase": 307,
+      "recipe": ""
+    },
+    "botd_week9_day3": {
+      "asset": 483,
+      "showcase": 438,
+      "recipe": ""
+    },
+    "botd_week9_day4": {
+      "asset": 1703,
+      "showcase": 208,
+      "recipe": ""
+    },
+    "botd_week9_day5": {
+      "asset": 555,
+      "showcase": 435,
+      "recipe": ""
+    },
+    "botd_week9_day6": {
+      "asset": 1787,
+      "showcase": 421,
+      "recipe": ""
+    },
+    "botd_week9_day7": {
+      "asset": 626,
+      "showcase": 438,
+      "recipe": ""
+    },
+    "botd_week10_day1": {
+      "asset": 1651,
+      "showcase": 493,
+      "recipe": ""
+    },
+    "botd_week10_day2": {
+      "asset": 2376,
+      "showcase": 255,
+      "recipe": ""
+    },
+    "botd_week10_day3": {
+      "asset": 2091,
+      "showcase": 530,
+      "recipe": ""
+    },
+    "botd_week10_day4": {
+      "asset": 1249,
+      "showcase": 440,
+      "recipe": ""
+    },
+    "botd_week10_day5": {
+      "asset": 415,
+      "showcase": 493,
+      "recipe": ""
+    },
+    "botd_week10_day6": {
+      "asset": 2371,
+      "showcase": 264,
+      "recipe": ""
+    },
+    "botd_week10_day7": {
+      "asset": 2169,
+      "showcase": 530,
+      "recipe": ""
+    },
+    "botd_week11_day1": {
+      "asset": 2348,
+      "showcase": 413,
+      "recipe": ""
+    },
+    "botd_week11_day2": {
+      "asset": 1882,
+      "showcase": 453,
+      "recipe": ""
+    },
+    "botd_week11_day3": {
+      "asset": 2332,
+      "showcase": 435,
+      "recipe": ""
+    },
+    "botd_week11_day4": {
+      "asset": 1102,
+      "showcase": 180,
+      "recipe": ""
+    },
+    "botd_week11_day5": {
+      "asset": 2026,
+      "showcase": 413,
+      "recipe": ""
+    },
+    "botd_week11_day6": {
+      "asset": 1839,
+      "showcase": 111,
+      "recipe": ""
+    },
+    "botd_week11_day7": {
+      "asset": 2353,
+      "showcase": 435,
+      "recipe": ""
+    },
+    "botd_week12_day1": {
+      "asset": 1270,
+      "showcase": 549,
+      "recipe": ""
+    },
+    "botd_week12_day2": {
+      "asset": 1906,
+      "showcase": 253,
+      "recipe": ""
+    },
+    "botd_week12_day3": {
+      "asset": 1381,
+      "showcase": 493,
+      "recipe": ""
+    },
+    "botd_week12_day4": {
+      "asset": 2386,
+      "showcase": 449,
+      "recipe": ""
+    },
+    "botd_week12_day5": {
+      "asset": 326,
+      "showcase": 549,
+      "recipe": ""
+    },
+    "botd_week12_day6": {
+      "asset": 1885,
+      "showcase": 568,
+      "recipe": ""
+    },
+    "botd_week12_day7": {
+      "asset": 1676,
+      "showcase": 493,
+      "recipe": ""
+    },
+    "botd_week13_day1": {
+      "asset": 2030,
+      "showcase": 459,
+      "recipe": ""
+    },
+    "botd_week13_day2": {
+      "asset": 419,
+      "showcase": 471,
+      "recipe": ""
+    },
+    "botd_week13_day3": {
+      "asset": 920,
+      "showcase": 413,
+      "recipe": ""
+    },
+    "botd_week13_day4": {
+      "asset": 584,
+      "showcase": 83,
+      "recipe": ""
+    },
+    "botd_week13_day5": {
+      "asset": 723,
+      "showcase": 459,
+      "recipe": ""
+    },
+    "botd_week13_day6": {
+      "asset": 1257,
+      "showcase": 568,
+      "recipe": ""
+    },
+    "botd_week13_day7": {
+      "asset": 1789,
+      "showcase": 413,
+      "recipe": ""
+    },
+    "botd_week14_day1": {
+      "asset": 248,
+      "showcase": 450,
+      "recipe": ""
+    },
+    "botd_week14_day2": {
+      "asset": 879,
+      "showcase": 57,
+      "recipe": ""
+    },
+    "botd_week14_day3": {
+      "asset": 1252,
+      "showcase": 549,
+      "recipe": ""
+    },
+    "botd_week14_day4": {
+      "asset": 269,
+      "showcase": 346,
+      "recipe": ""
+    },
+    "botd_week14_day5": {
+      "asset": 1908,
+      "showcase": 450,
+      "recipe": ""
+    },
+    "botd_week14_day6": {
+      "asset": 241,
+      "showcase": 430,
+      "recipe": ""
+    },
+    "botd_week14_day7": {
+      "asset": 1409,
+      "showcase": 549,
+      "recipe": ""
+    },
+    "botd_week15_day1": {
+      "asset": 500,
+      "showcase": 586,
+      "recipe": ""
+    },
+    "botd_week15_day2": {
+      "asset": 2360,
+      "showcase": 315,
+      "recipe": ""
+    },
+    "botd_week15_day3": {
+      "asset": 238,
+      "showcase": 459,
+      "recipe": ""
+    },
+    "botd_week15_day4": {
+      "asset": 204,
+      "showcase": 418,
+      "recipe": ""
+    },
+    "botd_week15_day5": {
+      "asset": 2365,
+      "showcase": 586,
+      "recipe": ""
+    },
+    "botd_week15_day6": {
+      "asset": 967,
+      "showcase": 61,
+      "recipe": ""
+    },
+    "botd_week15_day7": {
+      "asset": 1331,
+      "showcase": 459,
+      "recipe": ""
+    },
+    "botd_week16_day1": {
+      "asset": 2235,
+      "showcase": 588,
+      "recipe": ""
+    },
+    "botd_week16_day2": {
+      "asset": 1307,
+      "showcase": 436,
+      "recipe": ""
+    },
+    "botd_week16_day3": {
+      "asset": 1729,
+      "showcase": 450,
+      "recipe": ""
+    },
+    "botd_week16_day4": {
+      "asset": 23,
+      "showcase": 502,
+      "recipe": ""
+    },
+    "botd_week16_day5": {
+      "asset": 2208,
+      "showcase": 588,
+      "recipe": ""
+    },
+    "botd_week16_day6": {
+      "asset": 1490,
+      "showcase": 438,
+      "recipe": ""
+    },
+    "botd_week16_day7": {
+      "asset": 1240,
+      "showcase": 450,
+      "recipe": ""
+    },
+    "botd_week17_day1": {
+      "asset": 1648,
+      "showcase": 585,
+      "recipe": ""
+    },
+    "botd_week17_day2": {
+      "asset": 838,
+      "showcase": 486,
+      "recipe": ""
+    },
+    "botd_week17_day3": {
+      "asset": 637,
+      "showcase": 586,
+      "recipe": ""
+    },
+    "botd_week17_day4": {
+      "asset": 1410,
+      "showcase": 339,
+      "recipe": ""
+    },
+    "botd_week17_day5": {
+      "asset": 307,
+      "showcase": 585,
+      "recipe": ""
+    },
+    "botd_week17_day6": {
+      "asset": 2089,
+      "showcase": 482,
+      "recipe": ""
+    },
+    "botd_week17_day7": {
+      "asset": 449,
+      "showcase": 586,
+      "recipe": ""
+    },
+    "botd_week18_day1": {
+      "asset": 768,
+      "showcase": 589,
+      "recipe": ""
+    },
+    "botd_week18_day2": {
+      "asset": 619,
+      "showcase": 471,
+      "recipe": ""
+    },
+    "botd_week18_day3": {
+      "asset": 620,
+      "showcase": 588,
+      "recipe": ""
+    },
+    "botd_week18_day4": {
+      "asset": 452,
+      "showcase": 201,
+      "recipe": ""
+    },
+    "botd_week18_day5": {
+      "asset": 1965,
+      "showcase": 589,
+      "recipe": ""
+    },
+    "botd_week18_day6": {
+      "asset": 1546,
+      "showcase": 482,
+      "recipe": ""
+    },
+    "botd_week18_day7": {
+      "asset": 250,
+      "showcase": 588,
+      "recipe": ""
+    },
+    "botd_week19_day1": {
+      "asset": 969,
+      "showcase": 587,
+      "recipe": ""
+    },
+    "botd_week19_day2": {
+      "asset": 284,
+      "showcase": 218,
+      "recipe": ""
+    },
+    "botd_week19_day3": {
+      "asset": 280,
+      "showcase": 585,
+      "recipe": ""
+    },
+    "botd_week19_day4": {
+      "asset": 963,
+      "showcase": 151,
+      "recipe": ""
+    },
+    "botd_week19_day5": {
+      "asset": 1892,
+      "showcase": 587,
+      "recipe": ""
+    },
+    "botd_week19_day6": {
+      "asset": 569,
+      "showcase": 498,
+      "recipe": ""
+    },
+    "botd_week19_day7": {
+      "asset": 2128,
+      "showcase": 585,
+      "recipe": ""
+    },
+    "botd_week20_day1": {
+      "asset": 1754,
+      "showcase": 507,
+      "recipe": ""
+    },
+    "botd_week20_day2": {
+      "asset": 878,
+      "showcase": 87,
+      "recipe": ""
+    },
+    "botd_week20_day3": {
+      "asset": 1588,
+      "showcase": 589,
+      "recipe": ""
+    },
+    "botd_week20_day4": {
+      "asset": 2391,
+      "showcase": 114,
+      "recipe": ""
+    },
+    "botd_week20_day5": {
+      "asset": 758,
+      "showcase": 507,
+      "recipe": ""
+    },
+    "botd_week20_day6": {
+      "asset": 2016,
+      "showcase": 545,
+      "recipe": ""
+    },
+    "botd_week20_day7": {
+      "asset": 1433,
+      "showcase": 589,
+      "recipe": ""
+    },
+    "botd_week21_day1": {
+      "asset": 93,
+      "showcase": 591,
+      "recipe": ""
+    },
+    "botd_week21_day2": {
+      "asset": 183,
+      "showcase": 591,
+      "recipe": ""
+    },
+    "botd_week21_day3": {
+      "asset": 1657,
+      "showcase": 587,
+      "recipe": ""
+    },
+    "botd_week21_day4": {
+      "asset": 1200,
+      "showcase": 327,
+      "recipe": ""
+    },
+    "botd_week21_day5": {
+      "asset": 504,
+      "showcase": 591,
+      "recipe": ""
+    },
+    "botd_week21_day6": {
+      "asset": 375,
+      "showcase": 544,
+      "recipe": ""
+    },
+    "botd_week21_day7": {
+      "asset": 270,
+      "showcase": 587,
+      "recipe": ""
+    },
+    "botd_week22_day1": {
+      "asset": 581,
+      "showcase": 328,
+      "recipe": ""
+    },
+    "botd_week22_day2": {
+      "asset": 2059,
+      "showcase": 491,
+      "recipe": ""
+    },
+    "botd_week22_day3": {
+      "asset": 171,
+      "showcase": 507,
+      "recipe": ""
+    },
+    "botd_week22_day4": {
+      "asset": 859,
+      "showcase": 252,
+      "recipe": ""
+    },
+    "botd_week22_day5": {
+      "asset": 119,
+      "showcase": 328,
+      "recipe": ""
+    },
+    "botd_week22_day6": {
+      "asset": 627,
+      "showcase": 506,
+      "recipe": ""
+    },
+    "botd_week22_day7": {
+      "asset": 91,
+      "showcase": 507,
+      "recipe": ""
+    },
+    "botd_week23_day1": {
+      "asset": 2400,
+      "showcase": 639,
+      "recipe": ""
+    },
+    "botd_week23_day2": {
+      "asset": 1837,
+      "showcase": 506,
+      "recipe": ""
+    },
+    "botd_week23_day3": {
+      "asset": 1417,
+      "showcase": 591,
+      "recipe": ""
+    },
+    "botd_week23_day4": {
+      "asset": 574,
+      "showcase": 504,
+      "recipe": ""
+    },
+    "botd_week23_day5": {
+      "asset": 788,
+      "showcase": 639,
+      "recipe": ""
+    },
+    "botd_week23_day6": {
+      "asset": 948,
+      "showcase": 506,
+      "recipe": ""
+    },
+    "botd_week23_day7": {
+      "asset": 708,
+      "showcase": 591,
+      "recipe": ""
+    },
+    "botd_week24_day1": {
+      "asset": 70,
+      "showcase": 640,
+      "recipe": ""
+    },
+    "botd_week24_day2": {
+      "asset": 1369,
+      "showcase": 434,
+      "recipe": ""
+    },
+    "botd_week24_day3": {
+      "asset": 2330,
+      "showcase": 328,
+      "recipe": ""
+    },
+    "botd_week24_day4": {
+      "asset": 86,
+      "showcase": 208,
+      "recipe": ""
+    },
+    "botd_week24_day5": {
+      "asset": 906,
+      "showcase": 640,
+      "recipe": ""
+    },
+    "botd_week24_day6": {
+      "asset": 736,
+      "showcase": 255,
+      "recipe": ""
+    },
+    "botd_week24_day7": {
+      "asset": 2093,
+      "showcase": 328,
+      "recipe": ""
+    },
+    "botd_week25_day1": {
+      "asset": 1197,
+      "showcase": 481,
+      "recipe": ""
+    },
+    "botd_week25_day2": {
+      "asset": 1725,
+      "showcase": 182,
+      "recipe": ""
+    },
+    "botd_week25_day3": {
+      "asset": 1137,
+      "showcase": 639,
+      "recipe": ""
+    },
+    "botd_week25_day4": {
+      "asset": 398,
+      "showcase": 46,
+      "recipe": ""
+    },
+    "botd_week25_day5": {
+      "asset": 437,
+      "showcase": 481,
+      "recipe": ""
+    },
+    "botd_week25_day6": {
+      "asset": 2196,
+      "showcase": 639,
+      "recipe": ""
+    },
+    "botd_week25_day7": {
+      "asset": 1715,
+      "showcase": 639,
+      "recipe": ""
+    },
+    "botd_week26_day1": {
+      "asset": 806,
+      "showcase": 408,
+      "recipe": ""
+    },
+    "botd_week26_day2": {
+      "asset": 925,
+      "showcase": 510,
+      "recipe": ""
+    },
+    "botd_week26_day3": {
+      "asset": 124,
+      "showcase": 640,
+      "recipe": ""
+    },
+    "botd_week26_day4": {
+      "asset": 1272,
+      "showcase": 424,
+      "recipe": ""
+    },
+    "botd_week26_day5": {
+      "asset": 319,
+      "showcase": 408,
+      "recipe": ""
+    },
+    "botd_week26_day6": {
+      "asset": 510,
+      "showcase": 519,
+      "recipe": ""
+    },
+    "botd_week26_day7": {
+      "asset": 1876,
+      "showcase": 640,
+      "recipe": ""
+    },
+    "botd_week27_day1": {
+      "asset": 501,
+      "showcase": 403,
+      "recipe": ""
+    },
+    "botd_week27_day2": {
+      "asset": 528,
+      "showcase": 519,
+      "recipe": ""
+    },
+    "botd_week27_day3": {
+      "asset": 1170,
+      "showcase": 481,
+      "recipe": ""
+    },
+    "botd_week27_day4": {
+      "asset": 2168,
+      "showcase": 80,
+      "recipe": ""
+    },
+    "botd_week27_day5": {
+      "asset": 425,
+      "showcase": 403,
+      "recipe": ""
+    },
+    "botd_week27_day6": {
+      "asset": 602,
+      "showcase": 126,
+      "recipe": ""
+    },
+    "botd_week27_day7": {
+      "asset": 1905,
+      "showcase": 481,
+      "recipe": ""
+    },
+    "botd_week28_day1": {
+      "asset": 2363,
+      "showcase": 688,
+      "recipe": ""
+    },
+    "botd_week28_day2": {
+      "asset": 757,
+      "showcase": 508,
+      "recipe": ""
+    },
+    "botd_week28_day3": {
+      "asset": 513,
+      "showcase": 408,
+      "recipe": ""
+    },
+    "botd_week28_day4": {
+      "asset": 318,
+      "showcase": 519,
+      "recipe": ""
+    },
+    "botd_week28_day5": {
+      "asset": 294,
+      "showcase": 688,
+      "recipe": ""
+    },
+    "botd_week28_day6": {
+      "asset": 443,
+      "showcase": 638,
+      "recipe": ""
+    },
+    "botd_week28_day7": {
+      "asset": 980,
+      "showcase": 408,
+      "recipe": ""
+    },
+    "botd_week29_day1": {
+      "asset": 1413,
+      "showcase": 642,
+      "recipe": ""
+    },
+    "botd_week29_day2": {
+      "asset": 2108,
+      "showcase": 642,
+      "recipe": ""
+    },
+    "botd_week29_day3": {
+      "asset": 399,
+      "showcase": 403,
+      "recipe": ""
+    },
+    "botd_week29_day4": {
+      "asset": 745,
+      "showcase": 502,
+      "recipe": ""
+    },
+    "botd_week29_day5": {
+      "asset": 60,
+      "showcase": 642,
+      "recipe": ""
+    },
+    "botd_week29_day6": {
+      "asset": 1826,
+      "showcase": 638,
+      "recipe": ""
+    },
+    "botd_week29_day7": {
+      "asset": 363,
+      "showcase": 403,
+      "recipe": ""
+    },
+    "botd_week30_day1": {
+      "asset": 916,
+      "showcase": 410,
+      "recipe": ""
+    },
+    "botd_week30_day2": {
+      "asset": 1709,
+      "showcase": 76,
+      "recipe": ""
+    },
+    "botd_week30_day3": {
+      "asset": 1660,
+      "showcase": 688,
+      "recipe": ""
+    },
+    "botd_week30_day4": {
+      "asset": 1807,
+      "showcase": 436,
+      "recipe": ""
+    },
+    "botd_week30_day5": {
+      "asset": 1678,
+      "showcase": 410,
+      "recipe": ""
+    },
+    "botd_week30_day6": {
+      "asset": 1501,
+      "showcase": 107,
+      "recipe": ""
+    },
+    "botd_week30_day7": {
+      "asset": 1899,
+      "showcase": 688,
+      "recipe": ""
+    },
+    "botd_week31_day1": {
+      "asset": 1498,
+      "showcase": 405,
+      "recipe": ""
+    },
+    "botd_week31_day2": {
+      "asset": 144,
+      "showcase": 632,
+      "recipe": ""
+    },
+    "botd_week31_day3": {
+      "asset": 2367,
+      "showcase": 642,
+      "recipe": ""
+    },
+    "botd_week31_day4": {
+      "asset": 541,
+      "showcase": 407,
+      "recipe": ""
+    },
+    "botd_week31_day5": {
+      "asset": 1640,
+      "showcase": 405,
+      "recipe": ""
+    },
+    "botd_week31_day6": {
+      "asset": 1035,
+      "showcase": 627,
+      "recipe": ""
+    },
+    "botd_week31_day7": {
+      "asset": 2238,
+      "showcase": 642,
+      "recipe": ""
+    },
+    "botd_week32_day1": {
+      "asset": 1699,
+      "showcase": 495,
+      "recipe": ""
+    },
+    "botd_week32_day2": {
+      "asset": 1502,
+      "showcase": 620,
+      "recipe": ""
+    },
+    "botd_week32_day3": {
+      "asset": 431,
+      "showcase": 410,
+      "recipe": ""
+    },
+    "botd_week32_day4": {
+      "asset": 2299,
+      "showcase": 608,
+      "recipe": ""
+    },
+    "botd_week32_day5": {
+      "asset": 1118,
+      "showcase": 495,
+      "recipe": ""
+    },
+    "botd_week32_day6": {
+      "asset": 1389,
+      "showcase": 637,
+      "recipe": ""
+    },
+    "botd_week32_day7": {
+      "asset": 336,
+      "showcase": 410,
+      "recipe": ""
+    },
+    "botd_week33_day1": {
+      "asset": 2077,
+      "showcase": 424,
+      "recipe": ""
+    },
+    "botd_week33_day2": {
+      "asset": 29,
+      "showcase": 606,
+      "recipe": ""
+    },
+    "botd_week33_day3": {
+      "asset": 19,
+      "showcase": 405,
+      "recipe": ""
+    },
+    "botd_week33_day4": {
+      "asset": 127,
+      "showcase": 597,
+      "recipe": ""
+    },
+    "botd_week33_day5": {
+      "asset": 2232,
+      "showcase": 424,
+      "recipe": ""
+    },
+    "botd_week33_day6": {
+      "asset": 39,
+      "showcase": 637,
+      "recipe": ""
+    },
+    "botd_week33_day7": {
+      "asset": 641,
+      "showcase": 405,
+      "recipe": ""
+    },
+    "botd_week34_day1": {
+      "asset": 78,
+      "showcase": 643,
+      "recipe": ""
+    },
+    "botd_week34_day2": {
+      "asset": 535,
+      "showcase": 628,
+      "recipe": ""
+    },
+    "botd_week34_day3": {
+      "asset": 2162,
+      "showcase": 495,
+      "recipe": ""
+    },
+    "botd_week34_day4": {
+      "asset": 2269,
+      "showcase": 624,
+      "recipe": ""
+    },
+    "botd_week34_day5": {
+      "asset": 792,
+      "showcase": 643,
+      "recipe": ""
+    },
+    "botd_week34_day6": {
+      "asset": 355,
+      "showcase": 631,
+      "recipe": ""
+    },
+    "botd_week34_day7": {
+      "asset": 4,
+      "showcase": 495,
+      "recipe": ""
+    },
+    "botd_week35_day1": {
+      "asset": 949,
+      "showcase": 409,
+      "recipe": ""
+    },
+    "botd_week35_day2": {
+      "asset": 1103,
+      "showcase": 604,
+      "recipe": ""
+    },
+    "botd_week35_day3": {
+      "asset": 1874,
+      "showcase": 424,
+      "recipe": ""
+    },
+    "botd_week35_day4": {
+      "asset": 146,
+      "showcase": 620,
+      "recipe": ""
+    },
+    "botd_week35_day5": {
+      "asset": 1765,
+      "showcase": 409,
+      "recipe": ""
+    },
+    "botd_week35_day6": {
+      "asset": 970,
+      "showcase": 440,
+      "recipe": ""
+    },
+    "botd_week35_day7": {
+      "asset": 1166,
+      "showcase": 424,
+      "recipe": ""
+    },
+    "botd_week36_day1": {
+      "asset": 1924,
+      "showcase": 402,
+      "recipe": ""
+    },
+    "botd_week36_day2": {
+      "asset": 279,
+      "showcase": 641,
+      "recipe": ""
+    },
+    "botd_week36_day3": {
+      "asset": 2241,
+      "showcase": 643,
+      "recipe": ""
+    },
+    "botd_week36_day4": {
+      "asset": 418,
+      "showcase": 504,
+      "recipe": ""
+    },
+    "botd_week36_day5": {
+      "asset": 881,
+      "showcase": 402,
+      "recipe": ""
+    },
+    "botd_week36_day6": {
+      "asset": 2085,
+      "showcase": 641,
+      "recipe": ""
+    },
+    "botd_week36_day7": {
+      "asset": 1127,
+      "showcase": 643,
+      "recipe": ""
+    },
+    "botd_week37_day1": {
+      "asset": 92,
+      "showcase": 480,
+      "recipe": ""
+    },
+    "botd_week37_day2": {
+      "asset": 690,
+      "showcase": 480,
+      "recipe": ""
+    },
+    "botd_week37_day3": {
+      "asset": 232,
+      "showcase": 409,
+      "recipe": ""
+    },
+    "botd_week37_day4": {
+      "asset": 1023,
+      "showcase": 61,
+      "recipe": ""
+    },
+    "botd_week37_day5": {
+      "asset": 1167,
+      "showcase": 480,
+      "recipe": ""
+    },
+    "botd_week37_day6": {
+      "asset": 2066,
+      "showcase": 641,
+      "recipe": ""
+    },
+    "botd_week37_day7": {
+      "asset": 2318,
+      "showcase": 409,
+      "recipe": ""
+    },
+    "botd_week38_day1": {
+      "asset": 347,
+      "showcase": 536,
+      "recipe": ""
+    },
+    "botd_week38_day2": {
+      "asset": 1108,
+      "showcase": 636,
+      "recipe": ""
+    },
+    "botd_week38_day3": {
+      "asset": 2061,
+      "showcase": 402,
+      "recipe": ""
+    },
+    "botd_week38_day4": {
+      "asset": 301,
+      "showcase": 440,
+      "recipe": ""
+    },
+    "botd_week38_day5": {
+      "asset": 409,
+      "showcase": 536,
+      "recipe": ""
+    },
+    "botd_week38_day6": {
+      "asset": 860,
+      "showcase": 536,
+      "recipe": ""
+    },
+    "botd_week38_day7": {
+      "asset": 1294,
+      "showcase": 402,
+      "recipe": ""
+    },
+    "botd_week39_day1": {
+      "asset": 214,
+      "showcase": 494,
+      "recipe": ""
+    },
+    "botd_week39_day2": {
+      "asset": 592,
+      "showcase": 614,
+      "recipe": ""
+    },
+    "botd_week39_day3": {
+      "asset": 1441,
+      "showcase": 480,
+      "recipe": ""
+    },
+    "botd_week39_day4": {
+      "asset": 2074,
+      "showcase": 83,
+      "recipe": ""
+    },
+    "botd_week39_day5": {
+      "asset": 1980,
+      "showcase": 494,
+      "recipe": ""
+    },
+    "botd_week39_day6": {
+      "asset": 1948,
+      "showcase": 480,
+      "recipe": ""
+    },
+    "botd_week39_day7": {
+      "asset": 1840,
+      "showcase": 480,
+      "recipe": ""
+    },
+    "botd_week40_day1": {
+      "asset": 1760,
+      "showcase": 550,
+      "recipe": ""
+    },
+    "botd_week40_day2": {
+      "asset": 756,
+      "showcase": 599,
+      "recipe": ""
+    },
+    "botd_week40_day3": {
+      "asset": 1078,
+      "showcase": 536,
+      "recipe": ""
+    },
+    "botd_week40_day4": {
+      "asset": 1392,
+      "showcase": 598,
+      "recipe": ""
+    },
+    "botd_week40_day5": {
+      "asset": 242,
+      "showcase": 550,
+      "recipe": ""
+    },
+    "botd_week40_day6": {
+      "asset": 1487,
+      "showcase": 550,
+      "recipe": ""
+    },
+    "botd_week40_day7": {
+      "asset": 164,
+      "showcase": 536,
+      "recipe": ""
+    },
+    "botd_week41_day1": {
+      "asset": 396,
+      "showcase": 534,
+      "recipe": ""
+    },
+    "botd_week41_day2": {
+      "asset": 527,
+      "showcase": 623,
+      "recipe": ""
+    },
+    "botd_week41_day3": {
+      "asset": 1810,
+      "showcase": 494,
+      "recipe": ""
+    },
+    "botd_week41_day4": {
+      "asset": 779,
+      "showcase": 227,
+      "recipe": ""
+    },
+    "botd_week41_day5": {
+      "asset": 58,
+      "showcase": 534,
+      "recipe": ""
+    },
+    "botd_week41_day6": {
+      "asset": 1254,
+      "showcase": 107,
+      "recipe": ""
+    },
+    "botd_week41_day7": {
+      "asset": 1974,
+      "showcase": 494,
+      "recipe": ""
+    },
+    "botd_week42_day1": {
+      "asset": 1016,
+      "showcase": 439,
+      "recipe": ""
+    },
+    "botd_week42_day2": {
+      "asset": 462,
+      "showcase": 618,
+      "recipe": ""
+    },
+    "botd_week42_day3": {
+      "asset": 1716,
+      "showcase": 550,
+      "recipe": ""
+    },
+    "botd_week42_day4": {
+      "asset": 1891,
+      "showcase": 544,
+      "recipe": ""
+    },
+    "botd_week42_day5": {
+      "asset": 1019,
+      "showcase": 439,
+      "recipe": ""
+    },
+    "botd_week42_day6": {
+      "asset": 1656,
+      "showcase": 637,
+      "recipe": ""
+    },
+    "botd_week42_day7": {
+      "asset": 244,
+      "showcase": 550,
+      "recipe": ""
+    },
+    "botd_week43_day1": {
+      "asset": 1819,
+      "showcase": 520,
+      "recipe": ""
+    },
+    "botd_week43_day2": {
+      "asset": 208,
+      "showcase": 606,
+      "recipe": ""
+    },
+    "botd_week43_day3": {
+      "asset": 1401,
+      "showcase": 534,
+      "recipe": ""
+    },
+    "botd_week43_day4": {
+      "asset": 6,
+      "showcase": 600,
+      "recipe": ""
+    },
+    "botd_week43_day5": {
+      "asset": 109,
+      "showcase": 520,
+      "recipe": ""
+    },
+    "botd_week43_day6": {
+      "asset": 2063,
+      "showcase": 637,
+      "recipe": ""
+    },
+    "botd_week43_day7": {
+      "asset": 439,
+      "showcase": 534,
+      "recipe": ""
+    },
+    "botd_week44_day1": {
+      "asset": 1770,
+      "showcase": 555,
+      "recipe": ""
+    },
+    "botd_week44_day2": {
+      "asset": 2099,
+      "showcase": 627,
+      "recipe": ""
+    },
+    "botd_week44_day3": {
+      "asset": 1121,
+      "showcase": 439,
+      "recipe": ""
+    },
+    "botd_week44_day4": {
+      "asset": 1259,
+      "showcase": 407,
+      "recipe": ""
+    },
+    "botd_week44_day5": {
+      "asset": 2396,
+      "showcase": 555,
+      "recipe": ""
+    },
+    "botd_week44_day6": {
+      "asset": 117,
+      "showcase": 552,
+      "recipe": ""
+    },
+    "botd_week44_day7": {
+      "asset": 420,
+      "showcase": 439,
+      "recipe": ""
+    },
+    "botd_week45_day1": {
+      "asset": 1574,
+      "showcase": 553,
+      "recipe": ""
+    },
+    "botd_week45_day2": {
+      "asset": 102,
+      "showcase": 656,
+      "recipe": ""
+    },
+    "botd_week45_day3": {
+      "asset": 1463,
+      "showcase": 520,
+      "recipe": ""
+    },
+    "botd_week45_day4": {
+      "asset": 2,
+      "showcase": 474,
+      "recipe": ""
+    },
+    "botd_week45_day5": {
+      "asset": 461,
+      "showcase": 553,
+      "recipe": ""
+    },
+    "botd_week45_day6": {
+      "asset": 353,
+      "showcase": 552,
+      "recipe": ""
+    },
+    "botd_week45_day7": {
+      "asset": 1798,
+      "showcase": 520,
+      "recipe": ""
+    },
+    "botd_week46_day1": {
+      "asset": 1320,
+      "showcase": 554,
+      "recipe": ""
+    },
+    "botd_week46_day2": {
+      "asset": 2263,
+      "showcase": 667,
+      "recipe": ""
+    },
+    "botd_week46_day3": {
+      "asset": 1460,
+      "showcase": 555,
+      "recipe": ""
+    },
+    "botd_week46_day4": {
+      "asset": 209,
+      "showcase": 606,
+      "recipe": ""
+    },
+    "botd_week46_day5": {
+      "asset": 603,
+      "showcase": 554,
+      "recipe": ""
+    },
+    "botd_week46_day6": {
+      "asset": 235,
+      "showcase": 631,
+      "recipe": ""
+    },
+    "botd_week46_day7": {
+      "asset": 478,
+      "showcase": 555,
+      "recipe": ""
+    },
+    "botd_week47_day1": {
+      "asset": 2303,
+      "showcase": 551,
+      "recipe": ""
+    },
+    "botd_week47_day2": {
+      "asset": 1764,
+      "showcase": 648,
+      "recipe": ""
+    },
+    "botd_week47_day3": {
+      "asset": 953,
+      "showcase": 553,
+      "recipe": ""
+    },
+    "botd_week47_day4": {
+      "asset": 479,
+      "showcase": 624,
+      "recipe": ""
+    },
+    "botd_week47_day5": {
+      "asset": 691,
+      "showcase": 551,
+      "recipe": ""
+    },
+    "botd_week47_day6": {
+      "asset": 442,
+      "showcase": 438,
+      "recipe": ""
+    },
+    "botd_week47_day7": {
+      "asset": 1153,
+      "showcase": 553,
+      "recipe": ""
+    },
+    "botd_week48_day1": {
+      "asset": 1979,
+      "showcase": 466,
+      "recipe": ""
+    },
+    "botd_week48_day2": {
+      "asset": 176,
+      "showcase": 687,
+      "recipe": ""
+    },
+    "botd_week48_day3": {
+      "asset": 1225,
+      "showcase": 554,
+      "recipe": ""
+    },
+    "botd_week48_day4": {
+      "asset": 1831,
+      "showcase": 249,
+      "recipe": ""
+    },
+    "botd_week48_day5": {
+      "asset": 1336,
+      "showcase": 466,
+      "recipe": ""
+    },
+    "botd_week48_day6": {
+      "asset": 2045,
+      "showcase": 440,
+      "recipe": ""
+    },
+    "botd_week48_day7": {
+      "asset": 1575,
+      "showcase": 554,
+      "recipe": ""
+    },
+    "botd_week49_day1": {
+      "asset": 971,
+      "showcase": 437,
+      "recipe": ""
+    },
+    "botd_week49_day2": {
+      "asset": 198,
+      "showcase": 636,
+      "recipe": ""
+    },
+    "botd_week49_day3": {
+      "asset": 99,
+      "showcase": 551,
+      "recipe": ""
+    },
+    "botd_week49_day4": {
+      "asset": 610,
+      "showcase": 181,
+      "recipe": ""
+    },
+    "botd_week49_day5": {
+      "asset": 2308,
+      "showcase": 437,
+      "recipe": ""
+    },
+    "botd_week49_day6": {
+      "asset": 408,
+      "showcase": 508,
+      "recipe": ""
+    },
+    "botd_week49_day7": {
+      "asset": 1048,
+      "showcase": 551,
+      "recipe": ""
+    },
+    "botd_week50_day1": {
+      "asset": 14,
+      "showcase": 451,
+      "recipe": ""
+    },
+    "botd_week50_day2": {
+      "asset": 1866,
+      "showcase": 683,
+      "recipe": ""
+    },
+    "botd_week50_day3": {
+      "asset": 1337,
+      "showcase": 466,
+      "recipe": ""
+    },
+    "botd_week50_day4": {
+      "asset": 1131,
+      "showcase": 666,
+      "recipe": ""
+    },
+    "botd_week50_day5": {
+      "asset": 854,
+      "showcase": 451,
+      "recipe": ""
+    },
+    "botd_week50_day6": {
+      "asset": 2186,
+      "showcase": 481,
+      "recipe": ""
+    },
+    "botd_week50_day7": {
+      "asset": 1483,
+      "showcase": 466,
+      "recipe": ""
+    },
+    "botd_week51_day1": {
+      "asset": 2081,
+      "showcase": 452,
+      "recipe": ""
+    },
+    "botd_week51_day2": {
+      "asset": 1261,
+      "showcase": 647,
+      "recipe": ""
+    },
+    "botd_week51_day3": {
+      "asset": 802,
+      "showcase": 437,
+      "recipe": ""
+    },
+    "botd_week51_day4": {
+      "asset": 2329,
+      "showcase": 651,
+      "recipe": ""
+    },
+    "botd_week51_day5": {
+      "asset": 1211,
+      "showcase": 452,
+      "recipe": ""
+    },
+    "botd_week51_day6": {
+      "asset": 983,
+      "showcase": 556,
+      "recipe": ""
+    },
+    "botd_week51_day7": {
+      "asset": 1439,
+      "showcase": 437,
+      "recipe": ""
+    },
+    "botd_week52_day1": {
+      "asset": 283,
+      "showcase": 547,
+      "recipe": ""
+    },
+    "botd_week52_day2": {
+      "asset": 917,
+      "showcase": 332,
+      "recipe": ""
+    },
+    "botd_week52_day3": {
+      "asset": 868,
+      "showcase": 451,
+      "recipe": ""
+    },
+    "botd_week52_day4": {
+      "asset": 2184,
+      "showcase": 83,
+      "recipe": ""
+    },
+    "botd_week52_day5": {
+      "asset": 1349,
+      "showcase": 547,
+      "recipe": ""
+    },
+    "botd_week52_day6": {
+      "asset": 344,
+      "showcase": 556,
+      "recipe": ""
+    },
+    "botd_week52_day7": {
+      "asset": 692,
+      "showcase": 451,
+      "recipe": ""
+    }
+  }
+}
