@@ -1,0 +1,40 @@
+name: Convert Wwise audio for browser
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/decode-browser-audio.yml
+      - decode_browser_audio.py
+permissions:
+  contents: write
+concurrency:
+  group: browser-audio
+  cancel-in-progress: false
+jobs:
+  decode:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install audio decoders
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          curl -fL --retry 3 https://github.com/vgmstream/vgmstream-releases/releases/download/nightly/vgmstream-linux-cli.tar.gz -o /tmp/vgmstream.tar.gz
+          mkdir -p /tmp/vgmstream
+          tar -xzf /tmp/vgmstream.tar.gz -C /tmp/vgmstream
+          cli=$(find /tmp/vgmstream -type f -name vgmstream-cli -print -quit)
+          test -n "$cli"
+          sudo install -m 755 "$cli" /usr/local/bin/vgmstream-cli
+      - name: Decode and verify
+        run: python3 decode_browser_audio.py
+      - name: Publish audio and manifest
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/browser-audio
+          git diff --cached --quiet && exit 0
+          git commit -m "Publish browser audio conversion and sound bank manifest"
+          git pull --rebase
+          git push
