@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_SolarFlare_RSpace",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": -8202282408749875868
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": 6615358948917958705
+  },
+  "TitleLocKey": "DECK_RECIPE_SOLARFLARE_RSPACE_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_SOLARFLARE_RSPACE_DESCRIPTION",
+  "Rarity": 3,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -6432418278281470379
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_SolarFlare",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

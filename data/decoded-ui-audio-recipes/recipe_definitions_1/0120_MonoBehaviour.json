@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_Chompzilla_R3",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": -407947995573979666
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": -1387111384301152331
+  },
+  "TitleLocKey": "DECK_RECIPE_CHOMPZILLA_R3_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_CHOMPZILLA_R3_DESCRIPTION",
+  "Rarity": 2,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": 7920479192311173090
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_Chompzilla",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

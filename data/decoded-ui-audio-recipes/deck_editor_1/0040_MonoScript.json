@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckEditorFtueStepClearBouncingArrows",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 40,
+    "bytes[1]": 38,
+    "bytes[2]": 172,
+    "bytes[3]": 184,
+    "bytes[4]": 14,
+    "bytes[5]": 135,
+    "bytes[6]": 127,
+    "bytes[7]": 108,
+    "bytes[8]": 98,
+    "bytes[9]": 199,
+    "bytes[10]": 208,
+    "bytes[11]": 150,
+    "bytes[12]": 184,
+    "bytes[13]": 68,
+    "bytes[14]": 242,
+    "bytes[15]": 131
+  },
+  "m_ClassName": "DeckEditorFtueStepClearBouncingArrows",
+  "m_Namespace": "PvZCards.DeckEditor",
+  "m_AssemblyName": "Assembly-CSharp"
+}

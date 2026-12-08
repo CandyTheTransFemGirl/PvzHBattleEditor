@@ -1,0 +1,25 @@
+{
+  "m_Name": "CanvasCameraSetter",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 214,
+    "bytes[1]": 124,
+    "bytes[2]": 171,
+    "bytes[3]": 12,
+    "bytes[4]": 23,
+    "bytes[5]": 32,
+    "bytes[6]": 78,
+    "bytes[7]": 58,
+    "bytes[8]": 46,
+    "bytes[9]": 68,
+    "bytes[10]": 59,
+    "bytes[11]": 30,
+    "bytes[12]": 121,
+    "bytes[13]": 121,
+    "bytes[14]": 213,
+    "bytes[15]": 1
+  },
+  "m_ClassName": "CanvasCameraSetter",
+  "m_Namespace": "PvZCards.UI",
+  "m_AssemblyName": "Assembly-CSharp"
+}

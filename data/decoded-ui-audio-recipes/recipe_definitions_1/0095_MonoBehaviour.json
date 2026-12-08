@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_TheSmash_R1",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": 764041366409620447
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": -5232133813235140990
+  },
+  "TitleLocKey": "DECK_RECIPE_THESMASH_R1_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_THESMASH_R1_DESCRIPTION",
+  "Rarity": 0,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -8880325531083435908
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_Smash",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 0
+}

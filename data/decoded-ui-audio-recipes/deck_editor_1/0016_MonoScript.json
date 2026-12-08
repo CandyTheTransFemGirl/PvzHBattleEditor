@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckEditorFtueStepShowScrim",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 206,
+    "bytes[1]": 94,
+    "bytes[2]": 39,
+    "bytes[3]": 247,
+    "bytes[4]": 230,
+    "bytes[5]": 35,
+    "bytes[6]": 30,
+    "bytes[7]": 245,
+    "bytes[8]": 112,
+    "bytes[9]": 143,
+    "bytes[10]": 239,
+    "bytes[11]": 26,
+    "bytes[12]": 197,
+    "bytes[13]": 122,
+    "bytes[14]": 205,
+    "bytes[15]": 245
+  },
+  "m_ClassName": "DeckEditorFtueStepShowScrim",
+  "m_Namespace": "PvZCards.DeckEditor",
+  "m_AssemblyName": "Assembly-CSharp"
+}

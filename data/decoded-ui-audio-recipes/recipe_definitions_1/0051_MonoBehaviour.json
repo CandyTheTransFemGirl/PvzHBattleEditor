@@ -1,0 +1,104 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_BetaCarrotina_R1",
+  "Faction": 0,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 464,
+        "Guid": "Deep Space Dragonfruit",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 420,
+        "Guid": "Invincible Castle",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 426,
+        "Guid": "Garlic",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 87,
+        "Guid": "55e039d0-cee7-4cf7-be45-7a6e1cf96495",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 414,
+        "Guid": "Plantern",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 130,
+        "Guid": "21bd8b9b-9fc4-47cc-8cbd-cafced2f7df5",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 94,
+        "Guid": "74c87b4c-55fe-4745-8d6c-9ac4fd8ed082",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 415,
+        "Guid": "Spike Weed",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 466,
+        "Guid": "Spyris",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 418,
+        "Guid": "Starch Lord",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 324,
+        "Guid": "Tough_Beets",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 88,
+        "Guid": "cae163ff-5524-47c4-b836-7062fb14b3a0",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

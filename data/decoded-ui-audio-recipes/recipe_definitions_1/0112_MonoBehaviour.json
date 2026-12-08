@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_ElectricBoogaloo_R3",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": 159773789668698426
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": -1865732341098114557
+  },
+  "TitleLocKey": "DECK_RECIPE_ELECTRICBOOGALOO_R3_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_BELECTRICBOOGALOO_R3_DESCRIPTION",
+  "Rarity": 2,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -2936909864793005716
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_ElectricBoogaloo",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4496182209103262045
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4231258700002055255
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6850675683733933879
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5164341178988149092
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Inbox",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

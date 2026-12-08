@@ -1,0 +1,39 @@
+{
+  "m_Name": "rankicon_39",
+  "m_ForcedFallbackFormat": 4,
+  "m_DownscaleFallback": false,
+  "m_IsAlphaChannelOptional": true,
+  "m_Width": 128,
+  "m_Height": 128,
+  "m_CompleteImageSize": 16384,
+  "m_MipsStripped": 0,
+  "m_TextureFormat": 47,
+  "m_MipCount": 1,
+  "m_IsReadable": false,
+  "m_IsPreProcessed": false,
+  "m_IgnoreMipmapLimit": false,
+  "m_MipmapLimitGroupName": "",
+  "m_StreamingMipmaps": false,
+  "m_StreamingMipmapsPriority": 0,
+  "m_ImageCount": 1,
+  "m_TextureDimension": 2,
+  "m_TextureSettings": {
+    "m_FilterMode": 1,
+    "m_Aniso": 1,
+    "m_MipBias": 0.0,
+    "m_WrapU": 1,
+    "m_WrapV": 1,
+    "m_WrapW": 1
+  },
+  "m_LightmapFormat": 6,
+  "m_ColorSpace": 1,
+  "m_PlatformBlob": [],
+  "image data": {
+    "base64": ""
+  },
+  "m_StreamData": {
+    "offset": 218416,
+    "size": 16384,
+    "path": "archive:/CAB-ba28ed35e4812ec3b940c95c24095785/CAB-ba28ed35e4812ec3b940c95c24095785.resS"
+  }
+}

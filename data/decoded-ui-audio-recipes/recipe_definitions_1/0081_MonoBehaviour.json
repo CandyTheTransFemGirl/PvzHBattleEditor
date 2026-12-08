@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Disco",
+  "Faction": 1,
+  "HeroAssetId": "Prefabs/Heroes/DiscoZ",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 267,
+        "Guid": "a68c3e0f-b39e-4add-97fd-280b6c2e1e78",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 236,
+        "Guid": "445c8ac1-07dd-498e-9938-b30f42cec128",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 185,
+        "Guid": "810102c3-be34-41de-b192-b0bd57028bfa",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 68,
+        "Guid": "c7a61f25-67ab-4586-967c-0761d88b8f7d",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    256,
+    512
+  ],
+  "DescriptionLocTag": "Description_Electric_Boogaloo",
+  "Levels": []
+}

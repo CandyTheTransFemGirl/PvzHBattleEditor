@@ -1,0 +1,25 @@
+{
+  "m_Name": "PopScreensButtonView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 125,
+    "bytes[1]": 27,
+    "bytes[2]": 14,
+    "bytes[3]": 43,
+    "bytes[4]": 10,
+    "bytes[5]": 3,
+    "bytes[6]": 137,
+    "bytes[7]": 187,
+    "bytes[8]": 62,
+    "bytes[9]": 173,
+    "bytes[10]": 175,
+    "bytes[11]": 158,
+    "bytes[12]": 213,
+    "bytes[13]": 33,
+    "bytes[14]": 136,
+    "bytes[15]": 29
+  },
+  "m_ClassName": "PopScreensButtonView",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

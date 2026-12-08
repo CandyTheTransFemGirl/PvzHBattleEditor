@@ -1,0 +1,118 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_HugeGigantacus_R1",
+  "Faction": 1,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 167,
+        "Guid": "06e07806-2706-47ce-82b2-4bd2915a9b62",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 550,
+        "Guid": "Fire Rooster",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 323,
+        "Guid": "6fd1b860-33b0-4863-bf90-d5c9beb815e1",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 538,
+        "Guid": "Ice Pirate",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 505,
+        "Guid": "Replicator Zombie",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 401,
+        "Guid": "LaserBaseAlpha",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 252,
+        "Guid": "5c69080b-37fa-4a74-8d5b-584c3a46d1b8",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 497,
+        "Guid": "Space Explorer",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 502,
+        "Guid": "Neutron Imp",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 248,
+        "Guid": "e8291675-bae3-4c68-a153-b098b8613409",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 171,
+        "Guid": "60c7f3aa-9e56-469d-a1df-924591098273",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 504,
+        "Guid": "Teleportation Zombie",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 503,
+        "Guid": "Transformation Lab",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 257,
+        "Guid": "ff5915de-9512-442f-98d7-ee6e90b49201",
+        "NumCopies": 2,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

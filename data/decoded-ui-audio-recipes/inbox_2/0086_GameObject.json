@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5491202944800448390
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2345196780730777250
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 7930235586909554743
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1954120656844882446
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1674559027143721803
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Divider",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

@@ -1,0 +1,26 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8491759467640674155
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 536591292667371702
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3653848189501760506
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "LoadingIndicator",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Cyborg",
+  "Faction": 1,
+  "HeroAssetId": "Prefabs/Heroes/Cyborg",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 74,
+        "Guid": "c24eee97-5ec6-4eec-833d-3b3dea0242bb",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 56,
+        "Guid": "dad1fd87-a967-4ec1-bd0b-4e170a0e4ce8",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 172,
+        "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 55,
+        "Guid": "efc5f190-af7e-4a43-a3b1-a741b7e35347",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    32,
+    64
+  ],
+  "DescriptionLocTag": "Description_Rustbolt",
+  "Levels": []
+}

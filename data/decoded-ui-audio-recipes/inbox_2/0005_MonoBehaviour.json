@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 3256892418772301883
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5660727418433523086
+  },
+  "m_Name": "",
+  "registerWithContext": 1,
+  "ForceMoveDown": 0,
+  "ForceMoveUp": 1,
+  "ForceMoveStretched": 0,
+  "MoveThisObject": 1,
+  "MoveChilds": 0,
+  "Strech": 0
+}

@@ -1,0 +1,337 @@
+{
+  "m_Name": "star_6",
+  "m_Rect": {
+    "x": 0.0,
+    "y": 0.0,
+    "width": 117.0,
+    "height": 113.0
+  },
+  "m_Offset": {
+    "x": 0.0,
+    "y": 0.0
+  },
+  "m_Border": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0,
+    "w": 0.0
+  },
+  "m_PixelsToUnits": 100.0,
+  "m_Pivot": {
+    "x": 0.5,
+    "y": 0.5
+  },
+  "m_Extrude": 1,
+  "m_IsPolygon": false,
+  "m_RenderDataKey": [
+    {
+      "data[0]": 301527842,
+      "data[1]": 1294116299,
+      "data[2]": 1929810094,
+      "data[3]": 2684725919
+    },
+    21300000
+  ],
+  "m_AtlasTags": [
+    "pvp_tier_6_Atlas"
+  ],
+  "m_SpriteAtlas": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_RD": {
+    "texture": {
+      "m_FileID": 0,
+      "m_PathID": -1048915152937809139
+    },
+    "alphaTexture": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    },
+    "secondaryTextures": [],
+    "m_SubMeshes": [
+      {
+        "firstByte": 0,
+        "indexCount": 24,
+        "topology": 0,
+        "baseVertex": 0,
+        "firstVertex": 0,
+        "vertexCount": 10,
+        "localAABB": {
+          "m_Center": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "m_Extent": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          }
+        }
+      }
+    ],
+    "m_IndexBuffer": [
+      9,
+      0,
+      8,
+      0,
+      7,
+      0,
+      5,
+      0,
+      7,
+      0,
+      8,
+      0,
+      6,
+      0,
+      7,
+      0,
+      5,
+      0,
+      1,
+      0,
+      6,
+      0,
+      5,
+      0,
+      4,
+      0,
+      1,
+      0,
+      5,
+      0,
+      3,
+      0,
+      1,
+      0,
+      4,
+      0,
+      0,
+      0,
+      1,
+      0,
+      3,
+      0,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "m_VertexData": {
+      "m_VertexCount": 10,
+      "m_Channels": [
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 3
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 1,
+          "offset": 0,
+          "format": 0,
+          "dimension": 2
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        },
+        {
+          "stream": 0,
+          "offset": 0,
+          "format": 0,
+          "dimension": 0
+        }
+      ],
+      "m_DataSize": {
+        "base64": "j8IVP83MjD4AAAAApHD9PtejEL8AAAAAj8IVP+xR+L4AAAAAH4XrPdejED8AAAAA16NwvtejED8AAAAAZmamvnsUDj8AAAAASOG6vtejEL8AAAAAmpnZvmZmBr8AAAAAj8IVv2ZmZj4AAAAAj8IVvylcDz0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=="
+      }
+    },
+    "m_Bindpose": [],
+    "textureRect": {
+      "x": 0.0,
+      "y": 0.07612049579620361,
+      "width": 117.0,
+      "height": 112.92388153076172
+    },
+    "textureRectOffset": {
+      "x": 0.0,
+      "y": 0.07612049579620361
+    },
+    "atlasRectOffset": {
+      "x": -1.0,
+      "y": -1.0
+    },
+    "settingsRaw": 64,
+    "uvTransform": {
+      "x": 100.0,
+      "y": 58.5,
+      "z": 100.0,
+      "w": 56.5
+    },
+    "downscaleMultiplier": 1.0
+  },
+  "m_PhysicsShape": [
+    [
+      {
+        "x": 0.38499999046325684,
+        "y": -0.4650000035762787
+      },
+      {
+        "x": 0.38499999046325684,
+        "y": -0.41499999165534973
+      },
+      {
+        "x": 0.3449999988079071,
+        "y": -0.11499999463558197
+      },
+      {
+        "x": 0.5450000166893005,
+        "y": 0.11499999463558197
+      },
+      {
+        "x": 0.5450000166893005,
+        "y": 0.1850000023841858
+      },
+      {
+        "x": 0.5149999856948853,
+        "y": 0.22499999403953552
+      },
+      {
+        "x": 0.20499999821186066,
+        "y": 0.29499998688697815
+      },
+      {
+        "x": 0.044999998062849045,
+        "y": 0.5649999976158142
+      },
+      {
+        "x": -0.07499999552965164,
+        "y": 0.5649999976158142
+      },
+      {
+        "x": -0.20499999821186066,
+        "y": 0.4350000023841858
+      },
+      {
+        "x": -0.26499998569488525,
+        "y": 0.29499998688697815
+      },
+      {
+        "x": -0.5450000166893005,
+        "y": 0.23499999940395355
+      },
+      {
+        "x": -0.5849999785423279,
+        "y": 0.1850000023841858
+      },
+      {
+        "x": -0.5849999785423279,
+        "y": 0.125
+      },
+      {
+        "x": -0.4949999749660492,
+        "y": 0.014999999664723873
+      },
+      {
+        "x": -0.375,
+        "y": -0.10499999672174454
+      },
+      {
+        "x": -0.42499998211860657,
+        "y": -0.45499998331069946
+      },
+      {
+        "x": -0.375,
+        "y": -0.4949999749660492
+      },
+      {
+        "x": -0.32499998807907104,
+        "y": -0.4949999749660492
+      },
+      {
+        "x": -0.19499999284744263,
+        "y": -0.4449999928474426
+      },
+      {
+        "x": -0.02499999850988388,
+        "y": -0.3349999785423279
+      },
+      {
+        "x": 0.26499998569488525,
+        "y": -0.4949999749660492
+      },
+      {
+        "x": 0.32499998807907104,
+        "y": -0.4949999749660492
+      }
+    ]
+  ],
+  "m_Bones": []
+}

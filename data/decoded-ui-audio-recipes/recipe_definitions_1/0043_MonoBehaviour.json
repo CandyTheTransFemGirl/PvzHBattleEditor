@@ -1,0 +1,104 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7190961916729645371
+  },
+  "m_Name": "Deck_BetaCarrotina_RDinosaur",
+  "Faction": 0,
+  "Cards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 417,
+        "Guid": "Gravitational Pull",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 608,
+        "Guid": "Lima-Pleurodon",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 658,
+        "Guid": "Primal Peashooter",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 76,
+        "Guid": "b8299cd4-ab57-4484-8dd7-9b5c0a61a0bd",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 598,
+        "Guid": "Tricarrotops",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 633,
+        "Guid": "Grave Mistake",
+        "NumCopies": 2,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 456,
+        "Guid": "Tactical Position",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 457,
+        "Guid": "Cosmic Bean",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 130,
+        "Guid": "21bd8b9b-9fc4-47cc-8cbd-cafced2f7df5",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 129,
+        "Guid": "ed882956-00ad-4921-81bf-d861704cd3ec",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 607,
+        "Guid": "Jelly Bean",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 127,
+        "Guid": "e442ad43-7078-4514-8345-80ab7865f163",
+        "NumCopies": 4,
+        "Filter": ""
+      }
+    ]
+  },
+  "SuperpowerOverrides": {
+    "CardEntries": []
+  }
+}

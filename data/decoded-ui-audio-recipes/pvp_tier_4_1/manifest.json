@@ -1,0 +1,214 @@
+[
+  {
+    "index": 0,
+    "type": "Texture2D",
+    "path_id": "-8737027598951617483",
+    "name": "rankicon_33",
+    "media": [
+      "0000_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "Sprite",
+    "path_id": "-7985198157976706246",
+    "name": "rankicon_34",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "Sprite",
+    "path_id": "-7851765808548329838",
+    "name": "frame_4",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "Sprite",
+    "path_id": "-6121047835206666912",
+    "name": "rankicon_36",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 4,
+    "type": "Sprite",
+    "path_id": "-5319723612695678835",
+    "name": "rankicon_30",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 5,
+    "type": "Texture2D",
+    "path_id": "-4980648474152640487",
+    "name": "frame_4",
+    "media": [
+      "0005_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 6,
+    "type": "Sprite",
+    "path_id": "-4218418762702164307",
+    "name": "rankicon_38",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 7,
+    "type": "Sprite",
+    "path_id": "-4064381122870061400",
+    "name": "rankicon_32",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 8,
+    "type": "Texture2D",
+    "path_id": "-3750045202580474777",
+    "name": "rankicon_32",
+    "media": [
+      "0008_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 9,
+    "type": "Texture2D",
+    "path_id": "-3702516655588030172",
+    "name": "rankicon_39",
+    "media": [
+      "0009_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 10,
+    "type": "Sprite",
+    "path_id": "-2032085654144822044",
+    "name": "rankicon_31",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 11,
+    "type": "Texture2D",
+    "path_id": "-1492751252997723022",
+    "name": "rankicon_30",
+    "media": [
+      "0011_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 12,
+    "type": "Texture2D",
+    "path_id": "-1475026617720912461",
+    "name": "rankicon_36",
+    "media": [
+      "0012_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 13,
+    "type": "Texture2D",
+    "path_id": "-898097312558636854",
+    "name": "rankicon_34",
+    "media": [
+      "0013_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 14,
+    "type": "Texture2D",
+    "path_id": "-21859483574419783",
+    "name": "rankicon_38",
+    "media": [
+      "0014_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 15,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "ui/pvp_tier_4",
+    "reward_matches": []
+  },
+  {
+    "index": 16,
+    "type": "SpriteAtlas",
+    "path_id": "233856179462337646",
+    "name": "pvp_tier_4_Atlas",
+    "reward_matches": []
+  },
+  {
+    "index": 17,
+    "type": "Texture2D",
+    "path_id": "1906307493281790682",
+    "name": "rankicon_35",
+    "media": [
+      "0017_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 18,
+    "type": "Sprite",
+    "path_id": "2455758149462540177",
+    "name": "rankicon_39",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 19,
+    "type": "Sprite",
+    "path_id": "5602558116375591569",
+    "name": "rankicon_35",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 20,
+    "type": "Texture2D",
+    "path_id": "6045507402156596986",
+    "name": "rankicon_31",
+    "media": [
+      "0020_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 21,
+    "type": "Texture2D",
+    "path_id": "7309060692770986167",
+    "name": "rankicon_37",
+    "media": [
+      "0021_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 22,
+    "type": "Sprite",
+    "path_id": "7401172865250512357",
+    "name": "rankicon_33",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 23,
+    "type": "Sprite",
+    "path_id": "8482002730208127306",
+    "name": "rankicon_37",
+    "media_error": "",
+    "reward_matches": []
+  }
+]

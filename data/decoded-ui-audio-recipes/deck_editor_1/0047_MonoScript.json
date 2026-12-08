@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckEditorFtueStepProgressToNextScreen",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 137,
+    "bytes[1]": 211,
+    "bytes[2]": 94,
+    "bytes[3]": 106,
+    "bytes[4]": 115,
+    "bytes[5]": 172,
+    "bytes[6]": 248,
+    "bytes[7]": 117,
+    "bytes[8]": 66,
+    "bytes[9]": 25,
+    "bytes[10]": 160,
+    "bytes[11]": 90,
+    "bytes[12]": 184,
+    "bytes[13]": 184,
+    "bytes[14]": 140,
+    "bytes[15]": 81
+  },
+  "m_ClassName": "DeckEditorFtueStepProgressToNextScreen",
+  "m_Namespace": "PvZCards.DeckEditor",
+  "m_AssemblyName": "Assembly-CSharp"
+}

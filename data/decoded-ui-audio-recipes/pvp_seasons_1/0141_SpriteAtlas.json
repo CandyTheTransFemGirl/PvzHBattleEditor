@@ -1,0 +1,610 @@
+{
+  "m_Name": "pvp_seasons_Atlas",
+  "m_PackedSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4119832505331187753
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 160952804622002015
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1634672989381711487
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8529802116911362771
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3556602381826386355
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3698717011679495687
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4260417122337035327
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4730986330672195024
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2256511360285572335
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1862938172646701430
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1177121284531690212
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2156415541864941795
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2521823832024184014
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5822691533241064422
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3529651518297606170
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1821732464981140130
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6980610630031752548
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1885164490602985558
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8471455418224458098
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4712118108450055383
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2176450910943543804
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7632178418863544977
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8124017097042961161
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2107209012256031026
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 440246250001851047
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6807897486656411452
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7734887526614056298
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5407849201078355921
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2033611172559448276
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3474995782179626956
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5873741837458551175
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4091941189933784355
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6955230012088552790
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6133705784165898864
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9074644596442905066
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4060051154061523222
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6871744824075689988
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5591471498867406858
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8025092558022329349
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7190206229279911130
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4856312518482702643
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8774562557967525856
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3526324158719146575
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4802700462141209535
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7599448830918347175
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8626736823011491909
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4507919612604891283
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4768730305817109642
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8927516651059848458
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1931649331053161941
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3220875562783236036
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1161901416743650676
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1009817770849138686
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9020746979292214579
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4468277309879803685
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4539951213247653621
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 570796218976122477
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6017665864812811090
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1999432297571076022
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2117661546963197572
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -297314730385312675
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2599786365993491928
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2672041866098625647
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6899262249403685193
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -123953029665762363
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3537603892680388242
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 355010357820092093
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 579199931426502078
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5816223466881241268
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5176195128487619451
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -687242010307523199
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5883437138928756285
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7094997428226330602
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4017417539103090463
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -959205110581634098
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2583637260976533560
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -584013650618790902
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5861478744621969864
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1443401555298015873
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4048360033252935653
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4434037518881366819
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8980688069929088108
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1680690540386806372
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2031415588025660544
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4265402714981192520
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6344252851972511056
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7484843520699524931
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7322558157293568046
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5049230012098094790
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3117208707356894311
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2223643563994921484
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6101228144844339798
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3670986573757947295
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8980200581264905036
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7879497103676419746
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6372800733489055074
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -366606317570344119
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6414104439978034718
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8353698131421600639
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5425051525749290144
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1962744331056748397
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1803787570226308154
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5844885191646941153
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8016318453587718413
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 106982737227763994
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3803196274784340139
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6040348362983980601
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7368340185238149436
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4796369421553036683
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6435674119621014321
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7911003204065234010
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5150195501626253903
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8350379089971895336
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1839160043857923599
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7370470097105608358
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2564870921579352716
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -83395489759335441
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2900941394384248164
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5720793325029601390
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4896332171780212647
+    }
+  ],
+  "m_PackedSpriteNamesToIndex": [
+    "season_72",
+    "season_87",
+    "season_105",
+    "season_42",
+    "season_31",
+    "season_94",
+    "season_34",
+    "season_35",
+    "season_97",
+    "season_59",
+    "season_16",
+    "season_83",
+    "season_70",
+    "season_109",
+    "season_91",
+    "season_58",
+    "season_8",
+    "season_26",
+    "season_108",
+    "season_52",
+    "season_92",
+    "season_66",
+    "season_0",
+    "season_50",
+    "season_29",
+    "season_112",
+    "season_33",
+    "season_30",
+    "season_75",
+    "season_21",
+    "season_48",
+    "season_111",
+    "season_41",
+    "season_28",
+    "season_57",
+    "season_74",
+    "season_11",
+    "season_9",
+    "season_49",
+    "season_73",
+    "season_13",
+    "season_23",
+    "season_89",
+    "season_19",
+    "season_51",
+    "season_96",
+    "season_39",
+    "season_64",
+    "season_25",
+    "season_101",
+    "season_102",
+    "season_68",
+    "season_99",
+    "season_63",
+    "season_32",
+    "season_120",
+    "season_90",
+    "season_78",
+    "season_27",
+    "season_24",
+    "season_81",
+    "season_17",
+    "season_71",
+    "season_40",
+    "season_46",
+    "season_10",
+    "season_47",
+    "season_18",
+    "season_15",
+    "season_76",
+    "season_93",
+    "season_5",
+    "season_7",
+    "season_106",
+    "season_98",
+    "season_85",
+    "season_117",
+    "season_121",
+    "season_82",
+    "season_119",
+    "season_62",
+    "season_6",
+    "season_118",
+    "season_38",
+    "season_55",
+    "season_22",
+    "season_114",
+    "season_56",
+    "season_45",
+    "season_12",
+    "season_107",
+    "season_86",
+    "season_110",
+    "season_80",
+    "season_20",
+    "season_53",
+    "season_103",
+    "season_60",
+    "season_54",
+    "season_84",
+    "season_116",
+    "season_37",
+    "season_113",
+    "season_88",
+    "season_4",
+    "season_61",
+    "season_95",
+    "season_115",
+    "season_3",
+    "season_79",
+    "season_44",
+    "season_100",
+    "season_36",
+    "season_67",
+    "season_69",
+    "season_77",
+    "season_104",
+    "season_43",
+    "season_65",
+    "season_14"
+  ],
+  "m_RenderDataMap": [],
+  "m_Tag": "pvp_seasons_Atlas",
+  "m_IsVariant": false
+}

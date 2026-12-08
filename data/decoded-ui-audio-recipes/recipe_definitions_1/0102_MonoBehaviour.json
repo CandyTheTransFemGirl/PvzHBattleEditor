@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_SuperBrainz_RDinosaur",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": 2385962633387146240
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": -8499589429096696349
+  },
+  "TitleLocKey": "DECK_RECIPE_SUPERBRAINZ_RDINOSAUR_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_SUPERBRAINZ_RDINOSAUR_DESCRIPTION",
+  "Rarity": 4,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -3691684569237371063
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_SuperBrainz",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

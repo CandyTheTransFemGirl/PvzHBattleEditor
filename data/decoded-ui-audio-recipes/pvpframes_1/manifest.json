@@ -1,0 +1,34 @@
+[
+  {
+    "index": 0,
+    "type": "Texture2D",
+    "path_id": "-9058625275288334865",
+    "name": "frame_unknown",
+    "media": [
+      "0000_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "ui/pvpframes",
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "SpriteAtlas",
+    "path_id": "2625909982909770807",
+    "name": "pvpframes_Atlas",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "Sprite",
+    "path_id": "4082411968052485593",
+    "name": "frame_unknown",
+    "media_error": "",
+    "reward_matches": []
+  }
+]

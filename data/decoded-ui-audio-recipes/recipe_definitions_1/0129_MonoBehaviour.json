@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "WallKnight",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/WallKnight",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 72,
+        "Guid": "fcbde864-ed01-4402-976c-e056da23a79d",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 155,
+        "Guid": "dd18dcd6-4d64-45bc-ac10-8c6eb2c74566",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 96,
+        "Guid": "354f4b16-4381-4c8c-b524-e8cfedae524f",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 86,
+        "Guid": "3285fbe6-1405-4bbb-9668-a231ae6af722",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    4,
+    16
+  ],
+  "DescriptionLocTag": "Description_Wall-Knight",
+  "Levels": []
+}

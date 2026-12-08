@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6433117114789128154
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1203783841330402738
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2292466133153078687
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -8147114393867274000
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "inbox_banner",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

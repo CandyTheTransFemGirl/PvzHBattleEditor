@@ -1,0 +1,28 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2372964100827152523
+  },
+  "m_Name": "asset_heroQuestProgressConfig",
+  "ButtonPrefabPath": "Assets/Ship/Prefabs/UI/cmp_HeroQuestProgressButton",
+  "LockedPanelPrefabPath": "Assets/Ship/Prefabs/UI/cmp_HeroQuestLocked",
+  "CompletedPanelPrefabPath": "Assets/Ship/Prefabs/UI/cmp_HeroQuestCompleted",
+  "ProgressPanelPrefabPath": "Assets/Ship/Prefabs/UI/cmp_HeroQuestProgress",
+  "CompletedImage": {
+    "m_FileID": 1,
+    "m_PathID": 677686145870117598
+  },
+  "CurrentImage": {
+    "m_FileID": 2,
+    "m_PathID": -4980396043446671416
+  },
+  "LockedImage": {
+    "m_FileID": 3,
+    "m_PathID": -6831948740560396906
+  }
+}

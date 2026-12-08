@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Scortchwood",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/Scortchwood",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 73,
+        "Guid": "611ddfb2-e48a-4054-b1f9-d0eb01c3fd7f",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 38,
+        "Guid": "fe39cd69-bbe5-45ef-92fc-8c235e79de47",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 42,
+        "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 283,
+        "Guid": "8f5b9ee1-53d2-4936-8a7b-69fd863fb3df",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    1,
+    2
+  ],
+  "DescriptionLocTag": "Description_Captain_Combustible",
+  "Levels": []
+}

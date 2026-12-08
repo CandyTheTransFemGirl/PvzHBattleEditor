@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_GreenShadow_R2",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": -7144454436365542491
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": 6674146056007318505
+  },
+  "TitleLocKey": "DECK_RECIPE_GREENSHADOWN_R2_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_GREENSHADOWN_R2_DESCRIPTION",
+  "Rarity": 1,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": 5062117436962632829
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_GreenShadow",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

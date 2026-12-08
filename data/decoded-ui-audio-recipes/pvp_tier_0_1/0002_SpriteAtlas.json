@@ -1,0 +1,20 @@
+{
+  "m_Name": "pvp_tier_0_Atlas",
+  "m_PackedSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 585186343108007707
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7570732186692005318
+    }
+  ],
+  "m_PackedSpriteNamesToIndex": [
+    "rankicon_4",
+    "rankicon_3"
+  ],
+  "m_RenderDataMap": [],
+  "m_Tag": "pvp_tier_0_Atlas",
+  "m_IsVariant": false
+}

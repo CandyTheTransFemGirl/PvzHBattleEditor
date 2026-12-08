@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckRecipeDefinition",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 127,
+    "bytes[1]": 123,
+    "bytes[2]": 215,
+    "bytes[3]": 207,
+    "bytes[4]": 123,
+    "bytes[5]": 85,
+    "bytes[6]": 166,
+    "bytes[7]": 220,
+    "bytes[8]": 217,
+    "bytes[9]": 240,
+    "bytes[10]": 163,
+    "bytes[11]": 9,
+    "bytes[12]": 127,
+    "bytes[13]": 85,
+    "bytes[14]": 25,
+    "bytes[15]": 244
+  },
+  "m_ClassName": "DeckRecipeDefinition",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

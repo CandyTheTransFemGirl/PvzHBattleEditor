@@ -1,0 +1,70 @@
+[
+  {
+    "index": 0,
+    "type": "Sprite",
+    "path_id": "-7552479889900072031",
+    "name": "star_6",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "Texture2D",
+    "path_id": "-6519358400385342774",
+    "name": "rankicon_50",
+    "media": [
+      "0001_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "SpriteAtlas",
+    "path_id": "-1767850829397157282",
+    "name": "pvp_tier_6_Atlas",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "Sprite",
+    "path_id": "-1310985278939546867",
+    "name": "rankicon_50",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 4,
+    "type": "Texture2D",
+    "path_id": "-1048915152937809139",
+    "name": "star_6",
+    "media": [
+      "0004_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 5,
+    "type": "Sprite",
+    "path_id": "-664865466974658948",
+    "name": "frame_6",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 6,
+    "type": "Texture2D",
+    "path_id": "-370502632836233538",
+    "name": "frame_6",
+    "media": [
+      "0006_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 7,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "ui/pvp_tier_6",
+    "reward_matches": []
+  }
+]

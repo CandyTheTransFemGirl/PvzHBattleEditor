@@ -1,0 +1,25 @@
+{
+  "m_Name": "UIIphoneXOffset",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 40,
+    "bytes[1]": 146,
+    "bytes[2]": 224,
+    "bytes[3]": 5,
+    "bytes[4]": 60,
+    "bytes[5]": 222,
+    "bytes[6]": 177,
+    "bytes[7]": 19,
+    "bytes[8]": 57,
+    "bytes[9]": 54,
+    "bytes[10]": 173,
+    "bytes[11]": 3,
+    "bytes[12]": 145,
+    "bytes[13]": 140,
+    "bytes[14]": 69,
+    "bytes[15]": 113
+  },
+  "m_ClassName": "UIIphoneXOffset",
+  "m_Namespace": "",
+  "m_AssemblyName": "Assembly-CSharp"
+}

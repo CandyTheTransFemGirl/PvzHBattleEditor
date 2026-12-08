@@ -1,0 +1,19 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5331578858528588134
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 9161457080132055165
+  },
+  "m_Name": "",
+  "BackButtonBehaviour": 3,
+  "ScreenName": "",
+  "OnBackButtonPressed": {
+    "m_PersistentCalls": {
+      "m_Calls": []
+    }
+  }
+}

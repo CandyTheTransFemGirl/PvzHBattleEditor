@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 575456963333355940
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8198570367982979878
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3971365599082379398
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7046621290025595318
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "SpinnerSprite",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

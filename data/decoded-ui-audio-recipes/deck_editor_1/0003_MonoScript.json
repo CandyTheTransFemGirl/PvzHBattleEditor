@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckEditorFtueStepCollapseUnderlays",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 184,
+    "bytes[1]": 106,
+    "bytes[2]": 11,
+    "bytes[3]": 56,
+    "bytes[4]": 147,
+    "bytes[5]": 16,
+    "bytes[6]": 248,
+    "bytes[7]": 146,
+    "bytes[8]": 249,
+    "bytes[9]": 29,
+    "bytes[10]": 171,
+    "bytes[11]": 129,
+    "bytes[12]": 44,
+    "bytes[13]": 237,
+    "bytes[14]": 1,
+    "bytes[15]": 161
+  },
+  "m_ClassName": "DeckEditorFtueStepCollapseUnderlays",
+  "m_Namespace": "PvZCards.DeckEditor",
+  "m_AssemblyName": "Assembly-CSharp"
+}

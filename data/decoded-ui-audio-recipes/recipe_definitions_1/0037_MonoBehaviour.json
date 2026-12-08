@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_Spudow_RSpace",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": 8773555738817383191
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": 5661494221427436412
+  },
+  "TitleLocKey": "DECK_RECIPE_SPUDOW_RSPACE_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_SPUDOW_RSPACE_DESCRIPTION",
+  "Rarity": 3,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -9148443228000239335
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_Spudow",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

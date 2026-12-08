@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckAsset",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 63,
+    "bytes[1]": 46,
+    "bytes[2]": 68,
+    "bytes[3]": 171,
+    "bytes[4]": 74,
+    "bytes[5]": 16,
+    "bytes[6]": 231,
+    "bytes[7]": 154,
+    "bytes[8]": 29,
+    "bytes[9]": 84,
+    "bytes[10]": 117,
+    "bytes[11]": 156,
+    "bytes[12]": 19,
+    "bytes[13]": 197,
+    "bytes[14]": 137,
+    "bytes[15]": 35
+  },
+  "m_ClassName": "DeckAsset",
+  "m_Namespace": "PvZCards.Game",
+  "m_AssemblyName": "Assembly-CSharp"
+}

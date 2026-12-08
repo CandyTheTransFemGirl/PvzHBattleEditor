@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Spudow",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/Spudow",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 289,
+        "Guid": "db7d326e-c93e-4ea9-a25d-ad99928f1022",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 86,
+        "Guid": "3285fbe6-1405-4bbb-9668-a231ae6af722",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 37,
+        "Guid": "8ba8f370-687d-4721-bb53-dadb7f37469e",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 38,
+        "Guid": "fe39cd69-bbe5-45ef-92fc-8c235e79de47",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    1,
+    4
+  ],
+  "DescriptionLocTag": "Description_Spudow",
+  "Levels": []
+}

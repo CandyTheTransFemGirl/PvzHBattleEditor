@@ -1,0 +1,25 @@
+{
+  "m_Name": "LocalizedFontSetter",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 184,
+    "bytes[1]": 225,
+    "bytes[2]": 199,
+    "bytes[3]": 204,
+    "bytes[4]": 163,
+    "bytes[5]": 71,
+    "bytes[6]": 6,
+    "bytes[7]": 191,
+    "bytes[8]": 142,
+    "bytes[9]": 18,
+    "bytes[10]": 243,
+    "bytes[11]": 60,
+    "bytes[12]": 224,
+    "bytes[13]": 23,
+    "bytes[14]": 129,
+    "bytes[15]": 154
+  },
+  "m_ClassName": "LocalizedFontSetter",
+  "m_Namespace": "PvZCards.Utilities",
+  "m_AssemblyName": "Assembly-CSharp"
+}

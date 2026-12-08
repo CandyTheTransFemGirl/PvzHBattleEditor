@@ -1,0 +1,106 @@
+[
+  {
+    "index": 0,
+    "type": "Sprite",
+    "path_id": "-9105468708714874012",
+    "name": "rankicon_8",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "Sprite",
+    "path_id": "-7668480624095508674",
+    "name": "tierBadge_1",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "Sprite",
+    "path_id": "-2042992775655775693",
+    "name": "rankicon_6",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "Texture2D",
+    "path_id": "-152404775108640518",
+    "name": "rankicon_7",
+    "media": [
+      "0003_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 4,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "ui/pvp_tier_1",
+    "reward_matches": []
+  },
+  {
+    "index": 5,
+    "type": "Texture2D",
+    "path_id": "448518821576154203",
+    "name": "tierBadge_1",
+    "media": [
+      "0005_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 6,
+    "type": "Texture2D",
+    "path_id": "1862338463035040514",
+    "name": "rankicon_6",
+    "media": [
+      "0006_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 7,
+    "type": "Sprite",
+    "path_id": "4282309364520758697",
+    "name": "rankicon_9",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 8,
+    "type": "Sprite",
+    "path_id": "5797453334628585359",
+    "name": "rankicon_7",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 9,
+    "type": "Texture2D",
+    "path_id": "6446077820993374093",
+    "name": "rankicon_8",
+    "media": [
+      "0009_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 10,
+    "type": "SpriteAtlas",
+    "path_id": "7118488709090157880",
+    "name": "pvp_tier_1_Atlas",
+    "reward_matches": []
+  },
+  {
+    "index": 11,
+    "type": "Texture2D",
+    "path_id": "8342963588437370152",
+    "name": "rankicon_9",
+    "media": [
+      "0011_Texture2D.png"
+    ],
+    "reward_matches": []
+  }
+]

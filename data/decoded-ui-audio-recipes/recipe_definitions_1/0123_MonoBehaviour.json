@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Citron",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/Citron",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 341,
+        "Guid": "Orange Barrier",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 146,
+        "Guid": "8b59faf7-3a5a-4d5b-808a-4a7e1d44299f",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 96,
+        "Guid": "354f4b16-4381-4c8c-b524-e8cfedae524f",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 305,
+        "Guid": "0b97cbac-a500-4138-80ce-49426c605093",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    4,
+    8
+  ],
+  "DescriptionLocTag": "Description_Citron",
+  "Levels": []
+}

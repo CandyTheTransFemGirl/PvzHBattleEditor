@@ -1,0 +1,15 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -2217731450789734111
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 2673073709272374091
+  },
+  "m_Name": "",
+  "registerWithContext": 1,
+  "ShowAnimTrigger": "ShowTrigger",
+  "HideAnimTrigger": "HideTrigger"
+}

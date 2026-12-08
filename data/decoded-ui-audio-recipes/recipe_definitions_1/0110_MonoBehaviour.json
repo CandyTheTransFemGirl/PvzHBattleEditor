@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "BrainFreeze",
+  "Faction": 1,
+  "HeroAssetId": "Prefabs/Heroes/BrainFreeze",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 269,
+        "Guid": "95edb684-7a2d-417a-9b9e-34e16fb676eb",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 246,
+        "Guid": "8bad030b-5d21-494d-99cd-d0714d18a471",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 210,
+        "Guid": "0c3c04ed-b875-4c01-9ee8-ab5257791711",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 63,
+        "Guid": "e8e1dd57-70ec-42f8-b4e9-44bb0b52f5ab",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    128,
+    256
+  ],
+  "DescriptionLocTag": "Description_Brain_Freeze",
+  "Levels": []
+}

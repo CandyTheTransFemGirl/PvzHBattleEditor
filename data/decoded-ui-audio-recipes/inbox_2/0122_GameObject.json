@@ -1,0 +1,32 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7639310991972659383
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3963806666104547290
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 8639163152795462741
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4208248401969560558
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Handle",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

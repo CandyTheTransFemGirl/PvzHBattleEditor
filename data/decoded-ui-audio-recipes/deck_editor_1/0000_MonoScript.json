@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckEditorFtueStepShowBouncingArrowOnCard",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 38,
+    "bytes[1]": 175,
+    "bytes[2]": 203,
+    "bytes[3]": 61,
+    "bytes[4]": 60,
+    "bytes[5]": 57,
+    "bytes[6]": 212,
+    "bytes[7]": 117,
+    "bytes[8]": 73,
+    "bytes[9]": 181,
+    "bytes[10]": 116,
+    "bytes[11]": 26,
+    "bytes[12]": 175,
+    "bytes[13]": 222,
+    "bytes[14]": 241,
+    "bytes[15]": 161
+  },
+  "m_ClassName": "DeckEditorFtueStepShowBouncingArrowOnCard",
+  "m_Namespace": "PvZCards.DeckEditor",
+  "m_AssemblyName": "Assembly-CSharp"
+}

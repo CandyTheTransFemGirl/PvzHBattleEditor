@@ -1,0 +1,25 @@
+{
+  "m_Name": "pvp_tier_6_Atlas",
+  "m_PackedSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7552479889900072031
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1310985278939546867
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -664865466974658948
+    }
+  ],
+  "m_PackedSpriteNamesToIndex": [
+    "star_6",
+    "rankicon_50",
+    "frame_6"
+  ],
+  "m_RenderDataMap": [],
+  "m_Tag": "pvp_tier_6_Atlas",
+  "m_IsVariant": false
+}

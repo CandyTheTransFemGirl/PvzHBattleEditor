@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Professor",
+  "Faction": 1,
+  "HeroAssetId": "Prefabs/Heroes/Professor",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 264,
+        "Guid": "9dbdb6e5-020b-4c67-a43a-b7abb6f28d14",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 301,
+        "Guid": "843873b3-10cf-43da-8c60-3b43c86ec13f",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 319,
+        "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 236,
+        "Guid": "445c8ac1-07dd-498e-9938-b30f42cec128",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    32,
+    512
+  ],
+  "DescriptionLocTag": "Description_Professor_Brainstorm",
+  "Levels": []
+}

@@ -1,0 +1,194 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5403300003255530838
+  },
+  "m_Name": "DeckEditorFtue3Script",
+  "HeroId": "Penelopea",
+  "CardsInDeck": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 40,
+        "Guid": "3fbd38c3-b5ab-4988-8e60-64791b88d931",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 45,
+        "Guid": "867a395d-ca39-40a0-a967-6db7fb160bf9",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 19,
+        "Guid": "75c55047-041e-4b80-8979-79e295477378",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 114,
+        "Guid": "2e4ae395-c3e2-4447-a28c-6d67c18c4f61",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 20,
+        "Guid": "057cfef7-26b0-4701-84e5-5c8e0707d3b3",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 326,
+        "Guid": "Weenie_Beanie",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 113,
+        "Guid": "e3e91f0b-767f-4f69-b325-47c7573e29c8",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 41,
+        "Guid": "b527676a-df7a-4e75-8b93-f93a92c0fd4d",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 30,
+        "Guid": "08e238e9-165b-454b-a941-4d0b0548b2b4",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 10,
+        "Guid": "43d3b20a-90b4-4a34-8d55-674b02a38dc1",
+        "NumCopies": 4,
+        "Filter": ""
+      }
+    ]
+  },
+  "CardsToAdd": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 131,
+        "Guid": "774897dd-cd95-4bb6-8c10-7a01c2d4c405",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 133,
+        "Guid": "1a68871b-6f3e-414c-8b5b-3d93583592e1",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 137,
+        "Guid": "177fd8b4-532b-4d34-9ea9-a134ff807b1e",
+        "NumCopies": 3,
+        "Filter": ""
+      }
+    ]
+  },
+  "Steps": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -4846093106772170519
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1379076608345539195
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2385108639327663500
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7606719116651692413
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6047021526060440893
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8710169137367949787
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8203127731591504433
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6866917237733152673
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6573647977640638201
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7409667171219020022
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7306571754483367797
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1309930098527414627
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8044795360158402058
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5741142119226464500
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2753527020973060149
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8944649861655147316
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7149863442891849269
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3681612056466863933
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5268155078590003217
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1885783169815411269
+    }
+  ]
+}

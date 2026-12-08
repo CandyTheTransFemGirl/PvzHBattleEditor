@@ -1,0 +1,548 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Penelopea",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/Penelopea",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 25,
+        "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 135,
+        "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 136,
+        "Guid": "bef2858d-2bd7-44c9-8ad8-807867aeb06d",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 42,
+        "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    2,
+    8
+  ],
+  "DescriptionLocTag": "Description_Green_Shadow",
+  "Levels": [
+    {
+      "Costs": [
+        {
+          "group": "PenelopeaShardGroup",
+          "quantity": 100
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/Penelopea",
+      "Health": 0,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": []
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "PenelopeaShardGroup",
+          "quantity": 5
+        },
+        {
+          "group": "gold",
+          "quantity": 5
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/Penelopea",
+      "Health": 15,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 25,
+            "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 42,
+            "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "PenelopeaShardGroup",
+          "quantity": 10
+        },
+        {
+          "group": "gold",
+          "quantity": 10
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/Penelopea",
+      "Health": 16,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 25,
+            "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 42,
+            "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 135,
+            "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "PenelopeaShardGroup",
+          "quantity": 20
+        },
+        {
+          "group": "gold",
+          "quantity": 20
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/Penelopea",
+      "Health": 17,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 25,
+            "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 42,
+            "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 135,
+            "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 136,
+            "Guid": "bef2858d-2bd7-44c9-8ad8-807867aeb06d",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "PenelopeaShardGroup",
+          "quantity": 50
+        },
+        {
+          "group": "gold",
+          "quantity": 50
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/Penelopea",
+      "Health": 18,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 25,
+            "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 42,
+            "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 135,
+            "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 136,
+            "Guid": "bef2858d-2bd7-44c9-8ad8-807867aeb06d",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "PenelopeaShardGroup",
+          "quantity": 100
+        },
+        {
+          "group": "gold",
+          "quantity": 100
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/Penelopea",
+      "Health": 19,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 25,
+            "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 42,
+            "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 135,
+            "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 136,
+            "Guid": "bef2858d-2bd7-44c9-8ad8-807867aeb06d",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "PenelopeaShardGroup",
+          "quantity": 150
+        },
+        {
+          "group": "gold",
+          "quantity": 250
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/Penelopea",
+      "Health": 20,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 25,
+            "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 42,
+            "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 135,
+            "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 136,
+            "Guid": "bef2858d-2bd7-44c9-8ad8-807867aeb06d",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "PenelopeaShardGroup",
+          "quantity": 200
+        },
+        {
+          "group": "gold",
+          "quantity": 500
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/Penelopea",
+      "Health": 20,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 25,
+            "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 42,
+            "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 135,
+            "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 136,
+            "Guid": "bef2858d-2bd7-44c9-8ad8-807867aeb06d",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "PenelopeaShardGroup",
+          "quantity": 250
+        },
+        {
+          "group": "gold",
+          "quantity": 1000
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/Penelopea_red",
+      "Health": 20,
+      "ExtraCardInHandChance": 25,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 25,
+            "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 42,
+            "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 135,
+            "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 136,
+            "Guid": "bef2858d-2bd7-44c9-8ad8-807867aeb06d",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "PenelopeaShardGroup",
+          "quantity": 400
+        },
+        {
+          "group": "gold",
+          "quantity": 1500
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/Penelopea_red",
+      "Health": 20,
+      "ExtraCardInHandChance": 25,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 25,
+            "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 42,
+            "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 135,
+            "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 136,
+            "Guid": "bef2858d-2bd7-44c9-8ad8-807867aeb06d",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [],
+      "AssetId": "Prefabs/Heroes/Penelopea_red",
+      "Health": 20,
+      "ExtraCardInHandChance": 25,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 25,
+            "Guid": "8866dd42-ed4e-4804-9005-e3a4c510e1a2",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 42,
+            "Guid": "1e4e55f9-37b6-4429-a874-d9d33c81f9ff",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 135,
+            "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 0,
+            "CardGuid": 136,
+            "Guid": "bef2858d-2bd7-44c9-8ad8-807867aeb06d",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": [
+          {
+            "Faction": 0,
+            "CardGuid": 333,
+            "Guid": "Sow_Magic_Beans",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      }
+    }
+  ]
+}

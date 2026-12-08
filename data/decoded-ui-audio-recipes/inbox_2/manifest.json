@@ -1,0 +1,953 @@
+[
+  {
+    "index": 0,
+    "type": "Sprite",
+    "path_id": "-9171958904280639078",
+    "name": "inapp_loading_rotate",
+    "media": [
+      "0000_Sprite.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "MonoScript",
+    "path_id": "-8826248144273319766",
+    "name": "ScrollRect",
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "MonoScript",
+    "path_id": "-8797238614672040712",
+    "name": "CanvasScaler",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "Sprite",
+    "path_id": "-8381256651989574884",
+    "name": "frame_stroke",
+    "media": [
+      "0003_Sprite.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 4,
+    "type": "MonoBehaviour",
+    "path_id": "-8330082575858922012",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 5,
+    "type": "MonoBehaviour",
+    "path_id": "-8147114393867274000",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 6,
+    "type": "MonoScript",
+    "path_id": "-8091456346061954500",
+    "name": "HorizontalLayoutGroup",
+    "reward_matches": []
+  },
+  {
+    "index": 7,
+    "type": "MonoScript",
+    "path_id": "-7784299604066853536",
+    "name": "Mask",
+    "reward_matches": []
+  },
+  {
+    "index": 8,
+    "type": "MonoBehaviour",
+    "path_id": "-7751150752930535825",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 9,
+    "type": "RectTransform",
+    "path_id": "-7639310991972659383",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 10,
+    "type": "MonoBehaviour",
+    "path_id": "-7297560982846063483",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 11,
+    "type": "MonoBehaviour",
+    "path_id": "-7187766270714287061",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 12,
+    "type": "MonoBehaviour",
+    "path_id": "-7149344680396031084",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 13,
+    "type": "MonoBehaviour",
+    "path_id": "-7046621290025595318",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 14,
+    "type": "MonoScript",
+    "path_id": "-7030229213176759517",
+    "name": "Image",
+    "reward_matches": []
+  },
+  {
+    "index": 15,
+    "type": "MonoBehaviour",
+    "path_id": "-6952738488229921362",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 16,
+    "type": "Sprite",
+    "path_id": "-6932470282978226757",
+    "name": "Background",
+    "media": [
+      "0016_Sprite.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 17,
+    "type": "MonoBehaviour",
+    "path_id": "-6850675683733933879",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 18,
+    "type": "GameObject",
+    "path_id": "-6806375758319275575",
+    "name": "IconImage",
+    "reward_matches": []
+  },
+  {
+    "index": 19,
+    "type": "RectTransform",
+    "path_id": "-5888349891761450756",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 20,
+    "type": "RectTransform",
+    "path_id": "-5448662676868762703",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 21,
+    "type": "MonoScript",
+    "path_id": "-5392852106782294089",
+    "name": "ContentSizeFitter",
+    "reward_matches": []
+  },
+  {
+    "index": 22,
+    "type": "MonoBehaviour",
+    "path_id": "-5367089339554212654",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 23,
+    "type": "GameObject",
+    "path_id": "-5331578858528588134",
+    "name": "Inbox",
+    "reward_matches": []
+  },
+  {
+    "index": 24,
+    "type": "RectTransform",
+    "path_id": "-5232447158680648195",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 25,
+    "type": "MonoBehaviour",
+    "path_id": "-5185317188576707843",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 26,
+    "type": "MonoBehaviour",
+    "path_id": "-5118916859858367423",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 27,
+    "type": "MonoScript",
+    "path_id": "-5083406416615945792",
+    "name": "OnlineRequiredForIdentityView",
+    "reward_matches": []
+  },
+  {
+    "index": 28,
+    "type": "MonoScript",
+    "path_id": "-4914904998084902957",
+    "name": "ImageAlphaSplitTextureSetter",
+    "reward_matches": []
+  },
+  {
+    "index": 29,
+    "type": "MonoBehaviour",
+    "path_id": "-4751396504623514282",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 30,
+    "type": "GameObject",
+    "path_id": "-4690279051650819234",
+    "name": "Scrollbar",
+    "reward_matches": []
+  },
+  {
+    "index": 31,
+    "type": "MonoBehaviour",
+    "path_id": "-4637345568904522417",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 32,
+    "type": "Transform",
+    "path_id": "-4496182209103262045",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 33,
+    "type": "MonoBehaviour",
+    "path_id": "-4385544443539527362",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 34,
+    "type": "MonoScript",
+    "path_id": "-4307513859381344069",
+    "name": "LocalizedTextSetter",
+    "reward_matches": []
+  },
+  {
+    "index": 35,
+    "type": "MonoBehaviour",
+    "path_id": "-4231258700002055255",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 36,
+    "type": "MonoBehaviour",
+    "path_id": "-3990761644838148930",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 37,
+    "type": "CanvasRenderer",
+    "path_id": "-3829808955364885058",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 38,
+    "type": "MonoBehaviour",
+    "path_id": "-3726819116822102206",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 39,
+    "type": "RectTransform",
+    "path_id": "-3698599737028964658",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 40,
+    "type": "MonoBehaviour",
+    "path_id": "-3653848189501760506",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 41,
+    "type": "MonoScript",
+    "path_id": "-3478379385063869315",
+    "name": "LocalizedFontSetter",
+    "reward_matches": []
+  },
+  {
+    "index": 42,
+    "type": "Texture2D",
+    "path_id": "-3417920308177914874",
+    "name": "frame_stroke",
+    "media": [
+      "0042_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 43,
+    "type": "MonoScript",
+    "path_id": "-3370207273356859671",
+    "name": "SafeAreaContainer",
+    "reward_matches": []
+  },
+  {
+    "index": 44,
+    "type": "CanvasRenderer",
+    "path_id": "-3339009198046344969",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 45,
+    "type": "MonoBehaviour",
+    "path_id": "-3251057135625515545",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 46,
+    "type": "MonoBehaviour",
+    "path_id": "-3201167263755371891",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 47,
+    "type": "MonoScript",
+    "path_id": "-2673284379454704073",
+    "name": "Scrollbar",
+    "reward_matches": []
+  },
+  {
+    "index": 48,
+    "type": "CanvasRenderer",
+    "path_id": "-2367379546239984975",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 49,
+    "type": "GameObject",
+    "path_id": "-2317811468159075564",
+    "name": "Image",
+    "reward_matches": []
+  },
+  {
+    "index": 50,
+    "type": "MonoBehaviour",
+    "path_id": "-2292466133153078687",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 51,
+    "type": "GameObject",
+    "path_id": "-2217731450789734111",
+    "name": "LoadingIndicator",
+    "reward_matches": []
+  },
+  {
+    "index": 52,
+    "type": "Texture2D",
+    "path_id": "-2073397675325871705",
+    "name": "Background",
+    "media": [
+      "0052_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 53,
+    "type": "CanvasRenderer",
+    "path_id": "-1747381775049050097",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 54,
+    "type": "MonoScript",
+    "path_id": "-1746490079662038213",
+    "name": "HeroesImage",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 55,
+    "type": "MonoBehaviour",
+    "path_id": "-1697494008955726712",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 56,
+    "type": "MonoBehaviour",
+    "path_id": "-1674559027143721803",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 57,
+    "type": "MonoBehaviour",
+    "path_id": "-1508080263794059742",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 58,
+    "type": "CanvasRenderer",
+    "path_id": "-1203783841330402738",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 59,
+    "type": "RectTransform",
+    "path_id": "-886258841873871670",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 60,
+    "type": "MonoScript",
+    "path_id": "-787143586316466668",
+    "name": "Button",
+    "reward_matches": []
+  },
+  {
+    "index": 61,
+    "type": "GameObject",
+    "path_id": "-620802264698312093",
+    "name": "Text",
+    "reward_matches": []
+  },
+  {
+    "index": 62,
+    "type": "Texture2D",
+    "path_id": "-549107897071543583",
+    "name": "inapp_loading_rotate",
+    "media": [
+      "0062_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 63,
+    "type": "GameObject",
+    "path_id": "-418620501872985465",
+    "name": "Title",
+    "reward_matches": []
+  },
+  {
+    "index": 64,
+    "type": "GameObject",
+    "path_id": "-340487834514136090",
+    "name": "Panel",
+    "reward_matches": []
+  },
+  {
+    "index": 65,
+    "type": "MonoBehaviour",
+    "path_id": "-199584132008363797",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 66,
+    "type": "CanvasRenderer",
+    "path_id": "-29650447766960929",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 67,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "ui/inbox",
+    "reward_matches": []
+  },
+  {
+    "index": 68,
+    "type": "MonoScript",
+    "path_id": "425168875757824589",
+    "name": "LayoutElement",
+    "reward_matches": []
+  },
+  {
+    "index": 69,
+    "type": "MonoBehaviour",
+    "path_id": "444209139012913564",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 70,
+    "type": "RectTransform",
+    "path_id": "471954648898485721",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 71,
+    "type": "Animator",
+    "path_id": "536591292667371702",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 72,
+    "type": "RectTransform",
+    "path_id": "575456963333355940",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 73,
+    "type": "MonoScript",
+    "path_id": "938656192180352302",
+    "name": "TextMeshProUGUI",
+    "reward_matches": []
+  },
+  {
+    "index": 74,
+    "type": "CanvasRenderer",
+    "path_id": "1074114235028891657",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 75,
+    "type": "GameObject",
+    "path_id": "1127240327732410625",
+    "name": "TopBanner",
+    "reward_matches": []
+  },
+  {
+    "index": 76,
+    "type": "CanvasRenderer",
+    "path_id": "1446502171511502624",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 77,
+    "type": "GameObject",
+    "path_id": "1552779428827762290",
+    "name": "CloseButton",
+    "reward_matches": []
+  },
+  {
+    "index": 78,
+    "type": "Canvas",
+    "path_id": "1686412190134770906",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 79,
+    "type": "MonoBehaviour",
+    "path_id": "1812306130321002538",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 80,
+    "type": "MonoBehaviour",
+    "path_id": "1954120656844882446",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 81,
+    "type": "MonoScript",
+    "path_id": "2284811262001912584",
+    "name": "CanvasResizer",
+    "reward_matches": []
+  },
+  {
+    "index": 82,
+    "type": "GameObject",
+    "path_id": "2298188169455287489",
+    "name": "ScrollView",
+    "reward_matches": []
+  },
+  {
+    "index": 83,
+    "type": "CanvasRenderer",
+    "path_id": "2345196780730777250",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 84,
+    "type": "MonoBehaviour",
+    "path_id": "2457147715816558928",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 85,
+    "type": "MonoScript",
+    "path_id": "2673073709272374091",
+    "name": "AssetLoadingSpinnerView",
+    "reward_matches": []
+  },
+  {
+    "index": 86,
+    "type": "GameObject",
+    "path_id": "2716773286389288990",
+    "name": "Divider",
+    "reward_matches": []
+  },
+  {
+    "index": 87,
+    "type": "RectTransform",
+    "path_id": "2886511626314136397",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 88,
+    "type": "MonoBehaviour",
+    "path_id": "2991753294461408693",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 89,
+    "type": "GameObject",
+    "path_id": "3256892418772301883",
+    "name": "inbox_banner",
+    "reward_matches": []
+  },
+  {
+    "index": 90,
+    "type": "GameObject",
+    "path_id": "3391107924764453792",
+    "name": "Canvas",
+    "reward_matches": []
+  },
+  {
+    "index": 91,
+    "type": "RectTransform",
+    "path_id": "3800811662180625951",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 92,
+    "type": "MonoBehaviour",
+    "path_id": "3851566864221414129",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 93,
+    "type": "MonoBehaviour",
+    "path_id": "3926626507485063488",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 94,
+    "type": "CanvasRenderer",
+    "path_id": "3963806666104547290",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 95,
+    "type": "MonoBehaviour",
+    "path_id": "3971365599082379398",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 96,
+    "type": "MonoScript",
+    "path_id": "4164205216427623112",
+    "name": "CanvasCameraSetter",
+    "reward_matches": []
+  },
+  {
+    "index": 97,
+    "type": "CanvasRenderer",
+    "path_id": "4178098018728038825",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 98,
+    "type": "MonoBehaviour",
+    "path_id": "4208248401969560558",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 99,
+    "type": "CanvasRenderer",
+    "path_id": "4242267016423412437",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 100,
+    "type": "MonoBehaviour",
+    "path_id": "4339980107309633363",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 101,
+    "type": "MonoBehaviour",
+    "path_id": "4386260313478084222",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 102,
+    "type": "CanvasRenderer",
+    "path_id": "4733266107610245105",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 103,
+    "type": "MonoBehaviour",
+    "path_id": "4952549051845146938",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 104,
+    "type": "MonoBehaviour",
+    "path_id": "5164341178988149092",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 105,
+    "type": "MonoBehaviour",
+    "path_id": "5257223880505330554",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 106,
+    "type": "RectTransform",
+    "path_id": "5294491842279422762",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 107,
+    "type": "RectTransform",
+    "path_id": "5301035682305247672",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 108,
+    "type": "GameObject",
+    "path_id": "5352836190679902889",
+    "name": "Sliding Area",
+    "reward_matches": []
+  },
+  {
+    "index": 109,
+    "type": "MonoBehaviour",
+    "path_id": "5455815874599358488",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 110,
+    "type": "RectTransform",
+    "path_id": "5491202944800448390",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 111,
+    "type": "RectTransform",
+    "path_id": "5527519443805628302",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 112,
+    "type": "MonoBehaviour",
+    "path_id": "5628848766914733403",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 113,
+    "type": "MonoScript",
+    "path_id": "5660727418433523086",
+    "name": "UIIphoneXOffset",
+    "reward_matches": []
+  },
+  {
+    "index": 114,
+    "type": "MonoScript",
+    "path_id": "5893141376461472841",
+    "name": "PopScreensButtonView",
+    "reward_matches": []
+  },
+  {
+    "index": 115,
+    "type": "MonoBehaviour",
+    "path_id": "5978760798046106204",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 116,
+    "type": "RectTransform",
+    "path_id": "6433117114789128154",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 117,
+    "type": "Animator",
+    "path_id": "6631861176601347889",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 118,
+    "type": "MonoBehaviour",
+    "path_id": "6663375940462055451",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 119,
+    "type": "GameObject",
+    "path_id": "7168517456962641558",
+    "name": "Frame",
+    "reward_matches": []
+  },
+  {
+    "index": 120,
+    "type": "MonoBehaviour",
+    "path_id": "7191673402769474620",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 121,
+    "type": "GameObject",
+    "path_id": "7207077458322432617",
+    "name": "SpinnerSprite",
+    "reward_matches": []
+  },
+  {
+    "index": 122,
+    "type": "GameObject",
+    "path_id": "7435268608595235796",
+    "name": "Handle",
+    "reward_matches": []
+  },
+  {
+    "index": 123,
+    "type": "MonoScript",
+    "path_id": "7903255473607924694",
+    "name": "InboxNewsView",
+    "reward_matches": []
+  },
+  {
+    "index": 124,
+    "type": "MonoBehaviour",
+    "path_id": "7930235586909554743",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 125,
+    "type": "CanvasRenderer",
+    "path_id": "8198570367982979878",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 126,
+    "type": "MonoScript",
+    "path_id": "8390977652835490180",
+    "name": "GraphicRaycaster",
+    "reward_matches": []
+  },
+  {
+    "index": 127,
+    "type": "RectTransform",
+    "path_id": "8410420025363953273",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 128,
+    "type": "RectTransform",
+    "path_id": "8491759467640674155",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 129,
+    "type": "MonoBehaviour",
+    "path_id": "8594022464068037764",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 130,
+    "type": "MonoBehaviour",
+    "path_id": "8639163152795462741",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 131,
+    "type": "CanvasRenderer",
+    "path_id": "8778791452785007234",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 132,
+    "type": "MonoScript",
+    "path_id": "9161457080132055165",
+    "name": "AndroidBackButtonHandler",
+    "reward_matches": []
+  }
+]

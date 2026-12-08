@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Impfinity",
+  "Faction": 1,
+  "HeroAssetId": "Prefabs/Heroes/Impfinity",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 291,
+        "Guid": "f2a68d5f-8b9c-4ae5-aef2-88a002ee2fc0",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 245,
+        "Guid": "77088b73-fc3c-4a91-a783-0ed9be041cd0",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 258,
+        "Guid": "6c867094-9813-4b61-a0f5-21575bf28114",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 69,
+        "Guid": "bce69fef-4a03-4e1f-822c-265efc247302",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    128,
+    512
+  ],
+  "DescriptionLocTag": "Description_Impfinity",
+  "Levels": []
+}

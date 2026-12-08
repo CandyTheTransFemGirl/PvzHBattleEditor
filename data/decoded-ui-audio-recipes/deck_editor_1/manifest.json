@@ -1,0 +1,386 @@
+[
+  {
+    "index": 0,
+    "type": "MonoScript",
+    "path_id": "-9098585618962130891",
+    "name": "DeckEditorFtueStepShowBouncingArrowOnCard",
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "MonoBehaviour",
+    "path_id": "-8732834085250131127",
+    "name": "DeckEditorFtueStepProgressToNextScreen",
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "MonoBehaviour",
+    "path_id": "-8604557009919373434",
+    "name": "DeckEditorFtueStepWaitForAllCardsToBeAdded",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "MonoScript",
+    "path_id": "-8518580349586139419",
+    "name": "DeckEditorFtueStepCollapseUnderlays",
+    "reward_matches": []
+  },
+  {
+    "index": 4,
+    "type": "MonoBehaviour",
+    "path_id": "-7606719116651692413",
+    "name": "DeckEditorFtueStepWaitForDeckToBeFull",
+    "reward_matches": []
+  },
+  {
+    "index": 5,
+    "type": "MonoBehaviour",
+    "path_id": "-7306571754483367797",
+    "name": "DeckEditorFtueStepCompleteFunnelStep",
+    "reward_matches": []
+  },
+  {
+    "index": 6,
+    "type": "MonoBehaviour",
+    "path_id": "-6866917237733152673",
+    "name": "DeckEditorFtueStepShowScrim",
+    "reward_matches": []
+  },
+  {
+    "index": 7,
+    "type": "MonoBehaviour",
+    "path_id": "-6047021526060440893",
+    "name": "DeckEditorFtueStepCompleteFunnelStep",
+    "reward_matches": []
+  },
+  {
+    "index": 8,
+    "type": "MonoBehaviour",
+    "path_id": "-5741142119226464500",
+    "name": "DeckEditorFtueStepShowBouncingArrowOnCardsNotInDeckExcept",
+    "reward_matches": []
+  },
+  {
+    "index": 9,
+    "type": "MonoBehaviour",
+    "path_id": "-5268155078590003217",
+    "name": "DeckEditorFtueStepMarkFtueDone",
+    "reward_matches": []
+  },
+  {
+    "index": 10,
+    "type": "MonoBehaviour",
+    "path_id": "-5190946648734391989",
+    "name": "DeckEditorFtueStepCompleteFunnelStep",
+    "reward_matches": []
+  },
+  {
+    "index": 11,
+    "type": "MonoBehaviour",
+    "path_id": "-4962747876626177430",
+    "name": "DeckEditorFtueStepShowBouncingArrowOnCardsNotInDeck",
+    "reward_matches": []
+  },
+  {
+    "index": 12,
+    "type": "MonoBehaviour",
+    "path_id": "-4846093106772170519",
+    "name": "DeckEditorFtueStepCompleteFunnelStep",
+    "reward_matches": []
+  },
+  {
+    "index": 13,
+    "type": "MonoScript",
+    "path_id": "-4520360040286621051",
+    "name": "DeckEditorFtueStepShowBouncingArrowOnCardsNotInDeckExcept",
+    "reward_matches": []
+  },
+  {
+    "index": 14,
+    "type": "MonoBehaviour",
+    "path_id": "-4200930043409496341",
+    "name": "DeckEditorFtue2Script",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 15,
+    "type": "MonoBehaviour",
+    "path_id": "-4163692983672515678",
+    "name": "DeckEditorFtueStepWaitForAllCardsToBeAdded",
+    "reward_matches": []
+  },
+  {
+    "index": 16,
+    "type": "MonoScript",
+    "path_id": "-3875403973524924508",
+    "name": "DeckEditorFtueStepShowScrim",
+    "reward_matches": []
+  },
+  {
+    "index": 17,
+    "type": "MonoBehaviour",
+    "path_id": "-3186228447370604397",
+    "name": "DeckEditorFtue3Script",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 18,
+    "type": "MonoBehaviour",
+    "path_id": "-3152522158994830745",
+    "name": "DeckEditorFtueStepMarkFtueDone",
+    "reward_matches": []
+  },
+  {
+    "index": 19,
+    "type": "MonoBehaviour",
+    "path_id": "-1871983858834771578",
+    "name": "DeckEditorFtueStepShowScrim",
+    "reward_matches": []
+  },
+  {
+    "index": 20,
+    "type": "MonoBehaviour",
+    "path_id": "-1702439695278417609",
+    "name": "DeckEditorFtue1Script",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 21,
+    "type": "MonoScript",
+    "path_id": "-1418572796111954627",
+    "name": "DeckEditorFtueStepMarkFtueDone",
+    "reward_matches": []
+  },
+  {
+    "index": 22,
+    "type": "MonoBehaviour",
+    "path_id": "-1309930098527414627",
+    "name": "DeckEditorFtueStepClearBouncingArrows",
+    "reward_matches": []
+  },
+  {
+    "index": 23,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "ui/deck_editor",
+    "reward_matches": []
+  },
+  {
+    "index": 24,
+    "type": "MonoBehaviour",
+    "path_id": "1379076608345539195",
+    "name": "DeckEditorFtueStepShowBouncingArrowOnCardsNotInDeck",
+    "reward_matches": []
+  },
+  {
+    "index": 25,
+    "type": "MonoBehaviour",
+    "path_id": "1885783169815411269",
+    "name": "DeckEditorFtueStepProgressToNextScreen",
+    "reward_matches": []
+  },
+  {
+    "index": 26,
+    "type": "MonoBehaviour",
+    "path_id": "1991455448924303337",
+    "name": "DeckEditorFtueStepShowScrim",
+    "reward_matches": []
+  },
+  {
+    "index": 27,
+    "type": "MonoBehaviour",
+    "path_id": "2385108639327663500",
+    "name": "DeckEditorFtueStepShowScrim",
+    "reward_matches": []
+  },
+  {
+    "index": 28,
+    "type": "MonoBehaviour",
+    "path_id": "2753527020973060149",
+    "name": "DeckEditorFtueStepWaitForDeckToBeFull",
+    "reward_matches": []
+  },
+  {
+    "index": 29,
+    "type": "MonoBehaviour",
+    "path_id": "2905796274356619054",
+    "name": "DeckEditorFtueStepMarkFtueDone",
+    "reward_matches": []
+  },
+  {
+    "index": 30,
+    "type": "MonoBehaviour",
+    "path_id": "3681612056466863933",
+    "name": "DeckEditorFtueStepSaveAsDefaultDeck",
+    "reward_matches": []
+  },
+  {
+    "index": 31,
+    "type": "MonoScript",
+    "path_id": "3974023498208968518",
+    "name": "DeckEditorFtueStepWaitForDeckToBeFull",
+    "reward_matches": []
+  },
+  {
+    "index": 32,
+    "type": "MonoScript",
+    "path_id": "4905146002791591189",
+    "name": "DeckEditorFtueStepWaitForAllCardsToBeAdded",
+    "reward_matches": []
+  },
+  {
+    "index": 33,
+    "type": "MonoBehaviour",
+    "path_id": "4944020673324586144",
+    "name": "DeckEditorFtueStepShowBouncingArrowOnCardsNotInDeck",
+    "reward_matches": []
+  },
+  {
+    "index": 34,
+    "type": "MonoScript",
+    "path_id": "5403300003255530838",
+    "name": "DeckEditorFtueScript",
+    "reward_matches": []
+  },
+  {
+    "index": 35,
+    "type": "MonoScript",
+    "path_id": "5457835685211012195",
+    "name": "DeckEditorFtueStepShowBouncingArrowOnCardsNotInDeck",
+    "reward_matches": []
+  },
+  {
+    "index": 36,
+    "type": "MonoScript",
+    "path_id": "5654532811835424452",
+    "name": "DeckEditorFtueStepWaitForAnyMove",
+    "reward_matches": []
+  },
+  {
+    "index": 37,
+    "type": "MonoBehaviour",
+    "path_id": "5968276619378851304",
+    "name": "DeckEditorFtueStepCompleteFunnelStep",
+    "reward_matches": []
+  },
+  {
+    "index": 38,
+    "type": "MonoBehaviour",
+    "path_id": "6173434243847960914",
+    "name": "DeckEditorFtueStepCompleteFunnelStep",
+    "reward_matches": []
+  },
+  {
+    "index": 39,
+    "type": "MonoScript",
+    "path_id": "6230966079738556596",
+    "name": "DeckEditorFtueStepSaveAsDefaultDeck",
+    "reward_matches": []
+  },
+  {
+    "index": 40,
+    "type": "MonoScript",
+    "path_id": "6396356787192583934",
+    "name": "DeckEditorFtueStepClearBouncingArrows",
+    "reward_matches": []
+  },
+  {
+    "index": 41,
+    "type": "MonoBehaviour",
+    "path_id": "6573647977640638201",
+    "name": "DeckEditorFtueStepShowBouncingArrowOnCard",
+    "reward_matches": []
+  },
+  {
+    "index": 42,
+    "type": "MonoBehaviour",
+    "path_id": "7070553120446277969",
+    "name": "DeckEditorFtueStepProgressToNextScreen",
+    "reward_matches": []
+  },
+  {
+    "index": 43,
+    "type": "MonoBehaviour",
+    "path_id": "7132107172489603199",
+    "name": "DeckEditorFtueStepCompleteFunnelStep",
+    "reward_matches": []
+  },
+  {
+    "index": 44,
+    "type": "MonoBehaviour",
+    "path_id": "7149863442891849269",
+    "name": "DeckEditorFtueStepShowScrim",
+    "reward_matches": []
+  },
+  {
+    "index": 45,
+    "type": "MonoBehaviour",
+    "path_id": "7409667171219020022",
+    "name": "DeckEditorFtueStepWaitForAnyMove",
+    "reward_matches": []
+  },
+  {
+    "index": 46,
+    "type": "MonoScript",
+    "path_id": "7446181898426181442",
+    "name": "DeckEditorFtueStepCompleteFunnelStep",
+    "reward_matches": []
+  },
+  {
+    "index": 47,
+    "type": "MonoScript",
+    "path_id": "7666207531252536340",
+    "name": "DeckEditorFtueStepProgressToNextScreen",
+    "reward_matches": []
+  },
+  {
+    "index": 48,
+    "type": "MonoBehaviour",
+    "path_id": "8005878671540418392",
+    "name": "DeckEditorFtueStepShowScrim",
+    "reward_matches": []
+  },
+  {
+    "index": 49,
+    "type": "MonoBehaviour",
+    "path_id": "8044795360158402058",
+    "name": "DeckEditorFtueStepCollapseUnderlays",
+    "reward_matches": []
+  },
+  {
+    "index": 50,
+    "type": "MonoBehaviour",
+    "path_id": "8203127731591504433",
+    "name": "DeckEditorFtueStepCollapseUnderlays",
+    "reward_matches": []
+  },
+  {
+    "index": 51,
+    "type": "MonoBehaviour",
+    "path_id": "8710169137367949787",
+    "name": "DeckEditorFtueStepClearBouncingArrows",
+    "reward_matches": []
+  },
+  {
+    "index": 52,
+    "type": "MonoBehaviour",
+    "path_id": "8768008491851245714",
+    "name": "DeckEditorFtueStepShowScrim",
+    "reward_matches": []
+  },
+  {
+    "index": 53,
+    "type": "MonoBehaviour",
+    "path_id": "8944649861655147316",
+    "name": "DeckEditorFtueStepCompleteFunnelStep",
+    "reward_matches": []
+  }
+]

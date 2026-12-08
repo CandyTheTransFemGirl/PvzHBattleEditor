@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_WallKnight_R2",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": 6930745212279382380
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": 3440790448695791623
+  },
+  "TitleLocKey": "DECK_RECIPE_WALLKNIGHT_R2_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_WALLKNIGHT_R2_DESCRIPTION",
+  "Rarity": 1,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -7681017699529233661
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_WallKnight",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

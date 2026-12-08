@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Chomper",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/Chomper",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 263,
+        "Guid": "97fcb886-dad8-4a2f-aa32-31e0df4523e5",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 44,
+        "Guid": "c1862d23-cabc-4237-9f9b-715069d8afec",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 155,
+        "Guid": "dd18dcd6-4d64-45bc-ac10-8c6eb2c74566",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 48,
+        "Guid": "fffd2e60-ca1b-4987-88e6-7d1b9d2d2beb",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    2,
+    16
+  ],
+  "DescriptionLocTag": "Description_Chompzilla",
+  "Levels": []
+}

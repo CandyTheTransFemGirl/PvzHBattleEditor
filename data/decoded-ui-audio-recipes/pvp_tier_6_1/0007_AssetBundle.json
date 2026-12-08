@@ -1,0 +1,151 @@
+{
+  "m_Name": "ui/pvp_tier_6",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7552479889900072031
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1048915152937809139
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6519358400385342774
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1310985278939546867
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7552479889900072031
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6519358400385342774
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1767850829397157282
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1310985278939546867
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1048915152937809139
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -664865466974658948
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -370502632836233538
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -664865466974658948
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -370502632836233538
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/generatedatlases/pvp_tier_6_atlas.spriteatlas",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 7,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1767850829397157282
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/frames/frame_6.png",
+      {
+        "preloadIndex": 11,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -370502632836233538
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/frames/frame_6.png",
+      {
+        "preloadIndex": 11,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -664865466974658948
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_50.png",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6519358400385342774
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_50.png",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1310985278939546867
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/stars/star_6.png",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1048915152937809139
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/stars/star_6.png",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7552479889900072031
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "ui/pvp_tier_6",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

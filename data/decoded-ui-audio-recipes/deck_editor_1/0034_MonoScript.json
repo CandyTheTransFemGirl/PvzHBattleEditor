@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckEditorFtueScript",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 116,
+    "bytes[1]": 4,
+    "bytes[2]": 225,
+    "bytes[3]": 126,
+    "bytes[4]": 50,
+    "bytes[5]": 26,
+    "bytes[6]": 176,
+    "bytes[7]": 27,
+    "bytes[8]": 46,
+    "bytes[9]": 40,
+    "bytes[10]": 158,
+    "bytes[11]": 139,
+    "bytes[12]": 134,
+    "bytes[13]": 78,
+    "bytes[14]": 43,
+    "bytes[15]": 56
+  },
+  "m_ClassName": "DeckEditorFtueScript",
+  "m_Namespace": "PvZCards.DeckEditor",
+  "m_AssemblyName": "Assembly-CSharp"
+}

@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Grass_Knuckles",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/GrassKnuck",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 188,
+        "Guid": "093b45c2-b603-4619-b669-15933b7c4364",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 44,
+        "Guid": "c1862d23-cabc-4237-9f9b-715069d8afec",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 283,
+        "Guid": "8f5b9ee1-53d2-4936-8a7b-69fd863fb3df",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 305,
+        "Guid": "0b97cbac-a500-4138-80ce-49426c605093",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    2,
+    4
+  ],
+  "DescriptionLocTag": "Description_Grass_Knuckles",
+  "Levels": []
+}

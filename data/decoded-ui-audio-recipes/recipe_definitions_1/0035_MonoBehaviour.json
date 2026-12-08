@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "BetaCarrotina",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/BetaCarrot",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 572,
+        "Guid": "Genetic Amplification",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 573,
+        "Guid": "Tractor Beam Technician",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 574,
+        "Guid": "Lieutenant Carrot",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 575,
+        "Guid": "Lightspeed Seed",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    4,
+    8
+  ],
+  "DescriptionLocTag": "Description_Beta_Carrotina",
+  "Levels": []
+}

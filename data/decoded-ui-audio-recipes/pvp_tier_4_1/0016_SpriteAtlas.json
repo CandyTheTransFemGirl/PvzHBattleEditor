@@ -1,0 +1,65 @@
+{
+  "m_Name": "pvp_tier_4_Atlas",
+  "m_PackedSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2455758149462540177
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5602558116375591569
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7985198157976706246
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6121047835206666912
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5319723612695678835
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7851765808548329838
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7401172865250512357
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2032085654144822044
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4218418762702164307
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4064381122870061400
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8482002730208127306
+    }
+  ],
+  "m_PackedSpriteNamesToIndex": [
+    "rankicon_39",
+    "rankicon_35",
+    "rankicon_34",
+    "rankicon_36",
+    "rankicon_30",
+    "frame_4",
+    "rankicon_33",
+    "rankicon_31",
+    "rankicon_38",
+    "rankicon_32",
+    "rankicon_37"
+  ],
+  "m_RenderDataMap": [],
+  "m_Tag": "pvp_tier_4_Atlas",
+  "m_IsVariant": false
+}

@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_ZMech_R3",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": 1140378843615670617
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": -3104056707139447506
+  },
+  "TitleLocKey": "DECK_RECIPE_ZMECH_R3_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_ZMECH_R3_DESCRIPTION",
+  "Rarity": 2,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -6432418278281470379
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_ZMech",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

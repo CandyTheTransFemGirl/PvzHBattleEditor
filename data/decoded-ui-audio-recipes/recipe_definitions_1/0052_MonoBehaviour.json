@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_HugeGiganticus_R2",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": -2518119054712124261
+  },
+  "DeckList": {
+    "m_FileID": 0,
+    "m_PathID": -3273913350829934578
+  },
+  "TitleLocKey": "DECK_RECIPE_HUGEGIGANTICUS_R2_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_HUGEGIGANTICUS_R2_DESCRIPTION",
+  "Rarity": 1,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": 329317360128117705
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_HugeGigantacus",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

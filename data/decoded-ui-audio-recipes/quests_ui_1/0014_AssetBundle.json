@@ -1,0 +1,383 @@
+{
+  "m_Name": "ui/quests_ui",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8785897815763137789
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7796426511076082803
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7030229213176759517
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3341783126264685705
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3989170855702286605
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4125929493750664033
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4616060213133902941
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6982330864053280721
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8013234771415447047
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8325679616135020813
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7030229213176759517
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6433634222796966499
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4923374040477343212
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3454335632694110524
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2585841884313581594
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 375902049639479218
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4125929493750664033
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8325679616135020813
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7392749954440903625
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7030229213176759517
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6635743296911690912
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3454335632694110524
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2585841884313581594
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2318495479440023500
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4125929493750664033
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7030229213176759517
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2585841884313581594
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9094387744141520675
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7030229213176759517
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4467210216169062331
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4125929493750664033
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4989868715047073797
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6857781580783082870
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4065985924173562490
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4125929493750664033
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4427372718383701688
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7055307309904383054
+    },
+    {
+      "m_FileID": 4,
+      "m_PathID": -8897066093365289762
+    },
+    {
+      "m_FileID": 4,
+      "m_PathID": -6462214246825138655
+    },
+    {
+      "m_FileID": 4,
+      "m_PathID": 6052650822449219144
+    },
+    {
+      "m_FileID": 1,
+      "m_PathID": 677686145870117598
+    },
+    {
+      "m_FileID": 3,
+      "m_PathID": -6831948740560396906
+    },
+    {
+      "m_FileID": 2,
+      "m_PathID": -4980396043446671416
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6740684621920177104
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2372964100827152523
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -162756488351101489
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1646391697421970245
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8325679616135020813
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7030229213176759517
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2449672756117015822
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3341783126264685705
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4125929493750664033
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4195362745536770692
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4616060213133902941
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7030229213176759517
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3454335632694110524
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/ingameart/animations/quests/heroquestcompletepopup.controller",
+      {
+        "preloadIndex": 33,
+        "preloadSize": 7,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4065985924173562490
+        }
+      }
+    ],
+    [
+      "assets/ingameart/animations/quests/heroquestcompletepopupiphonex.controller",
+      {
+        "preloadIndex": 17,
+        "preloadSize": 8,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6635743296911690912
+        }
+      }
+    ],
+    [
+      "assets/ingameart/animations/quests/heroquestpopupiphonex_idle.anim",
+      {
+        "preloadIndex": 54,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3454335632694110524
+        }
+      }
+    ],
+    [
+      "assets/ingameart/animations/quests/heroquestpopupiphonex_intro.anim",
+      {
+        "preloadIndex": 47,
+        "preloadSize": 1,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8325679616135020813
+        }
+      }
+    ],
+    [
+      "assets/ingameart/animations/quests/heroquestpopupiphonex_outro.anim",
+      {
+        "preloadIndex": 25,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2585841884313581594
+        }
+      }
+    ],
+    [
+      "assets/ingameart/animations/quests/heroquestprogresspopupiphonex.controller",
+      {
+        "preloadIndex": 9,
+        "preloadSize": 8,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4923374040477343212
+        }
+      }
+    ],
+    [
+      "assets/ingameart/animations/quests/newquestslidein.controller",
+      {
+        "preloadIndex": 48,
+        "preloadSize": 6,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2449672756117015822
+        }
+      }
+    ],
+    [
+      "assets/ingameart/animations/quests/panelswipe.controller",
+      {
+        "preloadIndex": 27,
+        "preloadSize": 6,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -9094387744141520675
+        }
+      }
+    ],
+    [
+      "assets/ingameart/animations/quests/questprogresspopup.controller",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 9,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6982330864053280721
+        }
+      }
+    ],
+    [
+      "assets/ship/images/featureunlocked/featureunlock_edit2.png",
+      {
+        "preloadIndex": 45,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 1646391697421970245
+        }
+      }
+    ],
+    [
+      "assets/ship/images/featureunlocked/featureunlock_edit2.png",
+      {
+        "preloadIndex": 45,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -162756488351101489
+        }
+      }
+    ],
+    [
+      "assets/ship/prefabs/ui/asset_heroquestprogressconfig.asset",
+      {
+        "preloadIndex": 40,
+        "preloadSize": 5,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6740684621920177104
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "ui/quests_ui",
+  "m_Dependencies": [
+    "autotagged/13762cecf7c0b41489a653ec83a75ec4",
+    "autotagged/139921367dac04c59aa0490d5ab69f82",
+    "autotagged/726be839a45b040e5b21b406707145aa",
+    "autotagged/9a37396ac151c194ca740b1f076aff51"
+  ],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

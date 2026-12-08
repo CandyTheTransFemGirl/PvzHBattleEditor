@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "ZMech",
+  "Faction": 1,
+  "HeroAssetId": "Prefabs/Heroes/ZMech",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 265,
+        "Guid": "295a431c-b762-4fc5-9531-96fc1e1d1dcb",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 55,
+        "Guid": "efc5f190-af7e-4a43-a3b1-a741b7e35347",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 69,
+        "Guid": "bce69fef-4a03-4e1f-822c-265efc247302",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 68,
+        "Guid": "c7a61f25-67ab-4586-967c-0761d88b8f7d",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    64,
+    512
+  ],
+  "DescriptionLocTag": "Description_Z-Mech",
+  "Levels": []
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "HeroQuestInProgressConfig",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 142,
+    "bytes[1]": 126,
+    "bytes[2]": 148,
+    "bytes[3]": 254,
+    "bytes[4]": 211,
+    "bytes[5]": 63,
+    "bytes[6]": 107,
+    "bytes[7]": 208,
+    "bytes[8]": 150,
+    "bytes[9]": 53,
+    "bytes[10]": 161,
+    "bytes[11]": 215,
+    "bytes[12]": 163,
+    "bytes[13]": 214,
+    "bytes[14]": 61,
+    "bytes[15]": 131
+  },
+  "m_ClassName": "HeroQuestInProgressConfig",
+  "m_Namespace": "PvZCards.Quests.HeroQuest",
+  "m_AssemblyName": "Assembly-CSharp"
+}

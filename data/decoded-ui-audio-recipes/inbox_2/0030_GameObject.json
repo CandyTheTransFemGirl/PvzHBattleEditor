@@ -1,0 +1,44 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5232447158680648195
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -29650447766960929
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 1812306130321002538
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 2457147715816558928
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -5367089339554212654
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -6952738488229921362
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Scrollbar",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

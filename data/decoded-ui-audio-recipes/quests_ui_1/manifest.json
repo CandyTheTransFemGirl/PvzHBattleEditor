@@ -1,0 +1,277 @@
+[
+  {
+    "index": 0,
+    "type": "AnimatorController",
+    "path_id": "-9094387744141520675",
+    "name": "PanelSwipe",
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "MonoBehaviour",
+    "path_id": "-8785897815763137789",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "AnimationClip",
+    "path_id": "-8325679616135020813",
+    "name": "HeroQuestPopupiPhoneX_intro",
+    "reward_matches": [
+      "Hero",
+      "Quest"
+    ]
+  },
+  {
+    "index": 3,
+    "type": "AnimationClip",
+    "path_id": "-7796426511076082803",
+    "name": "Popup_progress_idle",
+    "reward_matches": []
+  },
+  {
+    "index": 4,
+    "type": "MonoBehaviour",
+    "path_id": "-7392749954440903625",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 5,
+    "type": "MonoScript",
+    "path_id": "-7030229213176759517",
+    "name": "Image",
+    "reward_matches": []
+  },
+  {
+    "index": 6,
+    "type": "MonoBehaviour",
+    "path_id": "-6740684621920177104",
+    "name": "asset_heroQuestProgressConfig",
+    "reward_matches": [
+      "Hero",
+      "Quest",
+      "hero"
+    ]
+  },
+  {
+    "index": 7,
+    "type": "AnimatorController",
+    "path_id": "-6635743296911690912",
+    "name": "HeroQuestCompletePopupiPhoneX",
+    "reward_matches": [
+      "Hero",
+      "Quest"
+    ]
+  },
+  {
+    "index": 8,
+    "type": "MonoBehaviour",
+    "path_id": "-6433634222796966499",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 9,
+    "type": "AnimatorController",
+    "path_id": "-4923374040477343212",
+    "name": "HeroQuestProgressPopupiPhoneX",
+    "reward_matches": [
+      "Hero",
+      "Quest"
+    ]
+  },
+  {
+    "index": 10,
+    "type": "MonoBehaviour",
+    "path_id": "-4467210216169062331",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 11,
+    "type": "AnimationClip",
+    "path_id": "-3454335632694110524",
+    "name": "HeroQuestPopupiPhoneX_idle",
+    "reward_matches": [
+      "Hero",
+      "Quest"
+    ]
+  },
+  {
+    "index": 12,
+    "type": "AnimationClip",
+    "path_id": "-2585841884313581594",
+    "name": "HeroQuestPopupiPhoneX_outro",
+    "reward_matches": [
+      "Hero",
+      "Quest"
+    ]
+  },
+  {
+    "index": 13,
+    "type": "Sprite",
+    "path_id": "-162756488351101489",
+    "name": "featureunlock_edit2",
+    "media": [
+      "0013_Sprite.png"
+    ],
+    "reward_matches": [
+      "unlock"
+    ]
+  },
+  {
+    "index": 14,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "ui/quests_ui",
+    "reward_matches": [
+      "hero",
+      "quest",
+      "unlock"
+    ]
+  },
+  {
+    "index": 15,
+    "type": "MonoBehaviour",
+    "path_id": "375902049639479218",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 16,
+    "type": "Texture2D",
+    "path_id": "1646391697421970245",
+    "name": "featureunlock_edit2",
+    "media": [
+      "0016_Texture2D.png"
+    ],
+    "reward_matches": [
+      "unlock"
+    ]
+  },
+  {
+    "index": 17,
+    "type": "MonoBehaviour",
+    "path_id": "2318495479440023500",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 18,
+    "type": "MonoScript",
+    "path_id": "2372964100827152523",
+    "name": "HeroQuestInProgressConfig",
+    "reward_matches": [
+      "Hero",
+      "Quest"
+    ]
+  },
+  {
+    "index": 19,
+    "type": "AnimatorController",
+    "path_id": "2449672756117015822",
+    "name": "NewQuestSlideIn",
+    "reward_matches": [
+      "Quest"
+    ]
+  },
+  {
+    "index": 20,
+    "type": "AnimationClip",
+    "path_id": "3341783126264685705",
+    "name": "QuestPopup_intro",
+    "reward_matches": [
+      "Quest"
+    ]
+  },
+  {
+    "index": 21,
+    "type": "AnimationClip",
+    "path_id": "3989170855702286605",
+    "name": "Popup_Idle_Progressed",
+    "reward_matches": []
+  },
+  {
+    "index": 22,
+    "type": "AnimatorController",
+    "path_id": "4065985924173562490",
+    "name": "HeroQuestCompletePopup",
+    "reward_matches": [
+      "Hero",
+      "Quest"
+    ]
+  },
+  {
+    "index": 23,
+    "type": "MonoScript",
+    "path_id": "4125929493750664033",
+    "name": "StateMachineBehaviourSignal",
+    "reward_matches": []
+  },
+  {
+    "index": 24,
+    "type": "MonoBehaviour",
+    "path_id": "4195362745536770692",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 25,
+    "type": "MonoBehaviour",
+    "path_id": "4427372718383701688",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 26,
+    "type": "AnimationClip",
+    "path_id": "4616060213133902941",
+    "name": "QuestPopup_outro",
+    "reward_matches": [
+      "Quest"
+    ]
+  },
+  {
+    "index": 27,
+    "type": "AnimationClip",
+    "path_id": "4989868715047073797",
+    "name": "QuestPanelIdle",
+    "reward_matches": [
+      "Quest"
+    ]
+  },
+  {
+    "index": 28,
+    "type": "AnimationClip",
+    "path_id": "6857781580783082870",
+    "name": "Swipe",
+    "reward_matches": [
+      "Quest"
+    ]
+  },
+  {
+    "index": 29,
+    "type": "AnimatorController",
+    "path_id": "6982330864053280721",
+    "name": "QuestProgressPopup",
+    "reward_matches": [
+      "Quest"
+    ]
+  },
+  {
+    "index": 30,
+    "type": "MonoBehaviour",
+    "path_id": "7055307309904383054",
+    "name": "",
+    "reward_matches": []
+  },
+  {
+    "index": 31,
+    "type": "MonoBehaviour",
+    "path_id": "8013234771415447047",
+    "name": "",
+    "reward_matches": []
+  }
+]

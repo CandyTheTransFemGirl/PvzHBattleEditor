@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_BetaCarrotina_R2",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": -4682152693719381200
+  },
+  "DeckList": {
+    "m_FileID": 0,
+    "m_PathID": 2420082619337635637
+  },
+  "TitleLocKey": "DECK_RECIPE_BETACARROTINA_R2_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_BETACARROTINA_R2_DESCRIPTION",
+  "Rarity": 1,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -9148443228000239335
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_BetaCarrotina",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

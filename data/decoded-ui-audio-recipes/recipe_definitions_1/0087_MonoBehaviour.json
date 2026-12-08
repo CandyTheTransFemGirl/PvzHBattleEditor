@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Gargantuar",
+  "Faction": 1,
+  "HeroAssetId": "Prefabs/Heroes/Gargantuar",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 26,
+        "Guid": "51ecff67-ba4e-46ba-ad1b-5426b1381d4e",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 56,
+        "Guid": "dad1fd87-a967-4ec1-bd0b-4e170a0e4ce8",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 219,
+        "Guid": "cc450c95-a3e4-4e82-852a-ad5e414e418f",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 63,
+        "Guid": "e8e1dd57-70ec-42f8-b4e9-44bb0b52f5ab",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    64,
+    256
+  ],
+  "DescriptionLocTag": "Description_The_Smash",
+  "Levels": []
+}

@@ -1,0 +1,125 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 5403300003255530838
+  },
+  "m_Name": "DeckEditorFtue2Script",
+  "HeroId": "Penelopea",
+  "CardsInDeck": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 114,
+        "Guid": "2e4ae395-c3e2-4447-a28c-6d67c18c4f61",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 20,
+        "Guid": "057cfef7-26b0-4701-84e5-5c8e0707d3b3",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 326,
+        "Guid": "Weenie_Beanie",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 113,
+        "Guid": "e3e91f0b-767f-4f69-b325-47c7573e29c8",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 41,
+        "Guid": "b527676a-df7a-4e75-8b93-f93a92c0fd4d",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 30,
+        "Guid": "08e238e9-165b-454b-a941-4d0b0548b2b4",
+        "NumCopies": 4,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 10,
+        "Guid": "43d3b20a-90b4-4a34-8d55-674b02a38dc1",
+        "NumCopies": 4,
+        "Filter": ""
+      }
+    ]
+  },
+  "CardsToAdd": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 40,
+        "Guid": "3fbd38c3-b5ab-4988-8e60-64791b88d931",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 45,
+        "Guid": "867a395d-ca39-40a0-a967-6db7fb160bf9",
+        "NumCopies": 3,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 19,
+        "Guid": "75c55047-041e-4b80-8979-79e295477378",
+        "NumCopies": 3,
+        "Filter": ""
+      }
+    ]
+  },
+  "Steps": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 6173434243847960914
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4944020673324586144
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8005878671540418392
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4163692983672515678
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7132107172489603199
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1991455448924303337
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3152522158994830745
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7070553120446277969
+    }
+  ]
+}

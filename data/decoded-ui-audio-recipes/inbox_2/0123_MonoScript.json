@@ -1,0 +1,25 @@
+{
+  "m_Name": "InboxNewsView",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 23,
+    "bytes[1]": 63,
+    "bytes[2]": 148,
+    "bytes[3]": 82,
+    "bytes[4]": 92,
+    "bytes[5]": 78,
+    "bytes[6]": 36,
+    "bytes[7]": 103,
+    "bytes[8]": 42,
+    "bytes[9]": 207,
+    "bytes[10]": 56,
+    "bytes[11]": 58,
+    "bytes[12]": 221,
+    "bytes[13]": 74,
+    "bytes[14]": 98,
+    "bytes[15]": 105
+  },
+  "m_ClassName": "InboxNewsView",
+  "m_Namespace": "PvZCards.News",
+  "m_AssemblyName": "Assembly-CSharp"
+}

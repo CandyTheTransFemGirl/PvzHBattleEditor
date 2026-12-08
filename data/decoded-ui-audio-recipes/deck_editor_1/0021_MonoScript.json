@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckEditorFtueStepMarkFtueDone",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 213,
+    "bytes[1]": 116,
+    "bytes[2]": 236,
+    "bytes[3]": 91,
+    "bytes[4]": 72,
+    "bytes[5]": 249,
+    "bytes[6]": 107,
+    "bytes[7]": 2,
+    "bytes[8]": 71,
+    "bytes[9]": 168,
+    "bytes[10]": 33,
+    "bytes[11]": 109,
+    "bytes[12]": 3,
+    "bytes[13]": 208,
+    "bytes[14]": 84,
+    "bytes[15]": 192
+  },
+  "m_ClassName": "DeckEditorFtueStepMarkFtueDone",
+  "m_Namespace": "PvZCards.DeckEditor",
+  "m_AssemblyName": "Assembly-CSharp"
+}

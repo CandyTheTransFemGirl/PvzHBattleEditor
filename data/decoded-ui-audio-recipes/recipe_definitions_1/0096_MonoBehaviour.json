@@ -1,0 +1,548 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "CptBrainz",
+  "Faction": 1,
+  "HeroAssetId": "Prefabs/Heroes/CptBrainz",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 27,
+        "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 319,
+        "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 172,
+        "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 245,
+        "Guid": "77088b73-fc3c-4a91-a783-0ed9be041cd0",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    32,
+    128
+  ],
+  "DescriptionLocTag": "Description_Super_Brainz",
+  "Levels": [
+    {
+      "Costs": [
+        {
+          "group": "CptBrainzShardGroup",
+          "quantity": 100
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/CptBrainz",
+      "Health": 0,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": []
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "CptBrainzShardGroup",
+          "quantity": 5
+        },
+        {
+          "group": "gold",
+          "quantity": 5
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/CptBrainz",
+      "Health": 15,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 319,
+            "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 27,
+            "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "CptBrainzShardGroup",
+          "quantity": 10
+        },
+        {
+          "group": "gold",
+          "quantity": 10
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/CptBrainz",
+      "Health": 16,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 27,
+            "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 319,
+            "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 172,
+            "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "CptBrainzShardGroup",
+          "quantity": 20
+        },
+        {
+          "group": "gold",
+          "quantity": 20
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/CptBrainz",
+      "Health": 17,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 27,
+            "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 319,
+            "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 172,
+            "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 245,
+            "Guid": "77088b73-fc3c-4a91-a783-0ed9be041cd0",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "CptBrainzShardGroup",
+          "quantity": 50
+        },
+        {
+          "group": "gold",
+          "quantity": 50
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/CptBrainz",
+      "Health": 18,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 27,
+            "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 319,
+            "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 172,
+            "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 245,
+            "Guid": "77088b73-fc3c-4a91-a783-0ed9be041cd0",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "CptBrainzShardGroup",
+          "quantity": 100
+        },
+        {
+          "group": "gold",
+          "quantity": 100
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/CptBrainz",
+      "Health": 19,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 27,
+            "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 319,
+            "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 172,
+            "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 245,
+            "Guid": "77088b73-fc3c-4a91-a783-0ed9be041cd0",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "CptBrainzShardGroup",
+          "quantity": 150
+        },
+        {
+          "group": "gold",
+          "quantity": 250
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/CptBrainz",
+      "Health": 20,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 27,
+            "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 319,
+            "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 172,
+            "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 245,
+            "Guid": "77088b73-fc3c-4a91-a783-0ed9be041cd0",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "CptBrainzShardGroup",
+          "quantity": 200
+        },
+        {
+          "group": "gold",
+          "quantity": 500
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/CptBrainz",
+      "Health": 20,
+      "ExtraCardInHandChance": 0,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 27,
+            "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 319,
+            "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 172,
+            "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 245,
+            "Guid": "77088b73-fc3c-4a91-a783-0ed9be041cd0",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "CptBrainzShardGroup",
+          "quantity": 250
+        },
+        {
+          "group": "gold",
+          "quantity": 1000
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/CptBrainz_red",
+      "Health": 20,
+      "ExtraCardInHandChance": 25,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 27,
+            "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 319,
+            "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 172,
+            "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 245,
+            "Guid": "77088b73-fc3c-4a91-a783-0ed9be041cd0",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [
+        {
+          "group": "CptBrainzShardGroup",
+          "quantity": 400
+        },
+        {
+          "group": "gold",
+          "quantity": 1500
+        }
+      ],
+      "AssetId": "Prefabs/Heroes/CptBrainz_red",
+      "Health": 20,
+      "ExtraCardInHandChance": 25,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 27,
+            "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 319,
+            "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 172,
+            "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 245,
+            "Guid": "77088b73-fc3c-4a91-a783-0ed9be041cd0",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": []
+      }
+    },
+    {
+      "Costs": [],
+      "AssetId": "Prefabs/Heroes/CptBrainz_red",
+      "Health": 20,
+      "ExtraCardInHandChance": 25,
+      "SuperpowerCards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 27,
+            "Guid": "bf160ce3-de2e-4ff6-88d4-d295a97fea58",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 319,
+            "Guid": "79e9c67d-2216-4673-abd8-b9708c0d6c22",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 172,
+            "Guid": "4bc41e8e-0ca2-4366-9373-5a97efd60fdc",
+            "NumCopies": 1,
+            "Filter": ""
+          },
+          {
+            "Faction": 1,
+            "CardGuid": 245,
+            "Guid": "77088b73-fc3c-4a91-a783-0ed9be041cd0",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      },
+      "CardRewards": {
+        "CardEntries": [
+          {
+            "Faction": 1,
+            "CardGuid": 256,
+            "Guid": "2fd5c2aa-63d6-4179-b90a-d92c34203fd3",
+            "NumCopies": 1,
+            "Filter": ""
+          }
+        ]
+      }
+    }
+  ]
+}

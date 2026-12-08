@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_Citron_RSpace",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": 5885789281980105089
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": -3574709551570472600
+  },
+  "TitleLocKey": "DECK_RECIPE_CITRON_RSPACE_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_CITRON_RSPACE_DESCRIPTION",
+  "Rarity": 3,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -7681017699529233661
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_Citron",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

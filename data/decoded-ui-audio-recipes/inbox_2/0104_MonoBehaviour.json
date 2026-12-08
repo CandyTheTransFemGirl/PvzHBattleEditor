@@ -1,0 +1,21 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": -5331578858528588134
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": 7903255473607924694
+  },
+  "m_Name": "",
+  "registerWithContext": 1,
+  "Text": {
+    "m_FileID": 0,
+    "m_PathID": 5978760798046106204
+  },
+  "LoadingIndicator": {
+    "m_FileID": 0,
+    "m_PathID": -3653848189501760506
+  }
+}

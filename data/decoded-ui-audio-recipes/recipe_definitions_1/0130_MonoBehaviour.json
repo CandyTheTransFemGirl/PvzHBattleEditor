@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_Impfinity_RDinosaur",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": -3922103144566445088
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": 6475802578026967541
+  },
+  "TitleLocKey": "DECK_RECIPE_IMPFINITY_RDINOSAUR_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_IMPFINITY_RDINOSAUR_DESCRIPTION",
+  "Rarity": 4,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -2936909864793005716
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_Impfinity",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

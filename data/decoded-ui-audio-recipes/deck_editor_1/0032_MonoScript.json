@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckEditorFtueStepWaitForAllCardsToBeAdded",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 249,
+    "bytes[1]": 136,
+    "bytes[2]": 226,
+    "bytes[3]": 230,
+    "bytes[4]": 208,
+    "bytes[5]": 88,
+    "bytes[6]": 27,
+    "bytes[7]": 161,
+    "bytes[8]": 174,
+    "bytes[9]": 71,
+    "bytes[10]": 144,
+    "bytes[11]": 125,
+    "bytes[12]": 240,
+    "bytes[13]": 209,
+    "bytes[14]": 18,
+    "bytes[15]": 59
+  },
+  "m_ClassName": "DeckEditorFtueStepWaitForAllCardsToBeAdded",
+  "m_Namespace": "PvZCards.DeckEditor",
+  "m_AssemblyName": "Assembly-CSharp"
+}

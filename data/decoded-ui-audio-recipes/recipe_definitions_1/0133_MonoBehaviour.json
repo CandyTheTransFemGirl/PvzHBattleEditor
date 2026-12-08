@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "NightCap",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/NightCap",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 261,
+        "Guid": "ca81a819-580a-4554-80eb-4095a4c36e5b",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 295,
+        "Guid": "535b4dc0-9478-4ddf-a80a-a94fddf22901",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 136,
+        "Guid": "bef2858d-2bd7-44c9-8ad8-807867aeb06d",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 37,
+        "Guid": "8ba8f370-687d-4721-bb53-dadb7f37469e",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    1,
+    8
+  ],
+  "DescriptionLocTag": "Description_Night_Cap",
+  "Levels": []
+}

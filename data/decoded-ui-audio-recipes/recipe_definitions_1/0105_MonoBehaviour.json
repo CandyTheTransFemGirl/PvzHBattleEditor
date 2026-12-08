@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Neptuna",
+  "Faction": 1,
+  "HeroAssetId": "Prefabs/Heroes/Neptuna",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 268,
+        "Guid": "0237d618-c027-4d95-af14-dca7beced0d2",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 246,
+        "Guid": "8bad030b-5d21-494d-99cd-d0714d18a471",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 219,
+        "Guid": "cc450c95-a3e4-4e82-852a-ad5e414e418f",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 258,
+        "Guid": "6c867094-9813-4b61-a0f5-21575bf28114",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    64,
+    128
+  ],
+  "DescriptionLocTag": "Description_Neptuna",
+  "Levels": []
+}

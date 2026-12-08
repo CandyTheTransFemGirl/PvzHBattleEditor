@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 5294491842279422762
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -2367379546239984975
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -3990761644838148930
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7149344680396031084
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -1508080263794059742
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Panel",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

@@ -1,0 +1,1389 @@
+[
+  {
+    "index": 0,
+    "type": "MonoBehaviour",
+    "path_id": "-9207826513256101941",
+    "name": "Recipe_ProfBrainstorm_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 1,
+    "type": "MonoBehaviour",
+    "path_id": "-9177435858518459544",
+    "name": "Recipe_SolarFlare_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 2,
+    "type": "MonoBehaviour",
+    "path_id": "-9019360232725653166",
+    "name": "Recipe_Neptuna_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 3,
+    "type": "MonoBehaviour",
+    "path_id": "-9004916689057210159",
+    "name": "Recipe_Impfinity_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 4,
+    "type": "MonoBehaviour",
+    "path_id": "-8966538305953113580",
+    "name": "Recipe_BetaCarrotina_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 5,
+    "type": "MonoBehaviour",
+    "path_id": "-8869759686776047077",
+    "name": "Deck_HugeGigantacus_R3",
+    "reward_matches": []
+  },
+  {
+    "index": 6,
+    "type": "MonoBehaviour",
+    "path_id": "-8717912945904348785",
+    "name": "Recipe_Chompzilla_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 7,
+    "type": "MonoBehaviour",
+    "path_id": "-8664951353277848550",
+    "name": "Recipe_BetaCarrotina_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 8,
+    "type": "MonoBehaviour",
+    "path_id": "-8607542232381522041",
+    "name": "Recipe_Immorticia_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 9,
+    "type": "MonoBehaviour",
+    "path_id": "-8473927100073770705",
+    "name": "Deck_BetaCarrotina_R3",
+    "reward_matches": []
+  },
+  {
+    "index": 10,
+    "type": "MonoBehaviour",
+    "path_id": "-8440174815804849085",
+    "name": "Deck_BetaCarrotina_G1",
+    "reward_matches": []
+  },
+  {
+    "index": 11,
+    "type": "MonoBehaviour",
+    "path_id": "-8234483030436376651",
+    "name": "Recipe_Brainfreeze_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 12,
+    "type": "MonoBehaviour",
+    "path_id": "-8202282408749875868",
+    "name": "Sunflower",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 13,
+    "type": "MonoBehaviour",
+    "path_id": "-8119711101790186269",
+    "name": "Recipe_Rose_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 14,
+    "type": "MonoBehaviour",
+    "path_id": "-8118753540113886976",
+    "name": "Recipe_Rustbolt_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 15,
+    "type": "MonoScript",
+    "path_id": "-7918633784178471479",
+    "name": "DeckRecipeDefinition",
+    "reward_matches": []
+  },
+  {
+    "index": 16,
+    "type": "MonoBehaviour",
+    "path_id": "-7852972380056876151",
+    "name": "Recipe_Rose_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 17,
+    "type": "MonoBehaviour",
+    "path_id": "-7759707521813678275",
+    "name": "Recipe_Brainfreeze_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 18,
+    "type": "MonoBehaviour",
+    "path_id": "-7722893264417723941",
+    "name": "Recipe_Impfinity_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 19,
+    "type": "MonoBehaviour",
+    "path_id": "-7144454436365542491",
+    "name": "Penelopea",
+    "reward_matches": [
+      "Hero",
+      "Reward"
+    ]
+  },
+  {
+    "index": 20,
+    "type": "MonoBehaviour",
+    "path_id": "-7121470247512378072",
+    "name": "Recipe_GrassKnuckles_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 21,
+    "type": "MonoBehaviour",
+    "path_id": "-6852769417305418470",
+    "name": "Recipe_Brainfreeze_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 22,
+    "type": "MonoBehaviour",
+    "path_id": "-6659892004021295019",
+    "name": "Scortchwood",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 23,
+    "type": "MonoBehaviour",
+    "path_id": "-6413988733037405356",
+    "name": "Deck_HugeGigantacus_R1",
+    "reward_matches": []
+  },
+  {
+    "index": 24,
+    "type": "MonoBehaviour",
+    "path_id": "-6376927639515612132",
+    "name": "Recipe_NightCap_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 25,
+    "type": "MonoBehaviour",
+    "path_id": "-6326117912064923141",
+    "name": "Recipe_ElectricBoogaloo_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 26,
+    "type": "MonoBehaviour",
+    "path_id": "-6306319710792722660",
+    "name": "Recipe_SuperBrainz_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 27,
+    "type": "MonoBehaviour",
+    "path_id": "-5896746980891049170",
+    "name": "Recipe_WallKnight_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 28,
+    "type": "MonoBehaviour",
+    "path_id": "-5701323920078839719",
+    "name": "Recipe_Scorchwood_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 29,
+    "type": "MonoBehaviour",
+    "path_id": "-5602904343034715517",
+    "name": "Recipe_ProfBrainstorm_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 30,
+    "type": "MonoBehaviour",
+    "path_id": "-5527696002319200868",
+    "name": "Recipe_Citron_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 31,
+    "type": "MonoBehaviour",
+    "path_id": "-5159857694559313585",
+    "name": "Recipe_Neptuna_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 32,
+    "type": "MonoBehaviour",
+    "path_id": "-5090951889157020648",
+    "name": "Recipe_NightCap_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 33,
+    "type": "MonoBehaviour",
+    "path_id": "-5009739976721503890",
+    "name": "Recipe_ZMech_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 34,
+    "type": "MonoBehaviour",
+    "path_id": "-4741589250687917540",
+    "name": "Recipe_BetaCarrotina_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 35,
+    "type": "MonoBehaviour",
+    "path_id": "-4682152693719381200",
+    "name": "BetaCarrotina",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 36,
+    "type": "MonoBehaviour",
+    "path_id": "-4113285114015747557",
+    "name": "Recipe_Rose_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 37,
+    "type": "MonoBehaviour",
+    "path_id": "-3950501496597728693",
+    "name": "Recipe_Spudow_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 38,
+    "type": "MonoBehaviour",
+    "path_id": "-3922103144566445088",
+    "name": "Impfinity",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 39,
+    "type": "MonoBehaviour",
+    "path_id": "-3881371583371863360",
+    "name": "Recipe_HugeGiganticus_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 40,
+    "type": "MonoBehaviour",
+    "path_id": "-3843275444112687183",
+    "name": "Recipe_Scorchwood_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 41,
+    "type": "MonoBehaviour",
+    "path_id": "-3825775736239312475",
+    "name": "Recipe_Brainfreeze_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 42,
+    "type": "MonoBehaviour",
+    "path_id": "-3777529391198053122",
+    "name": "Recipe_ProfBrainstorm_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 43,
+    "type": "MonoBehaviour",
+    "path_id": "-3567591486094742127",
+    "name": "Deck_BetaCarrotina_RDinosaur",
+    "reward_matches": []
+  },
+  {
+    "index": 44,
+    "type": "MonoBehaviour",
+    "path_id": "-3461209644340563334",
+    "name": "Recipe_GreenShadow_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 45,
+    "type": "MonoBehaviour",
+    "path_id": "-3427564852195957593",
+    "name": "Recipe_SolarFlare_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 46,
+    "type": "MonoBehaviour",
+    "path_id": "-3398068345312196037",
+    "name": "Recipe_Immorticia_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 47,
+    "type": "MonoBehaviour",
+    "path_id": "-3359944087380446194",
+    "name": "Recipe_Rustbolt_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 48,
+    "type": "MonoBehaviour",
+    "path_id": "-3273913350829934578",
+    "name": "Deck_HugeGigantacus_R2",
+    "reward_matches": []
+  },
+  {
+    "index": 49,
+    "type": "MonoBehaviour",
+    "path_id": "-3270725836817742500",
+    "name": "Recipe_GreenShadow_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 50,
+    "type": "MonoBehaviour",
+    "path_id": "-3223205148842153421",
+    "name": "Recipe_ZMech_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 51,
+    "type": "MonoBehaviour",
+    "path_id": "-3201469934755857392",
+    "name": "Deck_BetaCarrotina_R1",
+    "reward_matches": []
+  },
+  {
+    "index": 52,
+    "type": "MonoBehaviour",
+    "path_id": "-3056794388466651251",
+    "name": "Recipe_HugeGiganticus_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 53,
+    "type": "MonoBehaviour",
+    "path_id": "-2806882398110938999",
+    "name": "Recipe_GreenShadow_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 54,
+    "type": "MonoBehaviour",
+    "path_id": "-2624844562179898541",
+    "name": "Cyborg",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 55,
+    "type": "MonoBehaviour",
+    "path_id": "-2518119054712124261",
+    "name": "HugeGigantacus",
+    "reward_matches": [
+      "Hero",
+      "Reward"
+    ]
+  },
+  {
+    "index": 56,
+    "type": "MonoBehaviour",
+    "path_id": "-2390147049147754933",
+    "name": "Recipe_Immorticia_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 57,
+    "type": "MonoBehaviour",
+    "path_id": "-2377002731429533783",
+    "name": "Recipe_TheSmash_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 58,
+    "type": "MonoBehaviour",
+    "path_id": "-2301543009890876846",
+    "name": "Recipe_Spudow_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 59,
+    "type": "MonoBehaviour",
+    "path_id": "-2202396129424462070",
+    "name": "Recipe_TheSmash_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 60,
+    "type": "MonoBehaviour",
+    "path_id": "-2132790703948029670",
+    "name": "Recipe_Spudow_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 61,
+    "type": "MonoBehaviour",
+    "path_id": "-2111006373075779034",
+    "name": "Recipe_GrassKnuckles_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 62,
+    "type": "MonoBehaviour",
+    "path_id": "-2107393228840952952",
+    "name": "Recipe_Brainfreeze_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 63,
+    "type": "MonoBehaviour",
+    "path_id": "-1970417681070876144",
+    "name": "Recipe_WallKnight_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 64,
+    "type": "MonoBehaviour",
+    "path_id": "-1779618029641605005",
+    "name": "Recipe_GrassKnuckles_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 65,
+    "type": "MonoBehaviour",
+    "path_id": "-1730265129010147067",
+    "name": "Recipe_ElectricBoogaloo_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 66,
+    "type": "MonoBehaviour",
+    "path_id": "-1668954663122904104",
+    "name": "Recipe_GreenShadow_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 67,
+    "type": "MonoBehaviour",
+    "path_id": "-1527015640626118688",
+    "name": "Recipe_TheSmash_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 68,
+    "type": "MonoBehaviour",
+    "path_id": "-1439823356662196133",
+    "name": "Recipe_BetaCarrotina_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 69,
+    "type": "MonoBehaviour",
+    "path_id": "-957244474939044632",
+    "name": "Recipe_Scorchwood_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 70,
+    "type": "MonoScript",
+    "path_id": "-946426593622357374",
+    "name": "HeroAsset",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 71,
+    "type": "MonoBehaviour",
+    "path_id": "-930846293903527470",
+    "name": "Recipe_SolarFlare_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 72,
+    "type": "MonoBehaviour",
+    "path_id": "-699610077187942455",
+    "name": "Recipe_Neptuna_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 73,
+    "type": "MonoBehaviour",
+    "path_id": "-680099201454799498",
+    "name": "Recipe_Scorchwood_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 74,
+    "type": "MonoBehaviour",
+    "path_id": "-677041310864602297",
+    "name": "Recipe_ElectricBoogaloo_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 75,
+    "type": "MonoBehaviour",
+    "path_id": "-407947995573979666",
+    "name": "Chomper",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 76,
+    "type": "MonoBehaviour",
+    "path_id": "-386620157523312189",
+    "name": "Recipe_Impfinity_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 77,
+    "type": "MonoBehaviour",
+    "path_id": "-380205374396206312",
+    "name": "Recipe_ZMech_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 78,
+    "type": "MonoBehaviour",
+    "path_id": "-339968389046226012",
+    "name": "Recipe_GrassKnuckles_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 79,
+    "type": "MonoBehaviour",
+    "path_id": "-285639020021406733",
+    "name": "Recipe_TheSmash_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 80,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "deck_recipes/recipe_definitions",
+    "reward_matches": []
+  },
+  {
+    "index": 81,
+    "type": "MonoBehaviour",
+    "path_id": "159773789668698426",
+    "name": "Disco",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 82,
+    "type": "MonoBehaviour",
+    "path_id": "180960051639109725",
+    "name": "Recipe_Citron_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 83,
+    "type": "MonoBehaviour",
+    "path_id": "275372903555506304",
+    "name": "Recipe_ZMech_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 84,
+    "type": "MonoBehaviour",
+    "path_id": "694203864647677147",
+    "name": "Recipe_SuperBrainz_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 85,
+    "type": "MonoBehaviour",
+    "path_id": "745344450115902600",
+    "name": "Recipe_ProfBrainstorm_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 86,
+    "type": "MonoBehaviour",
+    "path_id": "760845404852279530",
+    "name": "Recipe_BetaCarrotina_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 87,
+    "type": "MonoBehaviour",
+    "path_id": "764041366409620447",
+    "name": "Gargantuar",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 88,
+    "type": "MonoBehaviour",
+    "path_id": "989848399160071753",
+    "name": "Recipe_Rustbolt_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 89,
+    "type": "MonoBehaviour",
+    "path_id": "1099995911588220096",
+    "name": "Recipe_Chompzilla_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 90,
+    "type": "MonoBehaviour",
+    "path_id": "1140378843615670617",
+    "name": "ZMech",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 91,
+    "type": "MonoBehaviour",
+    "path_id": "1367464778676481848",
+    "name": "Recipe_Spudow_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 92,
+    "type": "MonoBehaviour",
+    "path_id": "1436326736372859204",
+    "name": "Recipe_Citron_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 93,
+    "type": "MonoBehaviour",
+    "path_id": "1925319954812210550",
+    "name": "Recipe_Immorticia_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 94,
+    "type": "MonoBehaviour",
+    "path_id": "2152378925144696059",
+    "name": "Witch",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 95,
+    "type": "MonoBehaviour",
+    "path_id": "2350045523479530958",
+    "name": "Recipe_TheSmash_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 96,
+    "type": "MonoBehaviour",
+    "path_id": "2385962633387146240",
+    "name": "CptBrainz",
+    "reward_matches": [
+      "Hero",
+      "Reward"
+    ]
+  },
+  {
+    "index": 97,
+    "type": "MonoBehaviour",
+    "path_id": "2420082619337635637",
+    "name": "Deck_BetaCarrotina_R2",
+    "reward_matches": []
+  },
+  {
+    "index": 98,
+    "type": "MonoBehaviour",
+    "path_id": "2459107626367321129",
+    "name": "Recipe_Rustbolt_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 99,
+    "type": "MonoBehaviour",
+    "path_id": "2646555473805157869",
+    "name": "Recipe_Scorchwood_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 100,
+    "type": "MonoBehaviour",
+    "path_id": "2709856162683926442",
+    "name": "Recipe_HugeGiganticus_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 101,
+    "type": "MonoBehaviour",
+    "path_id": "2749694312393265215",
+    "name": "Recipe_GreenShadow_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 102,
+    "type": "MonoBehaviour",
+    "path_id": "2883313592107042697",
+    "name": "Recipe_SuperBrainz_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 103,
+    "type": "MonoBehaviour",
+    "path_id": "3026179779037158438",
+    "name": "Recipe_WallKnight_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 104,
+    "type": "MonoBehaviour",
+    "path_id": "3233391059036965996",
+    "name": "Recipe_Citron_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 105,
+    "type": "MonoBehaviour",
+    "path_id": "3478484501132931094",
+    "name": "Neptuna",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 106,
+    "type": "MonoBehaviour",
+    "path_id": "3510148137732069303",
+    "name": "Recipe_Spudow_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 107,
+    "type": "MonoBehaviour",
+    "path_id": "3533145853925335257",
+    "name": "Recipe_NightCap_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 108,
+    "type": "MonoBehaviour",
+    "path_id": "3665971665218972164",
+    "name": "Recipe_SuperBrainz_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 109,
+    "type": "MonoBehaviour",
+    "path_id": "3706771507479222351",
+    "name": "Recipe_ZMech_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 110,
+    "type": "MonoBehaviour",
+    "path_id": "3826235870627727920",
+    "name": "BrainFreeze",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 111,
+    "type": "MonoBehaviour",
+    "path_id": "4158110397970429275",
+    "name": "Recipe_WallKnight_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 112,
+    "type": "MonoBehaviour",
+    "path_id": "4270530949513005489",
+    "name": "Recipe_ElectricBoogaloo_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 113,
+    "type": "MonoBehaviour",
+    "path_id": "4345812618635439179",
+    "name": "Rose",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 114,
+    "type": "MonoBehaviour",
+    "path_id": "4350974584702629596",
+    "name": "Recipe_ElectricBoogaloo_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 115,
+    "type": "MonoBehaviour",
+    "path_id": "4575447018079705662",
+    "name": "Recipe_Immorticia_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 116,
+    "type": "MonoBehaviour",
+    "path_id": "4615583744854279114",
+    "name": "Recipe_Rose_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 117,
+    "type": "MonoBehaviour",
+    "path_id": "4694474457505691214",
+    "name": "Recipe_Rose_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 118,
+    "type": "MonoBehaviour",
+    "path_id": "5459556337759281636",
+    "name": "Recipe_NightCap_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 119,
+    "type": "MonoBehaviour",
+    "path_id": "5494402522747247956",
+    "name": "Recipe_Chompzilla_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 120,
+    "type": "MonoBehaviour",
+    "path_id": "5664494251061938766",
+    "name": "Recipe_Chompzilla_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 121,
+    "type": "MonoBehaviour",
+    "path_id": "5794760809378520448",
+    "name": "Recipe_ProfBrainstorm_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 122,
+    "type": "MonoBehaviour",
+    "path_id": "5860356167927028836",
+    "name": "Recipe_HugeGiganticus_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 123,
+    "type": "MonoBehaviour",
+    "path_id": "5885789281980105089",
+    "name": "Citron",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 124,
+    "type": "MonoBehaviour",
+    "path_id": "5901887468653378844",
+    "name": "Recipe_Chompzilla_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 125,
+    "type": "MonoBehaviour",
+    "path_id": "6436057769254049407",
+    "name": "Recipe_WallKnight_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 126,
+    "type": "MonoBehaviour",
+    "path_id": "6497803383318024840",
+    "name": "Recipe_Impfinity_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 127,
+    "type": "MonoBehaviour",
+    "path_id": "6784498633641178273",
+    "name": "Recipe_GrassKnuckles_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 128,
+    "type": "MonoBehaviour",
+    "path_id": "6887796729865347856",
+    "name": "Recipe_HugeGiganticus_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 129,
+    "type": "MonoBehaviour",
+    "path_id": "6930745212279382380",
+    "name": "WallKnight",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 130,
+    "type": "MonoBehaviour",
+    "path_id": "7067170439266691884",
+    "name": "Recipe_Impfinity_RDinosaur",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 131,
+    "type": "MonoBehaviour",
+    "path_id": "7104987347840120451",
+    "name": "Recipe_SolarFlare_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 132,
+    "type": "MonoScript",
+    "path_id": "7190961916729645371",
+    "name": "DeckAsset",
+    "reward_matches": []
+  },
+  {
+    "index": 133,
+    "type": "MonoBehaviour",
+    "path_id": "7635848429992638686",
+    "name": "NightCap",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 134,
+    "type": "MonoBehaviour",
+    "path_id": "7879025057278328137",
+    "name": "Recipe_Rustbolt_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 135,
+    "type": "MonoBehaviour",
+    "path_id": "8111426281437082704",
+    "name": "Recipe_SuperBrainz_R2",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 136,
+    "type": "MonoBehaviour",
+    "path_id": "8138037660661731209",
+    "name": "Recipe_NightCap_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 137,
+    "type": "MonoBehaviour",
+    "path_id": "8154012976330765507",
+    "name": "Recipe_SolarFlare_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 138,
+    "type": "MonoBehaviour",
+    "path_id": "8541912943084648513",
+    "name": "Grass_Knuckles",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 139,
+    "type": "MonoBehaviour",
+    "path_id": "8568988528894284331",
+    "name": "Professor",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 140,
+    "type": "MonoBehaviour",
+    "path_id": "8663499969954345470",
+    "name": "Recipe_Citron_RSpace",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 141,
+    "type": "MonoBehaviour",
+    "path_id": "8773555738817383191",
+    "name": "Spudow",
+    "reward_matches": [
+      "Hero"
+    ]
+  },
+  {
+    "index": 142,
+    "type": "MonoBehaviour",
+    "path_id": "8797631090589131240",
+    "name": "Recipe_Neptuna_R1",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  },
+  {
+    "index": 143,
+    "type": "MonoBehaviour",
+    "path_id": "8815329366603336138",
+    "name": "Recipe_Neptuna_R3",
+    "reward_matches": [
+      "Hero",
+      "Unlock"
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "m_Name": "pvpframes_Atlas",
+  "m_PackedSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 4082411968052485593
+    }
+  ],
+  "m_PackedSpriteNamesToIndex": [
+    "frame_unknown"
+  ],
+  "m_RenderDataMap": [],
+  "m_Tag": "pvpframes_Atlas",
+  "m_IsVariant": false
+}

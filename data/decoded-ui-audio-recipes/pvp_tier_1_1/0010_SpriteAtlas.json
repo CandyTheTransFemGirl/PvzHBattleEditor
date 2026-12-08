@@ -1,0 +1,35 @@
+{
+  "m_Name": "pvp_tier_1_Atlas",
+  "m_PackedSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -2042992775655775693
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7668480624095508674
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9105468708714874012
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5797453334628585359
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4282309364520758697
+    }
+  ],
+  "m_PackedSpriteNamesToIndex": [
+    "rankicon_6",
+    "tierBadge_1",
+    "rankicon_8",
+    "rankicon_7",
+    "rankicon_9"
+  ],
+  "m_RenderDataMap": [],
+  "m_Tag": "pvp_tier_1_Atlas",
+  "m_IsVariant": false
+}

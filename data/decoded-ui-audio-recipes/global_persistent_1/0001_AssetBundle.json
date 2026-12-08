@@ -1,0 +1,37 @@
+{
+  "m_Name": "audio/global_persistent",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8475318873404332670
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/ship/audio/android/global_persistent.bytes",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 1,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8475318873404332670
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "audio/global_persistent",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

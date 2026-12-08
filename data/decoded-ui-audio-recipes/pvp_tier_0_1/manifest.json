@@ -1,0 +1,52 @@
+[
+  {
+    "index": 0,
+    "type": "Texture2D",
+    "path_id": "-7265646817326612419",
+    "name": "rankicon_4",
+    "media": [
+      "0000_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "Texture2D",
+    "path_id": "-3809686221534302344",
+    "name": "rankicon_3",
+    "media": [
+      "0001_Texture2D.png"
+    ],
+    "reward_matches": []
+  },
+  {
+    "index": 2,
+    "type": "SpriteAtlas",
+    "path_id": "-3659206258756667824",
+    "name": "pvp_tier_0_Atlas",
+    "reward_matches": []
+  },
+  {
+    "index": 3,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "ui/pvp_tier_0",
+    "reward_matches": []
+  },
+  {
+    "index": 4,
+    "type": "Sprite",
+    "path_id": "585186343108007707",
+    "name": "rankicon_4",
+    "media_error": "",
+    "reward_matches": []
+  },
+  {
+    "index": 5,
+    "type": "Sprite",
+    "path_id": "7570732186692005318",
+    "name": "rankicon_3",
+    "media_error": "",
+    "reward_matches": []
+  }
+]

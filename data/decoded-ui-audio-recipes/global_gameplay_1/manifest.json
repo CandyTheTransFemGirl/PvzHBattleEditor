@@ -1,0 +1,17 @@
+[
+  {
+    "index": 0,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "audio/global_gameplay",
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "TextAsset",
+    "path_id": "7163749389298211635",
+    "name": "Global_Gameplay",
+    "payload": "0001_TextAsset.bnk",
+    "reward_matches": []
+  }
+]

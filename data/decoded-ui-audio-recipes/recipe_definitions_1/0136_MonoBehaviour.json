@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_NightCap_R1",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": 7635848429992638686
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": 5100805669916621759
+  },
+  "TitleLocKey": "DECK_RECIPE_NIGHTCAP_R1_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_NIGHTCAP_R1_DESCRIPTION",
+  "Rarity": 0,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": 8832481600964754238
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_NightCap",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 0
+}

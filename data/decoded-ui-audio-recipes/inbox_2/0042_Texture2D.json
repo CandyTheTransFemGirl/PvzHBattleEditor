@@ -1,0 +1,39 @@
+{
+  "m_Name": "frame_stroke",
+  "m_ForcedFallbackFormat": 4,
+  "m_DownscaleFallback": false,
+  "m_IsAlphaChannelOptional": false,
+  "m_Width": 71,
+  "m_Height": 71,
+  "m_CompleteImageSize": 20164,
+  "m_MipsStripped": 0,
+  "m_TextureFormat": 4,
+  "m_MipCount": 1,
+  "m_IsReadable": false,
+  "m_IsPreProcessed": false,
+  "m_IgnoreMipmapLimit": false,
+  "m_MipmapLimitGroupName": "",
+  "m_StreamingMipmaps": false,
+  "m_StreamingMipmapsPriority": 0,
+  "m_ImageCount": 1,
+  "m_TextureDimension": 2,
+  "m_TextureSettings": {
+    "m_FilterMode": 1,
+    "m_Aniso": 1,
+    "m_MipBias": 0.0,
+    "m_WrapU": 1,
+    "m_WrapV": 1,
+    "m_WrapW": 1
+  },
+  "m_LightmapFormat": 6,
+  "m_ColorSpace": 1,
+  "m_PlatformBlob": [],
+  "image data": {
+    "base64": ""
+  },
+  "m_StreamData": {
+    "offset": 0,
+    "size": 20164,
+    "path": "archive:/CAB-86aa0819615688a47e3bbe90662c3f37/CAB-86aa0819615688a47e3bbe90662c3f37.resS"
+  }
+}

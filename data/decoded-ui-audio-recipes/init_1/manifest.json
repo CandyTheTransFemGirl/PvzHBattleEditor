@@ -1,0 +1,17 @@
+[
+  {
+    "index": 0,
+    "type": "TextAsset",
+    "path_id": "-6903712608076407748",
+    "name": "Init",
+    "payload": "0000_TextAsset.bnk",
+    "reward_matches": []
+  },
+  {
+    "index": 1,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "audio/init",
+    "reward_matches": []
+  }
+]

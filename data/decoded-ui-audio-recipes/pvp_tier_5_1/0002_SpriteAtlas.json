@@ -1,0 +1,75 @@
+{
+  "m_Name": "pvp_tier_5_Atlas",
+  "m_PackedSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 7458865862827976196
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 740435985046885831
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2552291119034198037
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4337315421507247281
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2133965407188278323
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2816596079965832650
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1362755872298735275
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5097309880513482146
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 264072742427730527
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7661659596199712830
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7517492911816995857
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5738950769479113133
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8645453756202526061
+    }
+  ],
+  "m_PackedSpriteNamesToIndex": [
+    "rankicon_41",
+    "rankicon_43",
+    "rankicon_47",
+    "rankicon_48",
+    "frame_5",
+    "rankicon_40",
+    "rankicon_44",
+    "star_5",
+    "rankicon_46",
+    "rankicon_42",
+    "rankicon_45",
+    "tierBadge_5",
+    "rankicon_49"
+  ],
+  "m_RenderDataMap": [],
+  "m_Tag": "pvp_tier_5_Atlas",
+  "m_IsVariant": false
+}

@@ -1,0 +1,25 @@
+{
+  "m_Name": "LocalizedTextSetter",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 168,
+    "bytes[1]": 79,
+    "bytes[2]": 146,
+    "bytes[3]": 239,
+    "bytes[4]": 53,
+    "bytes[5]": 252,
+    "bytes[6]": 191,
+    "bytes[7]": 239,
+    "bytes[8]": 216,
+    "bytes[9]": 76,
+    "bytes[10]": 179,
+    "bytes[11]": 186,
+    "bytes[12]": 165,
+    "bytes[13]": 22,
+    "bytes[14]": 215,
+    "bytes[15]": 197
+  },
+  "m_ClassName": "LocalizedTextSetter",
+  "m_Namespace": "PvZCards.Utilities",
+  "m_AssemblyName": "Assembly-CSharp"
+}

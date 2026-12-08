@@ -1,0 +1,39 @@
+{
+  "m_Name": "season_19",
+  "m_ForcedFallbackFormat": 4,
+  "m_DownscaleFallback": false,
+  "m_IsAlphaChannelOptional": false,
+  "m_Width": 200,
+  "m_Height": 232,
+  "m_CompleteImageSize": 46400,
+  "m_MipsStripped": 0,
+  "m_TextureFormat": 47,
+  "m_MipCount": 1,
+  "m_IsReadable": false,
+  "m_IsPreProcessed": false,
+  "m_IgnoreMipmapLimit": false,
+  "m_MipmapLimitGroupName": "",
+  "m_StreamingMipmaps": false,
+  "m_StreamingMipmapsPriority": 0,
+  "m_ImageCount": 1,
+  "m_TextureDimension": 2,
+  "m_TextureSettings": {
+    "m_FilterMode": 1,
+    "m_Aniso": 1,
+    "m_MipBias": 0.0,
+    "m_WrapU": 1,
+    "m_WrapV": 1,
+    "m_WrapW": 1
+  },
+  "m_LightmapFormat": 6,
+  "m_ColorSpace": 1,
+  "m_PlatformBlob": [],
+  "image data": {
+    "base64": ""
+  },
+  "m_StreamData": {
+    "offset": 1797600,
+    "size": 46400,
+    "path": "archive:/CAB-40ff3d8d6b92bd77ebb2edb2a2f4a8cf/CAB-40ff3d8d6b92bd77ebb2edb2a2f4a8cf.resS"
+  }
+}

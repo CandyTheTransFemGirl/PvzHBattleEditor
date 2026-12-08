@@ -1,0 +1,36 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -7918633784178471479
+  },
+  "m_Name": "Recipe_ElectricBoogaloo_RDinosaur",
+  "Hero": {
+    "m_FileID": 0,
+    "m_PathID": 159773789668698426
+  },
+  "DeckList": {
+    "m_FileID": 1,
+    "m_PathID": 3456357313966443399
+  },
+  "TitleLocKey": "DECK_RECIPE_ELECTRICBOOGALOO_RDINOSAUR_TITLE",
+  "DescriptionLocKey": "DECK_RECIPE_ELECTRICBOOGALOO_RDINOSAUR_DESCRIPTION",
+  "Rarity": 4,
+  "DeckTheme": {
+    "m_FileID": 2,
+    "m_PathID": -9148443228000239335
+  },
+  "BuyPacksOfferIds": [
+    "DeckRec_ElectricBoogaloo",
+    "DeckRec_Set3Pack",
+    "DeckRec_Set3Multipack",
+    "DeckRec_Set4Pack",
+    "DeckRec_Set4Multipack"
+  ],
+  "BuyPacksOfferIdsForHeroLevels": [],
+  "UnlockThreshold": 20
+}

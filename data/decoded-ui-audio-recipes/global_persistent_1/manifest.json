@@ -1,0 +1,23 @@
+[
+  {
+    "index": 0,
+    "type": "TextAsset",
+    "path_id": "-8475318873404332670",
+    "name": "Global_Persistent",
+    "payload": "0000_TextAsset.bnk",
+    "reward_matches": [
+      "WIn",
+      "Win",
+      "wIN",
+      "wIn",
+      "wiN"
+    ]
+  },
+  {
+    "index": 1,
+    "type": "AssetBundle",
+    "path_id": "1",
+    "name": "audio/global_persistent",
+    "reward_matches": []
+  }
+]

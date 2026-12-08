@@ -1,0 +1,75 @@
+{
+  "m_Name": "ui/pvpframes",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -9058625275288334865
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2625909982909770807
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4082411968052485593
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9058625275288334865
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4082411968052485593
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/generatedatlases/pvpframes_atlas.spriteatlas",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 3,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2625909982909770807
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/frames/frame_unknown.png",
+      {
+        "preloadIndex": 3,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -9058625275288334865
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/frames/frame_unknown.png",
+      {
+        "preloadIndex": 3,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4082411968052485593
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "ui/pvpframes",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

@@ -1,0 +1,319 @@
+{
+  "m_Name": "ui/deck_editor",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -8732834085250131127
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8604557009919373434
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5190946648734391989
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4962747876626177430
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3875403973524924508
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1871983858834771578
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1702439695278417609
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1418572796111954627
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2905796274356619054
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4905146002791591189
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5403300003255530838
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5457835685211012195
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5968276619378851304
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7446181898426181442
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7666207531252536340
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8768008491851245714
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -9098585618962130891
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8518580349586139419
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7606719116651692413
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7306571754483367797
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6866917237733152673
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6047021526060440893
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5741142119226464500
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5268155078590003217
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4846093106772170519
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4520360040286621051
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3875403973524924508
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3186228447370604397
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1418572796111954627
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1309930098527414627
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1379076608345539195
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1885783169815411269
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2385108639327663500
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2753527020973060149
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3681612056466863933
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3974023498208968518
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5403300003255530838
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5457835685211012195
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5654532811835424452
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6230966079738556596
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6396356787192583934
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6573647977640638201
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7149863442891849269
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7409667171219020022
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7446181898426181442
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7666207531252536340
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8044795360158402058
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8203127731591504433
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8710169137367949787
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8944649861655147316
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4200930043409496341
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4163692983672515678
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3875403973524924508
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3152522158994830745
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1418572796111954627
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1991455448924303337
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4905146002791591189
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4944020673324586144
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5403300003255530838
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5457835685211012195
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6173434243847960914
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7070553120446277969
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7132107172489603199
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7446181898426181442
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7666207531252536340
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 8005878671540418392
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/ship/deckeditor/deckeditorftue1script.asset",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 16,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1702439695278417609
+        }
+      }
+    ],
+    [
+      "assets/ship/deckeditor/deckeditorftue2script.asset",
+      {
+        "preloadIndex": 50,
+        "preloadSize": 16,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -4200930043409496341
+        }
+      }
+    ],
+    [
+      "assets/ship/deckeditor/deckeditorftue3script.asset",
+      {
+        "preloadIndex": 16,
+        "preloadSize": 34,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3186228447370604397
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "ui/deck_editor",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

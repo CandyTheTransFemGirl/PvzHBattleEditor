@@ -1,0 +1,38 @@
+{
+  "m_Component": [
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 3800811662180625951
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 4178098018728038825
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": 6663375940462055451
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -7187766270714287061
+      }
+    },
+    {
+      "component": {
+        "m_FileID": 0,
+        "m_PathID": -4637345568904522417
+      }
+    }
+  ],
+  "m_Layer": 0,
+  "m_Name": "Frame",
+  "m_Tag": 0,
+  "m_IsActive": true
+}

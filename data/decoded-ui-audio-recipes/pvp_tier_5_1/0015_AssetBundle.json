@@ -1,0 +1,531 @@
+{
+  "m_Name": "ui/pvp_tier_5",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": 2028381908462520432
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7458865862827976196
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -443516062853654142
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 740435985046885831
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2552291119034198037
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6126624858058630979
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8553154625534257337
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4337315421507247281
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8645453756202526061
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8553154625534257337
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8157727182379288719
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7517492911816995857
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6295090822481743070
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5097309880513482146
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3883074385013462732
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3841821689976436770
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3529072008479542090
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2816596079965832650
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2552291119034198037
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2133965407188278323
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1523533836513490553
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1362755872298735275
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -443516062853654142
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 264072742427730527
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 740435985046885831
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2028381908462520432
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2178980844084976456
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3861483220350804521
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4337315421507247281
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5738950769479113133
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6126624858058630979
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6424969938318005756
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7458865862827976196
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7661659596199712830
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9194451878402907240
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -6295090822481743070
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2133965407188278323
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -2816596079965832650
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 2178980844084976456
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1362755872298735275
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6424969938318005756
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5097309880513482146
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1523533836513490553
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3841821689976436770
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 264072742427730527
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7661659596199712830
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 9194451878402907240
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7517492911816995857
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3883074385013462732
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3529072008479542090
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5738950769479113133
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8645453756202526061
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 3861483220350804521
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/generatedatlases/pvp_tier_5_atlas.spriteatlas",
+      {
+        "preloadIndex": 8,
+        "preloadSize": 27,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8157727182379288719
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/frames/frame_5.png",
+      {
+        "preloadIndex": 35,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -6295090822481743070
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/frames/frame_5.png",
+      {
+        "preloadIndex": 35,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2133965407188278323
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_40.png",
+      {
+        "preloadIndex": 37,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2178980844084976456
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_40.png",
+      {
+        "preloadIndex": 37,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2816596079965832650
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_41.png",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 2028381908462520432
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_41.png",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7458865862827976196
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_42.png",
+      {
+        "preloadIndex": 45,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 9194451878402907240
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_42.png",
+      {
+        "preloadIndex": 45,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7661659596199712830
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_43.png",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -443516062853654142
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_43.png",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 740435985046885831
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_44.png",
+      {
+        "preloadIndex": 39,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6424969938318005756
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_44.png",
+      {
+        "preloadIndex": 39,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1362755872298735275
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_45.png",
+      {
+        "preloadIndex": 47,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3883074385013462732
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_45.png",
+      {
+        "preloadIndex": 47,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7517492911816995857
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_46.png",
+      {
+        "preloadIndex": 43,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3841821689976436770
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_46.png",
+      {
+        "preloadIndex": 43,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 264072742427730527
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_47.png",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 6126624858058630979
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_47.png",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -2552291119034198037
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_48.png",
+      {
+        "preloadIndex": 6,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8553154625534257337
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_48.png",
+      {
+        "preloadIndex": 6,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 4337315421507247281
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_49.png",
+      {
+        "preloadIndex": 51,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 3861483220350804521
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_49.png",
+      {
+        "preloadIndex": 51,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -8645453756202526061
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/stars/star_5.png",
+      {
+        "preloadIndex": 41,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -1523533836513490553
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/stars/star_5.png",
+      {
+        "preloadIndex": 41,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -5097309880513482146
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/tierbadges/tierbadge_5.png",
+      {
+        "preloadIndex": 49,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3529072008479542090
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/tierbadges/tierbadge_5.png",
+      {
+        "preloadIndex": 49,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 5738950769479113133
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "ui/pvp_tier_5",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

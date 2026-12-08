@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Witch",
+  "Faction": 1,
+  "HeroAssetId": "Prefabs/Heroes/Witch",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 1,
+        "CardGuid": 329,
+        "Guid": "Meow_Meow_Meow",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 301,
+        "Guid": "843873b3-10cf-43da-8c60-3b43c86ec13f",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 185,
+        "Guid": "810102c3-be34-41de-b192-b0bd57028bfa",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 1,
+        "CardGuid": 210,
+        "Guid": "0c3c04ed-b875-4c01-9ee8-ab5257791711",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    32,
+    256
+  ],
+  "DescriptionLocTag": "Description_Immorticia",
+  "Levels": []
+}

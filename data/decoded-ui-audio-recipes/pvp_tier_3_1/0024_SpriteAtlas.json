@@ -1,0 +1,75 @@
+{
+  "m_Name": "pvp_tier_3_Atlas",
+  "m_PackedSprites": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -1637086066077262782
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7964531046290637827
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -1824433793182950152
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -5136229024854069272
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 6542625576541322920
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1326394781941696302
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -8460730281031626560
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7885129075280663950
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 1073893132474947940
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5301082591192164113
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 5116637653631735944
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -4762567286628609755
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 4307654597130140198
+    }
+  ],
+  "m_PackedSpriteNamesToIndex": [
+    "rankicon_20",
+    "tierBadge_3",
+    "rankicon_27",
+    "rankicon_22",
+    "rankicon_25",
+    "star_3",
+    "rankicon_29",
+    "rankicon_24",
+    "frame_3",
+    "rankicon_23",
+    "rankicon_21",
+    "rankicon_26",
+    "rankicon_28"
+  ],
+  "m_RenderDataMap": [],
+  "m_Tag": "pvp_tier_3_Atlas",
+  "m_IsVariant": false
+}

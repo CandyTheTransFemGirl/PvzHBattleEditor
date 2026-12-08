@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckEditorFtueStepCompleteFunnelStep",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 37,
+    "bytes[1]": 240,
+    "bytes[2]": 160,
+    "bytes[3]": 193,
+    "bytes[4]": 53,
+    "bytes[5]": 22,
+    "bytes[6]": 224,
+    "bytes[7]": 208,
+    "bytes[8]": 41,
+    "bytes[9]": 255,
+    "bytes[10]": 218,
+    "bytes[11]": 188,
+    "bytes[12]": 58,
+    "bytes[13]": 21,
+    "bytes[14]": 80,
+    "bytes[15]": 72
+  },
+  "m_ClassName": "DeckEditorFtueStepCompleteFunnelStep",
+  "m_Namespace": "PvZCards.DeckEditor",
+  "m_AssemblyName": "Assembly-CSharp"
+}

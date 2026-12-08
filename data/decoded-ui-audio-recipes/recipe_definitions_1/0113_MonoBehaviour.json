@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Rose",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/Rose",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 262,
+        "Guid": "e73efab1-ed2a-4e7a-a8d6-8fe25fad1d65",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 146,
+        "Guid": "8b59faf7-3a5a-4d5b-808a-4a7e1d44299f",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 135,
+        "Guid": "61210b9f-f1e5-4d65-bc00-3ba29af09d11",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 47,
+        "Guid": "b7b20765-f67c-488a-8b98-ad4eaa11c900",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    8,
+    16
+  ],
+  "DescriptionLocTag": "Description_Rose",
+  "Levels": []
+}

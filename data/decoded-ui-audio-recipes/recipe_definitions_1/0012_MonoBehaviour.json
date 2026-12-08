@@ -1,0 +1,52 @@
+{
+  "m_GameObject": {
+    "m_FileID": 0,
+    "m_PathID": 0
+  },
+  "m_Enabled": 1,
+  "m_Script": {
+    "m_FileID": 0,
+    "m_PathID": -946426593622357374
+  },
+  "m_Name": "Sunflower",
+  "Faction": 0,
+  "HeroAssetId": "Prefabs/Heroes/Sunflower",
+  "SuperpowerCards": {
+    "CardEntries": [
+      {
+        "Faction": 0,
+        "CardGuid": 75,
+        "Guid": "7a20f621-d60a-4bb6-9989-9e800df880d2",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 47,
+        "Guid": "b7b20765-f67c-488a-8b98-ad4eaa11c900",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 295,
+        "Guid": "535b4dc0-9478-4ddf-a80a-a94fddf22901",
+        "NumCopies": 1,
+        "Filter": ""
+      },
+      {
+        "Faction": 0,
+        "CardGuid": 48,
+        "Guid": "fffd2e60-ca1b-4987-88e6-7d1b9d2d2beb",
+        "NumCopies": 1,
+        "Filter": ""
+      }
+    ]
+  },
+  "Colors": [
+    1,
+    16
+  ],
+  "DescriptionLocTag": "Description_Solar_Flare",
+  "Levels": []
+}

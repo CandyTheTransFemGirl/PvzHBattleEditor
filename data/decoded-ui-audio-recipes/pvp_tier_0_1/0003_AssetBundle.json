@@ -1,0 +1,113 @@
+{
+  "m_Name": "ui/pvp_tier_0",
+  "m_PreloadTable": [
+    {
+      "m_FileID": 0,
+      "m_PathID": -7265646817326612419
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 585186343108007707
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3809686221534302344
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7570732186692005318
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -7265646817326612419
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3809686221534302344
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": -3659206258756667824
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 585186343108007707
+    },
+    {
+      "m_FileID": 0,
+      "m_PathID": 7570732186692005318
+    }
+  ],
+  "m_Container": [
+    [
+      "assets/generatedatlases/pvp_tier_0_atlas.spriteatlas",
+      {
+        "preloadIndex": 4,
+        "preloadSize": 5,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3659206258756667824
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_3.png",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -3809686221534302344
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_3.png",
+      {
+        "preloadIndex": 2,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 7570732186692005318
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_4.png",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": -7265646817326612419
+        }
+      }
+    ],
+    [
+      "assets/ship/pvp/icons/rankicon_4.png",
+      {
+        "preloadIndex": 0,
+        "preloadSize": 2,
+        "asset": {
+          "m_FileID": 0,
+          "m_PathID": 585186343108007707
+        }
+      }
+    ]
+  ],
+  "m_MainAsset": {
+    "preloadIndex": 0,
+    "preloadSize": 0,
+    "asset": {
+      "m_FileID": 0,
+      "m_PathID": 0
+    }
+  },
+  "m_RuntimeCompatibility": 1,
+  "m_AssetBundleName": "ui/pvp_tier_0",
+  "m_Dependencies": [],
+  "m_IsStreamedSceneAssetBundle": false,
+  "m_ExplicitDataLayout": 0,
+  "m_PathFlags": 7,
+  "m_SceneHashes": []
+}

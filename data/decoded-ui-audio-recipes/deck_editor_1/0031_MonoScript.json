@@ -1,0 +1,25 @@
+{
+  "m_Name": "DeckEditorFtueStepWaitForDeckToBeFull",
+  "m_ExecutionOrder": 0,
+  "m_PropertiesHash": {
+    "bytes[0]": 4,
+    "bytes[1]": 168,
+    "bytes[2]": 53,
+    "bytes[3]": 1,
+    "bytes[4]": 122,
+    "bytes[5]": 104,
+    "bytes[6]": 181,
+    "bytes[7]": 190,
+    "bytes[8]": 33,
+    "bytes[9]": 53,
+    "bytes[10]": 171,
+    "bytes[11]": 182,
+    "bytes[12]": 100,
+    "bytes[13]": 107,
+    "bytes[14]": 228,
+    "bytes[15]": 162
+  },
+  "m_ClassName": "DeckEditorFtueStepWaitForDeckToBeFull",
+  "m_Namespace": "PvZCards.DeckEditor",
+  "m_AssemblyName": "Assembly-CSharp"
+}
