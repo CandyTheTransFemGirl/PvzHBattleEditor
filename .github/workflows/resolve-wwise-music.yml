@@ -46,9 +46,23 @@ jobs:
                       target=dest/(str(mid)+".wem")
                       if not target.exists():target.write_bytes(raw)
           PY
+      - name: Isolate invalid playlist objects
+        run: |
+          python3 - <<'PY'
+          import pathlib
+          p=pathlib.Path("/tmp/wwiser/wwiser/generator/wgenerator.py")
+          s=p.read_text()
+          old="            self._render_txtp(node)\n\n        return\n\n    def _write_unused"
+          new="            try:\n                self._render_txtp(node)\n            except Exception as exc:\n                logging.exception('Skipped invalid playlist object %s: %s', node.find1(type='sid').value(), exc)\n                with open('/tmp/wwiser-skipped.tsv', 'a', encoding='utf-8') as f:\n                    f.write(str(node.find1(type='sid').value()) + '\\t' + repr(exc) + '\\n')\n\n        return\n\n    def _write_unused"
+          if old not in s: raise RuntimeError("Expected wwiser generator loop not found")
+          patched=s.replace(old,new,1)
+          compile(patched,str(p),"exec")
+          p.write_text(patched)
+          PY
       - name: Parse bank hierarchy
         run: |
           python3 /tmp/wwiser/wwiser.py -d xml -dn "$PWD/data/audio-structures/banks" /tmp/banks/*.bnk
+          rm -rf data/audio-structures/playlists
           python3 /tmp/wwiser/wwiser.py -d none -g -gbs -go "$PWD/data/audio-structures/playlists" -gw . -te -gf CAkMusicSegment CAkMusicRanSeqCntr CAkMusicSwitchCntr CAkEvent -- /tmp/banks/*.bnk
       - name: Index parsed structures
         if: always()
@@ -64,6 +78,7 @@ jobs:
           (out/"playlist-index.json").write_text(json.dumps(report,indent=2))
           print("playlists:",len(report))
           PY
+          if test -f /tmp/wwiser-skipped.tsv; then cp /tmp/wwiser-skipped.tsv data/audio-structures/skipped-objects.tsv; else : > data/audio-structures/skipped-objects.tsv; fi
           find data/audio-structures -type f -size +95M -print -delete
       - name: Publish parsed structures
         if: always()
