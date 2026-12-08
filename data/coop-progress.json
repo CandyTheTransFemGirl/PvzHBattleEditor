@@ -41,9 +41,16 @@
   },
   "shop": {
     "spent": 0,
-    "cards": {},
+    "cards": {
+      "29": 1,
+      "103": 1,
+      "132": 1,
+      "140": 1,
+      "153": 1,
+      "154": 1
+    },
     "openedRewards": [],
-    "welcome": false
+    "welcome": true
   },
   "specialPacks": [
     {
