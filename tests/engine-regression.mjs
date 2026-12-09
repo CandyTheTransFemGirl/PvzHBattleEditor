@@ -37,5 +37,13 @@ for(let id of Object.keys(native))for(let ent of effects(id)){
 }
 assert.equal(count,57);assert.equal(defs.size,52);assert.equal(kinds.size,4);console.log("PASS: all "+count+" continuous definitions across "+defs.size+" cards and board abilities audited; predicate smoke checks and consumer regressions");
 
+
+resetTest();let ivy=put("Poison Ivy",0,1);syncAuras();assert.equal(ivy.a,card(ivy.id).a+4);let blocker=unit(227);S.lanes[1].u[1].push(blocker);syncAuras();assert.equal(ivy.a,card(ivy.id).a);S.lanes[1].u[1]=[];syncAuras();assert.equal(ivy.a,card(ivy.id).a+4);
+resetTest();let plantern=put("Plantern",0,1);syncAuras();assert.equal(plantern.a,card(plantern.id).a);S.lanes[1].env={id:399,f:0};syncAuras();assert.equal(plantern.a,card(plantern.id).a+1);assert.ok(ability(plantern,"Truestrike"));assert.ok(plantern.auraTriggers.some(g=>g.g===562));delete S.lanes[1].env;syncAuras();assert.equal(plantern.a,card(plantern.id).a);assert.ok(!ability(plantern,"Truestrike"));assert.equal(plantern.auraTriggers.length,0);
+resetTest();let guardian=put("Umbrella Leaf",0,1),protectedPlant=unit(450);S.lanes[0].u[0].push(protectedPlant);syncAuras();assert.ok(ability(protectedPlant,"Untrickable"));S.lanes[1].u[0]=[];syncAuras();assert.ok(!ability(protectedPlant,"Untrickable"));
+resetTest();let teacher=put("Zombology Teacher",1,1);let trick=Object.keys(native).map(card).find(c=>c.side===1&&playableTrick(c)&&c.cost>=2&&!c.keys.includes("Superpower"));assert.ok(trick);assert.equal(costFor(1,trick.id),trick.cost-1);S.lanes[1].u[1]=[];assert.equal(costFor(1,trick.id),trick.cost);
+resetTest();S.lanes[1].env={id:539,f:1};assert.ok(continuousGrantValues({kind:"lane",f:1,l:1},"Graveyard").length);assert.equal(continuousGrantValues({kind:"lane",f:1,l:0},"Graveyard").length,0);delete S.lanes[1].env;assert.equal(continuousGrantValues({kind:"lane",f:1,l:1},"Graveyard").length,0);
+resetTest();let binary=put("Binary Stars",1,1);syncAuras();assert.equal(aiLanePressure(1,1).out,combatAttack(binary)*2);
+console.log("PASS: conditional aura transitions, environment grants, adjacent protection, dynamic discounts, Graveyard lane permissions, AI damage forecasts");
 console.log("PASS: health attacks, aura removal, damage multipliers, healing immunity, gravestone visibility, mulligans, hand stats");
 `,context);
