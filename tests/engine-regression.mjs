@@ -21,5 +21,21 @@ resetTest();let spyris=put("Spyris",0,1);assert.ok(playerAuraValues(0,"Graveston
 resetTest();let p=S.p[0];p.hand=[422,440,422];p.deck=[440,440,422];assert.equal(replaceOpeningCards(p,[0,0,1,2]),2);assert.equal(p.hand.length,3);assert.equal(p.deck.length,3);assert.equal(p.hand[0],440);assert.equal(p.hand[1],440);
 p.hand=[422];p.deck=[440];openingMulligan(0,p,false);assert.equal(p.hand[0],422);
 resetTest();S.p[0].hand=[422];let target=handEntities()[0];applyEffect("SetStatEffectDescriptor",{StatType:"Attack",Value:4,ModifyOperation:"Set"},target,{self:target});applyEffect("SetStatEffectDescriptor",{StatType:"Health",Value:4,ModifyOperation:"Set"},target,{self:target});assert.equal(card(422).a+handMeta(0)[0].a,4);assert.equal(card(422).h+handMeta(0)[0].h,4);
+
+resetTest();put("Undying Pharaoh",1,1);damageHero(1,50,true);assert.equal(S.p[1].hp,1);S.lanes[1].u[1]=[];damageHero(1,1,true);assert.equal(S.p[1].hp,0);
+resetTest();put("Wing-Nut",0,0);let z=put("Binary Stars",1,1);syncAuras();assert.ok(ability(z,"NoExtraAttacks"));S.lanes[0].u[0]=[];syncAuras();assert.ok(!ability(z,"NoExtraAttacks"));
+resetTest();let pea=unit(450);S.lanes[1].u[0].push(pea);S.boardEffects=[{id:567,f:0}];syncAuras();assert.equal(pea.a,card(450).a+1);assert.equal(boardHandBuff(0,450).a,1);assert.equal(costFor(0,450),card(450).cost+1);S.boardEffects=[];syncAuras();assert.equal(pea.a,card(450).a);
+resetTest();let count=0,defs=new Set(),kinds=new Set();
+for(let id of Object.keys(native))for(let ent of effects(id)){
+ let e=Object.fromEntries(ent.components.map(x=>[typename(x.$type),x.$data||{}]));if(!e.Continuous)continue;
+ count++;defs.add(id);for(let k of Object.keys(e).filter(x=>x.endsWith("EffectDescriptor"))){kinds.add(k);assert.ok(["BuffEffectDescriptor","GrantAbilityEffectDescriptor","GrantTriggeredAbilityEffectDescriptor","ModifySunCostEffectDescriptor"].includes(k),id+" unknown continuous descriptor "+k)}
+ // Exercise every native predicate with real refs; unknown queries must throw rather than silently pass.
+ resetTest();let c=card(id),f=c.side??0,self;if(c.keys.includes("BoardAbility")){S.boardEffects.push({id:Number(id),f});self=boardRefs()[0]}else if(c.keys.includes("Environment")){S.lanes[1].env={id:Number(id),f};self={kind:"env",id:Number(id),f,l:1}}else{let u=unit(id);S.lanes[1].u[f].push(u);self=ref(f,1,u)}
+ for(let side of [0,1]){S.p[side].hand=[450,422,440,227];for(let l of [0,2])S.lanes[l].u[side].push(unit(side?227:450))}
+ for(let target of [...entities(),...handEntities(),...S.lanes.map((_,l)=>({kind:"lane",l,f}))]){let ctx={self,target,source:self};query(e.SelfEntityFilter?.Query,self,ctx);query(e.PrimaryTargetFilter.Query,target,ctx)}
+ syncAuras();for(let side of [0,1])for(let id of S.p[side].hand){costFor(side,id);boardHandBuff(side,id)}
+}
+assert.equal(count,57);assert.equal(defs.size,52);assert.equal(kinds.size,4);console.log("PASS: all "+count+" continuous definitions across "+defs.size+" cards and board abilities audited; predicate smoke checks and consumer regressions");
+
 console.log("PASS: health attacks, aura removal, damage multipliers, healing immunity, gravestone visibility, mulligans, hand stats");
 `,context);
